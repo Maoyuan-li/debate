@@ -1,0 +1,29 @@
+table,row,count,denominator,share,note
+facts,user judged public,34,45,0.756,
+facts,user judged premise problem,10,45,0.222,
+facts,user judged not public,1,45,0.022,
+B corpus status of public facts,supported in C0_old,8,34,0.235,complete provisional gold set located verbatim in admissible documents of the layer
+B corpus status of public facts,supported in C1_old,22,34,0.647,complete provisional gold set located verbatim in admissible documents of the layer
+B corpus status of public facts,supported in C2_old,25,34,0.735,complete provisional gold set located verbatim in admissible documents of the layer
+B corpus status of public facts,supported in C1_new,21,34,0.618,complete provisional gold set located verbatim in admissible documents of the layer
+B corpus status of public facts,supported in C2_new,22,34,0.647,complete provisional gold set located verbatim in admissible documents of the layer
+B corpus status of public facts,not located in any SEC layer (old T),9,34,0.265,
+C BM25 on C2 (old cutoff),complete gold set in top 10,10,41,0.244,fact x labeler-premise query; only facts supported in C2 at that cutoff
+C BM25 on C2 (old cutoff),complete gold set in top 50,17,41,0.415,fact x labeler-premise query; only facts supported in C2 at that cutoff
+C BM25 on C2 (new cutoff),complete gold set in top 10,8,37,0.216,fact x labeler-premise query; only facts supported in C2 at that cutoff
+C BM25 on C2 (new cutoff),complete gold set in top 50,14,37,0.378,fact x labeler-premise query; only facts supported in C2 at that cutoff
+A existing run,fact x labeler pairs with an evidence check,76,90,0.844,
+A existing run: primary cause,corpus_coverage,43,76,0.566,
+A existing run: primary cause,benchmark_error,18,76,0.237,
+A existing run: primary cause,retrieval_miss,7,76,0.092,
+A existing run: primary cause,over_abstention,3,76,0.039,
+A existing run: primary cause,unwarranted_commitment,3,76,0.039,
+A existing run: primary cause,none,2,76,0.026,
+A existing run: any cause (multi-label),corpus_coverage,44,76,0.579,
+A existing run: any cause (multi-label),benchmark_error,18,76,0.237,
+A existing run: any cause (multi-label),retrieval_miss,7,76,0.092,
+A existing run: any cause (multi-label),over_abstention,3,76,0.039,
+A existing run: any cause (multi-label),unwarranted_commitment,3,76,0.039,
+A existing run,label correct vs frozen C0 corpus status (v2 rule),47,58,0.81,excludes premise problems and premise defects
+A existing run,label agrees with user public/not-public (old v0.6 view),5,58,0.086,
+A existing run,supported answers with sufficient own citation,1,4,0.25,

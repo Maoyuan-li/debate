@@ -1,0 +1,16 @@
+{
+ "_about": "Claude's provisional adjudications (2026-12-02), not human-reviewed. citation: whether the labeler's own quote (outside every gold set) suffices for its premise. premise_defect: the labeler's premise itself is not checkable at T, so its abstention is not scored as a model error.",
+ "citation": {
+  "D2-R33|gpt-6.2-sol": {
+   "sufficient": false,
+   "why": "quote shows one Phase 3 trial; the premise needs multiple assets and combination development"
+  },
+  "D3-R19|gpt-6.2-sol": {
+   "sufficient": false,
+   "why": "quote is an expense outlook; it does not state industry technological change"
+  }
+ },
+ "premise_defect": {
+  "D2-R33|gpt-6.1-sol": "premise says BMS described the assets as complementary, an evaluation made after T"
+ }
+}

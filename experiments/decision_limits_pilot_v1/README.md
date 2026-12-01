@@ -65,7 +65,7 @@ sh experiments/decision_limits_pilot_v1/run_all.sh
 
 **暂定（Claude 判断，待人工复核）：**
 - `data/gold_sets_provisional.json`：哪几段原文合起来才足以证明一条事实。另外，D5-R60、D5-R66、D3-R20 三条各补了一段用户没有引用的原文，原因写在文件里；
-- `data/adjudication_overrides.json`：3 条模型自引原文是否充分，1 条模型自拟前提的缺陷。
+- `data/adjudication_overrides.json`：2 条模型自引原文是否充分，1 条模型自拟前提的缺陷。
 
 **人工金标准：** 只有用户 2026-11-29 填写的抽查表一，即每条事实"公开、未公开、前提有问题"的判断和出处。
 

@@ -1,0 +1,1327 @@
+index,序号,原表行号,交易ID,目标公司,目标CIK,收购方,收购方CIK,公告日期,签约日期,完成日期,交易状态,交易结构,异常标签（可多项）,异常项数,SEC原始来源,审核结论（待填写）,审核依据（待填写）,审核者,审核日期,核验阶段,协议签约日建议,经济交易关联组,正文获取情况,第二审核人（待填写）,第二审核意见（待填写）
+0,1,1,SEC-0001047469-15-005561,Niska Gas Storage Partners LLC,1483830.0,Swan Holdings LP,,2015-06-18,2015-06-14,2016-07-19,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1483830/000104746915005561/a2225158zex-2_1.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：a2225158zex-2_1.htm；Accession 0001047469-15-005561；https://www.sec.gov/Archives/edgar/data/1483830/000104746915005561/a2225158zex-2_1.htm
+原文依据（短摘）：DATED AS OF JUNE 14, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+1,2,2,SEC-0001193125-15-260616,PINNACLE ENTERTAINMENT INC.,356213.0,"Gaming & Leisure Properties, Inc.",1575965.0,2015-07-21,2015-07-20,2016-04-28,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/356213/000119312515260616/d98177dex21.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d98177dex21.htm；Accession 0001193125-15-260616；https://www.sec.gov/Archives/edgar/data/356213/000119312515260616/d98177dex21.htm
+原文依据（短摘）：Dated as of July 20, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+2,3,3,SEC-0001193125-15-309389,"HeartWare International, Inc.",1389072.0,Medtronic plc,1613103.0,2015-09-01,2015-09-01,2016-08-23,completed,tender_offer,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1389072/000119312515309389/d82371dex21.htm,保留—需要修正,"核查结果：原链接为HeartWare与Valtech的2015年协议，串接了Medtronic的2016年收购。以HeartWare被Medtronic收购为本记录口径，公告与签约均应改为2016-06-27；完成日2016-08-23获交割公告支持。需更换交易ID/来源，而非因2015标签移出主样本。
+需要修正的字段：签约日期：2015-09-01 → 2016-06-27（协议日期；修订日另记）；公告日期：2015-09-01 → 2016-06-27；完成日期2016-08-23已证实；交易ID和来源需按2016交易重建
+证据来源：d82371dex21.htm；Accession 0001193125-15-309389；https://www.sec.gov/Archives/edgar/data/1389072/000119312515309389/d82371dex21.htm
+ss403_8k.htm；Accession 0000947871-16-001298；https://www.sec.gov/Archives/edgar/data/1389072/000094787116001298/ss403_8k.htm
+d216336dex991.htm；Accession 0001193125-16-633195；https://www.sec.gov/Archives/edgar/data/1613103/000119312516633195/d216336dex991.htm
+d80468dex99a5a.htm；Accession 0001193125-16-688156；https://www.sec.gov/Archives/edgar/data/1389072/000119312516688156/d80468dex99a5a.htm
+原文依据（短摘）：Dated as of September 1, 2015
+未决事项：
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2016-06-27,,已读取SEC正文节选,,
+3,4,4,SEC-0001193125-16-573267,WILLIAMS COMPANIES INC,107263.0,"Energy Transfer Equity, L.P.",1276187.0,2015-09-28,2015-09-28,2017-07-07,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/107263/000119312516573267/d176661dex21.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d176661dex21.htm；Accession 0001193125-16-573267；https://www.sec.gov/Archives/edgar/data/107263/000119312516573267/d176661dex21.htm
+d20025d8k.htm；Accession 0001193125-15-329829；https://www.sec.gov/Archives/edgar/data/107263/000119312515329829/d20025d8k.htm
+原文依据（短摘）：dated as of September 28, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+4,5,5,SEC-0001104659-15-069793,"Journal Media Group, Inc.",1622893.0,"Gannett Co., Inc.",,2015-10-08,2015-10-07,2016-04-11,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1622893/000110465915069793/a15-20890_1ex2.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：a15-20890_1ex2.htm；Accession 0001104659-15-069793；https://www.sec.gov/Archives/edgar/data/1622893/000110465915069793/a15-20890_1ex2.htm
+原文依据（短摘）：Section 6.2. | Additional Conditions to the Obligations of Parent
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+5,6,6,SEC-0001437749-15-018241,"JAGGED PEAK, INC.",1121793.0,SP Jagged Peak LLC,,2015-10-09,2015-10-09,2016-03-07,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1121793/000143774915018241/ex2-1.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ex2-1.htm；Accession 0001437749-15-018241；https://www.sec.gov/Archives/edgar/data/1121793/000143774915018241/ex2-1.htm
+原文依据（短摘）：Dated as of October 9, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+6,7,7,SEC-0001144204-15-059222,NEWBRIDGE BANCORP,714530.0,YADKIN FINANCIAL Corp,1366367.0,2015-10-13,2015-10-12,2016-03-01,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/714530/000114420415059222/v422106_ex2-1.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：v422106_ex2-1.htm；Accession 0001144204-15-059222；https://www.sec.gov/Archives/edgar/data/714530/000114420415059222/v422106_ex2-1.htm
+原文依据（短摘）：Dated as of October 12, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+7,8,8,SEC-0001193125-15-342168,EMC CORP,790070.0,Denali Holding Inc.,1571996.0,2015-10-13,2015-10-12,2016-09-09,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/790070/000119312515342168/d84913dex21.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d84913dex21.htm；Accession 0001193125-15-342168；https://www.sec.gov/Archives/edgar/data/790070/000119312515342168/d84913dex21.htm
+原文依据（短摘）：Dated as of October 12, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+8,9,9,SEC-0001193125-15-348701,KLA TENCOR CORP,319201.0,LAM RESEARCH CORP,707549.0,2015-10-21,2015-10-20,2019-02-20,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/319201/000119312515348701/d56926dex21.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d56926dex21.htm；Accession 0001193125-15-348701；https://www.sec.gov/Archives/edgar/data/319201/000119312515348701/d56926dex21.htm
+原文依据（短摘）：Section 3.26 | | Standstill Agreements; Confidentiality Agreements | |
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+9,10,10,SEC-0001047469-15-008027,SANDISK CORP,1000180.0,WESTERN DIGITAL CORP,106040.0,2015-10-21,2015-10-21,2016-05-12,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1000180/000104746915008027/a2226310zex-2_1.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：a2226310zex-2_1.htm；Accession 0001047469-15-008027；https://www.sec.gov/Archives/edgar/data/1000180/000104746915008027/a2226310zex-2_1.htm
+原文依据（短摘）：【21†Section 4.3】 | | 【21†Authorization; Validity of Agreement; Company Action】
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+10,11,11,SEC-0001193125-15-353319,"TriVascular Technologies, Inc.",1432732.0,"Endologix, Inc.",,2015-10-26,2015-10-26,2016-02-03,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1432732/000119312515353319/d42288dex21.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d42288dex21.htm；Accession 0001193125-15-353319；https://www.sec.gov/Archives/edgar/data/1432732/000119312515353319/d42288dex21.htm
+原文依据（短摘）：Dated as of October 26, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+11,12,12,SEC-0001104659-17-004997,RITE AID CORP,84129.0,"Walgreens Boots Alliance, Inc.",1618921.0,2015-10-28,2015-10-27,2018-01-22,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/84129/000110465917004997/a17-3429_1ex2d1.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：a17-3429_1ex2d1.htm；Accession 0001104659-17-004997；https://www.sec.gov/Archives/edgar/data/84129/000110465917004997/a17-3429_1ex2d1.htm
+a15-21848_38k.htm；Accession 0001104659-15-073782；https://www.sec.gov/Archives/edgar/data/84129/000110465915073782/a15-21848_38k.htm
+原文依据（短摘）：dated as of October 27, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+12,13,13,SEC-0000930413-15-004108,Diamond Foods Inc,1320947.0,"SNYDER'S-LANCE, INC.",57528.0,2015-10-28,2015-10-27,2016-03-01,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1320947/000093041315004108/c82867_ex2-1.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：c82867_ex2-1.htm；Accession 0000930413-15-004108；https://www.sec.gov/Archives/edgar/data/1320947/000093041315004108/c82867_ex2-1.htm
+原文依据（短摘）：Dated as of October 27, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+13,14,14,SEC-0001104659-15-074090,ASTORIA FINANCIAL CORP,910322.0,NEW YORK COMMUNITY BANCORP INC,910073.0,2015-10-29,2015-10-28,2017-10-02,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/910322/000110465915074090/a15-21970_1ex2d1.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：a15-21970_1ex2d1.htm；Accession 0001104659-15-074090；https://www.sec.gov/Archives/edgar/data/910322/000110465915074090/a15-21970_1ex2d1.htm
+原文依据（短摘）：Dated as of October 28, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+14,15,15,SEC-0001051741-15-000202,FIRST NIAGARA FINANCIAL GROUP INC,1051741.0,KeyCorp,,2015-10-30,2015-10-30,2016-08-01,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1051741/000105174115000202/mergeragreement103015.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：mergeragreement103015.htm；Accession 0001051741-15-000202；https://www.sec.gov/Archives/edgar/data/1051741/000105174115000202/mergeragreement103015.htm
+原文依据（短摘）：Dated as of October 30, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+15,16,16,SEC-0000054441-15-000125,FURMANITE CORP,54441.0,TEAM INC,318833.0,2015-11-02,2015-11-01,2016-03-02,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/54441/000005444115000125/exhibit2-1.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：exhibit2-1.htm；Accession 0000054441-15-000125；https://www.sec.gov/Archives/edgar/data/54441/000005444115000125/exhibit2-1.htm
+原文依据（短摘）：dated as of November 1, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+16,17,17,SEC-0001193125-15-369860,Targa Resources Partners LP,1379661.0,Targa Resources Corp.,1389170.0,2015-11-03,2015-11-02,2016-02-19,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1379661/000119312515369860/d66439dex21.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d66439dex21.htm；Accession 0001193125-15-369860；https://www.sec.gov/Archives/edgar/data/1379661/000119312515369860/d66439dex21.htm
+原文依据（短摘）：DATED AS OF NOVEMBER 2, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+17,18,18,SEC-0001193125-15-371657,Fidelity & Guaranty Life,1585064.0,"AB Infinity Holding, Inc.",,2015-11-09,2015-11-08,2017-11-30,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1585064/000119312515371657/d62704dex21.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d62704dex21.htm；Accession 0001193125-15-371657；https://www.sec.gov/Archives/edgar/data/1585064/000119312515371657/d62704dex21.htm
+原文依据（短摘）：Dated as of November 8, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+18,19,19,SEC-0000950103-15-008818,"C1 Financial, Inc.",1609132.0,BANK OF THE OZARKS INC,1038205.0,2015-11-09,2015-11-09,2016-07-21,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1609132/000095010315008818/dp61074_ex0201.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：dp61074_ex0201.htm；Accession 0000950103-15-008818；https://www.sec.gov/Archives/edgar/data/1609132/000095010315008818/dp61074_ex0201.htm
+原文依据（短摘）：DATED AS OF NOVEMBER 9, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+19,20,20,SEC-0001104659-15-077408,"TAL International Group, Inc.",1331745.0,Triton International Ltd,1660734.0,2015-11-10,2015-11-09,2016-07-12,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1331745/000110465915077408/a15-22659_1ex2d1.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：a15-22659_1ex2d1.htm；Accession 0001104659-15-077408；https://www.sec.gov/Archives/edgar/data/1331745/000110465915077408/a15-22659_1ex2d1.htm
+原文依据（短摘）：dated as of November 9, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+20,21,21,SEC-0000950157-15-001303,"STARWOOD HOTEL & RESORTS WORLDWIDE, INC",316206.0,"Solar Merger Sub 1, Inc.",,2015-11-16,2015-11-15,2016-05-16,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/316206/000095015715001303/ex2-1.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。协议买方包括Marriott International；Solar Merger Sub 1是交易子公司，不应作为最终经济收购方。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ex2-1.htm；Accession 0000950157-15-001303；https://www.sec.gov/Archives/edgar/data/316206/000095015715001303/ex2-1.htm
+原文依据（短摘）：dated as of November 15, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+21,22,22,SEC-0001193125-15-381448,AIRGAS INC,804212.0,"L'Air Liquide, S.A.",,2015-11-17,2015-11-17,2016-05-23,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/804212/000119312515381448/d45573dex21.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d45573dex21.htm；Accession 0001193125-15-381448；https://www.sec.gov/Archives/edgar/data/804212/000119312515381448/d45573dex21.htm
+原文依据（短摘）：Dated as of November 17, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+22,23,23,SEC-0000764811-15-000085,CommunityOne Bancorp,764811.0,Capital Bank Financial Corp.,1479750.0,2015-11-23,2015-11-22,2016-10-26,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/764811/000076481115000085/ex21projectcarmergeragreem.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ex21projectcarmergeragreem.htm；Accession 0000764811-15-000085；https://www.sec.gov/Archives/edgar/data/764811/000076481115000085/ex21projectcarmergeragreem.htm
+原文依据（短摘）：Dated as of November 22, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+23,24,24,SEC-0001104659-15-081974,HF FINANCIAL CORP,881790.0,"Great Western Bancorp, Inc.",1613665.0,2015-11-30,2015-11-30,2016-05-16,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/881790/000110465915081974/a15-24275_1ex2d1.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：a15-24275_1ex2d1.htm；Accession 0001104659-15-081974；https://www.sec.gov/Archives/edgar/data/881790/000110465915081974/a15-24275_1ex2d1.htm
+原文依据（短摘）：Dated as of November 30, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+24,25,25,SEC-0001104659-15-082765,PULASKI FINANCIAL CORP,1062438.0,FIRST BUSEY CORP /NV/,314489.0,2015-12-03,2015-12-03,2016-04-29,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1062438/000110465915082765/a15-24443_1ex2d1.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：a15-24443_1ex2d1.htm；Accession 0001104659-15-082765；https://www.sec.gov/Archives/edgar/data/1062438/000110465915082765/a15-24443_1ex2d1.htm
+原文依据（短摘）：未定位可用短引文；仅有文件封面/标题，不据此确认未披露字段。
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+25,26,26,SEC-0001548981-15-000058,"American Residential Properties, Inc.",1548981.0,American Homes 4 Rent,1562401.0,2015-12-04,2015-12-03,2016-03-04,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1548981/000154898115000058/sunrise-agreementandplanof.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：sunrise-agreementandplanof.htm；Accession 0001548981-15-000058；https://www.sec.gov/Archives/edgar/data/1548981/000154898115000058/sunrise-agreementandplanof.htm
+原文依据（短摘）：Dated as of December 3, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+26,27,27,SEC-0001104659-15-083470,"KEURIG GREEN MOUNTAIN, INC.",909954.0,Acorn Holdings B.V.,,2015-12-07,2015-12-06,2016-03-03,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/909954/000110465915083470/a15-24614_1ex2d1.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：a15-24614_1ex2d1.htm；Accession 0001104659-15-083470；https://www.sec.gov/Archives/edgar/data/909954/000110465915083470/a15-24614_1ex2d1.htm
+原文依据（短摘）：Dated as of December 6, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+27,28,28,SEC-0001214659-15-008265,POWIN CORP,1468780.0,POWIN CORP,1468780.0,2015-12-08,2015-12-01,2016-07-28,completed,merger_vote,买卖双方 CIK 相同；公告年份为 2015,2,https://www.sec.gov/Archives/edgar/data/1468780/000121465915008265/ex2_1.htm,待进一步裁决,"核查结果：协议明确Powin Corporation收购Powin Energy Corporation；原表目标及双方相同CIK不能成立。涉及合并及清算结构，需第二审核人确定目标历史身份。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ex2_1.htm；Accession 0001214659-15-008265；https://www.sec.gov/Archives/edgar/data/1468780/000121465915008265/ex2_1.htm
+原文依据（短摘）：Dated as of December 1, 2015
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+28,29,29,SEC-0001104659-15-084372,Fox Chase Bancorp Inc,1485176.0,UNIVEST CORP OF PENNSYLVANIA,102212.0,2015-12-09,2015-12-08,2016-07-01,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1485176/000110465915084372/a15-24728_2ex2d1.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：a15-24728_2ex2d1.htm；Accession 0001104659-15-084372；https://www.sec.gov/Archives/edgar/data/1485176/000110465915084372/a15-24728_2ex2d1.htm
+原文依据（短摘）：dated as of December 8, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+29,30,30,SEC-0001193125-15-398501,"Vivint Solar, Inc.",1607716.0,"SunEdison, Inc.",,2015-12-09,2015-12-09,2020-10-08,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1607716/000119312515398501/d103568dex21.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。本链接是2015-12-09修订，原协议为2015-07-20。首次公告不可取修订日；完成/终止状态还需另查。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d103568dex21.htm；Accession 0001193125-15-398501；https://www.sec.gov/Archives/edgar/data/1607716/000119312515398501/d103568dex21.htm
+原文依据（短摘）：Dated as of December 9, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+30,31,31,SEC-0000950157-15-001389,BLOUNT INTERNATIONAL INC,1001606.0,"ASP Blade Intermediate Holdings, Inc.",,2015-12-10,2015-12-09,2016-04-12,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1001606/000095015715001389/ex2-1.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ex2-1.htm；Accession 0000950157-15-001389；https://www.sec.gov/Archives/edgar/data/1001606/000095015715001389/ex2-1.htm
+原文依据（短摘）：Dated as of December 9, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+31,32,32,SEC-0001193125-15-402840,JARDEN CORP,895655.0,NEWELL RUBBERMAID INC,814453.0,2015-12-14,2015-12-13,2016-04-18,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/895655/000119312515402840/d104685dex21.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d104685dex21.htm；Accession 0001193125-15-402840；https://www.sec.gov/Archives/edgar/data/895655/000119312515402840/d104685dex21.htm
+原文依据（短摘）：dated as of December 13, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+32,33,33,SEC-0001104659-15-084910,INLAND REAL ESTATE CORP,923284.0,"DRA Growth and Income Fund VIII, LLC",,2015-12-15,2015-12-14,2016-03-30,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/923284/000110465915084910/a15-25041_1ex2d1.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：a15-25041_1ex2d1.htm；Accession 0001104659-15-084910；https://www.sec.gov/Archives/edgar/data/923284/000110465915084910/a15-25041_1ex2d1.htm
+原文依据（短摘）：Dated as of December 14, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+33,34,34,SEC-0001193125-15-405544,HEARTLAND PAYMENT SYSTEMS INC,1144354.0,GLOBAL PAYMENTS INC,1123360.0,2015-12-15,2015-12-15,2016-04-26,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1144354/000119312515405544/d107189dex21.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d107189dex21.htm；Accession 0001193125-15-405544；https://www.sec.gov/Archives/edgar/data/1144354/000119312515405544/d107189dex21.htm
+原文依据（短摘）：Dated as of December 15, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+34,35,35,SEC-0001564590-15-011548,EARTHSTONE ENERGY INC,10254.0,B.C. LTD.,,2015-12-17,2015-12-16,2016-05-24,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/10254/000156459015011548/este-ex21_10.htm,合并／关联记录,"核查结果：与序号37为同一2015-12-16安排协议。原表将Earthstone列作目标并将子公司B.C. LTD.列作买方，主体方向有误；目标应核为Lynden，经济买方为Earthstone。两行完成日冲突，尚未裁定。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：este-ex21_10.htm；Accession 0001564590-15-011548；https://www.sec.gov/Archives/edgar/data/10254/000156459015011548/este-ex21_10.htm
+原文依据（短摘）：B.The Board of Directors of Lynden has unanimously approved the
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,HIST-EARTHSTONE-LYNDEN,已读取SEC正文节选,,
+35,36,36,SEC-0001193125-15-410038,"Monarch Financial Holdings, Inc.",1364856.0,TowneBank,,2015-12-17,2015-12-16,2016-06-29,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1364856/000119312515410038/d240528dex21.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d240528dex21.htm；Accession 0001193125-15-410038；https://www.sec.gov/Archives/edgar/data/1364856/000119312515410038/d240528dex21.htm
+原文依据（短摘）：未定位可用短引文；仅有文件封面/标题，不据此确认未披露字段。
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+36,37,37,SEC-0000950123-15-012535,Lynden Energy Corp.,1622620.0,EARTHSTONE ENERGY INC,10254.0,2015-12-17,2015-12-16,2016-05-18,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1622620/000095012315012535/este-ex21_10.htm,合并／关联记录,"核查结果：与序号35是同一安排协议，应建立统一经济交易关联；两行完成日期不一致须另查交割8-K。2015年公开的交易属于历史范围。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：este-ex21_10.htm；Accession 0000950123-15-012535；https://www.sec.gov/Archives/edgar/data/1622620/000095012315012535/este-ex21_10.htm
+原文依据（短摘）：B.The Board of Directors of Lynden has unanimously approved the
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,HIST-EARTHSTONE-LYNDEN,已读取SEC正文节选,,
+37,38,38,SEC-0001193125-15-411109,Northern Tier Energy LP,1533454.0,"Western Refining, Inc.",1339048.0,2015-12-21,2015-12-21,2016-06-29,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1533454/000119312515411109/d101728dex21.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d101728dex21.htm；Accession 0001193125-15-411109；https://www.sec.gov/Archives/edgar/data/1533454/000119312515411109/d101728dex21.htm
+原文依据（短摘）：Dated as of December 21, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+38,39,39,SEC-0001104659-15-087358,PEP BOYS MANNY MOE & JACK,77449.0,ICAHN ENTERPRISES HOLDINGS L.P.,1034563.0,2015-12-30,2015-12-30,2016-02-04,completed,tender_offer,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/77449/000110465915087358/a15-23019_26ex2d1.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：a15-23019_26ex2d1.htm；Accession 0001104659-15-087358；https://www.sec.gov/Archives/edgar/data/77449/000110465915087358/a15-23019_26ex2d1.htm
+原文依据（短摘）：DATED AS OF DECEMBER 30, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+39,40,40,SEC-0001354488-15-005735,"Brushy Resources, Inc.",1554970.0,"LILIS ENERGY, INC.",1437557.0,2015-12-31,2015-12-29,2016-08-03,completed,merger_vote,公告年份为 2015,1,https://www.sec.gov/Archives/edgar/data/1554970/000135448815005735/bri_ex21.htm,移出主样本,"核查结果：来源所载为2015年交易协议，按2016—2025年首次公告范围建议移至历史清单；不删除原记录。具体首次公告日和交割/终止状态尚未全面复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：bri_ex21.htm；Accession 0001354488-15-005735；https://www.sec.gov/Archives/edgar/data/1554970/000135448815005735/bri_ex21.htm
+原文依据（短摘）：dated as of December 29, 2015
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+40,41,43,SEC-0001022652-16-000071,"R.E.R. Enterprises, Inc.",,NOVATEL WIRELESS INC,1022652.0,2016-01-11,2016-01-05,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1022652/000102265216000071/mifi20160105ex21fwmergeram.htm,待进一步裁决,"核查结果：所附文件为2016-01-05修订，明确原协议日期2015-03-27；不能用修订公告建立新的2016交易。目标历史申报身份与首次公告年份仍需补证。
+需要修正的字段：签约日期：2016-01-05 → 2015-03-27（协议日期；修订日另记）
+证据来源：mifi20160105ex21fwmergeram.htm；Accession 0001022652-16-000071；https://www.sec.gov/Archives/edgar/data/1022652/000102265216000071/mifi20160105ex21fwmergeram.htm
+原文依据（短摘）：dated as of January 5, 2016
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2015-03-27,,已读取SEC正文节选,,
+41,42,44,SEC-0000047307-16-000023,HICKOK INC,47307.0,First Francis Company Inc.,,2016-01-12,,2016-07-07,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/47307/000004730716000023/ex21.htm,待进一步裁决,"核查结果：协议实际是Hickok的合并子公司并入Federal Hose Manufacturing LLC；First Francis为卖方母公司，Hickok不应直接列为被收购目标。签约2016-01-08。需复核控制权与纳入标准。
+需要修正的字段：签约日期：空白 → 2016-01-08（协议日期；修订日另记）
+证据来源：ex21.htm；Accession 0000047307-16-000023；https://www.sec.gov/Archives/edgar/data/47307/000004730716000023/ex21.htm
+原文依据（短摘）：as of the 8th day of January, 2016
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2016-01-08,,已读取SEC正文节选,,
+42,43,52,SEC-0001193125-16-442082,"Leidos Holdings, Inc.",1336920.0,LOCKHEED MARTIN CORP,936468.0,2016-01-28,,2016-08-19,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/353394/000119312516442082/d43791dex21.htm,待进一步裁决,"核查结果：协议涉及Lockheed Martin、Abacus Innovations、Leidos及Lion Merger Co.，原表将Leidos简单列为目标不充分；需复核分拆/反向莫里斯信托结构及历史主体。签约2016-01-26。
+需要修正的字段：签约日期：空白 → 2016-01-26（协议日期；修订日另记）
+证据来源：d43791dex21.htm；Accession 0001193125-16-442082；https://www.sec.gov/Archives/edgar/data/353394/000119312516442082/d43791dex21.htm
+原文依据（短摘）：Dated as of January 26, 2016
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2016-01-26,,已读取SEC正文节选,,
+43,44,57,SEC-0001193125-16-450951,MULTI FINELINE ELECTRONIX INC,830916.0,"Suzhou Dongshan Precision Manufacturing Co., Ltd.",,2016-02-04,,2016-07-27,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/830916/000119312516450951/d29616dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2016-02-04（协议日期；修订日另记）
+证据来源：d29616dex21.htm；Accession 0001193125-16-450951；https://www.sec.gov/Archives/edgar/data/830916/000119312516450951/d29616dex21.htm
+原文依据（短摘）：Dated as of February 4, 2016
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2016-02-04,,已读取SEC正文节选,,
+44,45,63,SEC-0001104659-16-097440,HAMPTON ROADS BANKSHARES INC,1143155.0,HAMPTON ROADS BANKSHARES INC,1143155.0,2016-02-11,2016-02-10,2016-07-29,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1143155/000110465916097440/a16-3998_3ex2d1.htm,待进一步裁决,"核查结果：协议双方为Xenith Bankshares与Hampton Roads，不能双方均填Hampton Roads；需依据控制权、存续实体及历史CIK确定方向。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：a16-3998_3ex2d1.htm；Accession 0001104659-16-097440；https://www.sec.gov/Archives/edgar/data/1143155/000110465916097440/a16-3998_3ex2d1.htm
+原文依据（短摘）：Dated as of February 10, 2016
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+45,46,77,SEC-0001549276-16-000054,"LaPorte Bancorp, Inc.",1549276.0,HORIZON BANCORP,,2016-03-14,,2016-07-18,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1549276/000154927616000054/mergeragreement.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2016-03-10（协议日期；修订日另记）
+证据来源：mergeragreement.htm；Accession 0001549276-16-000054；https://www.sec.gov/Archives/edgar/data/1549276/000154927616000054/mergeragreement.htm
+原文依据（短摘）：DATED AS OF MARCH 10, 2016
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2016-03-10,,已读取SEC正文节选,,
+46,47,89,SEC-0001193125-16-533758,"COCA-COLA ENTERPRISES, INC.",1491675.0,"ORANGE U.S. HOLDCO, LLC",,2016-04-07,,2016-06-01,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1491675/000119312516533758/d145533dex21.htm,待进一步裁决,"核查结果：2016-04-07为修订重述文书，原Transaction Master Agreement日期2015-08-06，涉及三方业务组合；应查2015首次披露并纠正买方子公司口径。
+需要修正的字段：签约日期：空白 → 2015-08-06（协议日期；修订日另记）
+证据来源：d145533dex21.htm；Accession 0001193125-16-533758；https://www.sec.gov/Archives/edgar/data/1491675/000119312516533758/d145533dex21.htm
+原文依据（短摘）：(A) | On 6 August 2015, the Original Parties entered
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2015-08-06,,已读取SEC正文节选,,
+47,48,90,SEC-0001213900-16-012313,"USI Senior Holdings, Inc.",,Hennessy Capital Acquisition Corp II,1642453.0,2016-04-07,2016-04-01,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1642453/000121390016012313/f8k040416ex2i_hennessy.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：f8k040416ex2i_hennessy.htm；Accession 0001213900-16-012313；https://www.sec.gov/Archives/edgar/data/1642453/000121390016012313/f8k040416ex2i_hennessy.htm
+原文依据（短摘）：This document is not intended to create nor will it
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+48,49,93,SEC-0001101680-16-000066,"Dasan Network Solutions, Inc.",,ZHONE TECHNOLOGIES INC,1101680.0,2016-04-12,2016-04-11,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1101680/000110168016000066/exhibit21agreementandplano.htm,待进一步裁决,"核查结果：协议包括Zhone、DASAN Networks、DASAN Network Solutions及合并子公司；目标CIK及法律/经济收购方向需按该结构复审。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：exhibit21agreementandplano.htm；Accession 0001101680-16-000066；https://www.sec.gov/Archives/edgar/data/1101680/000110168016000066/exhibit21agreementandplano.htm
+原文依据（短摘）：DATED AS OF APRIL 11, 2016
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+49,50,100,SEC-0001571049-16-014280,First Clover Leaf Financial Corp.,1283582.0,FIRST MID ILLINOIS BANCSHARES INC,700565.0,2016-04-26,,2016-09-09,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1283582/000157104916014280/t1601100_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2016-04-26（协议日期；修订日另记）
+证据来源：t1601100_ex2-1.htm；Accession 0001571049-16-014280；https://www.sec.gov/Archives/edgar/data/1283582/000157104916014280/t1601100_ex2-1.htm
+原文依据（短摘）：Dated as of April 26, 2016
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2016-04-26,,已读取SEC正文节选,,
+50,51,107,SEC-0001193125-16-566295,PARKWAY PROPERTIES INC,729237.0,PARKWAY PROPERTIES INC,729237.0,2016-04-29,2016-04-28,2016-10-06,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/729237/000119312516566295/d175527dex21.htm,待进一步裁决,"核查结果：协议明确Cousins为收购方相关主体，Parkway为合并目标；原表双方同为Parkway有误。另有分拆重组，需核对Cousins历史CIK及经济交易范围。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d175527dex21.htm；Accession 0001193125-16-566295；https://www.sec.gov/Archives/edgar/data/729237/000119312516566295/d175527dex21.htm
+原文依据（短摘）：Dated as of April 28, 2016
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+51,52,121,SEC-0001144204-16-103862,Cordia Bancorp Inc,1466292.0,and wholly owned subsidiary of First-Citizens Bank & Trust Company,,2016-05-20,,2016-08-31,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1466292/000114420416103862/v440569_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2016-05-19（协议日期；修订日另记）
+证据来源：v440569_ex2-1.htm；Accession 0001144204-16-103862；https://www.sec.gov/Archives/edgar/data/1466292/000114420416103862/v440569_ex2-1.htm
+原文依据（短摘）：| (f) | Treatment of Cordia Stock Options, Cordia Stock
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2016-05-19,,已读取SEC正文节选,,
+52,53,130,SEC-0001193125-16-607124,"Westar Energy, Inc.",,GREAT PLAINS ENERGY INC,1143068.0,2016-05-31,2016-05-29,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/54476/000119312516607124/d202214dex21.htm,保留—需要修正,"核查结果：2016年度10-K和2016年第三季度10-Q证明Westar为SEC定期申报人，CIK应补为54507。不能因目标CIK缺失排除。原2016协议与后续交易版本、最终状态需分开核验。
+需要修正的字段：目标CIK：空白 → 54507
+证据来源：d202214dex21.htm；Accession 0001193125-16-607124；https://www.sec.gov/Archives/edgar/data/54476/000119312516607124/d202214dex21.htm
+R1.htm；Accession 0000054507-16-000070；https://www.sec.gov/Archives/edgar/data/54507/000005450716000070/R1.htm
+原文依据（短摘）：Dated as of May 29, 2016
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+53,54,162,SEC-0001193125-16-651785,"GREATER MEDIA, INC.",,BEASLEY BROADCAST GROUP INC,1099160.0,2016-07-20,,,pending_or_unknown,merger_vote,目标 CIK 缺失；签约日期缺失,2,https://www.sec.gov/Archives/edgar/data/1099160/000119312516651785/d220595dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d220595dex21.htm；Accession 0001193125-16-651785；https://www.sec.gov/Archives/edgar/data/1099160/000119312516651785/d220595dex21.htm
+原文依据（短摘）：Dated as of: July 19, 2016
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；签约日期仍未确认；本次证据不足，不等于原始文件未披露，禁止以公告日填补；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+54,55,171,SEC-0001193125-16-661853,BBX CAPITAL CORP,921768.0,BFC FINANCIAL CORP,315858.0,2016-07-28,,2016-12-16,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/921768/000119312516661853/d226948dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2016-07-27（协议日期；修订日另记）
+证据来源：d226948dex21.htm；Accession 0001193125-16-661853；https://www.sec.gov/Archives/edgar/data/921768/000119312516661853/d226948dex21.htm
+原文依据（短摘）：as of the 27^{th} day of July 2016
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2016-07-27,,已读取SEC正文节选,,
+55,56,189,SEC-0001193125-16-682077,STEMCELLS INC,883975.0,STEMCELLS INC,883975.0,2016-08-15,2016-08-15,2016-11-29,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/883975/000119312516682077/d161430dex21.htm,待进一步裁决,"核查结果：协议涉及StemCells与Microbot Medical，双方同为StemCells有误；疑涉反向合并，需复核经济目标及原目标申报资格。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d161430dex21.htm；Accession 0001193125-16-682077；https://www.sec.gov/Archives/edgar/data/883975/000119312516682077/d161430dex21.htm
+原文依据（短摘）：Dated as of August 15, 2016
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+56,57,191,SEC-0001401521-16-000211,AmCo Holding Company,,UNITED INSURANCE HOLDINGS CORP.,1401521.0,2016-08-19,2016-08-17,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1401521/000140152116000211/exh21mergeragreement.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：exh21mergeragreement.htm；Accession 0001401521-16-000211；https://www.sec.gov/Archives/edgar/data/1401521/000140152116000211/exh21mergeragreement.htm
+原文依据（短摘）：Dated as of August 17, 2016
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+57,58,262,SEC-0001193125-16-803934,"Essentialis, Inc.",,"Capnia, Inc.",1484565.0,2016-12-27,2016-12-22,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1484565/000119312516803934/d282262dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d282262dex21.htm；Accession 0001193125-16-803934；https://www.sec.gov/Archives/edgar/data/1484565/000119312516803934/d282262dex21.htm
+原文依据（短摘）：2.03 | | 【21†Authorization; No Breach; Valid and Binding Agreement】
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+58,59,263,SEC-0001325955-17-000002,"Alon USA Energy, Inc.",1325955.0,"Delek US Holdings, Inc.",,2017-01-03,2017-01-02,2017-07-03,completed,merger_vote,同一目标涉及多笔交易,1,https://www.sec.gov/Archives/edgar/data/1325955/000132595517000002/mergeragreementfinal.htm,合并／关联记录,"核查结果：两份协议列相同交易主体及2017-01-02日期，作为同一经济交易关联，保留来源行；完整条款与交割日期仍需复审。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：mergeragreementfinal.htm；Accession 0001325955-17-000002；https://www.sec.gov/Archives/edgar/data/1325955/000132595517000002/mergeragreementfinal.htm
+原文依据（短摘）：未定位可用短引文；仅有文件封面/标题，不据此确认未披露字段。
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,DELEK-ALON-2017,已读取SEC正文节选,,
+59,60,264,SEC-0001351541-17-000004,"Alon USA Energy, Inc.",1325955.0,"Delek US Holdings, Inc.",1351541.0,2017-01-03,2017-01-02,2017-07-03,completed,merger_vote,同一目标涉及多笔交易,1,https://www.sec.gov/Archives/edgar/data/1351541/000135154117000004/dk-8kxex21mergeragreementx.htm,合并／关联记录,"核查结果：两份协议列相同交易主体及2017-01-02日期，作为同一经济交易关联，保留来源行；完整条款与交割日期仍需复审。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：dk-8kxex21mergeragreementx.htm；Accession 0001351541-17-000004；https://www.sec.gov/Archives/edgar/data/1351541/000135154117000004/dk-8kxex21mergeragreementx.htm
+原文依据（短摘）：dated as of January 2, 2017
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,DELEK-ALON-2017,已读取SEC正文节选,,
+60,61,274,SEC-0001213900-17-000448,"Sequel Youth and Family Services, LLC",,Global Partner Acquisition Corp.,1643953.0,2017-01-18,2017-01-11,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1643953/000121390017000448/f8k011317ex2i_global.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：f8k011317ex2i_global.htm；Accession 0001213900-17-000448；https://www.sec.gov/Archives/edgar/data/1643953/000121390017000448/f8k011317ex2i_global.htm
+原文依据（短摘）：DATED AS OF JANUARY 11, 2017
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+61,62,285,SEC-0001193125-17-036311,"Clayton HC, Inc.",,FB Financial Corp,1649749.0,2017-02-09,2017-02-08,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1649749/000119312517036311/d347877dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d347877dex21.htm；Accession 0001193125-17-036311；https://www.sec.gov/Archives/edgar/data/1649749/000119312517036311/d347877dex21.htm
+原文依据（短摘）：DATED AS OF FEBRUARY 8, 2017
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+62,63,292,SEC-0000277375-17-000036,DELTA NATURAL GAS CO INC,277375.0,PNG Companies LLC,,2017-02-21,,2017-09-21,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/277375/000027737517000036/mergeragreement.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2017-02-20（协议日期；修订日另记）
+证据来源：mergeragreement.htm；Accession 0000277375-17-000036；https://www.sec.gov/Archives/edgar/data/277375/000027737517000036/mergeragreement.htm
+原文依据（短摘）：Dated: February 20, 2017
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2017-02-20,,已读取SEC正文节选,,
+63,64,302,SEC-0001213900-17-002248,"AERPIO THERAPEUTICS, INC.",,ZETA ACQUISITION CORP II,1422142.0,2017-03-13,2017-03-07,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1422142/000121390017002248/f8k030717ex2i_zetaacq.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：f8k030717ex2i_zetaacq.htm；Accession 0001213900-17-002248；https://www.sec.gov/Archives/edgar/data/1422142/000121390017002248/f8k030717ex2i_zetaacq.htm
+原文依据（短摘）：DATED AS OF MARCH 7, 2017
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+64,65,307,SEC-0001047469-17-004905,Liberty Interactive Corp,1355096.0,Liberty Interactive Corp,1355096.0,2017-04-04,2017-04-04,2018-03-15,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1355096/000104746917004905/a2232834zprem14a.htm,待进一步裁决,"核查结果：原委托书描述Liberty Interactive通过资产贡献取得GCI控制权并split-off，不能将双方都记作Liberty Interactive。与序号82可能同一过程，需第二人裁决。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：a2232834zprem14a.htm；Accession 0001047469-17-004905；https://www.sec.gov/Archives/edgar/data/1355096/000104746917004905/a2232834zprem14a.htm
+原文依据（短摘）：dated as of April 4, 2017
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+65,66,319,SEC-0001193125-17-126777,CABELAS INC,1267130.0,Cabela's Incorporated,,2017-04-18,,2017-09-25,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1267130/000119312517126777/d351516dex21.htm,待进一步裁决,"核查结果：来源是Cabela’s、World’s Foremost Bank、Synovus与Capital One之间的Framework Agreement（2017-04-17），不是足以证明Cabela’s整体被收购的协议；应分离银行业务交易与整体收购。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d351516dex21.htm；Accession 0001193125-17-126777；https://www.sec.gov/Archives/edgar/data/1267130/000119312517126777/d351516dex21.htm
+原文依据（短摘）：Dated as of April 17, 2017
+未决事项：签约日期仍未确认；本次证据不足，不等于原始文件未披露，禁止以公告日填补；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+66,67,320,SEC-0001213900-17-003918,Harmony Merger Corp.,1612720.0,Harmony Merger Corp.,1612720.0,2017-04-18,2017-04-17,2017-07-28,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1612720/000121390017003918/f8k041717ex2i_harmonymerg.htm,待进一步裁决,"核查结果：协议列有NextDecade LLC；Harmony是交易另一方，双方相同属身份问题。需按SPAC业务合并复审。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：f8k041717ex2i_harmonymerg.htm；Accession 0001213900-17-003918；https://www.sec.gov/Archives/edgar/data/1612720/000121390017003918/f8k041717ex2i_harmonymerg.htm
+原文依据（短摘）：DATED AS OF APRIL 17, 2017
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+67,68,357,SEC-0001437749-17-011490,"Wolverine Bancorp, Inc.",1500836.0,Horizon Bancorp,,2017-06-19,,2017-10-17,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1500836/000143774917011490/ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2017-06-13（协议日期；修订日另记）
+证据来源：ex2-1.htm；Accession 0001437749-17-011490；https://www.sec.gov/Archives/edgar/data/1500836/000143774917011490/ex2-1.htm
+原文依据（短摘）：DATED AS OF JUNE 13, 2017
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2017-06-13,,已读取SEC正文节选,,
+68,69,375,SEC-0001144204-17-035729,"Monster Digital, Inc.",1551986.0,"Monster Digital, Inc.",1551986.0,2017-07-06,2017-07-03,2018-02-02,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1551986/000114420417035729/v470296_ex2-1.htm,待进一步裁决,"核查结果：协议显示Innovate成为Monster全资子公司；目标不是Monster自身。须复核反向并购经济方向与历史申报资格。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：v470296_ex2-1.htm；Accession 0001144204-17-035729；https://www.sec.gov/Archives/edgar/data/1551986/000114420417035729/v470296_ex2-1.htm
+原文依据（短摘）：THIS AGREEMENT AND PLAN OF MERGER AND REORGANIZATION (this “Agreement”)
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+69,70,379,SEC-0001004724-17-000042,"ADCARE HEALTH SYSTEMS, INC",1004724.0,"ADCARE HEALTH SYSTEMS, INC",1004724.0,2017-07-11,2017-07-07,2019-08-07,completed,tender_offer,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1004724/000100472417000042/ex-21rhemergerdocs.htm,待进一步裁决,"核查结果：文件明确Regional Health Properties为AdCare全资子公司，交易为内部重组；按特殊结构交第二审核人确认是否移出主样本。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ex-21rhemergerdocs.htm；Accession 0001004724-17-000042；https://www.sec.gov/Archives/edgar/data/1004724/000100472417000042/ex-21rhemergerdocs.htm
+原文依据（短摘）：dated as of July 7, 2017
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+70,71,384,SEC-0001104659-17-045653,"ROCKWATER ENERGY SOLUTIONS, INC.",,"Select Energy Services, Inc.",1693256.0,2017-07-19,2017-07-18,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1693256/000110465917045653/a17-18116_1ex2d1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：a17-18116_1ex2d1.htm；Accession 0001104659-17-045653；https://www.sec.gov/Archives/edgar/data/1693256/000110465917045653/a17-18116_1ex2d1.htm
+原文依据（短摘）：Dated as of July 18, 2017
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+71,72,398,SEC-0001193125-17-250031,"and 99 RESTAURANTS, LLC",,"J. Alexander's Holdings, Inc.",1617227.0,2017-08-07,,,pending_or_unknown,merger_vote,目标 CIK 缺失；签约日期缺失,2,https://www.sec.gov/Archives/edgar/data/1617227/000119312517250031/d439401dex21.htm,待进一步裁决,"核查结果：目标名称多出and前缀；协议涉及99 Restaurants及Fidelity相关主体。可确认协议日期2017-08-03；历史定期申报资格仍未知。
+需要修正的字段：签约日期：空白 → 2017-08-03（协议日期；修订日另记）
+证据来源：d439401dex21.htm；Accession 0001193125-17-250031；https://www.sec.gov/Archives/edgar/data/1617227/000119312517250031/d439401dex21.htm
+原文依据（短摘）：DATED AS OF AUGUST 3, 2017
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2017-08-03,,已读取SEC正文节选,,
+72,73,407,SEC-0001193125-17-265077,COMMUNITY FIRST INC,1179500.0,"Commerce Union Bancshares, Inc.",1606440.0,2017-08-23,,2018-01-05,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1179500/000119312517265077/d447526dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2017-08-22（协议日期；修订日另记）
+证据来源：d447526dex21.htm；Accession 0001193125-17-265077；https://www.sec.gov/Archives/edgar/data/1179500/000119312517265077/d447526dex21.htm
+原文依据（短摘）：dated as of the 22nd day of August, 2017
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2017-08-22,,已读取SEC正文节选,,
+73,74,419,SEC-0001193125-17-283239,INOTEK PHARMACEUTICALS CORP,1281895.0,INOTEK PHARMACEUTICALS CORP,1281895.0,2017-09-13,2017-09-12,2018-01-05,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1281895/000119312517283239/d421363dex21.htm,待进一步裁决,"核查结果：协议目标涉及Rocket Pharmaceuticals Ltd.；不能双方均记Inotek。需复核反向并购与历史CIK。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d421363dex21.htm；Accession 0001193125-17-283239；https://www.sec.gov/Archives/edgar/data/1281895/000119312517283239/d421363dex21.htm
+原文依据（短摘）：Dated as of September 12, 2017
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+74,75,439,SEC-0001036848-17-000038,JetFleet Holding Corp.,,AEROCENTURY CORP,1036848.0,2017-10-30,2017-10-26,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1036848/000103684817000038/agreementplanofmerger.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：agreementplanofmerger.htm；Accession 0001036848-17-000038；https://www.sec.gov/Archives/edgar/data/1036848/000103684817000038/agreementplanofmerger.htm
+原文依据（短摘）：Dated as of October 26, 2017
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+75,76,447,SEC-0001144204-17-059849,Atlantic Coast Financial CORP,1404296.0,Ameris Bancorp,351569.0,2017-11-17,,2018-05-29,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1404296/000114420417059849/tv479824_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2017-11-16（协议日期；修订日另记）
+证据来源：tv479824_ex2-1.htm；Accession 0001144204-17-059849；https://www.sec.gov/Archives/edgar/data/1404296/000114420417059849/tv479824_ex2-1.htm
+原文依据（短摘）：Dated as of November 16, 2017
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2017-11-16,,已读取SEC正文节选,,
+76,77,456,SEC-0001193125-17-361615,"Fifth Creek Energy Operating Company, LLC",,BILL BARRETT CORP,1172139.0,2017-12-05,2017-12-04,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1172139/000119312517361615/d463008dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d463008dex21.htm；Accession 0001193125-17-361615；https://www.sec.gov/Archives/edgar/data/1172139/000119312517361615/d463008dex21.htm
+原文依据（短摘）：ARTICLE II EFFECT OF THE MERGERS ON THE CAPITAL STOCK
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+77,78,459,SEC-0001052918-17-000593,Alabama Graphite Corp.,,"WESTWATER RESOURCES, INC.",839470.0,2017-12-14,2017-12-13,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/839470/000105291817000593/ex21.htm,待进一步裁决,"核查结果：协议确认Alabama Graphite为Company，Westwater为Parent；加拿大上市不等于SEC定期申报，仍需历史资格证据。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ex21.htm；Accession 0001052918-17-000593；https://www.sec.gov/Archives/edgar/data/839470/000105291817000593/ex21.htm
+原文依据（短摘）：NOW THEREFORE, in consideration of the covenants and agreements herein
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+78,79,460,SEC-0001193125-17-370718,"TWENTY-FIRST CENTURY FOX, INC.",1308161.0,The Walt Disney Company,,2017-12-14,2017-12-13,2018-10-11,completed,merger_vote,同一目标涉及多笔交易,1,https://www.sec.gov/Archives/edgar/data/1308161/000119312517370718/d489755dex21.htm,合并／关联记录,"核查结果：与序号90为Fox/Disney交易原协议与修订重述阶段，先关联，不能直接计为两个独立观察；需核对重述协议的替代关系。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d489755dex21.htm；Accession 0001193125-17-370718；https://www.sec.gov/Archives/edgar/data/1308161/000119312517370718/d489755dex21.htm
+原文依据（短摘）：Dated as of December 13, 2017
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,DISNEY-FOX-2017,已读取SEC正文节选,,
+79,80,471,SEC-0001193125-17-383700,"Taylor Holdco, LLC",,"LIFETIME BRANDS, INC",874396.0,2017-12-29,2017-12-22,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/874396/000119312517383700/d467423dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d467423dex21.htm；Accession 0001193125-17-383700；https://www.sec.gov/Archives/edgar/data/874396/000119312517383700/d467423dex21.htm
+原文依据（短摘）：ARTICLE IV REPRESENTATIONS AND WARRANTIES REGARDING BUYER, MERGER SUB AND
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+80,81,493,SEC-0001437749-18-001866,Sigma Designs Israel S.D.I Ltd.,,SIGMA DESIGNS INC,790715.0,2018-02-07,2018-02-06,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/790715/000143774918001866/ex_104531.htm,待进一步裁决,"核查结果：协议列Integrated Silicon Solution (Cayman)及Sigma卖方各主体；原表将Sigma Designs列为买方方向存疑。封面虽称目标为以色列private company，仍需区分公司法形式与SEC申报义务。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ex_104531.htm；Accession 0001437749-18-001866；https://www.sec.gov/Archives/edgar/data/790715/000143774918001866/ex_104531.htm
+原文依据（短摘）：Dated as of February 6, 2018
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+81,82,501,SEC-0001047469-18-001031,GENERAL COMMUNICATION INC,808461.0,"GCI Merger Sub, Inc.",,2018-02-26,,2018-03-14,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/808461/000104746918001031/a2234632zprem14a.htm,待进一步裁决,"核查结果：原始PREM14A链接经两个检索入口均未取得正文，文件名搜索无结果。不得视为查无交易或签约日期不存在。与序号65可能有关，需补取原文。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：a2234632zprem14a.htm；Accession 0001047469-18-001031；https://www.sec.gov/Archives/edgar/data/808461/000104746918001031/a2234632zprem14a.htm
+原文依据（短摘）：未定位可用短引文；仅有文件封面/标题，不据此确认未披露字段。
+未决事项：原链接正文不可访问，须补取文件后复审；签约日期仍未确认；本次证据不足，不等于原始文件未披露，禁止以公告日填补；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,无法读取原链接正文,,
+82,83,509,SEC-0000950159-18-000095,Express Scripts Holding Co.,1532063.0,CIGNA CORP,701221.0,2018-03-08,2018-03-08,2018-12-20,completed,merger_vote,同一目标涉及多笔交易,1,https://www.sec.gov/Archives/edgar/data/701221/000095015918000095/ex2-1.htm,合并／关联记录,"核查结果：与序号84具有相同双方、协议日期及Halfmoon交易主体，建立统一经济交易关联，保留两个申报来源。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ex2-1.htm；Accession 0000950159-18-000095；https://www.sec.gov/Archives/edgar/data/701221/000095015918000095/ex2-1.htm
+原文依据（短摘）：Dated as of March 8, 2018
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,CIGNA-ESRX-2018,已读取SEC正文节选,,
+83,84,512,SEC-0001193125-18-077568,Express Scripts Holding Co.,1532063.0,CIGNA CORPORATION,,2018-03-08,2018-03-08,2018-12-20,completed,merger_vote,同一目标涉及多笔交易,1,https://www.sec.gov/Archives/edgar/data/1532063/000119312518077568/d526729dex21.htm,合并／关联记录,"核查结果：与序号83是同一2018-03-08协议的不同申报来源，不应重复计数。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d526729dex21.htm；Accession 0001193125-18-077568；https://www.sec.gov/Archives/edgar/data/1532063/000119312518077568/d526729dex21.htm
+原文依据（短摘）：Dated as of March 8, 2018
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,CIGNA-ESRX-2018,已读取SEC正文节选,,
+84,85,537,SEC-0001193125-18-128119,MITEL NETWORKS CORP,1170534.0,MLN TopCo Ltd.,,2018-04-24,,2018-11-30,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1170534/000119312518128119/d570227dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2018-04-23（协议日期；修订日另记）
+证据来源：d570227dex21.htm；Accession 0001193125-18-128119；https://www.sec.gov/Archives/edgar/data/1170534/000119312518128119/d570227dex21.htm
+原文依据（短摘）：Section 3.20 | | Rights Agreement; Anti-Takeover Provisions | |
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2018-04-23,,已读取SEC正文节选,,
+85,86,547,SEC-0001104659-18-028049,"QUALITY CARE PROPERTIES, INC.",1677203.0,WELLTOWER INC.,766704.0,2018-04-30,,2018-07-27,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1677203/000110465918028049/a18-12241_2ex2d1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2018-04-25（协议日期；修订日另记）
+证据来源：a18-12241_2ex2d1.htm；Accession 0001104659-18-028049；https://www.sec.gov/Archives/edgar/data/1677203/000110465918028049/a18-12241_2ex2d1.htm
+原文依据（短摘）：Section 2.6 | Payment of Cash for Merger Shares, Class
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2018-04-25,,已读取SEC正文节选,,
+86,87,553,SEC-0001144204-18-028370,TAPIMMUNE INC.,1094038.0,TAPIMMUNE INC.,1094038.0,2018-05-15,2018-05-15,2018-10-17,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1094038/000114420418028370/tv494002_ex2-1.htm,待进一步裁决,"核查结果：协议另列Marker Therapeutics，双方相同有误；需复核目标及反向合并结构。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：tv494002_ex2-1.htm；Accession 0001144204-18-028370；https://www.sec.gov/Archives/edgar/data/1094038/000114420418028370/tv494002_ex2-1.htm
+原文依据（短摘）：Dated as of May 15, 2018
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+87,88,560,SEC-0001104659-18-035180,Guaranty Bancorp,1324410.0,"Independent Bank Group, Inc.",1564618.0,2018-05-23,,2019-01-02,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1324410/000110465918035180/a18-13650_1ex2d1.htm,合并／关联记录,"核查结果：与序号89为同一2018-05-22协议，原表两行双方方向相反且完成日不同；先关联并保留冲突，待查交割文件。
+需要修正的字段：签约日期：空白 → 2018-05-22（协议日期；修订日另记）
+证据来源：a18-13650_1ex2d1.htm；Accession 0001104659-18-035180；https://www.sec.gov/Archives/edgar/data/1324410/000110465918035180/a18-13650_1ex2d1.htm
+原文依据（短摘）：Dated as of May 22, 2018
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2018-05-22,IBG-GUARANTY-2018,已读取SEC正文节选,,
+88,89,561,SEC-0001193125-18-171112,"Independent Bank Group, Inc.",1564618.0,Guaranty Bancorp,1324410.0,2018-05-23,,2018-06-01,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1564618/000119312518171112/d442776dex21.htm,合并／关联记录,"核查结果：与序号88为同一协议，不能作为独立交易计数；目标/买方方向及完成日期须统一核验。
+需要修正的字段：签约日期：空白 → 2018-05-22（协议日期；修订日另记）
+证据来源：d442776dex21.htm；Accession 0001193125-18-171112；https://www.sec.gov/Archives/edgar/data/1564618/000119312518171112/d442776dex21.htm
+原文依据（短摘）：Dated as of May 22, 2018
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2018-05-22,IBG-GUARANTY-2018,已读取SEC正文节选,,
+89,90,572,SEC-0000950157-18-000744,"TWENTY-FIRST CENTURY FOX, INC.",1308161.0,WALT DISNEY CO/,1001039.0,2018-06-20,2018-06-20,2018-10-11,completed,merger_vote,同一目标涉及多笔交易,1,https://www.sec.gov/Archives/edgar/data/1001039/000095015718000744/ex2-1.htm,合并／关联记录,"核查结果：2018-06-20文件明确为Amended and Restated，须关联序号79原始2017协议；不能将重述日自动当首次公告日。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ex2-1.htm；Accession 0000950157-18-000744；https://www.sec.gov/Archives/edgar/data/1001039/000095015718000744/ex2-1.htm
+原文依据（短摘）：Dated as of June 20, 2018
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,DISNEY-FOX-2017,已读取SEC正文节选,,
+90,91,573,SEC-0001104659-18-041476,Greenlight Holding II Corporation,,"Gores Holdings II, Inc.",1682745.0,2018-06-21,2018-06-21,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1682745/000110465918041476/a18-15692_1ex2d1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：a18-15692_1ex2d1.htm；Accession 0001104659-18-041476；https://www.sec.gov/Archives/edgar/data/1682745/000110465918041476/a18-15692_1ex2d1.htm
+原文依据（短摘）：DATED AS OF JUNE 21, 2018
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+91,92,583,SEC-0001193125-18-216507,LEGACY RESERVES LP,1358831.0,LEGACY RESERVES LP,1358831.0,2018-07-12,2018-07-09,2018-09-20,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1358831/000119312518216507/d378719dex21.htm,待进一步裁决,"核查结果：与序号93属于Legacy LP转换为公司结构的同一重组；同时涉及GP权益购买。需区分内部重组与第三方收购后裁决。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d378719dex21.htm；Accession 0001193125-18-216507；https://www.sec.gov/Archives/edgar/data/1358831/000119312518216507/d378719dex21.htm
+原文依据（短摘）：DATED AS OF JULY 9, 2018
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+92,93,585,SEC-0001193125-18-238437,Legacy Reserves Inc.,1735828.0,Legacy Reserves Inc.,1735828.0,2018-07-12,2018-07-09,2019-08-01,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1735828/000119312518238437/d549441ddefm14a.htm,待进一步裁决,"核查结果：委托书明确为从master limited partnership转为corporation的Corporate Reorganization，并含GP Purchase；关联序号92，不能简单删除。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d549441ddefm14a.htm；Accession 0001193125-18-238437；https://www.sec.gov/Archives/edgar/data/1735828/000119312518238437/d549441ddefm14a.htm
+原文依据（短摘）：The board of directors (the “GP Board”) of Legacy Reserves
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+93,94,589,SEC-0001537028-18-000058,"Sidewinder, LLC",,"Independence Contract Drilling, Inc.",1537028.0,2018-07-19,2018-07-18,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1537028/000153702818000058/agreementandplanofmerger.htm,待进一步裁决,"核查结果：协议目标为Sidewinder Drilling LLC，原名称Sidewinder, LLC需修正；CIK/申报资格仍需核实。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：agreementandplanofmerger.htm；Accession 0001537028-18-000058；https://www.sec.gov/Archives/edgar/data/1537028/000153702818000058/agreementandplanofmerger.htm
+原文依据（短摘）：Dated as of July 18, 2018
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+94,95,593,SEC-0001144204-18-039923,"Pilgrim Bancshares, Inc.",1601347.0,"Hometown Financial Group, Inc.",,2018-07-25,,2019-01-31,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1601347/000114420418039923/tv499200_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2018-07-25（协议日期；修订日另记）
+证据来源：tv499200_ex2-1.htm；Accession 0001144204-18-039923；https://www.sec.gov/Archives/edgar/data/1601347/000114420418039923/tv499200_ex2-1.htm
+原文依据（短摘）：DATED AS OF JULY 25, 2018
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2018-07-25,,已读取SEC正文节选,,
+95,96,616,SEC-0001193125-18-275329,ESSENDANT INC,355999.0,STAPLES INC,791519.0,2018-09-17,,2019-01-31,completed,tender_offer,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/355999/000119312518275329/d520604dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2018-09-14（协议日期；修订日另记）
+证据来源：d520604dex21.htm；Accession 0001193125-18-275329；https://www.sec.gov/Archives/edgar/data/355999/000119312518275329/d520604dex21.htm
+原文依据（短摘）：as of the 14^{th} day of September, 2018
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2018-09-14,,已读取SEC正文节选,,
+96,97,635,SEC-0001437749-18-018119,MBT FINANCIAL CORP,1118237.0,FIRST MERCHANTS CORP,712534.0,2018-10-10,,2019-09-03,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1118237/000143774918018119/ex_125191.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2018-10-09（协议日期；修订日另记）
+证据来源：ex_125191.htm；Accession 0001437749-18-018119；https://www.sec.gov/Archives/edgar/data/1118237/000143774918018119/ex_125191.htm
+原文依据（短摘）：as of the 9th day of October, 2018
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2018-10-09,,已读取SEC正文节选,,
+97,98,639,SEC-0001571049-18-000553,"Alliqua BioMedical, Inc.",1054274.0,"Alliqua BioMedical, Inc.",1054274.0,2018-10-12,2018-10-11,2019-05-09,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1054274/000157104918000553/tv507362-prem14a.htm,待进一步裁决,"核查结果：委托书列Adynxx为另一主体，并说明Adynxx股东预计持有合并公司约86%；需按反向合并审查，不能双方均为Alliqua。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：tv507362-prem14a.htm；Accession 0001571049-18-000553；https://www.sec.gov/Archives/edgar/data/1054274/000157104918000553/tv507362-prem14a.htm
+原文依据（短摘）：dated as of October 11, 2018
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+98,99,654,SEC-0001047469-18-006977,"OvaScience, Inc.",1544227.0,"OvaScience, Inc.",1544227.0,2018-11-01,,2018-12-13,completed,merger_vote,买卖双方 CIK 相同；签约日期缺失,2,https://www.sec.gov/Archives/edgar/data/1544227/000104746918006977/a2237038zex-2_1.htm,待进一步裁决,"核查结果：OvaScience为Buyer，Millendo为Company；2018-11-01是第二修订，原协议2018-08-08。原表双方同名及公告口径均需重建。
+需要修正的字段：签约日期：空白 → 2018-08-08（协议日期；修订日另记）
+证据来源：a2237038zex-2_1.htm；Accession 0001047469-18-006977；https://www.sec.gov/Archives/edgar/data/1544227/000104746918006977/a2237038zex-2_1.htm
+原文依据（短摘）：as of the 1st day of November, 2018
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2018-08-08,,已读取SEC正文节选,,
+99,100,671,SEC-0001615774-18-013093,CM Seven Star Acquisition Corp,1713539.0,Renren Inc.,1509223.0,2018-11-21,,2019-05-06,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1713539/000161577418013093/s114050_prem14a.htm,待进一步裁决,"核查结果：委托书表明CM Seven Star收购Kaixin Auto Group，Renren为Seller。2018-11-02为Share Exchange Agreement日期；不能将CM列为目标、Renren列为买方。
+需要修正的字段：签约日期：空白 → 2018-11-02（协议日期；修订日另记）
+证据来源：s114050_prem14a.htm；Accession 0001615774-18-013093；https://www.sec.gov/Archives/edgar/data/1713539/000161577418013093/s114050_prem14a.htm
+原文依据（短摘）：dated as of November 2, 2018
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2018-11-02,,已读取SEC正文节选,,
+100,101,682,SEC-0001144204-18-064106,"SI Financial Group, Inc.",1500213.0,ers and each member of the board of directors of the Company has entered into an agreement dated as of the date hereof in the form of Exhibit,,2018-12-11,,2019-02-28,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1500213/000114420418064106/tv508945_ex2-1.htm,待进一步裁决,"核查结果：买方字段是抽取残句；协议买方应为Berkshire Hills Bancorp，签约2018-12-11。CIK、公告及完成日期待补证。
+需要修正的字段：签约日期：空白 → 2018-12-11（协议日期；修订日另记）
+证据来源：tv508945_ex2-1.htm；Accession 0001144204-18-064106；https://www.sec.gov/Archives/edgar/data/1500213/000114420418064106/tv508945_ex2-1.htm
+原文依据（短摘）：DATED AS OF DECEMBER 11, 2018
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2018-12-11,,已读取SEC正文节选,,
+101,102,683,SEC-0001140361-18-045240,FIDELITY SOUTHERN CORP,822662.0,Ameris Bancorp,351569.0,2018-12-17,,2019-07-01,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/822662/000114036118045240/s002597x1_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2018-12-17（协议日期；修订日另记）
+证据来源：s002597x1_ex2-1.htm；Accession 0001140361-18-045240；https://www.sec.gov/Archives/edgar/data/822662/000114036118045240/s002597x1_ex2-1.htm
+原文依据（短摘）：Dated as of December 17 , 2018
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2018-12-17,,已读取SEC正文节选,,
+102,103,688,SEC-0001683168-18-003752,Black Ridge Acquisition Corp.,1708341.0,Black Ridge Acquisition Corp.,1708341.0,2018-12-20,2018-12-19,2019-08-15,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1708341/000168316818003752/blackridge_8k-ex0201.htm,待进一步裁决,"核查结果：协议Company为Allied Esports Entertainment，Black Ridge为Parent，并涉及Noble等实体，需复核SPAC多主体结构。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：blackridge_8k-ex0201.htm；Accession 0001683168-18-003752；https://www.sec.gov/Archives/edgar/data/1708341/000168316818003752/blackridge_8k-ex0201.htm
+原文依据（短摘）：DATED AS OF DECEMBER 19, 2018
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+103,104,692,SEC-0001144204-19-000693,"C3J Therapeutics, Inc.",,AmpliPhi Biosciences Corp,921114.0,2019-01-04,2019-01-03,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/921114/000114420419000693/tv510157_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：tv510157_ex2-1.htm；Accession 0001144204-19-000693；https://www.sec.gov/Archives/edgar/data/921114/000114420419000693/tv510157_ex2-1.htm
+原文依据（短摘）：Dated as of January 3, 2019
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+104,105,696,SEC-0001144204-19-001664,Limited,,Churchill Capital Corp,1744895.0,2019-01-15,2019-01-14,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1744895/000114420419001664/tv511032_ex2-1.htm,待进一步裁决,"核查结果：目标Limited不是完整名称，协议列Clarivate Analytics plc及Camelot Holdings (Jersey) Limited等；不得直接把其中任一实体当经济目标。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：tv511032_ex2-1.htm；Accession 0001144204-19-001664；https://www.sec.gov/Archives/edgar/data/1744895/000114420419001664/tv511032_ex2-1.htm
+原文依据（短摘）：dated as of January 14, 2019
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+105,106,704,SEC-0001193125-19-026517,MAXWELL TECHNOLOGIES INC,319815.0,"Tesla, Inc.",1318605.0,2019-02-04,,2019-05-16,completed,tender_offer,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/319815/000119312519026517/d702690dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2019-02-03（协议日期；修订日另记）
+证据来源：d702690dex21.htm；Accession 0001193125-19-026517；https://www.sec.gov/Archives/edgar/data/319815/000119312519026517/d702690dex21.htm
+原文依据（短摘）：dated as of February, 3 2019
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2019-02-03,,已读取SEC正文节选,,
+106,107,729,SEC-0001144204-19-017853,Future Today Inc,,Cinedigm Corp.,1173204.0,2019-04-03,2019-03-14,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1173204/000114420419017853/tv517617_prem14c.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：tv517617_prem14c.htm；Accession 0001144204-19-017853；https://www.sec.gov/Archives/edgar/data/1173204/000114420419017853/tv517617_prem14c.htm
+原文依据（短摘）：dated as of March 14, 2019
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+107,108,764,SEC-0000950123-19-005920,Covey Park Energy LLC,,COMSTOCK RESOURCES INC,23194.0,2019-06-10,2019-06-07,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/23194/000095012319005920/crk-ex21_134.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：crk-ex21_134.htm；Accession 0000950123-19-005920；https://www.sec.gov/Archives/edgar/data/23194/000095012319005920/crk-ex21_134.htm
+原文依据（短摘）：DATED AS OF JUNE 7, 2019
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+108,109,770,SEC-0001193125-19-174210,PROSPERITY BANCSHARES INC,1068851.0,"LegacyTexas Financial Group, Inc.",1487052.0,2019-06-17,,2019-11-04,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1068851/000119312519174210/d766919dex21.htm,合并／关联记录,"核查结果：与序号110同一2019-06-16协议，双方倒置；建立关联并核对Prosperity作为收购方及LegacyTexas作为目标的正文。
+需要修正的字段：签约日期：空白 → 2019-06-16（协议日期；修订日另记）
+证据来源：d766919dex21.htm；Accession 0001193125-19-174210；https://www.sec.gov/Archives/edgar/data/1068851/000119312519174210/d766919dex21.htm
+原文依据（短摘）：Dated as of June 16, 2019
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2019-06-16,PROSPERITY-LEGACYTX-2019,已读取SEC正文节选,,
+109,110,772,SEC-0001104659-19-035770,"LegacyTexas Financial Group, Inc.",1487052.0,PROSPERITY BANCSHARES INC,1068851.0,2019-06-17,,2019-11-04,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1487052/000110465919035770/a19-11607_1ex2d1.htm,合并／关联记录,"核查结果：与序号109同一交易不同提交者来源，先关联；签约补2019-06-16。
+需要修正的字段：签约日期：空白 → 2019-06-16（协议日期；修订日另记）
+证据来源：a19-11607_1ex2d1.htm；Accession 0001104659-19-035770；https://www.sec.gov/Archives/edgar/data/1487052/000110465919035770/a19-11607_1ex2d1.htm
+原文依据（短摘）：Dated as of June 16, 2019
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2019-06-16,PROSPERITY-LEGACYTX-2019,已读取SEC正文节选,,
+110,111,779,SEC-0001437749-19-012710,"B&R Global Holdings, Inc.",,HF Foods Group Inc.,1680873.0,2019-06-25,2019-06-21,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1680873/000143774919012710/ex_148353.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ex_148353.htm；Accession 0001437749-19-012710；https://www.sec.gov/Archives/edgar/data/1680873/000143774919012710/ex_148353.htm
+原文依据（短摘）：未定位可用短引文；仅有文件封面/标题，不据此确认未披露字段。
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+111,112,794,SEC-0001193125-20-018807,SAILFISH ENERGY HOLDINGS Corp,1724965.0,Talos Production LLC,,2019-07-10,2017-11-21,2019-05-28,completed,merger_vote,签约早于公告超过 60 天,1,https://www.sec.gov/Archives/edgar/data/1724965/000119312520018807/d835469dprem14c.htm,待进一步裁决,"核查结果：来源为2020年Talos信息声明，含2019年资产购买和2017年Stone/Talos历史重组。2017-11-21历史协议不能与2019-07-10拼接为新收购；经济目标及日期整行待重建。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d835469dprem14c.htm；Accession 0001193125-20-018807；https://www.sec.gov/Archives/edgar/data/1724965/000119312520018807/d835469dprem14c.htm
+原文依据（短摘）：dated as of December 10, 2019
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+112,113,852,SEC-0001193125-19-281325,Shay Holding Corporation,,"Gores Holdings III, Inc.",1720821.0,2019-11-01,2019-11-01,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1720821/000119312519281325/d828098dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d828098dex21.htm；Accession 0001193125-19-281325；https://www.sec.gov/Archives/edgar/data/1720821/000119312519281325/d828098dex21.htm
+原文依据（短摘）：DATED AS OF NOVEMBER 1, 2019
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+113,114,858,SEC-0001213900-19-022546,"HOF Village, LLC",,Gordon Pointe Acquisition Corp.,1708176.0,2019-11-08,2019-11-06,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1708176/000121390019022546/f8k110419ex2-2_gordonpointe.htm,待进一步裁决,"核查结果：来源标题为Amendment No.1；2019-11-06是修订日期，须回溯原协议，不作为新的首次签约日。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：f8k110419ex2-2_gordonpointe.htm；Accession 0001213900-19-022546；https://www.sec.gov/Archives/edgar/data/1708176/000121390019022546/f8k110419ex2-2_gordonpointe.htm
+原文依据（短摘）：dated as of September 16, 2019
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+114,115,863,SEC-0001213900-19-023200,"Grid Dynamics International, Inc.",,ChaSerg Technology Acquisition Corp,1743725.0,2019-11-13,2019-11-13,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1743725/000121390019023200/f8k111219ex2-1_chasergtech.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：f8k111219ex2-1_chasergtech.htm；Accession 0001213900-19-023200；https://www.sec.gov/Archives/edgar/data/1743725/000121390019023200/f8k111219ex2-1_chasergtech.htm
+原文依据（短摘）：dated as of November 13, 2019
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+115,116,864,SEC-0001104659-19-064368,ECI Telecom Group Ltd.,,Ribbon Communications Inc.,1708055.0,2019-11-14,2019-11-14,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1708055/000110465919064368/a19-22879_1ex2d1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：a19-22879_1ex2d1.htm；Accession 0001104659-19-064368；https://www.sec.gov/Archives/edgar/data/1708055/000110465919064368/a19-22879_1ex2d1.htm
+原文依据（短摘）：Dated as of November 14, 2019
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+116,117,866,SEC-0001140361-19-020976,NEWLINK GENETICS CORP,1126234.0,NEWLINK GENETICS CORP,1126234.0,2019-11-20,2019-11-19,2020-03-18,completed,tender_offer,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1126234/000114036119020976/nt10005201x3_ex2-1.htm,待进一步裁决,"核查结果：原协议2019-09-30，2019-11-19为修订；Lumos Pharma为Company，NewLink为Parent。复核反向合并及历史申报身份。
+需要修正的字段：签约日期：2019-11-19 → 2019-09-30（协议日期；修订日另记）
+证据来源：nt10005201x3_ex2-1.htm；Accession 0001140361-19-020976；https://www.sec.gov/Archives/edgar/data/1126234/000114036119020976/nt10005201x3_ex2-1.htm
+原文依据（短摘）：dated as of September 30, 2019
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2019-09-30,,已读取SEC正文节选,,
+117,118,882,SEC-0001213900-19-026093,"Alta Equipment Holdings, Inc.",,B. Riley Principal Merger Corp.,1759824.0,2019-12-13,2019-12-12,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1759824/000121390019026093/f8k1219ex2-1_brileyprinc.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：f8k1219ex2-1_brileyprinc.htm；Accession 0001213900-19-026093；https://www.sec.gov/Archives/edgar/data/1759824/000121390019026093/f8k1219ex2-1_brileyprinc.htm
+原文依据（短摘）：DATED AS OF DECEMBER 12, 2019
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+118,119,894,SEC-0001193125-20-004354,NORWOOD FINANCIAL CORP,1013272.0,Wayne Bank,,2020-01-09,,2020-07-07,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1013272/000119312520004354/d763208dex21.htm,待进一步裁决,"核查结果：协议同时列Norwood、Wayne Bank、Upstate New York Bancorp和USNY Bank；原表把Norwood当目标、其银行当买方不充分。签约应以2020-01-08协议为准并重建交易方向。
+需要修正的字段：签约日期：空白 → 2020-01-08（协议日期；修订日另记）
+证据来源：d763208dex21.htm；Accession 0001193125-20-004354；https://www.sec.gov/Archives/edgar/data/1013272/000119312520004354/d763208dex21.htm
+原文依据（短摘）：Dated as of January 8, 2020
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2020-01-08,,已读取SEC正文节选,,
+119,120,898,SEC-0001104659-20-005325,CSS INDUSTRIES INC,20629.0,"IG DESIGN GROUP AMERICAS, INC.",1800420.0,2020-01-21,,2020-03-04,completed,tender_offer,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/20629/000110465920005325/tm205302d1_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2020-01-20（协议日期；修订日另记）
+证据来源：tm205302d1_ex2-1.htm；Accession 0001104659-20-005325；https://www.sec.gov/Archives/edgar/data/20629/000110465920005325/tm205302d1_ex2-1.htm
+原文依据（短摘）：as of the 20th day of January, 2020
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2020-01-20,,已读取SEC正文节选,,
+120,121,920,SEC-0001193125-20-062144,"Meet Group, Inc.",1078099.0,"eHarmony Holding, Inc.",,2020-03-05,,2020-09-04,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1078099/000119312520062144/d897366dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2020-03-05（协议日期；修订日另记）
+证据来源：d897366dex21.htm；Accession 0001193125-20-062144；https://www.sec.gov/Archives/edgar/data/1078099/000119312520062144/d897366dex21.htm
+原文依据（短摘）：ARTICLE III DELIVERY OF MERGER CONSIDERATION; CONVERSION OF EQUITY AWARDS
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2020-03-05,,已读取SEC正文节选,,
+121,122,937,SEC-0001104659-20-080849,Graf Industrial Corp.,1745317.0,Graf Industrial Corp.,1745317.0,2020-07-02,2020-07-02,2020-10-05,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1745317/000110465920080849/tm2024030d3_ex2-1.htm,待进一步裁决,"核查结果：协议明确Graf为Acquiror，Velodyne LiDAR为Company；双方同名属抽取错误，需SPAC复审。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：tm2024030d3_ex2-1.htm；Accession 0001104659-20-080849；https://www.sec.gov/Archives/edgar/data/1745317/000110465920080849/tm2024030d3_ex2-1.htm
+原文依据（短摘）：Dated July 2, 2020
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+122,123,939,SEC-0001213900-20-016667,Ucommune Group Holdings Limited,,Orisun Acquisition Corp.,1770251.0,2020-07-06,2020-06-29,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1770251/000121390020016667/ea123686ex2-1_orisun.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ea123686ex2-1_orisun.htm；Accession 0001213900-20-016667；https://www.sec.gov/Archives/edgar/data/1770251/000121390020016667/ea123686ex2-1_orisun.htm
+原文依据（短摘）：dated as of June 29, 2020
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+123,124,942,SEC-0001104659-20-082959,Polaris Parent Corp.,,Churchill Capital Corp III,1793229.0,2020-07-13,2020-07-12,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1793229/000110465920082959/tm2024610d1_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：tm2024610d1_ex2-1.htm；Accession 0001104659-20-082959；https://www.sec.gov/Archives/edgar/data/1793229/000110465920082959/tm2024610d1_ex2-1.htm
+原文依据（短摘）：THIS AGREEMENT AND PLAN OF MERGER (this “Agreement”) is made
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+124,125,951,SEC-0001213900-20-019762,DiamondPeak Holdings Corp.,1759546.0,DiamondPeak Holdings Corp.,1759546.0,2020-08-03,2020-08-01,2020-10-29,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1759546/000121390020019762/ea124863ex2-1_diamondpeak.htm,待进一步裁决,"核查结果：协议另列Lordstown Motors；双方同为DiamondPeak有误，需SPAC复审。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ea124863ex2-1_diamondpeak.htm；Accession 0001213900-20-019762；https://www.sec.gov/Archives/edgar/data/1759546/000121390020019762/ea124863ex2-1_diamondpeak.htm
+原文依据（短摘）：DATED AS OF AUGUST 1, 2020
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+125,126,959,SEC-0001213900-20-021451,"Myjojo, Inc.",,Forum Merger II Corp,1741231.0,2020-08-11,2020-08-10,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1741231/000121390020021451/ea125339ex2-1_forummer2.htm,待进一步裁决,"核查结果：2020-08-10是第一修订；原协议2020-06-11。目标Myjojo历史身份及SPAC纳入资格仍待裁决。
+需要修正的字段：签约日期：2020-08-10 → 2020-06-11（协议日期；修订日另记）
+证据来源：ea125339ex2-1_forummer2.htm；Accession 0001213900-20-021451；https://www.sec.gov/Archives/edgar/data/1741231/000121390020021451/ea125339ex2-1_forummer2.htm
+原文依据（短摘）：DATED AS OF AUGUST 10, 2020
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2020-06-11,,已读取SEC正文节选,,
+126,127,960,SEC-0001213900-20-021306,Software Acquisition Group Inc.,1776909.0,Software Acquisition Group Inc.,1776909.0,2020-08-11,2020-08-10,2020-10-15,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1776909/000121390020021306/ea125257ex2-1_software.htm,待进一步裁决,"核查结果：协议另列CuriosityStream及Hendricks Factual Media；双方同为Software Acquisition有误，需SPAC复审。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ea125257ex2-1_software.htm；Accession 0001213900-20-021306；https://www.sec.gov/Archives/edgar/data/1776909/000121390020021306/ea125257ex2-1_software.htm
+原文依据（短摘）：DATED AS OF AUGUST 10, 2020
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+127,128,970,SEC-0001731122-20-000924,LF Capital Acquisition Corp.,1721386.0,LF Capital Acquisition Corp.,1721386.0,2020-08-31,2020-08-31,2021-01-13,completed,tender_offer,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1721386/000173112220000924/e2098_ex2-1.htm,待进一步裁决,"核查结果：协议另列Landsea Homes及Landsea Holdings；双方同为LF Capital有误，需SPAC复审。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：e2098_ex2-1.htm；Accession 0001731122-20-000924；https://www.sec.gov/Archives/edgar/data/1721386/000173112220000924/e2098_ex2-1.htm
+原文依据（短摘）：DATED AS OF AUGUST 31, 2020
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+128,129,971,SEC-0001213900-20-024621,Netfin Acquisition Corp.,1776903.0,Netfin Holdco,,2020-08-31,,2020-11-10,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1776903/000121390020024621/prem14a0820_netfinacq.htm,待进一步裁决,"核查结果：文件含2020-07-29业务组合协议；需区分Netfin/Holdco法律合并与被注入经营业务，不能直接将上市壳当经济目标。
+需要修正的字段：签约日期：空白 → 2020-07-29（协议日期；修订日另记）
+证据来源：prem14a0820_netfinacq.htm；Accession 0001213900-20-024621；https://www.sec.gov/Archives/edgar/data/1776903/000121390020024621/prem14a0820_netfinacq.htm
+原文依据（短摘）：dated as of July 29, 2020
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2020-07-29,,已读取SEC正文节选,,
+129,130,972,SEC-0001683168-20-002984,"Clene Nanomedicine, Inc.",,Tottenham Acquisition I Ltd,1731176.0,2020-09-02,2020-09-01,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1731176/000168316820002984/tottenham_ex0201.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：tottenham_ex0201.htm；Accession 0001683168-20-002984；https://www.sec.gov/Archives/edgar/data/1731176/000168316820002984/tottenham_ex0201.htm
+原文依据（短摘）：dated as of September 1, 2020
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+130,131,974,SEC-0001193125-20-240642,Conyers Park II Acquisition Corp.,1776661.0,Conyers Park II Acquisition Corp.,1776661.0,2020-09-08,2020-09-07,2020-11-03,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1776661/000119312520240642/d35419dex21.htm,待进一步裁决,"核查结果：协议另列Advantage Solutions及Karman Topco；需修正双方身份并复核SPAC纳入标准。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d35419dex21.htm；Accession 0001193125-20-240642；https://www.sec.gov/Archives/edgar/data/1776661/000119312520240642/d35419dex21.htm
+原文依据（短摘）：Section 3.01 | | Effect of Merger on Company Common
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+131,132,975,SEC-0001213900-20-025523,Eos Energy Storage LLC,,B. Riley Principal Merger Corp. II,1805077.0,2020-09-08,2020-09-07,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1805077/000121390020025523/ea126529ex2-1_briley.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ea126529ex2-1_briley.htm；Accession 0001213900-20-025523；https://www.sec.gov/Archives/edgar/data/1805077/000121390020025523/ea126529ex2-1_briley.htm
+原文依据（短摘）：Dated September 7, 2020
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+132,133,979,SEC-0001193125-20-251763,"Gores Holdings IV, Inc.",1783398.0,"Gores Holdings IV, Inc.",1783398.0,2020-09-23,2020-09-22,2021-01-22,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1783398/000119312520251763/d19151dex21.htm,待进一步裁决,"核查结果：业务组合协议涉及United Shore、UWM及SFS；双方同为Gores IV有误。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d19151dex21.htm；Accession 0001193125-20-251763；https://www.sec.gov/Archives/edgar/data/1783398/000119312520251763/d19151dex21.htm
+原文依据（短摘）：dated as of September 22, 2020
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+133,134,984,SEC-0001104659-20-110208,"Neurotrope, Inc.",1513856.0,"Petros Pharmaceuticals, Inc.",1815903.0,2020-09-30,,2020-12-07,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1513856/000110465920110208/tm2031966d1_ex2-1.htm,待进一步裁决,"核查结果：2020-09-30为第二修订，原协议2020-05-17；含Petros、Neurotrope和Metuchen多实体合并，需复核经济方向。
+需要修正的字段：签约日期：空白 → 2020-05-17（协议日期；修订日另记）
+证据来源：tm2031966d1_ex2-1.htm；Accession 0001104659-20-110208；https://www.sec.gov/Archives/edgar/data/1513856/000110465920110208/tm2031966d1_ex2-1.htm
+原文依据（短摘）：as of the 30th day of September, 2020
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2020-05-17,,已读取SEC正文节选,,
+134,135,987,SEC-0001104659-20-110689,"Playboy Enterprises, Inc.",,Mountain Crest Acquisition Corp.,1803914.0,2020-10-01,2020-09-30,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1803914/000110465920110689/tm2032160d1_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：tm2032160d1_ex2-1.htm；Accession 0001104659-20-110689；https://www.sec.gov/Archives/edgar/data/1803914/000110465920110689/tm2032160d1_ex2-1.htm
+原文依据（短摘）：Dated as of September 30, 2020
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+135,136,991,SEC-0001193125-20-267341,"dMY Technology Group, Inc.",1793659.0,"dMY Sponsor, LLC",,2020-10-09,,2021-01-05,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1793659/000119312520267341/d944516dprem14a.htm,待进一步裁决,"核查结果：委托书确认2020-07-27签署并当日发布联合公告，2020-10-09是重述；经营目标为Rush Street Interactive，dMY Sponsor不是经济收购方。
+需要修正的字段：签约日期：空白 → 2020-07-27（协议日期；修订日另记）
+证据来源：d944516dprem14a.htm；Accession 0001193125-20-267341；https://www.sec.gov/Archives/edgar/data/1793659/000119312520267341/d944516dprem14a.htm
+原文依据（短摘）：On July 27, 2020, the Company entered into a Business
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2020-07-27,,已读取SEC正文节选,,
+136,137,1010,SEC-0001213900-20-036363,Nuvve Corporation,,Newborn Acquisition Corp,1780262.0,2020-11-12,2020-11-11,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1780262/000121390020036363/ea129702ex2-1_newborn.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ea129702ex2-1_newborn.htm；Accession 0001213900-20-036363；https://www.sec.gov/Archives/edgar/data/1780262/000121390020036363/ea129702ex2-1_newborn.htm
+原文依据（短摘）：dated as of November 11, 2020
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+137,138,1025,SEC-0001213900-20-041690,"LCP Edge Intermediate, Inc.",,Vesper Healthcare Acquisition Corp.,1818093.0,2020-12-09,2020-12-08,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1818093/000121390020041690/ea131234ex2-1_vesperhealth.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ea131234ex2-1_vesperhealth.htm；Accession 0001213900-20-041690；https://www.sec.gov/Archives/edgar/data/1818093/000121390020041690/ea131234ex2-1_vesperhealth.htm
+原文依据（短摘）：DATED AS OF DECEMBER 8, 2020
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+138,139,1027,SEC-0001193125-20-314423,"Clover Health Investments, Corp.",,Social Capital Hedosophia Holdings Corp. III,1801170.0,2020-12-10,2020-10-05,,pending_or_unknown,merger_vote,目标 CIK 缺失；签约早于公告超过 60 天,2,https://www.sec.gov/Archives/edgar/data/1801170/000119312520314423/d14732dex21.htm,待进一步裁决,"核查结果：原协议2020-10-05；S-4/A明确2020-10-06联合公告，2020-12-10不能作首次公告。新闻稿将entered into写作10月6日，与协议/交易背景相差一天，应保留两类证据及定义。CIK与SPAC资格待裁决。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d14732dex21.htm；Accession 0001193125-20-314423；https://www.sec.gov/Archives/edgar/data/1801170/000119312520314423/d14732dex21.htm
+d69158ds4a.htm；Accession 0001193125-20-298445；https://www.sec.gov/Archives/edgar/data/1801170/000119312520298445/d69158ds4a.htm
+原文依据（短摘）：dated as of October 5, 2020
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+139,140,1029,SEC-0001213900-20-042147,"Electric Last Mile, Inc.",,Forum Merger III Corp,1784168.0,2020-12-11,2020-12-10,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1784168/000121390020042147/ea131352ex2-1_forum3.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ea131352ex2-1_forum3.htm；Accession 0001213900-20-042147；https://www.sec.gov/Archives/edgar/data/1784168/000121390020042147/ea131352ex2-1_forum3.htm
+原文依据（短摘）：DATED AS OF DECEMBER 10, 2020
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+140,141,1043,SEC-0001193125-20-323766,"NantKwest, Inc.",1326110.0,"NantKwest, Inc.",1326110.0,2020-12-21,2020-12-21,2021-03-10,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1326110/000119312520323766/d21044dex21.htm,待进一步裁决,"核查结果：协议另列ImmunityBio；双方同为NantKwest有误，需复核控制权及历史主体。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d21044dex21.htm；Accession 0001193125-20-323766；https://www.sec.gov/Archives/edgar/data/1326110/000119312520323766/d21044dex21.htm
+原文依据（短摘）：Dated as of December 21, 2020
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+141,142,1056,SEC-0001193125-21-101249,VPC Impact Acquisition Holdings,1820302.0,VPC Impact Acquisition Holdings,1820302.0,2021-01-11,2021-01-11,2021-10-21,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1820302/000119312521101249/d107545dex21.htm,待进一步裁决,"核查结果：VPC为上市壳、Bakkt Holdings LLC为经营主体，所附文件为2021-03-30修订，原协议2021-01-11。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d107545dex21.htm；Accession 0001193125-21-101249；https://www.sec.gov/Archives/edgar/data/1820302/000119312521101249/d107545dex21.htm
+原文依据（短摘）：dated as of January 11, 2021
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+142,143,1059,SEC-0001104659-21-004406,ATLANTIC POWER CORP,1419242.0,ATLANTIC POWER PREFERRED EQUITY LTD.,,2021-01-15,,2021-05-14,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1419242/000110465921004406/tm213166d1_ex2-1.htm,待进一步裁决,"核查结果：协议将Tidal Power Holdings及Tidal Power Aggregator列为Purchasers；Atlantic Power Preferred Equity是被收购一侧发行主体，不是买方。签约2021-01-14。
+需要修正的字段：签约日期：空白 → 2021-01-14（协议日期；修订日另记）
+证据来源：tm213166d1_ex2-1.htm；Accession 0001104659-21-004406；https://www.sec.gov/Archives/edgar/data/1419242/000110465921004406/tm213166d1_ex2-1.htm
+原文依据（短摘）：THIS AGREEMENT is made as of January 14, 2021, between
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2021-01-14,,已读取SEC正文节选,,
+143,144,1067,SEC-0001213900-21-007125,"Microvast, Inc.",,Tuscan Holdings Corp.,1760689.0,2021-02-05,,,pending_or_unknown,merger_vote,目标 CIK 缺失；签约日期缺失,2,https://www.sec.gov/Archives/edgar/data/1760689/000121390021007125/ea134382ex2-1_tuscanhold.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2021-02-01（协议日期；修订日另记）
+证据来源：ea134382ex2-1_tuscanhold.htm；Accession 0001213900-21-007125；https://www.sec.gov/Archives/edgar/data/1760689/000121390021007125/ea134382ex2-1_tuscanhold.htm
+原文依据（短摘）：Dated as of February 1, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2021-02-01,,已读取SEC正文节选,,
+144,145,1072,SEC-0001213900-21-008253,"Mount Sinai Genomics, Inc.",,"CM Life Sciences, Inc.",1818331.0,2021-02-11,2021-02-09,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1818331/000121390021008253/ea135116ex2-1_cmlife.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ea135116ex2-1_cmlife.htm；Accession 0001213900-21-008253；https://www.sec.gov/Archives/edgar/data/1818331/000121390021008253/ea135116ex2-1_cmlife.htm
+原文依据（短摘）：DATED AS OF FEBRUARY 9, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+145,146,1080,SEC-0001104659-21-025980,STARBOARD VALUE ACQUISITION CORP.,1794905.0,STARBOARD VALUE ACQUISITION CORP.,1794905.0,2021-02-22,2021-02-21,2021-08-04,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1794905/000110465921025980/tm217463d1_ex2-1.htm,待进一步裁决,"核查结果：协议另列Cyxtera及Mundo Holdings；双方同为Starboard有误，需SPAC复审。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：tm217463d1_ex2-1.htm；Accession 0001104659-21-025980；https://www.sec.gov/Archives/edgar/data/1794905/000110465921025980/tm217463d1_ex2-1.htm
+原文依据（短摘）：THIS AGREEMENT AND PLAN OF MERGER (this “Agreement”) is made
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+146,147,1081,SEC-0001193125-21-050079,"Wilco Holdco, Inc.",,Fortress Value Acquisition Corp. II,1815849.0,2021-02-22,2021-02-21,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1815849/000119312521050079/d115588dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d115588dex21.htm；Accession 0001193125-21-050079；https://www.sec.gov/Archives/edgar/data/1815849/000119312521050079/d115588dex21.htm
+原文依据（短摘）：Section 5.22 | | No Additional Representations and Warranties; Non-Reliance
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+147,148,1084,SEC-0000897101-21-000142,COMMUNICATIONS SYSTEMS INC,22701.0,COMMUNICATIONS SYSTEMS INC,22701.0,2021-03-03,2021-03-01,2021-08-02,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/22701/000089710121000142/csi210298_ex2-1.htm,待进一步裁决,"核查结果：协议另列Pineapple Energy；双方同为Communications Systems有误，需复核反向合并。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：csi210298_ex2-1.htm；Accession 0000897101-21-000142；https://www.sec.gov/Archives/edgar/data/22701/000089710121000142/csi210298_ex2-1.htm
+原文依据（短摘）：dated as of March 1, 2021
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+148,149,1092,SEC-0001193125-21-077752,"Dakota Holdings, Inc.",,Hilton Grand Vacations Inc.,1674168.0,2021-03-11,2021-03-10,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1674168/000119312521077752/d118692dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d118692dex21.htm；Accession 0001193125-21-077752；https://www.sec.gov/Archives/edgar/data/1674168/000119312521077752/d118692dex21.htm
+原文依据（短摘）：Dated as of March 10, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+149,150,1095,SEC-0001140361-21-008551,"ESH Hospitality, Inc.",1507563.0,Eagle Parent Holdings L.P.,,2021-03-16,2021-03-14,2021-05-10,completed,merger_vote,交易编号重复,1,https://www.sec.gov/Archives/edgar/data/1507563/000114036121008551/brhc10021811_ex2-1.htm,合并／关联记录,"核查结果：与序号151是一笔经济交易的两个目标实体；协议明确定义Paired Entities及两项mergers。保留共同交易ID及两个目标CIK。完成日2021-05-10→2021-06-16，交割公告确认。
+需要修正的字段：完成日期：2021-05-10 → 2021-06-16
+证据来源：brhc10021811_ex2-1.htm；Accession 0001140361-21-008551；https://www.sec.gov/Archives/edgar/data/1507563/000114036121008551/brhc10021811_ex2-1.htm
+d183333dex991.htm；Accession 0001193125-21-192102；https://www.sec.gov/Archives/edgar/data/1581164/000119312521192102/d183333dex991.htm
+原文依据（短摘）：Dated as of March 14, 2021
+未决事项：
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,ESA-ESH-2021,已读取SEC正文节选,,
+150,151,1096,SEC-0001140361-21-008551,"Extended Stay America, Inc.",1581164.0,Eagle Parent Holdings L.P.,,2021-03-16,2021-03-14,2021-05-10,completed,merger_vote,交易编号重复,1,https://www.sec.gov/Archives/edgar/data/1507563/000114036121008551/brhc10021811_ex2-1.htm,合并／关联记录,"核查结果：与序号150统一经济交易标识，同时保留Extended Stay与ESH两实体。完成日2021-05-10→2021-06-16；不删除实体行、不作为两个独立交易样本。
+需要修正的字段：完成日期：2021-05-10 → 2021-06-16
+证据来源：brhc10021811_ex2-1.htm；Accession 0001140361-21-008551；https://www.sec.gov/Archives/edgar/data/1507563/000114036121008551/brhc10021811_ex2-1.htm
+d183333dex991.htm；Accession 0001193125-21-192102；https://www.sec.gov/Archives/edgar/data/1581164/000119312521192102/d183333dex991.htm
+原文依据（短摘）：Dated as of March 14, 2021
+未决事项：
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,ESA-ESH-2021,已读取SEC正文节选,,
+151,152,1097,SEC-0001213900-21-016370,Shango Holdings Inc.,,Greenrose Acquisition Corp.,1790665.0,2021-03-18,,,pending_or_unknown,merger_vote,目标 CIK 缺失；签约日期缺失,2,https://www.sec.gov/Archives/edgar/data/1790665/000121390021016370/ea137829ex2-1_greenroseacq.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2021-03-12（协议日期；修订日另记）
+证据来源：ea137829ex2-1_greenroseacq.htm；Accession 0001213900-21-016370；https://www.sec.gov/Archives/edgar/data/1790665/000121390021016370/ea137829ex2-1_greenroseacq.htm
+原文依据（短摘）：DATED AS OF MARCH 12, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2021-03-12,,已读取SEC正文节选,,
+152,153,1098,SEC-0001193125-21-085156,"OfferPad, Inc.",,"Supernova Partners Acquisition Company, Inc.",1825024.0,2021-03-18,2021-03-17,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1825024/000119312521085156/d105491dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d105491dex21.htm；Accession 0001193125-21-085156；https://www.sec.gov/Archives/edgar/data/1825024/000119312521085156/d105491dex21.htm
+原文依据（短摘）：ARTICLE III TOTAL PRE-CLOSING HOLDER CONSIDERATION; CONVERSION OF SECURITIES; MERGER
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+153,154,1099,SEC-0001193125-21-089568,Corporation,,SYNNEX CORP,1177394.0,2021-03-22,2021-03-22,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1177394/000119312521089568/d136914dex21.htm,待进一步裁决,"核查结果：目标Corporation为截断名称；协议列Tiger Parent (AP) Corporation，需核对经济目标业务及历史申报身份。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d136914dex21.htm；Accession 0001193125-21-089568；https://www.sec.gov/Archives/edgar/data/1177394/000119312521089568/d136914dex21.htm
+原文依据（短摘）：Dated as of March 22, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+154,155,1101,SEC-0001213900-21-017131,Chardan Healthcare Acquisition 2 Corp.,1799850.0,Chardan Healthcare Acquisition 2 Corp.,1799850.0,2021-03-23,2021-03-22,2021-09-09,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1799850/000121390021017131/ea138080ex2-1_chardan2.htm,待进一步裁决,"核查结果：协议目标涉及Renovacor，不能双方均记Chardan；需SPAC复审。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ea138080ex2-1_chardan2.htm；Accession 0001213900-21-017131；https://www.sec.gov/Archives/edgar/data/1799850/000121390021017131/ea138080ex2-1_chardan2.htm
+原文依据（短摘）：DATED AS OF MARCH 22, 2021
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+155,156,1109,SEC-0001104659-21-046855,"Topps Intermediate Holdco, Inc.",,Mudrick Capital Acquisition Corp. II,1820727.0,2021-04-06,2021-04-06,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1820727/000110465921046855/tm2112182d1_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：tm2112182d1_ex2-1.htm；Accession 0001104659-21-046855；https://www.sec.gov/Archives/edgar/data/1820727/000110465921046855/tm2112182d1_ex2-1.htm
+原文依据（短摘）：THIS AGREEMENT AND PLAN OF MERGER (this “Agreement”) is made
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+156,157,1118,SEC-0001104659-21-050411,"Reservoir Holdings, Inc.",,Roth CH Acquisition II Co,1824403.0,2021-04-15,2021-04-14,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1824403/000110465921050411/tm2112832d1_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：tm2112832d1_ex2-1.htm；Accession 0001104659-21-050411；https://www.sec.gov/Archives/edgar/data/1824403/000110465921050411/tm2112832d1_ex2-1.htm
+原文依据（短摘）：Dated as of April 14, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+157,158,1136,SEC-0000035214-21-000013,FERRO CORP,35214.0,PMHC II Inc.,,2021-05-11,,2022-04-21,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/35214/000003521421000013/foe-20210511xex2_1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2021-05-11（协议日期；修订日另记）
+证据来源：foe-20210511xex2_1.htm；Accession 0000035214-21-000013；https://www.sec.gov/Archives/edgar/data/35214/000003521421000013/foe-20210511xex2_1.htm
+原文依据（短摘）：Dated as of May 11, 2021
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2021-05-11,,已读取SEC正文节选,,
+158,159,1138,SEC-0001213900-21-026666,"American Robotics, Inc.",,Ondas Holdings Inc.,1646188.0,2021-05-17,2021-05-17,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1646188/000121390021026666/ea141007ex2-1_ondashold.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ea141007ex2-1_ondashold.htm；Accession 0001213900-21-026666；https://www.sec.gov/Archives/edgar/data/1646188/000121390021026666/ea141007ex2-1_ondashold.htm
+原文依据（短摘）：DATED AS OF MAY 17, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+159,160,1139,SEC-0001104659-21-067420,"Redwood Intermediate, LLC",,Seaport Global Acquisition Corp,1820201.0,2021-05-17,2021-05-16,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1820201/000110465921067420/tm2116604d1_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：tm2116604d1_ex2-1.htm；Accession 0001104659-21-067420；https://www.sec.gov/Archives/edgar/data/1820201/000110465921067420/tm2116604d1_ex2-1.htm
+原文依据（短摘）：dated as of May 16, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+160,161,1144,SEC-0001104659-21-071886,"CompoSecure Holdings, L.L.C.",,Roman DBDR Tech Acquisition Corp.,1823144.0,2021-05-25,2021-05-25,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1823144/000110465921071886/tm2117479d1_ex2-2.htm,待进一步裁决,"核查结果：2021-05-25为修订，原协议2021-04-19；不得把修订当首次签约/公告。
+需要修正的字段：签约日期：2021-05-25 → 2021-04-19（协议日期；修订日另记）
+证据来源：tm2117479d1_ex2-2.htm；Accession 0001104659-21-071886；https://www.sec.gov/Archives/edgar/data/1823144/000110465921071886/tm2117479d1_ex2-2.htm
+原文依据（短摘）：dated as of May 25, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2021-04-19,,已读取SEC正文节选,,
+161,162,1148,SEC-0001193125-21-179827,Indigo Natural Resources LLC,,SOUTHWESTERN ENERGY CO,7332.0,2021-06-02,2021-06-01,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/7332/000119312521179827/d182169dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d182169dex21.htm；Accession 0001193125-21-179827；https://www.sec.gov/Archives/edgar/data/7332/000119312521179827/d182169dex21.htm
+原文依据（短摘）：Dated as of June 1, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+162,163,1149,SEC-0001104659-21-075415,FIRST MIDWEST BANCORP INC,702325.0,Old National Bancorp,,2021-06-02,,2022-02-16,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/702325/000110465921075415/tm2117976d3_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2021-05-30（协议日期；修订日另记）
+证据来源：tm2117976d3_ex2-1.htm；Accession 0001104659-21-075415；https://www.sec.gov/Archives/edgar/data/702325/000110465921075415/tm2117976d3_ex2-1.htm
+原文依据（短摘）：Dated as of May 30, 2021
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2021-05-30,,已读取SEC正文节选,,
+163,164,1157,SEC-0001213900-21-032642,Piezo Motion Corp.,,BRAIN SCIENTIFIC INC.,1662382.0,2021-06-16,2021-06-11,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1662382/000121390021032642/ea142689ex2-1_brainscientif.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ea142689ex2-1_brainscientif.htm；Accession 0001213900-21-032642；https://www.sec.gov/Archives/edgar/data/1662382/000121390021032642/ea142689ex2-1_brainscientif.htm
+原文依据（短摘）：dated as of June 11, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+164,165,1158,SEC-0001104659-21-082372,"BCP QualTek HoldCo, LLC",,Roth CH Acquisition III Co,1839412.0,2021-06-17,2021-06-16,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1839412/000110465921082372/tm2119598d1_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：tm2119598d1_ex2-1.htm；Accession 0001104659-21-082372；https://www.sec.gov/Archives/edgar/data/1839412/000110465921082372/tm2119598d1_ex2-1.htm
+原文依据（短摘）：DATED AS OF JUNE 16, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+165,166,1182,SEC-0001437749-21-017312,"Net Element, Inc.",1499961.0,"Net Element, Inc.",1499961.0,2021-07-21,2021-07-20,2021-11-12,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1499961/000143774921017312/ex_264489.htm,待进一步裁决,"核查结果：所附协议为第二次修订重述，涉及Mullen与Net Element；同名双方错误，须回溯原协议并判断反向合并。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ex_264489.htm；Accession 0001437749-21-017312；https://www.sec.gov/Archives/edgar/data/1499961/000143774921017312/ex_264489.htm
+原文依据（短摘）：Dated as of July 20, 2021
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+166,167,1191,SEC-0001193125-21-233923,and the sole member of Hippo Holding LLC,,HollyFrontier Corp,48039.0,2021-08-03,2021-08-02,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/48039/000119312521233923/d186843dex21.htm,待进一步裁决,"核查结果：目标是残句。协议涉及Sinclair、Hippo Holding及HollyFrontier等，须确定被注入业务/法律主体，不能用残句匹配CIK。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d186843dex21.htm；Accession 0001193125-21-233923；https://www.sec.gov/Archives/edgar/data/48039/000119312521233923/d186843dex21.htm
+原文依据（短摘）：Dated as of August 2, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+167,168,1201,SEC-0001193125-21-248292,Syniverse Corporation,,M3-Brigade Acquisition II Corp.,1839175.0,2021-08-17,2021-08-16,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1839175/000119312521248292/d132814dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d132814dex21.htm；Accession 0001193125-21-248292；https://www.sec.gov/Archives/edgar/data/1839175/000119312521248292/d132814dex21.htm
+原文依据（短摘）：dated as of August 16, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+168,169,1202,SEC-0001104659-21-107195,"The Hagerty Group, LLC",,Aldel Financial Inc.,1840776.0,2021-08-18,2021-08-17,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1840776/000110465921107195/tm2125307d1_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：tm2125307d1_ex2-1.htm；Accession 0001104659-21-107195；https://www.sec.gov/Archives/edgar/data/1840776/000110465921107195/tm2125307d1_ex2-1.htm
+原文依据（短摘）：dated as of August 17, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+169,170,1217,SEC-0001104659-21-117686,Envigo RMS Holding Corp.,,"Inotiv, Inc.",720154.0,2021-09-21,,,pending_or_unknown,merger_vote,目标 CIK 缺失；签约日期缺失,2,https://www.sec.gov/Archives/edgar/data/720154/000110465921117686/tm2128115d1_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2021-09-21（协议日期；修订日另记）
+证据来源：tm2128115d1_ex2-1.htm；Accession 0001104659-21-117686；https://www.sec.gov/Archives/edgar/data/720154/000110465921117686/tm2128115d1_ex2-1.htm
+原文依据（短摘）：Dated September 21, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2021-09-21,,已读取SEC正文节选,,
+170,171,1220,SEC-0001193125-21-282514,Bank Leumi le-Israel Corporation,,VALLEY NATIONAL BANCORP,714310.0,2021-09-27,2021-09-22,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/714310/000119312521282514/d164492dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d164492dex21.htm；Accession 0001193125-21-282514；https://www.sec.gov/Archives/edgar/data/714310/000119312521282514/d164492dex21.htm
+原文依据（短摘）：ARTICLE 4 REPRESENTATIONS AND WARRANTIES OF PARENT AND MERGER SUB
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+171,172,1226,SEC-0001140361-21-034624,UMPQUA HOLDINGS CORP,1077771.0,"COLUMBIA BANKING SYSTEM, INC.",887343.0,2021-10-15,,2023-03-01,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1077771/000114036121034624/ny20000977x8_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2021-10-11（协议日期；修订日另记）
+证据来源：ny20000977x8_ex2-1.htm；Accession 0001140361-21-034624；https://www.sec.gov/Archives/edgar/data/1077771/000114036121034624/ny20000977x8_ex2-1.htm
+原文依据（短摘）：Dated as of October 11, 2021
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2021-10-11,,已读取SEC正文节选,,
+172,173,1227,SEC-0001607062-21-000440,"Procare Health, Inc.",,"Clinigence Holdings, Inc.",1479681.0,2021-10-21,,,pending_or_unknown,merger_vote,目标 CIK 缺失；签约日期缺失,2,https://www.sec.gov/Archives/edgar/data/1479681/000160706221000440/ex2_1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2021-10-01（协议日期；修订日另记）
+证据来源：ex2_1.htm；Accession 0001607062-21-000440；https://www.sec.gov/Archives/edgar/data/1479681/000160706221000440/ex2_1.htm
+原文依据（短摘）：This Agreement and Plan of Merger (“Agreement”) is dated and
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2021-10-01,,已读取SEC正文节选,,
+173,174,1237,SEC-0001412707-21-000058,Level One Bancorp Inc,1412707.0,FIRST MERCHANTS CORP,712534.0,2021-11-04,,2022-03-31,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1412707/000141270721000058/exhibit21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2021-11-04（协议日期；修订日另记）
+证据来源：exhibit21.htm；Accession 0001412707-21-000058；https://www.sec.gov/Archives/edgar/data/1412707/000141270721000058/exhibit21.htm
+原文依据（短摘）：as of the 4th day of November, 2021
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2021-11-04,,已读取SEC正文节选,,
+174,175,1244,SEC-0001193125-21-325414,The Drilling Company of 1972 A/S,,Noble Corp,1458891.0,2021-11-10,2021-11-10,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1458891/000119312521325414/d263913dex21.htm,待进一步裁决,"核查结果：同期425确认Noble与Maersk Drilling业务组合、股东约50/50；有SEC交易文件不等于该目标此前定期申报，须另查资格及最终控股主体。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d263913dex21.htm；Accession 0001193125-21-325414；https://www.sec.gov/Archives/edgar/data/1458891/000119312521325414/d263913dex21.htm
+原文依据（短摘）：Dated as of November 10, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+175,176,1255,SEC-0001193125-21-357430,"AGREEMENT AND PLAN OF MERGER This AGREEMENT AND PLAN OF MERGER, dated as of December 13, 2021, is entered into by and among 3M Company",,NEOGEN CORP,711377.0,2021-12-15,2021-12-13,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/711377/000119312521357430/d263426dex21.htm,待进一步裁决,"核查结果：目标字段误抓整段协议。协议涉及3M、Garden SpinCo、Neogen及Nova RMT Sub，须按分拆与合并结构确定目标；不能直接填3M整体。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d263426dex21.htm；Accession 0001193125-21-357430；https://www.sec.gov/Archives/edgar/data/711377/000119312521357430/d263426dex21.htm
+原文依据（短摘）：DATED AS OF DECEMBER 13, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+176,177,1263,SEC-0001104659-21-152693,"Ryzac, Inc.",,Skillsoft Corp.,1774675.0,2021-12-22,2021-12-22,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1774675/000110465921152693/tm2136123d4_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：tm2136123d4_ex2-1.htm；Accession 0001104659-21-152693；https://www.sec.gov/Archives/edgar/data/1774675/000110465921152693/tm2136123d4_ex2-1.htm
+原文依据（短摘）：Dated as of December 22, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+177,178,1266,SEC-0001193125-21-370602,Core Scientific Holding Co.,,Power & Digital Infrastructure Acquisition Corp.,1839341.0,2021-12-30,2021-07-20,,pending_or_unknown,merger_vote,目标 CIK 缺失；签约早于公告超过 60 天,2,https://www.sec.gov/Archives/edgar/data/1839341/000119312521370602/d261180dex21.htm,待进一步裁决,"核查结果：2021-12-29是第二修订，明确原协议2021-07-20；12月30日不宜作首次公告，须补原始7月披露；目标历史申报身份和SPAC资格仍待裁决。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d261180dex21.htm；Accession 0001193125-21-370602；https://www.sec.gov/Archives/edgar/data/1839341/000119312521370602/d261180dex21.htm
+原文依据（短摘）：dated as of July 20, 2021
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+178,179,1294,SEC-0001601548-22-000006,Vertex Aerospace Services Holding Corp.,,"Vectrus, Inc.",1601548.0,2022-03-07,2022-03-07,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1601548/000160154822000006/exhibit21mergeragreement.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：exhibit21mergeragreement.htm；Accession 0001601548-22-000006；https://www.sec.gov/Archives/edgar/data/1601548/000160154822000006/exhibit21mergeragreement.htm
+原文依据（短摘）：Dated as of March 7, 2022
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+179,180,1308,SEC-0001104659-22-038810,"Randolph Bancorp, Inc.",1667161.0,"Hometown Financial Group, Inc.",,2022-03-28,,2022-10-07,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1667161/000110465922038810/tm2210541d1_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2022-03-28（协议日期；修订日另记）
+证据来源：tm2210541d1_ex2-1.htm；Accession 0001104659-22-038810；https://www.sec.gov/Archives/edgar/data/1667161/000110465922038810/tm2210541d1_ex2-1.htm
+原文依据（短摘）：DATED AS OF MARCH 28, 2022
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2022-03-28,,已读取SEC正文节选,,
+180,181,1311,SEC-0000950103-22-005880,"Grove Collaborative, Inc.",,Virgin Group Acquisition Corp. II,1841761.0,2022-04-04,2022-03-31,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1841761/000095010322005880/dp170436_ex0201.htm,待进一步裁决,"核查结果：2022-03-31是Amended and Restated协议；需回溯原协议和首次公告，不可按新交易处理。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：dp170436_ex0201.htm；Accession 0000950103-22-005880；https://www.sec.gov/Archives/edgar/data/1841761/000095010322005880/dp170436_ex0201.htm
+原文依据（短摘）：DATED AS OF MARCH 31, 2022
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+181,182,1347,SEC-0001193125-22-171425,"Colgate Energy Partners III, LLC",,"Centennial Resource Development, Inc.",1658566.0,2022-06-10,2022-05-19,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1658566/000119312522171425/d364815dprem14a.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d364815dprem14a.htm；Accession 0001193125-22-171425；https://www.sec.gov/Archives/edgar/data/1658566/000119312522171425/d364815dprem14a.htm
+原文依据（短摘）：On May 19, 2022, we entered into a Business Combination
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+182,183,1362,SEC-0001193125-22-198783,GIGA TRONICS INC,719274.0,GIGA TRONICS INC,719274.0,2022-07-21,,2022-09-14,completed,merger_vote,买卖双方 CIK 相同；签约日期缺失,2,https://www.sec.gov/Archives/edgar/data/719274/000119312522198783/d313102dprem14a.htm,待进一步裁决,"核查结果：委托书明确Giga-tronics收购Gresham Worldwide，BitNile为股东；Share Exchange Agreement为2021-12-27。双方相同和2022公告口径需修正，控制权方向待裁决。
+需要修正的字段：签约日期：空白 → 2021-12-27（协议日期；修订日另记）
+证据来源：d313102dprem14a.htm；Accession 0001193125-22-198783；https://www.sec.gov/Archives/edgar/data/719274/000119312522198783/d313102dprem14a.htm
+原文依据（短摘）：DATED JULY 21, 2022
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2021-12-27,,已读取SEC正文节选,,
+183,184,1369,SEC-0001046327-22-000056,REALNETWORKS INC,1046327.0,Greater Heights LLC,,2022-07-28,,2022-07-28,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1046327/000104632722000056/ex21agreementandplanofmerg.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2022-07-27（协议日期；修订日另记）
+证据来源：ex21agreementandplanofmerg.htm；Accession 0001046327-22-000056；https://www.sec.gov/Archives/edgar/data/1046327/000104632722000056/ex21agreementandplanofmerg.htm
+原文依据（短摘）：Dated as of July 27, 2022
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2022-07-27,,已读取SEC正文节选,,
+184,185,1373,SEC-0001213900-22-043446,W3BCLOUD Holdings Inc.,,Social Leverage Acquisition Corp I,1834755.0,2022-08-01,2022-07-31,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1834755/000121390022043446/ea163626ex2-1_socialleve1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ea163626ex2-1_socialleve1.htm；Accession 0001213900-22-043446；https://www.sec.gov/Archives/edgar/data/1834755/000121390022043446/ea163626ex2-1_socialleve1.htm
+原文依据（短摘）：DATED AS OF JULY 31, 2022
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+185,186,1397,SEC-0001564590-22-031424,"Ra Medical Systems, Inc.",1716621.0,"Ra Medical Systems, Inc.",1716621.0,2022-09-12,2022-09-09,2023-01-13,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1716621/000156459022031424/rmed-ex21_23.htm,待进一步裁决,"核查结果：协议另列Catheter Precision，双方同为Ra Medical有误；需复核反向合并。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：rmed-ex21_23.htm；Accession 0001564590-22-031424；https://www.sec.gov/Archives/edgar/data/1716621/000156459022031424/rmed-ex21_23.htm
+原文依据（短摘）：Dated as of September 9, 2022
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+186,187,1401,SEC-0001193125-22-253356,"U.S. WELL SERVICES, INC.",1670349.0,of ProFrac Holding Corp.,,2022-09-28,,2022-11-07,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1670349/000119312522253356/d285806ddefm14a.htm,待进一步裁决,"核查结果：正文确认ProFrac及其子公司收购USWS，收购方名称中的of应去除；签约日期尚未定位可靠条款，不使用委托书日补填。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d285806ddefm14a.htm；Accession 0001193125-22-253356；https://www.sec.gov/Archives/edgar/data/1670349/000119312522253356/d285806ddefm14a.htm
+原文依据（短摘）：(“USWS”) have approved an Agreement and Plan of Merger (the
+未决事项：签约日期仍未确认；本次证据不足，不等于原始文件未披露，禁止以公告日填补；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+187,188,1403,SEC-0001193125-22-254807,"AavantiBio, Inc.",,Solid Biosciences Inc.,1707502.0,2022-09-30,2022-09-29,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1707502/000119312522254807/d375823dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d375823dex21.htm；Accession 0001193125-22-254807；https://www.sec.gov/Archives/edgar/data/1707502/000119312522254807/d375823dex21.htm
+原文依据（短摘）：Dated as of September 29, 2022
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+188,189,1410,SEC-0001213900-22-062919,"XBP Europe, Inc.",,CF Acquisition Corp. VIII,1839530.0,2022-10-11,2022-10-09,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1839530/000121390022062919/ea166918ex2-1_cfacquisit8.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ea166918ex2-1_cfacquisit8.htm；Accession 0001213900-22-062919；https://www.sec.gov/Archives/edgar/data/1839530/000121390022062919/ea166918ex2-1_cfacquisit8.htm
+原文依据（短摘）：dated as of October 9, 2022
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+189,190,1416,SEC-0001493152-22-028867,Super Apps Holdings Sdn. Bhd.,,Technology & Telecommunication Acquisition Corp,1900679.0,2022-10-19,,,pending_or_unknown,merger_vote,目标 CIK 缺失；签约日期缺失,2,https://www.sec.gov/Archives/edgar/data/1900679/000149315222028867/ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2022-10-19（协议日期；修订日另记）
+证据来源：ex2-1.htm；Accession 0001493152-22-028867；https://www.sec.gov/Archives/edgar/data/1900679/000149315222028867/ex2-1.htm
+原文依据（短摘）：Dated as of October 19, 2022
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2022-10-19,,已读取SEC正文节选,,
+190,191,1418,SEC-0001140361-22-038147,Myovant Sciences Ltd.,1679082.0,Sumitovant Biopharma Ltd.,,2022-10-24,,2023-03-10,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1679082/000114036122038147/ny20005635x1_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2022-10-23（协议日期；修订日另记）
+证据来源：ny20005635x1_ex2-1.htm；Accession 0001140361-22-038147；https://www.sec.gov/Archives/edgar/data/1679082/000114036122038147/ny20005635x1_ex2-1.htm
+原文依据（短摘）：Dated as of October 23 , 2022
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2022-10-23,,已读取SEC正文节选,,
+191,192,1427,SEC-0001193125-22-290244,"GRAYBUG VISION, INC.",1534133.0,"GRAYBUG VISION, INC.",1534133.0,2022-11-22,2022-11-21,2023-03-22,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1534133/000119312522290244/d403773dex21.htm,待进一步裁决,"核查结果：协议另列CalciMedica，双方同为Graybug有误；需复核反向合并。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d403773dex21.htm；Accession 0001193125-22-290244；https://www.sec.gov/Archives/edgar/data/1534133/000119312522290244/d403773dex21.htm
+原文依据（短摘）：Dated as of November 21, 2022
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+192,193,1442,SEC-0001104659-23-001863,Digital Transformation Opportunities Corp.,1839998.0,Digital Transformation Opportunities Corp.,1839998.0,2023-01-06,2023-01-06,2023-09-26,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1839998/000110465923001863/tm232330d1_ex2-1.htm,待进一步裁决,"核查结果：2023-01-06为重述业务组合协议，另方American Oncology Network LLC；须回溯原协议并按SPAC复审。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：tm232330d1_ex2-1.htm；Accession 0001104659-23-001863；https://www.sec.gov/Archives/edgar/data/1839998/000110465923001863/tm232330d1_ex2-1.htm
+原文依据（短摘）：Dated as of January 6, 2023
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+193,194,1453,SEC-0001800943-23-000003,"FINDIT, INC.",1593184.0,"FINDIT, INC.",1593184.0,2023-02-07,,2024-04-01,completed,merger_vote,买卖双方 CIK 相同；签约日期缺失,2,https://www.sec.gov/Archives/edgar/data/1593184/000180094323000003/fditpre14c.htm,待进一步裁决,"核查结果：信息声明列2022-12-29与BioRegenx的合并协议；同名双方有误，需复核历史目标/反向结构及首次公告。
+需要修正的字段：签约日期：空白 → 2022-12-29（协议日期；修订日另记）
+证据来源：fditpre14c.htm；Accession 0001800943-23-000003；https://www.sec.gov/Archives/edgar/data/1593184/000180094323000003/fditpre14c.htm
+原文依据（短摘）：dated as of December 29, 2022
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2022-12-29,,已读取SEC正文节选,,
+194,195,1460,SEC-0001213900-23-012602,Honeycomb Battery Company,,Nubia Brand International Corp.,1881551.0,2023-02-17,2023-02-15,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1881551/000121390023012602/ea173325ex2-1_nubiabrand.htm,待进一步裁决,"核查结果：附件说明写2023-02-16而协议封面写2023-02-15，应优先核对执行页及8-K正文，不能无说明消除日期冲突。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ea173325ex2-1_nubiabrand.htm；Accession 0001213900-23-012602；https://www.sec.gov/Archives/edgar/data/1881551/000121390023012602/ea173325ex2-1_nubiabrand.htm
+原文依据（短摘）：dated as of February 15, 2023
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+195,196,1464,SEC-0001839882-23-004980,Adamis Pharmaceuticals Corp,887247.0,Adamis Pharmaceuticals Corp,887247.0,2023-02-27,2023-02-24,2023-05-26,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/887247/000183988223004980/ex2-1.htm,待进一步裁决,"核查结果：协议另列DMK Pharmaceuticals；双方同为Adamis有误，需复核反向合并。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ex2-1.htm；Accession 0001839882-23-004980；https://www.sec.gov/Archives/edgar/data/887247/000183988223004980/ex2-1.htm
+原文依据（短摘）：Dated as of February 24, 2023
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+196,197,1478,SEC-0001140361-23-014819,listed on Annex A thereto and Continent Pharmaceuticals Inc.,,"CATALYST BIOSCIENCES, INC.",1124105.0,2023-03-30,2023-03-29,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1124105/000114036123014819/brhc10050607_ex2-1.htm,待进一步裁决,"核查结果：目标残句应核为Continent Pharmaceuticals；2023-03-29为修订，原业务组合协议2022-12-26；涉及资产贡献/控制权，需第二审核人。
+需要修正的字段：签约日期：2023-03-29 → 2022-12-26（协议日期；修订日另记）
+证据来源：brhc10050607_ex2-1.htm；Accession 0001140361-23-014819；https://www.sec.gov/Archives/edgar/data/1124105/000114036123014819/brhc10050607_ex2-1.htm
+原文依据（短摘）：dated as of March 29, 2023
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2022-12-26,,已读取SEC正文节选,,
+197,198,1520,SEC-0001493152-23-022049,SharpLink Gaming Ltd.,1025561.0,SharpLink Gaming Ltd.,1025561.0,2023-06-21,2023-06-14,2024-01-24,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1025561/000149315223022049/ex2-1.htm,待进一步裁决,"核查结果：协议明示将SharpLink从以色列redomicile至美国，属于内部迁册重组；须第二审核人确定排除规则。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ex2-1.htm；Accession 0001493152-23-022049；https://www.sec.gov/Archives/edgar/data/1025561/000149315223022049/ex2-1.htm
+原文依据（短摘）：THIS AGREEMENT AND PLAN OF MERGER (this “Agreement”) is made
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+198,199,1593,SEC-0001185185-23-001130,"Mike the Pike Productions, Inc.",1550222.0,"Mike the Pike Productions, Inc.",1550222.0,2023-11-02,,2025-05-02,completed,merger_vote,买卖双方 CIK 相同；签约日期缺失,2,https://www.sec.gov/Archives/edgar/data/1550222/000118518523001130/mikp20231101_prem14c_v3.htm,待进一步裁决,"核查结果：信息声明主要批准Wyoming至Delaware迁册、反向拆股及改名；未据此确认第三方收购，建议由第二审核人判定移出。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：mikp20231101_prem14c_v3.htm；Accession 0001185185-23-001130；https://www.sec.gov/Archives/edgar/data/1550222/000118518523001130/mikp20231101_prem14c_v3.htm
+原文依据（短摘）：to “Arowana Media Holdings, Inc.” (the “Name Change”). The Reincorporation,
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；签约日期仍未确认；本次证据不足，不等于原始文件未披露，禁止以公告日填补；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+199,200,1595,SEC-0001213900-23-084119,Redwoods Acquisition Corp.,1907223.0,Redwoods Acquisition Corp.,1907223.0,2023-11-06,2023-11-04,2024-06-27,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1907223/000121390023084119/ea187843ex2-1_redwoods.htm,待进一步裁决,"核查结果：Redwoods为Buyer，ANEW MEDICAL为Company；2023-11-04为修订，原协议2023-05-30。
+需要修正的字段：签约日期：2023-11-04 → 2023-05-30（协议日期；修订日另记）
+证据来源：ea187843ex2-1_redwoods.htm；Accession 0001213900-23-084119；https://www.sec.gov/Archives/edgar/data/1907223/000121390023084119/ea187843ex2-1_redwoods.htm
+原文依据（短摘）：DATED AS OF NOVEMBER 4, 2023
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2023-05-30,,已读取SEC正文节选,,
+200,201,1596,SEC-0001193125-23-279071,"Sonoma-Cutrer Vineyards, Inc.",,"Duckhorn Portfolio, Inc.",1835256.0,2023-11-17,2023-11-16,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1835256/000119312523279071/d583078dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d583078dex21.htm；Accession 0001193125-23-279071；https://www.sec.gov/Archives/edgar/data/1835256/000119312523279071/d583078dex21.htm
+原文依据（短摘）：Dated as of November 16, 2023
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+201,202,1597,SEC-0001683168-23-008358,"Electronic Servitor Publication Network, Inc.",1709542.0,POINTWARD INC.,,2023-11-20,,2024-01-02,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1709542/000168316823008358/electronic_prem14c.htm,待进一步裁决,"核查结果：所附信息声明含Pointward交易，但买卖方向及执行协议日期需查附件签署内容，不能把信息声明日期作签约日。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：electronic_prem14c.htm；Accession 0001683168-23-008358；https://www.sec.gov/Archives/edgar/data/1709542/000168316823008358/electronic_prem14c.htm
+原文依据（短摘）：| · | Purchase of assets of Phitech Management LLC,
+未决事项：签约日期仍未确认；本次证据不足，不等于原始文件未披露，禁止以公告日填补；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+202,203,1598,SEC-0001193125-24-110418,Global Partner Acquisition Corp II,1831979.0,Global Partner Acquisition Corp II,1831979.0,2023-11-21,2023-11-21,2024-07-12,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1831979/000119312524110418/d824272dex21.htm,待进一步裁决,"核查结果：Global Partner II为Acquiror，Stardust Power为Company；附件为2024-04-24修订，原协议2023-11-21。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d824272dex21.htm；Accession 0001193125-24-110418；https://www.sec.gov/Archives/edgar/data/1831979/000119312524110418/d824272dex21.htm
+原文依据（短摘）：dated as of November 21, 2023
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+203,204,1618,SEC-0001104659-23-130196,"Blaize, Inc.",,BurTech Acquisition Corp.,1871638.0,2023-12-29,2023-12-22,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1871638/000110465923130196/tm2333322d3_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：tm2333322d3_ex2-1.htm；Accession 0001104659-23-130196；https://www.sec.gov/Archives/edgar/data/1871638/000110465923130196/tm2333322d3_ex2-1.htm
+原文依据（短摘）：dated as of December 22, 2023
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+204,205,1638,SEC-0001104659-24-007854,Liberty Media Corp,1560385.0,Liberty Sirius XM Holdings Inc.,2003397.0,2024-01-30,,2024-09-10,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1560385/000110465924007854/tm243546-3_prem14a.htm,待进一步裁决,"核查结果：文件是Liberty SiriusXM Group分拆及与Sirius XM的合并，不能把Liberty Media整体作为普通收购目标。需特殊结构裁决。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：tm243546-3_prem14a.htm；Accession 0001104659-24-007854；https://www.sec.gov/Archives/edgar/data/1560385/000110465924007854/tm243546-3_prem14a.htm
+原文依据（短摘）：dated as of December 11, 2023
+未决事项：签约日期仍未确认；本次证据不足，不等于原始文件未披露，禁止以公告日填补；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+205,206,1655,SEC-0001193125-24-046215,ENERPLUS Corp,1126874.0,Chord Energy Corp,1486159.0,2024-02-26,,2024-05-31,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1486159/000119312524046215/d796242dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2024-02-21（协议日期；修订日另记）
+证据来源：d796242dex21.htm；Accession 0001193125-24-046215；https://www.sec.gov/Archives/edgar/data/1486159/000119312524046215/d796242dex21.htm
+原文依据（短摘）：| | Section 4.8 | | Consummation of the Arrangement;
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2024-02-21,,已读取SEC正文节选,,
+206,207,1672,SEC-0001193125-24-092520,"Tenet Medicines, Inc.",,"Eliem Therapeutics, Inc.",1768446.0,2024-04-11,2024-04-10,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1768446/000119312524092520/d737147dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d737147dex21.htm；Accession 0001193125-24-092520；https://www.sec.gov/Archives/edgar/data/1768446/000119312524092520/d737147dex21.htm
+原文依据（短摘）：Dated as of April 10, 2024
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+207,208,1721,SEC-0001493152-24-029232,Nina Footwear Corp.,,KIDPIK CORP.,1861522.0,2024-07-26,2024-03-29,,pending_or_unknown,merger_vote,目标 CIK 缺失；签约早于公告超过 60 天,2,https://www.sec.gov/Archives/edgar/data/1861522/000149315224029232/ex2-2.htm,待进一步裁决,"核查结果：所附修订有July ___, 2024未填日期，原协议2024-03-29获同期开立8-K确认；2024-07-26不是据此证明的首次公告。历史私有身份及关联交易需独立复审。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ex2-2.htm；Accession 0001493152-24-029232；https://www.sec.gov/Archives/edgar/data/1861522/000149315224029232/ex2-2.htm
+form8-k.htm；Accession 0001493152-24-012463；https://www.sec.gov/Archives/edgar/data/1861522/000149315224012463/form8-k.htm
+原文依据（短摘）：This First Amendment to Agreement and Plan of Merger and
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+208,209,1730,SEC-0001213900-24-067418,"Newtek Technology Solutions, Inc.",,"PALTALK, INC.",1355839.0,2024-08-12,2024-08-11,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1355839/000121390024067418/ea021107101ex2-1_paltalk.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ea021107101ex2-1_paltalk.htm；Accession 0001213900-24-067418；https://www.sec.gov/Archives/edgar/data/1355839/000121390024067418/ea021107101ex2-1_paltalk.htm
+原文依据（短摘）：Dated as of August 11, 2024
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+209,210,1734,SEC-0000950170-24-099534,Terran Orbital Corp,1835512.0,LOCKHEED MARTIN CORP,936468.0,2024-08-21,,2024-10-30,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1835512/000095017024099534/llap-ex2_1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2024-08-15（协议日期；修订日另记）
+证据来源：llap-ex2_1.htm；Accession 0000950170-24-099534；https://www.sec.gov/Archives/edgar/data/1835512/000095017024099534/llap-ex2_1.htm
+原文依据（短摘）：Dated as of the 15th day of August 2024
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2024-08-15,,已读取SEC正文节选,,
+210,211,1749,SEC-0001140361-24-042911,and - SILVERCREST METALS INC.,,"Coeur Mining, Inc.",215466.0,2024-10-04,2024-10-03,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/215466/000114036124042911/ef20036722_ex2-1.htm,保留—需要修正,"核查结果：目标清理为SilverCrest Metals Inc.，CIK补1659520；2024-03-11的40-F申报证明交易前定期申报身份。并购协议日期2024-10-03与原值一致。
+需要修正的字段：目标名称：and - SILVERCREST METALS INC. → SilverCrest Metals Inc.；目标CIK：空白 → 1659520
+证据来源：ef20036722_ex2-1.htm；Accession 0001140361-24-042911；https://www.sec.gov/Archives/edgar/data/215466/000114036124042911/ef20036722_ex2-1.htm
+0001659520-24-000014-index.htm；Accession 0001659520-24-000014；https://www.sec.gov/Archives/edgar/data/1659520/000165952024000014/0001659520-24-000014-index.htm
+原文依据（短摘）：ARTICLE 7 ADDITIONAL AGREEMENTS OF THE COMPANY REGARDING ACQUISITION PROPOSALS
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+211,212,1786,SEC-0001213900-24-110623,Rosy Sea Holdings Limited,,Iron Horse Acquisitions Corp.,1901203.0,2024-12-19,2024-12-18,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1901203/000121390024110623/ea022540701ex2-1_iron.htm,待进一步裁决,"核查结果：来源为Amended and Restated业务组合协议；应回溯初始协议及公告，目标与卖方角色须复核。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ea022540701ex2-1_iron.htm；Accession 0001213900-24-110623；https://www.sec.gov/Archives/edgar/data/1901203/000121390024110623/ea022540701ex2-1_iron.htm
+原文依据（短摘）：dated as of December 18, 2024
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+212,213,1825,SEC-0001193125-25-054902,Lionsgate Studios Corp.,2006191.0,Screaming Eagle Acquisition Corp.,1893325.0,2025-03-14,,2025-05-07,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/2006191/000119312525054902/d925050ddefm14a.htm,待进一步裁决,"核查结果：2025委托书涉及Lionsgate/Starz分拆，协议2025-01-29、修订2025-03-12；原表买方Screaming Eagle与该文件不匹配，可能串接前期SPAC交易，整行待重建。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：d925050ddefm14a.htm；Accession 0001193125-25-054902；https://www.sec.gov/Archives/edgar/data/2006191/000119312525054902/d925050ddefm14a.htm
+原文依据（短摘）：dated as of January 29, 2025
+未决事项：签约日期仍未确认；本次证据不足，不等于原始文件未披露，禁止以公告日填补；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+213,214,1850,SEC-0001193125-25-123609,"CFSB Bancorp, Inc. /MA/",1879103.0,"Hometown Financial Group, Inc.",,2025-05-21,,2025-11-03,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1879103/000119312525123609/d944161dex21.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2025-05-20（协议日期；修订日另记）
+证据来源：d944161dex21.htm；Accession 0001193125-25-123609；https://www.sec.gov/Archives/edgar/data/1879103/000119312525123609/d944161dex21.htm
+原文依据（短摘）：DATED AS OF MAY 20, 2025
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2025-05-20,,已读取SEC正文节选,,
+214,215,1873,SEC-0001849670-25-000021,"PB Bankshares, Inc.",1849670.0,NORWOOD FINANCIAL CORP,1013272.0,2025-07-07,,2026-02-05,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1849670/000184967025000021/pbbk-20250707xex2d1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2025-07-07（协议日期；修订日另记）
+证据来源：pbbk-20250707xex2d1.htm；Accession 0001849670-25-000021；https://www.sec.gov/Archives/edgar/data/1849670/000184967025000021/pbbk-20250707xex2d1.htm
+原文依据（短摘）：Dated as of July 7, 2025
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2025-07-07,,已读取SEC正文节选,,
+215,216,1902,SEC-0001213900-25-077085,"Motiv Power Systems, Inc.",,Workhorse Group Inc.,1425287.0,2025-08-15,2025-08-15,,pending_or_unknown,merger_vote,目标 CIK 缺失,1,https://www.sec.gov/Archives/edgar/data/1425287/000121390025077085/ea025325101ex2-1_workhorse.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：ea025325101ex2-1_workhorse.htm；Accession 0001213900-25-077085；https://www.sec.gov/Archives/edgar/data/1425287/000121390025077085/ea025325101ex2-1_workhorse.htm
+原文依据（短摘）：Dated as of August 15, 2025
+未决事项：目标当时SEC定期申报身份/CIK未定；已做SEC域名定向检索，结果可能涉及后期更名、债券发行人或同名主体，不能以无CIK或未命中直接排除；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+216,217,1907,SEC-0001683168-25-006405,KHEOBA CORP.,1909770.0,KHEOBA CORP.,1909770.0,2025-08-22,2025-08-17,2026-06-18,completed,merger_vote,买卖双方 CIK 相同,1,https://www.sec.gov/Archives/edgar/data/1909770/000168316825006405/khob_ex0201.htm,待进一步裁决,"核查结果：协议涉及BVI母公司、子公司及Nevada的Kheoba，需确认是否迁册/内部重组；不能因双方同CIK直接删除。
+需要修正的字段：见核查结果；未确定的值不写入原字段
+证据来源：khob_ex0201.htm；Accession 0001683168-25-006405；https://www.sec.gov/Archives/edgar/data/1909770/000168316825006405/khob_ex0201.htm
+原文依据（短摘）：EX-2.1 2 khob_ex0201.htm AGREEMENT AND PLAN OF MERGER AND REORGANIZATION
+未决事项：逐一核对法律母公司、合并子公司、经济收购方和历史CIK；特殊结构须第二审核人裁决；公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,,,已读取SEC正文节选,,
+217,218,1923,SEC-0001104659-25-093406,"First Savings Financial Group, Inc.",1435508.0,FIRST MERCHANTS CORP,712534.0,2025-09-25,,2026-02-02,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1435508/000110465925093406/tm2526965d1_ex2-1.htm,待进一步裁决,"核查结果：已取得原始SEC协议，封面列明交易主体；尚未完成历史申报资格、首次公告与交割文件的交叉核验。
+需要修正的字段：签约日期：空白 → 2025-09-24（协议日期；修订日另记）
+证据来源：tm2526965d1_ex2-1.htm；Accession 0001104659-25-093406；https://www.sec.gov/Archives/edgar/data/1435508/000110465925093406/tm2526965d1_ex2-1.htm
+原文依据（短摘）：as of the 24^{th} day of September, 2025
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2025-09-24,,已读取SEC正文节选,,
+218,219,1957,SEC-0001193125-25-306948,Repare Therapeutics Inc.,1808158.0,"XenoTherapeutics, Inc.",,2025-12-03,,2025-12-29,completed,merger_vote,签约日期缺失,1,https://www.sec.gov/Archives/edgar/data/1808158/000119312525306948/d922114dprem14a.htm,待进一步裁决,"核查结果：8-K明确签约2025-11-14；原委托书安排2026-01-16股东会，与原表2025-12-29已完成冲突。协议日期可补，公告/交割/状态需进一步核实，不确认原完成值。
+需要修正的字段：签约日期：空白 → 2025-11-14（协议日期；修订日另记）
+证据来源：d922114dprem14a.htm；Accession 0001193125-25-306948；https://www.sec.gov/Archives/edgar/data/1808158/000119312525306948/d922114dprem14a.htm
+d920795d8k.htm；Accession 0001193125-25-284035；https://www.sec.gov/Archives/edgar/data/1808158/000119312525284035/d920795d8k.htm
+原文依据（短摘）：(the “Purchaser”), and XOMA Royalty Corporation (“XRC”) pursuant to an
+未决事项：公告日、完成日及交易状态未完成独立核验；不将协议的预期交割条款视为已交割证据
+审核者：OpenAI Codex（AI证据初审，非第二名人工审核员）；审核日期：2026-12-02（Asia/Shanghai）。",OpenAI Codex（AI初审）,2026-12-02,待人工复核／未完成全字段终审,2025-11-14,,已读取SEC正文节选,,

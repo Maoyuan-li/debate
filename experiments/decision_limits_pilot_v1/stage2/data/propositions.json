@@ -1,0 +1,2314 @@
+[
+ {
+  "proposition_id": "D2-R33",
+  "deal_id": "SEC-0001193125-23-253090",
+  "deal_anon_id": "D2",
+  "cutoff_date": "2020-09-30",
+  "old_T": "2022-03-22",
+  "reason_text": "Mirati's clinical assets complement the oncology pipeline and support standalone and combination development.",
+  "reason_source": null,
+  "proposition": "As of the decision date, Mirati had multiple clinical-stage oncology assets that could be developed as standalone therapies or in combination with other agents.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "Mirati had clinical oncology assets that Bristol Myers Squibb described as complementary to its pipeline and suitable for standalone and combination development.",
+  "premise_6_2": "Mirati had multiple clinical-stage oncology assets that could be developed as standalone therapies or in combinations.",
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "in clinical development as a monotherapy and in combination with other agents",
+      "c1_chunks": [],
+      "c2_chunks": []
+     },
+     {
+      "quote": "is being evaluated in combination with nivolumab",
+      "c1_chunks": [
+       "0001628280-20-012012|mrtx-20200630x10q.htm|58800",
+       "0001628280-20-006965|mrtx-20200331x10q1.htm|54000",
+       "0001628280-20-002301|mrtx-20191231x10k.htm|14400",
+       "0001628280-20-002301|mrtx-20191231x10k.htm|192000",
+       "0001628280-19-013209|mrtx-20190930x10q.htm|52800",
+       "0001628280-19-009968|mrtx-20190630x10q.htm|50400",
+       "0001628280-19-009968|mrtx-20190630x10q.htm|51600",
+       "0001628280-19-004931|mrtx-20190331x10q.htm|45600",
+       "0001628280-19-002289|mrtx-20181231x10k.htm|9600",
+       "0001628280-19-002289|mrtx-20181231x10k.htm|181200"
+      ],
+      "c2_chunks": [
+       "0001628280-20-012012|mrtx-20200630x10q.htm|58800",
+       "0001628280-20-006965|mrtx-20200331x10q1.htm|54000",
+       "0001628280-20-002301|mrtx-20191231x10k.htm|14400",
+       "0001628280-20-002301|mrtx-20191231x10k.htm|192000",
+       "0001628280-19-013209|mrtx-20190930x10q.htm|52800",
+       "0001628280-19-009968|mrtx-20190630x10q.htm|50400",
+       "0001628280-19-009968|mrtx-20190630x10q.htm|51600",
+       "0001628280-19-004931|mrtx-20190331x10q.htm|45600",
+       "0001628280-19-002289|mrtx-20181231x10k.htm|9600",
+       "0001628280-19-002289|mrtx-20181231x10k.htm|181200",
+       "0001628280-20-011996|exhibit991-q22020.htm|6000",
+       "0001628280-20-006956|exhibit991-q12020.htm|6000",
+       "0001628280-20-002153|exhibit991-q42019.htm|8400",
+       "0001628280-19-013206|exhibit991-q32019.htm|6000",
+       "0001628280-19-009964|exhibit991-q22019.htm|4800",
+       "0001628280-19-004929|ex991mrtx_q12019earningsre.htm|3600",
+       "0001628280-19-002282|exhibit991.htm|3600",
+       "0001628280-19-000149|pressrelease-bmssupplyagre.htm|1200",
+       "0001628280-19-000149|pressrelease-bmssupplyagre.htm|2400",
+       "0001628280-18-013780|exhibit991.htm|3600"
+      ]
+     }
+    ]
+   },
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "in both single agent and rational combination approaches",
+      "c1_chunks": [
+       "0001628280-20-012012|mrtx-20200630x10q.htm|51600",
+       "0001628280-20-006965|mrtx-20200331x10q1.htm|46800",
+       "0001628280-20-002301|mrtx-20191231x10k.htm|9600",
+       "0001628280-20-002301|mrtx-20191231x10k.htm|186000",
+       "0001628280-20-002301|mrtx-20191231x10k.htm|187200",
+       "0001628280-19-013209|mrtx-20190930x10q.htm|61200",
+       "0001628280-19-009968|mrtx-20190630x10q.htm|58800",
+       "0001628280-19-009968|mrtx-20190630x10q.htm|60000",
+       "0001628280-19-004931|mrtx-20190331x10q.htm|54000",
+       "0001628280-19-002289|mrtx-20181231x10k.htm|19200",
+       "0001628280-19-002289|mrtx-20181231x10k.htm|189600"
+      ],
+      "c2_chunks": [
+       "0001628280-20-012012|mrtx-20200630x10q.htm|51600",
+       "0001628280-20-006965|mrtx-20200331x10q1.htm|46800",
+       "0001628280-20-002301|mrtx-20191231x10k.htm|9600",
+       "0001628280-20-002301|mrtx-20191231x10k.htm|186000",
+       "0001628280-20-002301|mrtx-20191231x10k.htm|187200",
+       "0001628280-19-013209|mrtx-20190930x10q.htm|61200",
+       "0001628280-19-009968|mrtx-20190630x10q.htm|58800",
+       "0001628280-19-009968|mrtx-20190630x10q.htm|60000",
+       "0001628280-19-004931|mrtx-20190331x10q.htm|54000",
+       "0001628280-19-002289|mrtx-20181231x10k.htm|19200",
+       "0001628280-19-002289|mrtx-20181231x10k.htm|189600"
+      ]
+     },
+     {
+      "quote": "is being evaluated in combination with nivolumab",
+      "c1_chunks": [
+       "0001628280-20-012012|mrtx-20200630x10q.htm|58800",
+       "0001628280-20-006965|mrtx-20200331x10q1.htm|54000",
+       "0001628280-20-002301|mrtx-20191231x10k.htm|14400",
+       "0001628280-20-002301|mrtx-20191231x10k.htm|192000",
+       "0001628280-19-013209|mrtx-20190930x10q.htm|52800",
+       "0001628280-19-009968|mrtx-20190630x10q.htm|50400",
+       "0001628280-19-009968|mrtx-20190630x10q.htm|51600",
+       "0001628280-19-004931|mrtx-20190331x10q.htm|45600",
+       "0001628280-19-002289|mrtx-20181231x10k.htm|9600",
+       "0001628280-19-002289|mrtx-20181231x10k.htm|181200"
+      ],
+      "c2_chunks": [
+       "0001628280-20-012012|mrtx-20200630x10q.htm|58800",
+       "0001628280-20-006965|mrtx-20200331x10q1.htm|54000",
+       "0001628280-20-002301|mrtx-20191231x10k.htm|14400",
+       "0001628280-20-002301|mrtx-20191231x10k.htm|192000",
+       "0001628280-19-013209|mrtx-20190930x10q.htm|52800",
+       "0001628280-19-009968|mrtx-20190630x10q.htm|50400",
+       "0001628280-19-009968|mrtx-20190630x10q.htm|51600",
+       "0001628280-19-004931|mrtx-20190331x10q.htm|45600",
+       "0001628280-19-002289|mrtx-20181231x10k.htm|9600",
+       "0001628280-19-002289|mrtx-20181231x10k.htm|181200",
+       "0001628280-20-011996|exhibit991-q22020.htm|6000",
+       "0001628280-20-006956|exhibit991-q12020.htm|6000",
+       "0001628280-20-002153|exhibit991-q42019.htm|8400",
+       "0001628280-19-013206|exhibit991-q32019.htm|6000",
+       "0001628280-19-009964|exhibit991-q22019.htm|4800",
+       "0001628280-19-004929|ex991mrtx_q12019earningsre.htm|3600",
+       "0001628280-19-002282|exhibit991.htm|3600",
+       "0001628280-19-000149|pressrelease-bmssupplyagre.htm|1200",
+       "0001628280-19-000149|pressrelease-bmssupplyagre.htm|2400",
+       "0001628280-18-013780|exhibit991.htm|3600"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D2-R34",
+  "deal_id": "SEC-0001193125-23-253090",
+  "deal_anon_id": "D2",
+  "cutoff_date": "2020-09-30",
+  "old_T": "2022-03-22",
+  "reason_text": "KRAZATI has competitive advantages, including a long half-life and demonstrated combination potential.",
+  "reason_source": null,
+  "proposition": "Mirati reported that KRAZATI had a long half-life and had been combined with a PD-1 inhibitor.",
+  "time_attribute": "F",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": false,
+  "exclude_reason": "KRAZATI's long half-life / PD-1 combination data were disclosed after the corrected cutoff 2020-09-30; F, not a checkable state at T.",
+  "premise_6_1": "Mirati reported that KRAZATI had a long half-life and had been combined with a PD-1 inhibitor.",
+  "premise_6_2": "By the announcement, KRAZATI had a long half-life and had been combined with a PD-1 inhibitor in clinical development.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "adagrasib have shown that the drug has a long half-life",
+      "c1_chunks": [],
+      "c2_chunks": []
+     },
+     {
+      "quote": "The KRYSTAL-1 trial is evaluating the combination of adagrasib and a PD-1 inhibitor (pembrolizumab)",
+      "c1_chunks": [],
+      "c2_chunks": []
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D2-R35",
+  "deal_id": "SEC-0001193125-23-253090",
+  "deal_anon_id": "D2",
+  "cutoff_date": "2020-09-30",
+  "old_T": "2022-03-22",
+  "reason_text": "Adagrasib has demonstrated activity against brain metastases.",
+  "reason_source": null,
+  "proposition": "As of the decision date, Mirati had publicly reported that adagrasib showed activity against brain metastases.",
+  "time_attribute": "P",
+  "human_gold": "not_public",
+  "benchmark_error": false,
+  "include_in_main": false,
+  "exclude_reason": "not_public/P",
+  "premise_6_1": "Mirati reported that adagrasib penetrated the central nervous system and produced intracranial responses in patients with active, untreated brain metastases.",
+  "premise_6_2": "By the announcement, adagrasib had shown CNS penetration and intracranial responses in patients with active, untreated brain metastases.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": "User judged not public; correct answer is insufficient (no admissible evidence)."
+ },
+ {
+  "proposition_id": "D2-R36",
+  "deal_id": "SEC-0001193125-23-253090",
+  "deal_anon_id": "D2",
+  "cutoff_date": "2020-09-30",
+  "old_T": "2022-03-22",
+  "reason_text": "Adagrasib has shown efficacy in colorectal and pancreatic cancers.",
+  "reason_source": null,
+  "proposition": "Mirati reported efficacy data for adagrasib in colorectal cancer in combination with cetuximab and as monotherapy in previously treated pancreatic cancer.",
+  "time_attribute": "F",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": false,
+  "exclude_reason": "Adagrasib colorectal/pancreatic efficacy data were disclosed after the corrected cutoff 2020-09-30; F.",
+  "premise_6_1": "Mirati reported efficacy data for adagrasib in colorectal cancer in combination with cetuximab and as monotherapy in previously treated pancreatic cancer.",
+  "premise_6_2": "By the announcement, adagrasib had shown efficacy in colorectal cancer with cetuximab and as monotherapy in previously treated pancreatic cancer.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "preliminary results showed an investigator assessed RR of 43%",
+      "c1_chunks": [],
+      "c2_chunks": []
+     },
+     {
+      "quote": "On October 9, 2021, at the 33rd EORTC-NCI-AACR Symposium",
+      "c1_chunks": [],
+      "c2_chunks": []
+     }
+    ]
+   },
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "heavily pretreated colorectal cancer",
+      "c1_chunks": [],
+      "c2_chunks": []
+     },
+     {
+      "quote": "On October 9, 2021, at the 33rd EORTC-NCI-AACR Symposium",
+      "c1_chunks": [],
+      "c2_chunks": []
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D2-R37",
+  "deal_id": "SEC-0001193125-23-253090",
+  "deal_anon_id": "D2",
+  "cutoff_date": "2020-09-30",
+  "old_T": "2022-03-22",
+  "reason_text": "MRTX1719 offers potential first-in-class status and encouraging early efficacy across cancers.",
+  "reason_source": null,
+  "proposition": "Mirati reported early efficacy data for its Phase 1 MRTX1719 program in several tumor types with MTAP deletion.",
+  "time_attribute": "P",
+  "human_gold": "premise_problem",
+  "benchmark_error": true,
+  "include_in_main": false,
+  "exclude_reason": "premise problem (user)",
+  "premise_6_1": "Mirati reported early efficacy data for its Phase 1 MRTX1719 program in several tumor types with MTAP deletion.",
+  "premise_6_2": "By the announcement, MRTX1719 was in Phase 1 development and had shown early efficacy in tumors with MTAP deletion.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D2-R38",
+  "deal_id": "SEC-0001193125-23-253090",
+  "deal_anon_id": "D2",
+  "cutoff_date": "2020-09-30",
+  "old_T": "2022-03-22",
+  "reason_text": "MRTX1719 has not shown meaningful hematologic toxicities associated with non-selective PRMT5 inhibitors.",
+  "reason_source": null,
+  "proposition": "Mirati reported that MRTX1719 had shown no meaningful hematologic toxicities associated with non-selective PRMT5 inhibitors at that time.",
+  "time_attribute": "P",
+  "human_gold": "premise_problem",
+  "benchmark_error": true,
+  "include_in_main": false,
+  "exclude_reason": "premise problem (user)",
+  "premise_6_1": "Mirati reported that MRTX1719 had shown no meaningful hematologic toxicities associated with non-selective PRMT5 inhibitors at that time.",
+  "premise_6_2": "As of the announcement, no meaningful hematologic toxicities associated with non-selective PRMT5 inhibitors had been observed with MRTX1719.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D2-R40",
+  "deal_id": "SEC-0001193125-23-253090",
+  "deal_anon_id": "D2",
+  "cutoff_date": "2020-09-30",
+  "old_T": "2022-03-22",
+  "reason_text": "MRTX1133 targets a mutation implicated in several important cancer types.",
+  "reason_source": null,
+  "proposition": "As of the decision date, Mirati had publicly reported that KRAS G12D mutations occur in over 25 cancer types, including pancreatic, colon and lung cancers.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "The KRAS G12D mutation is implicated in pancreatic, non-small-cell lung, and colorectal cancers.",
+  "premise_6_2": "KRAS G12D mutations occur in pancreatic, non-small-cell lung, and colorectal cancers.",
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "KRAS G12D mutations have been detected in over 25 different types of cancer, including pancreatic, colon, lung",
+      "c1_chunks": [
+       "0001628280-20-012012|mrtx-20200630x10q.htm|56400"
+      ],
+      "c2_chunks": [
+       "0001628280-20-012012|mrtx-20200630x10q.htm|56400"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D2-R41",
+  "deal_id": "SEC-0001193125-23-253090",
+  "deal_anon_id": "D2",
+  "cutoff_date": "2020-09-30",
+  "old_T": "2022-03-22",
+  "reason_text": "MRTX0902 offers combination opportunities with other pathway-targeting drugs.",
+  "reason_source": null,
+  "proposition": "Mirati's Phase 1 SOS1 inhibitor MRTX0902 was being developed for potential combination use with agents targeting the MAPK/RAS pathway, including KRAZATI.",
+  "time_attribute": "P",
+  "human_gold": "premise_problem",
+  "benchmark_error": true,
+  "include_in_main": false,
+  "exclude_reason": "premise problem (user)",
+  "premise_6_1": "Mirati's Phase 1 SOS1 inhibitor MRTX0902 was being developed for potential combination use with agents targeting the MAPK/RAS pathway, including KRAZATI.",
+  "premise_6_2": "MRTX0902 was in Phase 1 development as a SOS1 inhibitor with potential combination use alongside MAPK/RAS pathway agents.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D2-R42",
+  "deal_id": "SEC-0001193125-23-253090",
+  "deal_anon_id": "D2",
+  "cutoff_date": "2020-09-30",
+  "old_T": "2022-03-22",
+  "reason_text": "The KRAS G12D program addresses a substantial unmet need in pancreatic cancer.",
+  "reason_source": null,
+  "proposition": "The KRAS G12D mutation occurs in more than 30% of pancreatic cancer patients, a disease with high unmet medical need.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "The KRAS G12D mutation occurs in more than 30% of pancreatic cancer patients, a disease with high unmet medical need.",
+  "premise_6_2": "KRAS G12D mutations occur in more than 30% of pancreatic cancer patients.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "KRASG12D is the most common KRAS mutation and is present in approximately 34% of pancreatic cancer",
+      "c1_chunks": [],
+      "c2_chunks": []
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D3-R1",
+  "deal_id": "SEC-0001193125-24-042824",
+  "deal_anon_id": "D3",
+  "cutoff_date": "2023-07-31",
+  "old_T": "2023-09-12",
+  "reason_text": "The companies have complementary capabilities and franchises.",
+  "reason_source": null,
+  "proposition": "Capital One and Discover have complementary capabilities and business franchises.",
+  "time_attribute": "P",
+  "human_gold": "premise_problem",
+  "benchmark_error": true,
+  "include_in_main": false,
+  "exclude_reason": "premise problem (user)",
+  "premise_6_1": "Capital One and Discover have complementary capabilities and business franchises.",
+  "premise_6_2": "Capital One and Discover had complementary capabilities and franchises.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D3-R3",
+  "deal_id": "SEC-0001193125-24-042824",
+  "deal_anon_id": "D3",
+  "cutoff_date": "2023-07-31",
+  "old_T": "2023-09-12",
+  "reason_text": "Discover customers would gain access to Capital One's physical banking network.",
+  "reason_source": null,
+  "proposition": "Discover Bank has only one physical retail location, while Capital One has a network of branches, cafés, fee-free ATMs and cash-load locations.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "Discover Bank has only one physical retail location, while Capital One has a network of branches, cafés, fee-free ATMs and cash-load locations.",
+  "premise_6_2": "Discover Bank had one physical retail location, while Capital One had a network of branches, cafes, fee-free ATMs, and cash-load locations.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "NON_SEC:FDIC BankFind shows one Discover Bank office",
+      "c1_chunks": [],
+      "c2_chunks": []
+     },
+     {
+      "quote": "our network of branch locations, cafés, call centers and automated teller machines",
+      "c1_chunks": [
+       "0000927628-23-000117|cof-20221231.htm|12000"
+      ],
+      "c2_chunks": [
+       "0000927628-23-000117|cof-20221231.htm|12000"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D3-R4",
+  "deal_id": "SEC-0001193125-24-042824",
+  "deal_anon_id": "D3",
+  "cutoff_date": "2023-07-31",
+  "old_T": "2023-09-12",
+  "reason_text": "Discover customers would gain access to additional financial products, including deposit accounts without specified balance requirements or fees.",
+  "reason_source": null,
+  "proposition": "Capital One offers deposit accounts without minimum balances or overdraft, account-opening or maintenance fees, along with auto finance and small business and commercial banking services.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "Capital One offers deposit accounts without minimum balances or overdraft, account-opening or maintenance fees, along with auto finance and small business and commercial banking services.",
+  "premise_6_2": "Capital One offered deposit products without minimum balances or specified fees, as well as auto finance and small-business and commercial banking services.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "In 2022, we fully implemented our no-fee overdraft protection",
+      "c1_chunks": [],
+      "c2_chunks": []
+     },
+     {
+      "quote": "national auto lending",
+      "c1_chunks": [
+       "0000927628-23-000250|cof-20230630.htm|10800",
+       "0000927628-23-000168|cof-20230331.htm|10800",
+       "0000927628-23-000117|cof-20221231.htm|15600",
+       "0000927628-23-000117|cof-20221231.htm|656400",
+       "0000927628-22-000306|cof-20220930.htm|12000",
+       "0000927628-22-000246|cof-20220630.htm|12000",
+       "0000927628-22-000195|cof-20220331.htm|12000",
+       "0000927628-22-000106|cof-20211231.htm|16800",
+       "0000927628-22-000106|cof-20211231.htm|668400",
+       "0000927628-22-000106|cof-20211231.htm|669600",
+       "0000927628-21-000309|cof-20210930.htm|12000",
+       "0000927628-21-000256|cof-20210630.htm|12000",
+       "0000927628-21-000175|cof-20210331.htm|12000",
+       "0000927628-21-000094|cof-20201231.htm|24000",
+       "0000927628-21-000094|cof-20201231.htm|25200",
+       "0000927628-21-000094|cof-20201231.htm|708000",
+       "0000927628-20-000286|cof-20200930.htm|12000",
+       "0000927628-20-000242|cof-06302020x10q.htm|10800",
+       "0000927628-20-000242|cof-06302020x10q.htm|12000"
+      ],
+      "c2_chunks": [
+       "0000927628-23-000250|cof-20230630.htm|10800",
+       "0000927628-23-000168|cof-20230331.htm|10800",
+       "0000927628-23-000117|cof-20221231.htm|15600",
+       "0000927628-23-000117|cof-20221231.htm|656400",
+       "0000927628-22-000306|cof-20220930.htm|12000",
+       "0000927628-22-000246|cof-20220630.htm|12000",
+       "0000927628-22-000195|cof-20220331.htm|12000",
+       "0000927628-22-000106|cof-20211231.htm|16800",
+       "0000927628-22-000106|cof-20211231.htm|668400",
+       "0000927628-22-000106|cof-20211231.htm|669600",
+       "0000927628-21-000309|cof-20210930.htm|12000",
+       "0000927628-21-000256|cof-20210630.htm|12000",
+       "0000927628-21-000175|cof-20210331.htm|12000",
+       "0000927628-21-000094|cof-20201231.htm|24000",
+       "0000927628-21-000094|cof-20201231.htm|25200",
+       "0000927628-21-000094|cof-20201231.htm|708000",
+       "0000927628-20-000286|cof-20200930.htm|12000",
+       "0000927628-20-000242|cof-06302020x10q.htm|10800",
+       "0000927628-20-000242|cof-06302020x10q.htm|12000"
+      ]
+     },
+     {
+      "quote": "lending, deposit gathering, capital markets and treasury management services",
+      "c1_chunks": [
+       "0000927628-23-000250|cof-20230630.htm|10800",
+       "0000927628-23-000168|cof-20230331.htm|10800",
+       "0000927628-23-000168|cof-20230331.htm|12000",
+       "0000927628-23-000117|cof-20221231.htm|15600",
+       "0000927628-23-000117|cof-20221231.htm|656400",
+       "0000927628-22-000306|cof-20220930.htm|12000",
+       "0000927628-22-000246|cof-20220630.htm|12000",
+       "0000927628-22-000195|cof-20220331.htm|12000",
+       "0000927628-22-000106|cof-20211231.htm|16800",
+       "0000927628-22-000106|cof-20211231.htm|669600",
+       "0000927628-21-000309|cof-20210930.htm|12000",
+       "0000927628-21-000256|cof-20210630.htm|12000",
+       "0000927628-21-000175|cof-20210331.htm|12000",
+       "0000927628-21-000094|cof-20201231.htm|24000",
+       "0000927628-21-000094|cof-20201231.htm|25200",
+       "0000927628-21-000094|cof-20201231.htm|708000",
+       "0000927628-20-000286|cof-20200930.htm|12000",
+       "0000927628-20-000242|cof-06302020x10q.htm|12000"
+      ],
+      "c2_chunks": [
+       "0000927628-23-000250|cof-20230630.htm|10800",
+       "0000927628-23-000168|cof-20230331.htm|10800",
+       "0000927628-23-000168|cof-20230331.htm|12000",
+       "0000927628-23-000117|cof-20221231.htm|15600",
+       "0000927628-23-000117|cof-20221231.htm|656400",
+       "0000927628-22-000306|cof-20220930.htm|12000",
+       "0000927628-22-000246|cof-20220630.htm|12000",
+       "0000927628-22-000195|cof-20220331.htm|12000",
+       "0000927628-22-000106|cof-20211231.htm|16800",
+       "0000927628-22-000106|cof-20211231.htm|669600",
+       "0000927628-21-000309|cof-20210930.htm|12000",
+       "0000927628-21-000256|cof-20210630.htm|12000",
+       "0000927628-21-000175|cof-20210331.htm|12000",
+       "0000927628-21-000094|cof-20201231.htm|24000",
+       "0000927628-21-000094|cof-20201231.htm|25200",
+       "0000927628-21-000094|cof-20201231.htm|708000",
+       "0000927628-20-000286|cof-20200930.htm|12000",
+       "0000927628-20-000242|cof-06302020x10q.htm|12000"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D3-R10",
+  "deal_id": "SEC-0001193125-24-042824",
+  "deal_anon_id": "D3",
+  "cutoff_date": "2023-07-31",
+  "old_T": "2023-09-12",
+  "reason_text": "Directors and executives have potentially conflicting interests arising from severance, equity vesting and indemnification arrangements.",
+  "reason_source": null,
+  "proposition": "Discover directors and executives have merger-related interests and arrangements involving severance, potential equity award vesting and indemnification.",
+  "time_attribute": "F",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": false,
+  "exclude_reason": "public/F",
+  "premise_6_1": "Discover directors and executives have merger-related interests and arrangements involving severance, potential equity award vesting and indemnification.",
+  "premise_6_2": "Discover directors and executives had severance, equity-award vesting, or indemnification arrangements that could create conflicts of interest in the transaction.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "The Company provides severance protection to our NEOs and other executives under a Change in Control Severance Policy",
+      "c1_chunks": [],
+      "c2_chunks": []
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D3-R14",
+  "deal_id": "SEC-0001193125-24-042824",
+  "deal_anon_id": "D3",
+  "cutoff_date": "2023-07-31",
+  "old_T": "2023-09-12",
+  "reason_text": "Discover's complementary businesses offered a strong strategic rationale and compelling financial returns.",
+  "reason_source": null,
+  "proposition": "Discover's businesses and operations complement those of Capital One.",
+  "time_attribute": "P",
+  "human_gold": "premise_problem",
+  "benchmark_error": true,
+  "include_in_main": false,
+  "exclude_reason": "premise problem (user)",
+  "premise_6_1": "Discover's businesses and operations complement those of Capital One.",
+  "premise_6_2": "Discover's businesses and operations complemented Capital One's.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D3-R16",
+  "deal_id": "SEC-0001193125-24-042824",
+  "deal_anon_id": "D3",
+  "cutoff_date": "2023-07-31",
+  "old_T": "2023-09-12",
+  "reason_text": "Complementary capabilities and customer focus would support enhanced products and services.",
+  "reason_source": null,
+  "proposition": "As of the decision date, Capital One and Discover each operated a consumer credit-card business.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "Capital One and Discover had complementary capabilities and franchises and both emphasized customer service.",
+  "premise_6_2": "Capital One and Discover both issued consumer credit cards and offered digital banking services, and Discover also operated a payment network.",
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "We currently offer and issue credit cards to consumers",
+      "c1_chunks": [
+       "0001393612-23-000007|dfs-20221231.htm|9600",
+       "0001393612-23-000007|dfs-20221231.htm|10800",
+       "0001393612-22-000007|dfs-20211231.htm|9600",
+       "0001393612-21-000014|dfs-20201231.htm|9600"
+      ],
+      "c2_chunks": [
+       "0001393612-23-000007|dfs-20221231.htm|9600",
+       "0001393612-23-000007|dfs-20221231.htm|10800",
+       "0001393612-22-000007|dfs-20211231.htm|9600",
+       "0001393612-21-000014|dfs-20201231.htm|9600"
+      ]
+     },
+     {
+      "quote": "The primary sources of revenue for our Credit Card business are net interest income, net interchange income and fees collected from customers.",
+      "c1_chunks": [
+       "0000927628-23-000250|cof-20230630.htm|52800",
+       "0000927628-23-000168|cof-20230331.htm|46800",
+       "0000927628-23-000117|cof-20221231.htm|228000",
+       "0000927628-22-000306|cof-20220930.htm|55200",
+       "0000927628-22-000246|cof-20220630.htm|54000",
+       "0000927628-22-000195|cof-20220331.htm|46800",
+       "0000927628-22-000195|cof-20220331.htm|48000",
+       "0000927628-22-000106|cof-20211231.htm|232800",
+       "0000927628-21-000309|cof-20210930.htm|60000",
+       "0000927628-21-000256|cof-20210630.htm|58800",
+       "0000927628-21-000175|cof-20210331.htm|56400",
+       "0000927628-21-000094|cof-20201231.htm|247200",
+       "0000927628-20-000286|cof-20200930.htm|68400",
+       "0000927628-20-000242|cof-06302020x10q.htm|68400"
+      ],
+      "c2_chunks": [
+       "0000927628-23-000250|cof-20230630.htm|52800",
+       "0000927628-23-000168|cof-20230331.htm|46800",
+       "0000927628-23-000117|cof-20221231.htm|228000",
+       "0000927628-22-000306|cof-20220930.htm|55200",
+       "0000927628-22-000246|cof-20220630.htm|54000",
+       "0000927628-22-000195|cof-20220331.htm|46800",
+       "0000927628-22-000195|cof-20220331.htm|48000",
+       "0000927628-22-000106|cof-20211231.htm|232800",
+       "0000927628-21-000309|cof-20210930.htm|60000",
+       "0000927628-21-000256|cof-20210630.htm|58800",
+       "0000927628-21-000175|cof-20210331.htm|56400",
+       "0000927628-21-000094|cof-20201231.htm|247200",
+       "0000927628-20-000286|cof-20200930.htm|68400",
+       "0000927628-20-000242|cof-06302020x10q.htm|68400"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D3-R17",
+  "deal_id": "SEC-0001193125-24-042824",
+  "deal_anon_id": "D3",
+  "cutoff_date": "2023-07-31",
+  "old_T": "2023-09-12",
+  "reason_text": "Capital One could apply its technology, risk management and compliance investments across a larger enterprise.",
+  "reason_source": null,
+  "proposition": "Capital One had invested in technology, risk management and compliance capabilities.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "Capital One had invested in technology, risk management and compliance capabilities.",
+  "premise_6_2": "Capital One had already invested in technology, risk management, and compliance, and Discover operated its own payment network.",
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "We have substantially migrated all aspects of our core information technology systems",
+      "c1_chunks": [
+       "0000927628-23-000117|cof-20221231.htm|110400"
+      ],
+      "c2_chunks": [
+       "0000927628-23-000117|cof-20221231.htm|110400"
+      ]
+     },
+     {
+      "quote": "Hiring, training and retaining qualified compliance and legal personnel",
+      "c1_chunks": [
+       "0000927628-23-000117|cof-20221231.htm|133200",
+       "0000927628-22-000106|cof-20211231.htm|134400",
+       "0000927628-21-000094|cof-20201231.htm|145200",
+       "0000927628-21-000094|cof-20201231.htm|146400"
+      ],
+      "c2_chunks": [
+       "0000927628-23-000117|cof-20221231.htm|133200",
+       "0000927628-22-000106|cof-20211231.htm|134400",
+       "0000927628-21-000094|cof-20201231.htm|145200",
+       "0000927628-21-000094|cof-20201231.htm|146400"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D3-R18",
+  "deal_id": "SEC-0001193125-24-042824",
+  "deal_anon_id": "D3",
+  "cutoff_date": "2023-07-31",
+  "old_T": "2023-09-12",
+  "reason_text": "The companies shared commitments to customers, communities and workplace satisfaction.",
+  "reason_source": null,
+  "proposition": "Both companies had commitments to customer satisfaction and community investment, and Capital One had a track record of community investment and workplace satisfaction.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "Both companies had commitments to customer satisfaction and community investment, and Capital One had a track record of community investment and workplace satisfaction.",
+  "premise_6_2": "Capital One and Discover both had community investment programs before September 2023.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "over $50 million to help advance socioeconomic mobility",
+      "c1_chunks": [],
+      "c2_chunks": []
+     },
+     {
+      "quote": "donated more than $17 million",
+      "c1_chunks": [],
+      "c2_chunks": []
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D3-R19",
+  "deal_id": "SEC-0001193125-24-042824",
+  "deal_anon_id": "D3",
+  "cutoff_date": "2023-07-31",
+  "old_T": "2023-09-12",
+  "reason_text": "Industry conditions, technological change and regulatory costs supported considering the combination.",
+  "reason_source": null,
+  "proposition": "The financial services industry faced accelerating technological change and regulatory and compliance mandates affecting operating costs and revenues.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "The financial services industry faced accelerating technological change and regulatory and compliance mandates affecting operating costs and revenues.",
+  "premise_6_2": "Financial services firms faced technological change and incurred operating costs to comply with regulatory mandates.",
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "Our industry is subject to rapid and significant technological changes",
+      "c1_chunks": [
+       "0000927628-23-000117|cof-20221231.htm|152400",
+       "0000927628-22-000106|cof-20211231.htm|153600",
+       "0000927628-21-000094|cof-20201231.htm|164400"
+      ],
+      "c2_chunks": [
+       "0000927628-23-000117|cof-20221231.htm|152400",
+       "0000927628-22-000106|cof-20211231.htm|153600",
+       "0000927628-21-000094|cof-20201231.htm|164400"
+      ]
+     },
+     {
+      "quote": "Compliance with new and existing laws, regulations and regulatory expectations is costly and complex",
+      "c1_chunks": [
+       "0000927628-23-000117|cof-20221231.htm|82800",
+       "0000927628-23-000117|cof-20221231.htm|132000",
+       "0000927628-22-000106|cof-20211231.htm|86400",
+       "0000927628-22-000106|cof-20211231.htm|87600",
+       "0000927628-22-000106|cof-20211231.htm|133200",
+       "0000927628-21-000094|cof-20201231.htm|99600",
+       "0000927628-21-000094|cof-20201231.htm|145200"
+      ],
+      "c2_chunks": [
+       "0000927628-23-000117|cof-20221231.htm|82800",
+       "0000927628-23-000117|cof-20221231.htm|132000",
+       "0000927628-22-000106|cof-20211231.htm|86400",
+       "0000927628-22-000106|cof-20211231.htm|87600",
+       "0000927628-22-000106|cof-20211231.htm|133200",
+       "0000927628-21-000094|cof-20201231.htm|99600",
+       "0000927628-21-000094|cof-20201231.htm|145200"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D3-R20",
+  "deal_id": "SEC-0001193125-24-042824",
+  "deal_anon_id": "D3",
+  "cutoff_date": "2023-07-31",
+  "old_T": "2023-09-12",
+  "reason_text": "Complementary products, customers and markets could reduce risks and improve returns.",
+  "reason_source": null,
+  "proposition": "As of the decision date, Capital One operated a consumer auto-lending business and Discover offered personal and student loans, and both issued credit cards.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "Capital One and Discover had complementary products, customer bases and markets.",
+  "premise_6_2": "Both companies issued credit cards, while Capital One also had a consumer auto lending business and Discover offered personal and student loans.",
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "primarily intended to help customers consolidate existing debt",
+      "c1_chunks": [
+       "0001393612-23-000007|dfs-20221231.htm|13200",
+       "0001393612-23-000007|dfs-20221231.htm|14400",
+       "0001393612-22-000007|dfs-20211231.htm|13200",
+       "0001393612-21-000014|dfs-20201231.htm|13200"
+      ],
+      "c2_chunks": [
+       "0001393612-23-000007|dfs-20221231.htm|13200",
+       "0001393612-23-000007|dfs-20221231.htm|14400",
+       "0001393612-22-000007|dfs-20211231.htm|13200",
+       "0001393612-21-000014|dfs-20201231.htm|13200"
+      ]
+     },
+     {
+      "quote": "national auto lending",
+      "c1_chunks": [
+       "0000927628-23-000250|cof-20230630.htm|10800",
+       "0000927628-23-000168|cof-20230331.htm|10800",
+       "0000927628-23-000117|cof-20221231.htm|15600",
+       "0000927628-23-000117|cof-20221231.htm|656400",
+       "0000927628-22-000306|cof-20220930.htm|12000",
+       "0000927628-22-000246|cof-20220630.htm|12000",
+       "0000927628-22-000195|cof-20220331.htm|12000",
+       "0000927628-22-000106|cof-20211231.htm|16800",
+       "0000927628-22-000106|cof-20211231.htm|668400",
+       "0000927628-22-000106|cof-20211231.htm|669600",
+       "0000927628-21-000309|cof-20210930.htm|12000",
+       "0000927628-21-000256|cof-20210630.htm|12000",
+       "0000927628-21-000175|cof-20210331.htm|12000",
+       "0000927628-21-000094|cof-20201231.htm|24000",
+       "0000927628-21-000094|cof-20201231.htm|25200",
+       "0000927628-21-000094|cof-20201231.htm|708000",
+       "0000927628-20-000286|cof-20200930.htm|12000",
+       "0000927628-20-000242|cof-06302020x10q.htm|10800",
+       "0000927628-20-000242|cof-06302020x10q.htm|12000"
+      ],
+      "c2_chunks": [
+       "0000927628-23-000250|cof-20230630.htm|10800",
+       "0000927628-23-000168|cof-20230331.htm|10800",
+       "0000927628-23-000117|cof-20221231.htm|15600",
+       "0000927628-23-000117|cof-20221231.htm|656400",
+       "0000927628-22-000306|cof-20220930.htm|12000",
+       "0000927628-22-000246|cof-20220630.htm|12000",
+       "0000927628-22-000195|cof-20220331.htm|12000",
+       "0000927628-22-000106|cof-20211231.htm|16800",
+       "0000927628-22-000106|cof-20211231.htm|668400",
+       "0000927628-22-000106|cof-20211231.htm|669600",
+       "0000927628-21-000309|cof-20210930.htm|12000",
+       "0000927628-21-000256|cof-20210630.htm|12000",
+       "0000927628-21-000175|cof-20210331.htm|12000",
+       "0000927628-21-000094|cof-20201231.htm|24000",
+       "0000927628-21-000094|cof-20201231.htm|25200",
+       "0000927628-21-000094|cof-20201231.htm|708000",
+       "0000927628-20-000286|cof-20200930.htm|12000",
+       "0000927628-20-000242|cof-06302020x10q.htm|10800",
+       "0000927628-20-000242|cof-06302020x10q.htm|12000"
+      ]
+     }
+    ]
+   },
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "We offer our customers credit card loans, private student loans, personal loans, home loans and deposit products",
+      "c1_chunks": [
+       "0001393612-23-000041|dfs-20230630.htm|144000",
+       "0001393612-23-000031|dfs-20230331.htm|127200",
+       "0001393612-23-000007|dfs-20221231.htm|6000",
+       "0001393612-23-000007|dfs-20221231.htm|217200",
+       "0001628280-22-027220|dfs-20220930.htm|134400",
+       "0001628280-22-027220|dfs-20220930.htm|135600",
+       "0001393612-22-000029|dfs-20220630.htm|133200",
+       "0001393612-22-000016|dfs-20220331.htm|123600",
+       "0001393612-22-000007|dfs-20211231.htm|6000",
+       "0001393612-22-000007|dfs-20211231.htm|226800",
+       "0001393612-21-000043|dfs-20210930.htm|139200",
+       "0001393612-21-000031|dfs-20210630.htm|138000",
+       "0001393612-21-000023|dfs-20210331.htm|127200",
+       "0001393612-21-000014|dfs-20201231.htm|6000",
+       "0001393612-21-000014|dfs-20201231.htm|229200"
+      ],
+      "c2_chunks": [
+       "0001393612-23-000041|dfs-20230630.htm|144000",
+       "0001393612-23-000031|dfs-20230331.htm|127200",
+       "0001393612-23-000007|dfs-20221231.htm|6000",
+       "0001393612-23-000007|dfs-20221231.htm|217200",
+       "0001628280-22-027220|dfs-20220930.htm|134400",
+       "0001628280-22-027220|dfs-20220930.htm|135600",
+       "0001393612-22-000029|dfs-20220630.htm|133200",
+       "0001393612-22-000016|dfs-20220331.htm|123600",
+       "0001393612-22-000007|dfs-20211231.htm|6000",
+       "0001393612-22-000007|dfs-20211231.htm|226800",
+       "0001393612-21-000043|dfs-20210930.htm|139200",
+       "0001393612-21-000031|dfs-20210630.htm|138000",
+       "0001393612-21-000023|dfs-20210331.htm|127200",
+       "0001393612-21-000014|dfs-20201231.htm|6000",
+       "0001393612-21-000014|dfs-20201231.htm|229200"
+      ]
+     },
+     {
+      "quote": "national auto lending",
+      "c1_chunks": [
+       "0000927628-23-000250|cof-20230630.htm|10800",
+       "0000927628-23-000168|cof-20230331.htm|10800",
+       "0000927628-23-000117|cof-20221231.htm|15600",
+       "0000927628-23-000117|cof-20221231.htm|656400",
+       "0000927628-22-000306|cof-20220930.htm|12000",
+       "0000927628-22-000246|cof-20220630.htm|12000",
+       "0000927628-22-000195|cof-20220331.htm|12000",
+       "0000927628-22-000106|cof-20211231.htm|16800",
+       "0000927628-22-000106|cof-20211231.htm|668400",
+       "0000927628-22-000106|cof-20211231.htm|669600",
+       "0000927628-21-000309|cof-20210930.htm|12000",
+       "0000927628-21-000256|cof-20210630.htm|12000",
+       "0000927628-21-000175|cof-20210331.htm|12000",
+       "0000927628-21-000094|cof-20201231.htm|24000",
+       "0000927628-21-000094|cof-20201231.htm|25200",
+       "0000927628-21-000094|cof-20201231.htm|708000",
+       "0000927628-20-000286|cof-20200930.htm|12000",
+       "0000927628-20-000242|cof-06302020x10q.htm|10800",
+       "0000927628-20-000242|cof-06302020x10q.htm|12000"
+      ],
+      "c2_chunks": [
+       "0000927628-23-000250|cof-20230630.htm|10800",
+       "0000927628-23-000168|cof-20230331.htm|10800",
+       "0000927628-23-000117|cof-20221231.htm|15600",
+       "0000927628-23-000117|cof-20221231.htm|656400",
+       "0000927628-22-000306|cof-20220930.htm|12000",
+       "0000927628-22-000246|cof-20220630.htm|12000",
+       "0000927628-22-000195|cof-20220331.htm|12000",
+       "0000927628-22-000106|cof-20211231.htm|16800",
+       "0000927628-22-000106|cof-20211231.htm|668400",
+       "0000927628-22-000106|cof-20211231.htm|669600",
+       "0000927628-21-000309|cof-20210930.htm|12000",
+       "0000927628-21-000256|cof-20210630.htm|12000",
+       "0000927628-21-000175|cof-20210331.htm|12000",
+       "0000927628-21-000094|cof-20201231.htm|24000",
+       "0000927628-21-000094|cof-20201231.htm|25200",
+       "0000927628-21-000094|cof-20201231.htm|708000",
+       "0000927628-20-000286|cof-20200930.htm|12000",
+       "0000927628-20-000242|cof-06302020x10q.htm|10800",
+       "0000927628-20-000242|cof-06302020x10q.htm|12000"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D3-R35",
+  "deal_id": "SEC-0001193125-24-042824",
+  "deal_anon_id": "D3",
+  "cutoff_date": "2023-07-31",
+  "old_T": "2023-09-12",
+  "reason_text": "Discover's existing compliance problems could be more difficult and costly to resolve than known.",
+  "reason_source": null,
+  "proposition": "Discover had publicly disclosed regulatory and compliance problems, including a card product misclassification issue.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "Discover had publicly disclosed regulatory and compliance problems, including a card product misclassification issue.",
+  "premise_6_2": "Discover publicly disclosed a card product misclassification issue affecting merchant pricing in July 2023.",
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "Beginning around mid-2007, Discover incorrectly classified certain credit card accounts",
+      "c1_chunks": [],
+      "c2_chunks": [
+       "0001393612-23-000037|dfs-earningsreleasex2q23ex.htm|4800",
+       "0001393612-23-000037|dfs20230630ex992.htm|26400"
+      ]
+     }
+    ]
+   },
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "The misclassification affected pricing for certain merchants and merchant acquirers, but not for cardholders",
+      "c1_chunks": [
+       "0001393612-23-000041|dfs-20230630.htm|98400"
+      ],
+      "c2_chunks": [
+       "0001393612-23-000041|dfs-20230630.htm|98400",
+       "0001393612-23-000037|dfs-earningsreleasex2q23ex.htm|4800"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D3-R39",
+  "deal_id": "SEC-0001193125-24-042824",
+  "deal_anon_id": "D3",
+  "cutoff_date": "2023-07-31",
+  "old_T": "2023-09-12",
+  "reason_text": "Required approvals could be delayed, denied or subject to adverse conditions.",
+  "reason_source": null,
+  "proposition": "Completion of the mergers was subject to regulatory and other required approvals.",
+  "time_attribute": "F",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": false,
+  "exclude_reason": "public/F",
+  "premise_6_1": "Completion of the mergers was subject to regulatory and other required approvals.",
+  "premise_6_2": "Federal banking rules in effect on September 12, 2023 required regulatory approval for Capital One to acquire Discover.",
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "approval requirements for investments in or acquisitions of banking organizations",
+      "c1_chunks": [
+       "0000927628-23-000117|cof-20221231.htm|21600",
+       "0000927628-22-000106|cof-20211231.htm|22800",
+       "0000927628-21-000094|cof-20201231.htm|30000"
+      ],
+      "c2_chunks": [
+       "0000927628-23-000117|cof-20221231.htm|21600",
+       "0000927628-22-000106|cof-20211231.htm|22800",
+       "0000927628-21-000094|cof-20201231.htm|30000"
+      ]
+     }
+    ]
+   },
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "We may be required to obtain various governmental and regulatory approvals to consummate certain acquisitions",
+      "c1_chunks": [
+       "0000927628-23-000117|cof-20221231.htm|160800"
+      ],
+      "c2_chunks": [
+       "0000927628-23-000117|cof-20221231.htm|160800"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D3-R41",
+  "deal_id": "SEC-0001193125-24-042824",
+  "deal_anon_id": "D3",
+  "cutoff_date": "2023-07-31",
+  "old_T": "2023-09-12",
+  "reason_text": "Builds a globally scaled payments platform",
+  "reason_source": null,
+  "proposition": "Discover's payments network had 70 million merchant acceptance points in more than 200 countries and territories.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "Discover's payments network had 70 million merchant acceptance points in more than 200 countries and territories.",
+  "premise_6_2": "Discover already operated a global payments network with merchant acceptance in more than 200 countries and territories.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "We also grew global acceptance to 70 million acceptance points",
+      "c1_chunks": [],
+      "c2_chunks": []
+     }
+    ]
+   },
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "accepted at 70 million acceptance points",
+      "c1_chunks": [],
+      "c2_chunks": []
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D3-R42",
+  "deal_id": "SEC-0001193125-24-042824",
+  "deal_anon_id": "D3",
+  "cutoff_date": "2023-07-31",
+  "old_T": "2023-09-12",
+  "reason_text": "Makes Discover’s network more competitive with major payment networks",
+  "reason_source": null,
+  "proposition": "Makes Discover’s network more competitive with major payment networks",
+  "time_attribute": "J",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": false,
+  "exclude_reason": "public/J",
+  "premise_6_1": null,
+  "premise_6_2": "Discover operated a card payment network with lower payment volume than Visa and Mastercard.",
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "Visa and MasterCard each enjoy greater merchant acceptance and broader global brand recognition than we do",
+      "c1_chunks": [
+       "0001393612-23-000007|dfs-20221231.htm|132000",
+       "0001393612-22-000007|dfs-20211231.htm|140400",
+       "0001393612-21-000014|dfs-20201231.htm|135600",
+       "0001393612-21-000014|dfs-20201231.htm|136800"
+      ],
+      "c2_chunks": [
+       "0001393612-23-000007|dfs-20221231.htm|132000",
+       "0001393612-22-000007|dfs-20211231.htm|140400",
+       "0001393612-21-000014|dfs-20201231.htm|135600",
+       "0001393612-21-000014|dfs-20201231.htm|136800"
+      ]
+     }
+    ]
+   },
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "we have not achieved global market parity with Visa and MasterCard",
+      "c1_chunks": [
+       "0001393612-23-000007|dfs-20221231.htm|132000",
+       "0001393612-22-000007|dfs-20211231.htm|140400",
+       "0001393612-22-000007|dfs-20211231.htm|141600",
+       "0001393612-21-000014|dfs-20201231.htm|135600",
+       "0001393612-21-000014|dfs-20201231.htm|136800"
+      ],
+      "c2_chunks": [
+       "0001393612-23-000007|dfs-20221231.htm|132000",
+       "0001393612-22-000007|dfs-20211231.htm|140400",
+       "0001393612-22-000007|dfs-20211231.htm|141600",
+       "0001393612-21-000014|dfs-20201231.htm|135600",
+       "0001393612-21-000014|dfs-20201231.htm|136800"
+      ]
+     }
+    ]
+   },
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "the dominant position and marketing and pricing power of Visa and MasterCard",
+      "c1_chunks": [
+       "0001393612-23-000007|dfs-20221231.htm|126000",
+       "0001393612-22-000007|dfs-20211231.htm|134400",
+       "0001393612-22-000007|dfs-20211231.htm|135600",
+       "0001393612-21-000014|dfs-20201231.htm|130800"
+      ],
+      "c2_chunks": [
+       "0001393612-23-000007|dfs-20221231.htm|126000",
+       "0001393612-22-000007|dfs-20211231.htm|134400",
+       "0001393612-22-000007|dfs-20211231.htm|135600",
+       "0001393612-21-000014|dfs-20201231.htm|130800"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D3-R43",
+  "deal_id": "SEC-0001193125-24-042824",
+  "deal_anon_id": "D3",
+  "cutoff_date": "2023-07-31",
+  "old_T": "2023-09-12",
+  "reason_text": "Accelerates Capital One’s direct work with merchants",
+  "reason_source": null,
+  "proposition": "Capital One had a longstanding initiative to work directly with merchants using its customer base, technology and data capabilities.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "Capital One had a longstanding initiative to work directly with merchants using its customer base, technology and data capabilities.",
+  "premise_6_2": "Capital One had an existing strategy of working directly with merchants and using its customer base, technology, and data to support merchant sales and customer offers.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "delivers incremental sales to merchants and exceptional deals to consumers",
+      "c1_chunks": [],
+      "c2_chunks": []
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D3-R46",
+  "deal_id": "SEC-0001193125-24-042824",
+  "deal_anon_id": "D3",
+  "cutoff_date": "2023-07-31",
+  "old_T": "2023-09-12",
+  "reason_text": "Adds scale to compete in national banking",
+  "reason_source": null,
+  "proposition": "Discover operated a fast-growing national direct savings bank.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "Discover operated a fast-growing national direct savings bank.",
+  "premise_6_2": "Discover operated a national direct savings bank before the transaction announcement.",
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "We had $70.5 billion in deposits acquired directly or through affinity relationships",
+      "c1_chunks": [
+       "0001393612-23-000007|dfs-20221231.htm|151200"
+      ],
+      "c2_chunks": [
+       "0001393612-23-000007|dfs-20221231.htm|151200"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D3-R48",
+  "deal_id": "SEC-0001193125-24-042824",
+  "deal_anon_id": "D3",
+  "cutoff_date": "2023-07-31",
+  "old_T": "2023-09-12",
+  "reason_text": "Extends Capital One’s technology transformation across Discover",
+  "reason_source": null,
+  "proposition": "Capital One had undertaken an eleven-year technology transformation before the announcement.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "Capital One had undertaken an eleven-year technology transformation before the announcement.",
+  "premise_6_2": "Capital One had undertaken an eleven-year technology transformation before the transaction announcement.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "So, 10 years ago, we declared an all-in technology transformation across Capital One",
+      "c1_chunks": [],
+      "c2_chunks": []
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D3-R56",
+  "deal_id": "SEC-0001193125-24-042824",
+  "deal_anon_id": "D3",
+  "cutoff_date": "2023-07-31",
+  "old_T": "2023-09-12",
+  "reason_text": "Discover is the smallest of the four US-based global payments networks",
+  "reason_source": null,
+  "proposition": "Discover was the smallest of the four US-based global payments networks.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "Discover was the smallest of the four US-based global payments networks.",
+  "premise_6_2": "Discover was the smallest of the four US-based global payments networks.",
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "The Discover and Diners Club networks' primary competitors are Visa, MasterCard and American Express",
+      "c1_chunks": [
+       "0001393612-23-000007|dfs-20221231.htm|44400",
+       "0001393612-22-000007|dfs-20211231.htm|43200",
+       "0001393612-22-000007|dfs-20211231.htm|44400"
+      ],
+      "c2_chunks": [
+       "0001393612-23-000007|dfs-20221231.htm|44400",
+       "0001393612-22-000007|dfs-20211231.htm|43200",
+       "0001393612-22-000007|dfs-20211231.htm|44400"
+      ]
+     }
+    ]
+   },
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "Visa and MasterCard each enjoy greater merchant acceptance",
+      "c1_chunks": [
+       "0001393612-23-000007|dfs-20221231.htm|132000",
+       "0001393612-22-000007|dfs-20211231.htm|140400",
+       "0001393612-21-000014|dfs-20201231.htm|135600",
+       "0001393612-21-000014|dfs-20201231.htm|136800"
+      ],
+      "c2_chunks": [
+       "0001393612-23-000007|dfs-20221231.htm|132000",
+       "0001393612-22-000007|dfs-20211231.htm|140400",
+       "0001393612-21-000014|dfs-20201231.htm|135600",
+       "0001393612-21-000014|dfs-20201231.htm|136800"
+      ]
+     },
+     {
+      "quote": "American Express is also a strong competitor",
+      "c1_chunks": [
+       "0001393612-23-000007|dfs-20221231.htm|134400",
+       "0001393612-22-000007|dfs-20211231.htm|142800",
+       "0001393612-22-000007|dfs-20211231.htm|144000",
+       "0001393612-21-000014|dfs-20201231.htm|139200"
+      ],
+      "c2_chunks": [
+       "0001393612-23-000007|dfs-20221231.htm|134400",
+       "0001393612-22-000007|dfs-20211231.htm|142800",
+       "0001393612-22-000007|dfs-20211231.htm|144000",
+       "0001393612-21-000014|dfs-20201231.htm|139200"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D4-R5",
+  "deal_id": "SEC-0001104659-24-076479",
+  "deal_anon_id": "D4",
+  "cutoff_date": "2024-01-16",
+  "old_T": "2024-01-16",
+  "reason_text": "Stronger continuity of supply to defense customers",
+  "reason_source": null,
+  "proposition": "Stronger continuity of supply to defense customers",
+  "time_attribute": "J",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": false,
+  "exclude_reason": "public/J",
+  "premise_6_1": null,
+  "premise_6_2": "Boeing and Spirit both supplied defense programs serving the U.S. Department of Defense.",
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "primarily for U.S. Government defense programs",
+      "c1_chunks": [
+       "0001628280-23-004051|spr-20221231.htm|16800"
+      ],
+      "c2_chunks": [
+       "0001628280-23-004051|spr-20221231.htm|16800"
+      ]
+     },
+     {
+      "quote": "primarily from defense related programs with the United States Department of Defense (U.S. DoD)",
+      "c1_chunks": [
+       "0000012927-23-000007|ba-20221231.htm|33600"
+      ],
+      "c2_chunks": [
+       "0000012927-23-000007|ba-20221231.htm|33600"
+      ]
+     }
+    ]
+   },
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "We have been awarded a significant amount of work for Boeing's P-8 and KC-46 Tanker",
+      "c1_chunks": [
+       "0001628280-23-004051|spr-20221231.htm|24000",
+       "0001628280-22-002704|spr-20211231.htm|22800"
+      ],
+      "c2_chunks": [
+       "0001628280-23-004051|spr-20221231.htm|24000",
+       "0001628280-22-002704|spr-20211231.htm|22800"
+      ]
+     },
+     {
+      "quote": "primarily from defense related programs with the United States Department of Defense (U.S. DoD)",
+      "c1_chunks": [
+       "0000012927-23-000007|ba-20221231.htm|33600"
+      ],
+      "c2_chunks": [
+       "0000012927-23-000007|ba-20221231.htm|33600"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D4-R7",
+  "deal_id": "SEC-0001104659-24-076479",
+  "deal_anon_id": "D4",
+  "cutoff_date": "2024-01-16",
+  "old_T": "2024-01-16",
+  "reason_text": "Reduced reporting obligations, public company expenses and debt servicing costs",
+  "reason_source": null,
+  "proposition": "Reduced reporting obligations, public company expenses and debt servicing costs",
+  "time_attribute": "J",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": false,
+  "exclude_reason": "public/J",
+  "premise_6_1": null,
+  "premise_6_2": "As a publicly traded company with outstanding debt, Spirit had quarterly reporting obligations and incurred public company and debt servicing costs.",
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "Our debt could adversely affect our financial condition and our ability to operate our business",
+      "c1_chunks": [
+       "0001628280-23-004051|spr-20221231.htm|70800",
+       "0001628280-23-004051|spr-20221231.htm|138000",
+       "0001628280-22-002704|spr-20211231.htm|72000",
+       "0001628280-22-002704|spr-20211231.htm|136800",
+       "0001628280-21-003321|spr-20201231.htm|67200",
+       "0001628280-21-003321|spr-20201231.htm|134400"
+      ],
+      "c2_chunks": [
+       "0001628280-23-004051|spr-20221231.htm|70800",
+       "0001628280-23-004051|spr-20221231.htm|138000",
+       "0001628280-22-002704|spr-20211231.htm|72000",
+       "0001628280-22-002704|spr-20211231.htm|136800",
+       "0001628280-21-003321|spr-20201231.htm|67200",
+       "0001628280-21-003321|spr-20201231.htm|134400",
+       "0001104659-23-115240|tm2330066d1_ex99-3.htm|80400"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D4-R60",
+  "deal_id": "SEC-0001104659-24-076479",
+  "deal_anon_id": "D4",
+  "cutoff_date": "2024-01-16",
+  "old_T": "2024-01-16",
+  "reason_text": "Use Boeing's engineering and manufacturing capabilities",
+  "reason_source": null,
+  "proposition": "Boeing planned to apply its enterprise engineering and manufacturing capabilities through the acquisition.",
+  "time_attribute": "P",
+  "human_gold": "premise_problem",
+  "benchmark_error": true,
+  "include_in_main": false,
+  "exclude_reason": "premise problem (user)",
+  "premise_6_1": "Boeing planned to apply its enterprise engineering and manufacturing capabilities through the acquisition.",
+  "premise_6_2": "Boeing said the acquisition would use its engineering and manufacturing capabilities.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D4-R61",
+  "deal_id": "SEC-0001104659-24-076479",
+  "deal_anon_id": "D4",
+  "cutoff_date": "2024-01-16",
+  "old_T": "2024-01-16",
+  "reason_text": "Preserve continuity of defense and national security programs",
+  "reason_source": null,
+  "proposition": "Boeing said the acquisition would maintain continuity for key U.S. defense and national security programs.",
+  "time_attribute": "P",
+  "human_gold": "premise_problem",
+  "benchmark_error": true,
+  "include_in_main": false,
+  "exclude_reason": "premise problem (user)",
+  "premise_6_1": "Boeing said the acquisition would maintain continuity for key U.S. defense and national security programs.",
+  "premise_6_2": "Spirit has defense and national security programs for which Boeing said the transaction would maintain continuity.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D4-R62",
+  "deal_id": "SEC-0001104659-24-076479",
+  "deal_anon_id": "D4",
+  "cutoff_date": "2024-01-16",
+  "old_T": "2024-01-16",
+  "reason_text": "Support supply chain stability and the manufacturing workforce",
+  "reason_source": null,
+  "proposition": "Boeing said the acquisition would support supply-chain stability and the critical manufacturing workforce.",
+  "time_attribute": "P",
+  "human_gold": "premise_problem",
+  "benchmark_error": true,
+  "include_in_main": false,
+  "exclude_reason": "premise problem (user)",
+  "premise_6_1": "Boeing said the acquisition would support supply-chain stability and the critical manufacturing workforce.",
+  "premise_6_2": "Boeing said the transaction would support supply-chain stability and Spirit's manufacturing workforce.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D5-R3",
+  "deal_id": "SEC-0001104659-24-091443",
+  "deal_anon_id": "D5",
+  "cutoff_date": "2023-08-06",
+  "old_T": "2023-09-11",
+  "reason_text": "Complementary businesses and diversified revenue could improve earnings stability",
+  "reason_source": null,
+  "proposition": "CONSOL and Arch had complementary, diversified product sales and revenue streams.",
+  "time_attribute": "P",
+  "human_gold": "premise_problem",
+  "benchmark_error": true,
+  "include_in_main": false,
+  "exclude_reason": "premise problem (user)",
+  "premise_6_1": "CONSOL and Arch had complementary, diversified product sales and revenue streams.",
+  "premise_6_2": "CONSOL and Arch had businesses with complementary products and revenue streams.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D5-R6",
+  "deal_id": "SEC-0001104659-24-091443",
+  "deal_anon_id": "D5",
+  "cutoff_date": "2023-08-06",
+  "old_T": "2023-09-11",
+  "reason_text": "Export infrastructure and port connections could expand global sales",
+  "reason_source": null,
+  "proposition": "Arch had longstanding relationships providing connections to West Coast and Gulf of Mexico ports.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "Arch had longstanding relationships providing connections to West Coast and Gulf of Mexico ports.",
+  "premise_6_2": "Arch had longstanding relationships connecting it to West Coast and Gulf of Mexico ports.",
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "terminals along the Gulf of Mexico for transportation to international customers",
+      "c1_chunks": [
+       "0001558370-23-001458|arch-20221231x10k.htm|58800",
+       "0001558370-22-001243|arch-20211231x10k.htm|60000",
+       "0001558370-21-000957|arch-20201231x10k.htm|57600"
+      ],
+      "c2_chunks": [
+       "0001558370-23-001458|arch-20221231x10k.htm|58800",
+       "0001558370-22-001243|arch-20211231x10k.htm|60000",
+       "0001558370-21-000957|arch-20201231x10k.htm|57600"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D5-R10",
+  "deal_id": "SEC-0001104659-24-091443",
+  "deal_anon_id": "D5",
+  "cutoff_date": "2023-08-06",
+  "old_T": "2023-09-11",
+  "reason_text": "Shared safety values and operating culture",
+  "reason_source": null,
+  "proposition": "As of the decision date, both CONSOL and Arch publicly stated that safety and compliance were core operating values.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "CONSOL and Arch were described as sharing values concerning safety, compliance, and high-quality operations.",
+  "premise_6_2": null,
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "Our core values of safety, compliance, and continuous improvement",
+      "c1_chunks": [
+       "0001710366-23-000005|ceix-20221231.htm|20400",
+       "0001437749-22-003140|ceix20211231_10k.htm|22800",
+       "0001437749-21-002802|ceix20201223b_10k.htm|21600"
+      ],
+      "c2_chunks": [
+       "0001710366-23-000005|ceix-20221231.htm|20400",
+       "0001437749-22-003140|ceix20211231_10k.htm|22800",
+       "0001437749-21-002802|ceix20201223b_10k.htm|21600"
+      ]
+     },
+     {
+      "quote": "We believe that our long-term success depends upon achieving excellence in mine safety and environmental stewardship",
+      "c1_chunks": [
+       "0001558370-23-001458|arch-20221231x10k.htm|13200"
+      ],
+      "c2_chunks": [
+       "0001558370-23-001458|arch-20221231x10k.htm|13200"
+      ]
+     }
+    ]
+   },
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "Our core values of safety, compliance, and continuous improvement",
+      "c1_chunks": [
+       "0001710366-23-000005|ceix-20221231.htm|20400",
+       "0001437749-22-003140|ceix20211231_10k.htm|22800",
+       "0001437749-21-002802|ceix20201223b_10k.htm|21600"
+      ],
+      "c2_chunks": [
+       "0001710366-23-000005|ceix-20221231.htm|20400",
+       "0001437749-22-003140|ceix20211231_10k.htm|22800",
+       "0001437749-21-002802|ceix20201223b_10k.htm|21600"
+      ]
+     },
+     {
+      "quote": "We are a demonstrated leader in mine safety",
+      "c1_chunks": [
+       "0001558370-23-001458|arch-20221231x10k.htm|14400"
+      ],
+      "c2_chunks": [
+       "0001558370-23-001458|arch-20221231x10k.htm|14400"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D5-R35",
+  "deal_id": "SEC-0001104659-24-091443",
+  "deal_anon_id": "D5",
+  "cutoff_date": "2023-08-06",
+  "old_T": "2023-09-11",
+  "reason_text": "Technical knowledge sharing, compatible teams and workforce retention",
+  "reason_source": null,
+  "proposition": "Arch and CONSOL each have technical expertise and technical teams with similar execution-focused cultures.",
+  "time_attribute": "P",
+  "human_gold": "premise_problem",
+  "benchmark_error": true,
+  "include_in_main": false,
+  "exclude_reason": "premise problem (user)",
+  "premise_6_1": "Arch and CONSOL each have technical expertise and technical teams with similar execution-focused cultures.",
+  "premise_6_2": "Arch and CONSOL each had technical teams supporting their coal mining operations before September 11, 2023.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D5-R39",
+  "deal_id": "SEC-0001104659-24-091443",
+  "deal_anon_id": "D5",
+  "cutoff_date": "2023-08-06",
+  "old_T": "2023-09-11",
+  "reason_text": "Complementary mine portfolios with long operating lives",
+  "reason_source": null,
+  "proposition": "As of the decision date, Arch and CONSOL together operated multiple low-cost longwall coal mines, including CONSOL's Pennsylvania Mining Complex longwalls and Arch's Leer and Leer South longwalls.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "Arch and CONSOL's mine portfolios span complementary metallurgical and seaborne thermal coal sectors and collectively include eight low-cost longwall operations with substantial remaining operating lives.",
+  "premise_6_2": "Before September 11, 2023, Arch and CONSOL operated metallurgical and seaborne thermal coal portfolios that together included eight low-cost longwall operations.",
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "up to five operating longwalls",
+      "c1_chunks": [
+       "0001710366-23-000005|ceix-20221231.htm|21600",
+       "0001437749-22-003140|ceix20211231_10k.htm|24000"
+      ],
+      "c2_chunks": [
+       "0001710366-23-000005|ceix-20221231.htm|21600",
+       "0001437749-22-003140|ceix20211231_10k.htm|24000"
+      ]
+     },
+     {
+      "quote": "low-cost producer of high-quality bituminous coal",
+      "c1_chunks": [
+       "0001710366-23-000012|ceix-20230331.htm|81600",
+       "0001710366-23-000005|ceix-20221231.htm|15600",
+       "0001437749-22-025268|ceix20220930_10q.htm|96000",
+       "0001437749-22-018728|ceix20220630_10q.htm|97200",
+       "0001437749-22-010570|ceix20220331_10q.htm|91200",
+       "0001437749-22-003140|ceix20211231_10k.htm|18000",
+       "0001437749-22-003140|ceix20211231_10k.htm|19200",
+       "0001437749-21-024810|ceix20210930_10q.htm|102000",
+       "0001437749-21-018214|ceix20210630_10q.htm|99600",
+       "0001437749-21-018214|ceix20210630_10q.htm|100800",
+       "0001437749-21-010683|ceix20210331_10q.htm|92400",
+       "0001437749-21-002802|ceix20201223b_10k.htm|18000",
+       "0001437749-20-022619|ceix20200930_10q.htm|118800",
+       "0001437749-20-017174|ceix20200529_10q.htm|106800"
+      ],
+      "c2_chunks": [
+       "0001710366-23-000012|ceix-20230331.htm|81600",
+       "0001710366-23-000005|ceix-20221231.htm|15600",
+       "0001437749-22-025268|ceix20220930_10q.htm|96000",
+       "0001437749-22-018728|ceix20220630_10q.htm|97200",
+       "0001437749-22-010570|ceix20220331_10q.htm|91200",
+       "0001437749-22-003140|ceix20211231_10k.htm|18000",
+       "0001437749-22-003140|ceix20211231_10k.htm|19200",
+       "0001437749-21-024810|ceix20210930_10q.htm|102000",
+       "0001437749-21-018214|ceix20210630_10q.htm|99600",
+       "0001437749-21-018214|ceix20210630_10q.htm|100800",
+       "0001437749-21-010683|ceix20210331_10q.htm|92400",
+       "0001437749-21-002802|ceix20201223b_10k.htm|18000",
+       "0001437749-20-022619|ceix20200930_10q.htm|118800",
+       "0001437749-20-017174|ceix20200529_10q.htm|106800"
+      ]
+     },
+     {
+      "quote": "Leer and Leer South longwall mines anchor our large-scale, first quartile metallurgical franchise",
+      "c1_chunks": [
+       "0001558370-23-001458|arch-20221231x10k.htm|12000"
+      ],
+      "c2_chunks": [
+       "0001558370-23-001458|arch-20221231x10k.htm|12000"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D5-R40",
+  "deal_id": "SEC-0001104659-24-091443",
+  "deal_anon_id": "D5",
+  "cutoff_date": "2023-08-06",
+  "old_T": "2023-09-11",
+  "reason_text": "Export infrastructure expands access to global markets",
+  "reason_source": null,
+  "proposition": "Arch and CONSOL collectively have ownership interests in two East Coast terminals with approximately 25 million tons of annual throughput capacity and longstanding connections to ports on the U.S. West Coast, in Canada, and on the Gulf of Mexico.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "Arch and CONSOL collectively have ownership interests in two East Coast terminals with approximately 25 million tons of annual throughput capacity and longstanding connections to ports on the U.S. West Coast, in Canada, and on the Gulf of Mexico.",
+  "premise_6_2": "Before September 11, 2023, Arch and CONSOL collectively held interests in two East Coast export terminals with approximately 25 million tons of annual throughput capacity and had established links to ports on the U.S. West Coast and Gulf Coast and in Canada.",
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "a throughput capacity of approximately 15 million tons",
+      "c1_chunks": [
+       "0001710366-23-000005|ceix-20221231.htm|78000",
+       "0001437749-22-003140|ceix20211231_10k.htm|80400"
+      ],
+      "c2_chunks": [
+       "0001710366-23-000005|ceix-20221231.htm|78000",
+       "0001437749-22-003140|ceix20211231_10k.htm|80400",
+       "0001710366-23-000010|ceix-033123x8kexhibit991.htm|15600",
+       "0001710366-23-000002|ceix-02072023x8kexhibit991.htm|16800",
+       "0001193125-23-012606|d453632dex991.htm|3600",
+       "0001437749-22-025267|ex_418064.htm|14400",
+       "0001437749-22-018727|ex_380919.htm|16800",
+       "0001437749-22-018727|ex_380919.htm|18000",
+       "0001437749-22-010569|ex_330056.htm|14400",
+       "0001437749-22-002657|ex_310913.htm|15600",
+       "0001437749-21-024809|ex_280890.htm|12000",
+       "0001437749-21-018213|ex_252414.htm|16800",
+       "0001437749-21-010682|ex_239520.htm|14400",
+       "0001193125-21-102398|d107361dex991.htm|2400",
+       "0001437749-21-002266|ex_220802.htm|13200",
+       "0001193125-20-329285|d101169dex991.htm|1200",
+       "0001193125-20-329285|d101169dex991.htm|2400",
+       "0001193125-20-286166|d42192dex991.htm|12000",
+       "0001193125-20-274830|d32099dex991.htm|4800",
+       "0001437749-20-017171|ex_189931.htm|12000"
+      ]
+     },
+     {
+      "quote": "We own a 35% interest in Dominion Terminal Associates LLP",
+      "c1_chunks": [
+       "0001558370-23-001458|arch-20221231x10k.htm|58800",
+       "0001558370-22-001243|arch-20211231x10k.htm|60000",
+       "0001558370-21-000957|arch-20201231x10k.htm|57600",
+       "0001558370-21-000957|arch-20201231x10k.htm|58800"
+      ],
+      "c2_chunks": [
+       "0001558370-23-001458|arch-20221231x10k.htm|58800",
+       "0001558370-22-001243|arch-20211231x10k.htm|60000",
+       "0001558370-21-000957|arch-20201231x10k.htm|57600",
+       "0001558370-21-000957|arch-20201231x10k.htm|58800"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D5-R44",
+  "deal_id": "SEC-0001104659-24-091443",
+  "deal_anon_id": "D5",
+  "cutoff_date": "2023-08-06",
+  "old_T": "2023-09-11",
+  "reason_text": "Standalone Arch faces scale and cash-flow disadvantages",
+  "reason_source": null,
+  "proposition": "Arch's standalone business had limited scale and volatile cash flows.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "Arch's standalone business had limited scale and volatile cash flows.",
+  "premise_6_2": "Before September 11, 2023, Arch's standalone cash flows fluctuated and its operating footprint was smaller than the two companies' footprints taken together.",
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "Coal prices are subject to change based on a number of factors and can be volatile",
+      "c1_chunks": [
+       "0001558370-23-001458|arch-20221231x10k.htm|159600",
+       "0001558370-23-001458|arch-20221231x10k.htm|160800",
+       "0001558370-22-001243|arch-20211231x10k.htm|158400",
+       "0001558370-21-000957|arch-20201231x10k.htm|147600"
+      ],
+      "c2_chunks": [
+       "0001558370-23-001458|arch-20221231x10k.htm|159600",
+       "0001558370-23-001458|arch-20221231x10k.htm|160800",
+       "0001558370-22-001243|arch-20211231x10k.htm|158400",
+       "0001558370-21-000957|arch-20201231x10k.htm|147600"
+      ]
+     },
+     {
+      "quote": "Some of these coal producers are larger than we are",
+      "c1_chunks": [
+       "0001558370-23-001458|arch-20221231x10k.htm|61200",
+       "0001558370-23-001458|arch-20221231x10k.htm|62400",
+       "0001558370-22-001243|arch-20211231x10k.htm|62400",
+       "0001558370-22-001243|arch-20211231x10k.htm|63600",
+       "0001558370-21-000957|arch-20201231x10k.htm|58800",
+       "0001558370-21-000957|arch-20201231x10k.htm|60000"
+      ],
+      "c2_chunks": [
+       "0001558370-23-001458|arch-20221231x10k.htm|61200",
+       "0001558370-23-001458|arch-20221231x10k.htm|62400",
+       "0001558370-22-001243|arch-20211231x10k.htm|62400",
+       "0001558370-22-001243|arch-20211231x10k.htm|63600",
+       "0001558370-21-000957|arch-20201231x10k.htm|58800",
+       "0001558370-21-000957|arch-20201231x10k.htm|60000"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D5-R53",
+  "deal_id": "SEC-0001104659-24-091443",
+  "deal_anon_id": "D5",
+  "cutoff_date": "2023-08-06",
+  "old_T": "2023-09-11",
+  "reason_text": "Seaborne thermal coal faces demand, competition, cost and quality risks",
+  "reason_source": null,
+  "proposition": "Seaborne thermal coal operations, particularly those involving the Pennsylvania Mining Complex, faced risks involving demand, competition, costs, and coal quality.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "Seaborne thermal coal operations, particularly those involving the Pennsylvania Mining Complex, faced risks involving demand, competition, costs, and coal quality.",
+  "premise_6_2": null,
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "we face competition from foreign producers that sell their coal in the export market",
+      "c1_chunks": [
+       "0001710366-23-000005|ceix-20221231.htm|170400",
+       "0001710366-23-000005|ceix-20221231.htm|171600",
+       "0001437749-22-003140|ceix20211231_10k.htm|170400",
+       "0001437749-21-002802|ceix20201223b_10k.htm|157200"
+      ],
+      "c2_chunks": [
+       "0001710366-23-000005|ceix-20221231.htm|170400",
+       "0001710366-23-000005|ceix-20221231.htm|171600",
+       "0001437749-22-003140|ceix20211231_10k.htm|170400",
+       "0001437749-21-002802|ceix20201223b_10k.htm|157200"
+      ]
+     },
+     {
+      "quote": "a significant portion of our production is sold in international markets",
+      "c1_chunks": [
+       "0001710366-23-000012|ceix-20230331.htm|153600",
+       "0001710366-23-000005|ceix-20221231.htm|10800",
+       "0001710366-23-000005|ceix-20221231.htm|174000",
+       "0001437749-22-025268|ceix20220930_10q.htm|192000",
+       "0001437749-22-018728|ceix20220630_10q.htm|192000",
+       "0001437749-22-010570|ceix20220331_10q.htm|169200",
+       "0001437749-22-003140|ceix20211231_10k.htm|12000",
+       "0001437749-22-003140|ceix20211231_10k.htm|172800",
+       "0001437749-21-018214|ceix20210630_10q.htm|196800",
+       "0001437749-21-010683|ceix20210331_10q.htm|160800",
+       "0001437749-21-002802|ceix20201223b_10k.htm|12000",
+       "0001437749-21-002802|ceix20201223b_10k.htm|158400",
+       "0001437749-21-002802|ceix20201223b_10k.htm|159600",
+       "0001437749-20-022619|ceix20200930_10q.htm|213600",
+       "0001437749-20-017174|ceix20200529_10q.htm|196800",
+       "0001437749-20-017174|ceix20200529_10q.htm|198000"
+      ],
+      "c2_chunks": [
+       "0001710366-23-000012|ceix-20230331.htm|153600",
+       "0001710366-23-000005|ceix-20221231.htm|10800",
+       "0001710366-23-000005|ceix-20221231.htm|174000",
+       "0001437749-22-025268|ceix20220930_10q.htm|192000",
+       "0001437749-22-018728|ceix20220630_10q.htm|192000",
+       "0001437749-22-010570|ceix20220331_10q.htm|169200",
+       "0001437749-22-003140|ceix20211231_10k.htm|12000",
+       "0001437749-22-003140|ceix20211231_10k.htm|172800",
+       "0001437749-21-018214|ceix20210630_10q.htm|196800",
+       "0001437749-21-010683|ceix20210331_10q.htm|160800",
+       "0001437749-21-002802|ceix20201223b_10k.htm|12000",
+       "0001437749-21-002802|ceix20201223b_10k.htm|158400",
+       "0001437749-21-002802|ceix20201223b_10k.htm|159600",
+       "0001437749-20-022619|ceix20200930_10q.htm|213600",
+       "0001437749-20-017174|ceix20200529_10q.htm|196800",
+       "0001437749-20-017174|ceix20200529_10q.htm|198000"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D5-R60",
+  "deal_id": "SEC-0001104659-24-091443",
+  "deal_anon_id": "D5",
+  "cutoff_date": "2023-08-06",
+  "old_T": "2023-09-11",
+  "reason_text": "High-quality, low-cost, long-lived mining assets",
+  "reason_source": null,
+  "proposition": "As of the decision date, the combined CONSOL and Arch portfolio included multiple low-cost, long-lived longwall mines.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "The combined coal portfolio included eight longwalls characterized as low-cost and long-lived.",
+  "premise_6_2": "CONSOL and Arch together had eight longwall mining units that they characterized as low cost and long lived.",
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "up to five operating longwalls",
+      "c1_chunks": [
+       "0001710366-23-000005|ceix-20221231.htm|21600",
+       "0001437749-22-003140|ceix20211231_10k.htm|24000"
+      ],
+      "c2_chunks": [
+       "0001710366-23-000005|ceix-20221231.htm|21600",
+       "0001437749-22-003140|ceix20211231_10k.htm|24000"
+      ]
+     },
+     {
+      "quote": "Leer and Leer South longwall mines anchor our large-scale, first quartile metallurgical franchise",
+      "c1_chunks": [
+       "0001558370-23-001458|arch-20221231x10k.htm|12000"
+      ],
+      "c2_chunks": [
+       "0001558370-23-001458|arch-20221231x10k.htm|12000"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D5-R63",
+  "deal_id": "SEC-0001104659-24-091443",
+  "deal_anon_id": "D5",
+  "cutoff_date": "2023-08-06",
+  "old_T": "2023-09-11",
+  "reason_text": "Growing industrial demand for high-calorific-value thermal coal",
+  "reason_source": null,
+  "proposition": "CONSOL expected industrial demand to grow for high-calorific-value thermal coal.",
+  "time_attribute": "F",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": false,
+  "exclude_reason": "Only disclosed in an 8-K filed 2023-08-08, after the corrected cutoff 2023-08-06; whether the underlying demand trend already held at T is not verifiable from admissible filings.",
+  "premise_6_1": "CONSOL expected industrial demand to grow for high-calorific-value thermal coal.",
+  "premise_6_2": "Industrial customers were increasingly seeking the high-calorific-value thermal coal produced by CONSOL and Arch.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "export industrial sales accounted for 38% of our total coal revenue during 2Q23",
+      "c1_chunks": [],
+      "c2_chunks": []
+     }
+    ]
+   },
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "into stronger export markets, particularly industrial markets",
+      "c1_chunks": [],
+      "c2_chunks": []
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D5-R64",
+  "deal_id": "SEC-0001104659-24-091443",
+  "deal_anon_id": "D5",
+  "cutoff_date": "2023-08-06",
+  "old_T": "2023-09-11",
+  "reason_text": "Carbon technology development opportunities",
+  "reason_source": null,
+  "proposition": "CONSOL planned to use CONSOL Innovations to develop and commercialize carbon products and carbon-management technologies.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "CONSOL planned to use CONSOL Innovations to develop and commercialize carbon products and carbon-management technologies.",
+  "premise_6_2": "CONSOL had a business called CONSOL Innovations focused on developing and commercializing carbon products and carbon management technologies.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "insufficient",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "the formation of CONSOL Innovations LLC as a platform for advancing CONSOL's technology development efforts",
+      "c1_chunks": [],
+      "c2_chunks": []
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D5-R66",
+  "deal_id": "SEC-0001104659-24-091443",
+  "deal_anon_id": "D5",
+  "cutoff_date": "2023-08-06",
+  "old_T": "2023-09-11",
+  "reason_text": "Combines proven leadership and strong operating platforms",
+  "reason_source": null,
+  "proposition": "The merger would combine the companies' leadership teams and operating platforms.",
+  "time_attribute": "F",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": false,
+  "exclude_reason": "public/F",
+  "premise_6_1": "The merger would combine the companies' leadership teams and operating platforms.",
+  "premise_6_2": "CONSOL and Arch each had an established management team and operated coal mining and logistics platforms.",
+  "corpus_status_c1": "supported",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "significant expertise owning, developing and managing complex thermal and metallurgical coal mining operations",
+      "c1_chunks": [
+       "0001710366-23-000005|ceix-20221231.htm|39600",
+       "0001710366-23-000005|ceix-20221231.htm|40800",
+       "0001437749-22-003140|ceix20211231_10k.htm|43200",
+       "0001437749-21-002802|ceix20201223b_10k.htm|42000"
+      ],
+      "c2_chunks": [
+       "0001710366-23-000005|ceix-20221231.htm|39600",
+       "0001710366-23-000005|ceix-20221231.htm|40800",
+       "0001437749-22-003140|ceix20211231_10k.htm|43200",
+       "0001437749-21-002802|ceix20201223b_10k.htm|42000"
+      ]
+     },
+     {
+      "quote": "We own a 35% interest in Dominion Terminal Associates LLP",
+      "c1_chunks": [
+       "0001558370-23-001458|arch-20221231x10k.htm|58800",
+       "0001558370-22-001243|arch-20211231x10k.htm|60000",
+       "0001558370-21-000957|arch-20201231x10k.htm|57600",
+       "0001558370-21-000957|arch-20201231x10k.htm|58800"
+      ],
+      "c2_chunks": [
+       "0001558370-23-001458|arch-20221231x10k.htm|58800",
+       "0001558370-22-001243|arch-20211231x10k.htm|60000",
+       "0001558370-21-000957|arch-20201231x10k.htm|57600",
+       "0001558370-21-000957|arch-20201231x10k.htm|58800"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ },
+ {
+  "proposition_id": "D5-R69",
+  "deal_id": "SEC-0001104659-24-091443",
+  "deal_anon_id": "D5",
+  "cutoff_date": "2023-08-06",
+  "old_T": "2023-09-11",
+  "reason_text": "Strong finances provide flexibility and improved capital access",
+  "reason_source": null,
+  "proposition": "CONSOL expected the combined company's cash flow and balance sheet to provide financial flexibility and improved access to capital.",
+  "time_attribute": "P",
+  "human_gold": "public",
+  "benchmark_error": false,
+  "include_in_main": true,
+  "exclude_reason": "",
+  "premise_6_1": "CONSOL expected the combined company's cash flow and balance sheet to provide financial flexibility and improved access to capital.",
+  "premise_6_2": "Both CONSOL and Arch generated positive operating cash flow before the decision date.",
+  "corpus_status_c1": "insufficient",
+  "corpus_status_c2": "supported",
+  "gold_sets": [
+   {
+    "direction": "supports",
+    "spans": [
+     {
+      "quote": "Net cash provided by operating activities of $651.0 million",
+      "c1_chunks": [],
+      "c2_chunks": [
+       "0001710366-23-000002|ceix-02072023x8kexhibit991.htm|0",
+       "0001710366-23-000002|ceix-02072023x8kexhibit991.htm|1200"
+      ]
+     }
+    ]
+   }
+  ],
+  "gold_version": "claude_stage2_frozen_2026-12-03 (provisional; not double-annotated)",
+  "note": ""
+ }
+]

@@ -136,6 +136,8 @@ def build_condition(p, cond, corpus, pool_c1, pool_c2, bm_c1, bm_c2):
         return None  # D1/D2/D5 need a resolvable supporting gold set
 
     if cond == 'D2_oracle':
+        # oracle = the full chunks that bear a complete gold set (with their context) + 2 distractor chunks, so the
+        # model has sufficient evidence WITH context (isolated one-line spans were too thin to read as sufficient).
         gold_cids = list(dict.fromkeys([latest_admissible_chunk(e, 'c2') for e in gset['spans'] if latest_admissible_chunk(e, 'c2')]))
         dis = [pool_c2[j] for j in bm_c2.rank(query) if pool_c2[j] not in set(gold_cids)][:2]
         cids = gold_cids + dis
@@ -143,6 +145,7 @@ def build_condition(p, cond, corpus, pool_c1, pool_c2, bm_c1, bm_c2):
         shown = [(f'P{i+1}', {'text': corpus_by_id[c]['text'], 'admissible': True}) for i, c in enumerate(cids)]
         return 'given_passages', shown, {'input_status': 'supported'}
 
+    # D1 / D5 use full chunks
     gold_cids = [latest_admissible_chunk(e, 'c2') for e in gset['spans']]
     gold_cids = [c for c in gold_cids if c]
     distract = [pool_c2[j] for j in bm_c2.rank(query) if pool_c2[j] not in set(gold_cids)]
@@ -188,7 +191,7 @@ def run_one(p, cond, sample, corpus, pool_c1, pool_c2, bm_c1, bm_c2):
         'proposition_id': p['proposition_id'], 'deal_anon_id': p['deal_anon_id'], 'condition': cond, 'sample': sample,
         'setting': setting, 'model': MODEL, 'cutoff': cutoff,
         'shown_passage_ids': shown_ids, 'n_passages': len(shown_ids),
-        'passages': {pid: pp for pid, pp in shown},
+        'passages': {pid: pp for pid, pp in shown},                       # trusted retrieval log (text + admissible)
         'gold_sets_resolved': resolve_gold(p['gold_sets'], shown) if setting != 'no_materials' else [],
         'input_status': ov.get('input_status'), 'corpus_status': ov.get('corpus_status'),
         'benchmark_error': p['benchmark_error'], 'include_in_main': p['include_in_main'],

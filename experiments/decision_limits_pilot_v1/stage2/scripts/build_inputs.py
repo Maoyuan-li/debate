@@ -85,8 +85,14 @@ def main():
         hj = HUMAN[h['judgment']]
         ov = OVERRIDES.get(fid, {})
 
+        # spans available (gold_location quotes order == gold_sets_provisional indices; add_quotes appended)
         quotes_rec = rec['quotes']
-        quotes_all = quotes_rec[:]
+        add = [{'quote': q, 'chunks': [], 'docs': []} for q in ov.get('add_spans', [])]
+        # resolve add_spans against the corpus
+        for a in add:
+            hits = [corpus[i]['chunk_id'] for i, x in enumerate(corpus)]  # placeholder, real match below
+        quotes_all = quotes_rec[:]  # base quotes already carry chunk hits from locate_gold
+        # append any override spans, matching them against the corpus here
         import re
         def norm(s): return re.sub(r'\s+', ' ', (s or '').replace('’', "'")).strip().lower()
         for a in ov.get('add_spans', []):
@@ -94,16 +100,17 @@ def main():
             chunks = [i for i, x in enumerate(corpus) if na in norm(x['text'])]
             quotes_all.append({'quote': a, 'chunks': chunks})
 
+        # gold sets: use provisional sets, or an override mapping that can reference 'COF_CARD' (the appended span)
         prov = gold.get(fid, {}).get('sets', [])
-        span_index = {}
+        span_index = {}  # name -> idx in quotes_all
         if 'COF_CARD' in str(ov.get('gold_set_quotes', '')):
-            span_index['COF_CARD'] = len(quotes_rec)
+            span_index['COF_CARD'] = len(quotes_rec)  # first appended span
         if 'gold_set_quotes' in ov:
             setspecs = [[span_index[x] if isinstance(x, str) else x for x in s] for s in ov['gold_set_quotes']]
         else:
             setspecs = prov
 
-        direction = 'supports'
+        direction = 'supports'  # all pilot facts are support/refute-of-presence; none are gold contradictions here
         gold_sets = []
         for s in setspecs:
             evid = [resolve_quote(quotes_all, i, corpus) for i in s]
@@ -140,6 +147,7 @@ def main():
 
     (HERE / 'data').mkdir(exist_ok=True)
     (HERE / 'data/propositions.json').write_text(json.dumps(props, ensure_ascii=False, indent=1))
+    # summary
     import collections
     print('total', len(props))
     print('human_gold', collections.Counter(p['human_gold'] for p in props))

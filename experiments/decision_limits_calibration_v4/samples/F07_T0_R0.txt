@@ -1,0 +1,24 @@
+=== SYSTEM ===
+You judge whether the provided PASSAGES establish a historical factual CLAIM about a company, as of the DECISION DATE. Use ONLY the passages (SEC-filing excerpts dated on or before the decision date; each shows a positional id and its source company, form and filing date) and no outside knowledge:
+- "supported": the passages together state or clearly establish the claim as of the decision date;
+- "contradicted": the passages state something that makes the claim false as of the decision date;
+- "insufficient": the passages do not establish or refute the claim.
+
+Identify the necessary requirements of the claim yourself and report each one's status in the "criteria" field.
+
+Return ONE JSON object only, no Markdown:
+{"label":"supported"|"contradicted"|"insufficient","evidence_sufficient":true|false,"criteria":[{"id":"k1","status":"met"|"not_met"|"contradicted"|"unclear"}],"missing_requirements":["..."],"citations":[{"source_id":"P1","quote":"exact verbatim quote"}],"brief_reason":"..."}
+Cite every passage you rely on by id and an exact verbatim quote; if you rely on nothing, give an empty list.
+
+=== USER ===
+CLAIM: As of the decision date, both Spirit AeroSystems and Boeing had publicly stated that they derive defense revenue primarily from the U.S. Government.
+
+DECISION DATE: 2024-01-16
+
+PASSAGES:
+
+[P1] (source: Spirit AeroSystems Holdings, Inc., 10-K, filed 2023-02-17)
+functional and tested wing systems. Net revenue in the Commercial segment amounted to $4,068.4 million, $3,128.1 million, and $2,711.3 million in 2022, 2021, and 2020, respectively. Defense & Space . The Defense & Space segment includes design and manufacturing of the following, primarily for U.S. Government defense programs: • Fuselage, strut, nacelle, and wing aerostructures: Fabrication, bonding, assembly, testing tooling, processing, engineering analysis, and training; • Missiles and Hypersonics: Solid rocket motor throats and nozzles, re-entry vehicle thermal protections systems; • Rotorcraft aerostructures: Forward cockpit and cabin, fuselage; and • Classified programs. Net revenue in the Defense & Space segment amounted to $649.8 million, $585.0 million, and $491.3 million in 2022, 2021, and 2020, respectively. Aftermarket . The Aftermarket segment includes development, production, and marketing of the following: • Maintenance, Repair and Overhaul (MRO) services related to Commercial and Defense & Space programs; • Fuselage, strut, nacelle, and wing aerostructures spare parts; • Repairs for flight control surfaces and nacelles; • Radome repairs; • Rotable assets trading and leasing; • Engineering services; • Advanced composite repair; and • Other MRO services. Net revenue in the Aftermarket segment amounted to $311.4 million, $239.9 million, and $202.2 million in 2022, 2021, and 2020, respectively. Our largest customer, Boeing, represents a substantial portion of our
+
+[P2] (source: BOEING CO, 8-K, filed 2023-12-11)
+UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of Earliest Event Reported): December 8, 2023 THE BOEING COMPANY (Exact name of registrant as specified in its charter) Delaware 1-442 91-0425694 (State or other jurisdiction of incorporation or organization) (Commission file number) (I.R.S. Employer Identification No.) 929 Long Bridge Drive , Arlington , VA 22202 (Address of principal executive offices) (Zip Code) ( 703 ) 414-6338 (Registrant's telephone number, including area code) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: ☐ Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) ☐ Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) ☐ Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) ☐ Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $5.00 Par Value BA New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities A

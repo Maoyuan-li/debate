@@ -1,0 +1,57 @@
+{
+  "stage": "D (cross-model calibration) -- PREPARATION ONLY; status = waiting_for_model_budget",
+  "note": "GPT v4 plan section 4. No new-model calls were made. 'upload next plan' is NOT read as unlimited new-model budget authorization. New models run only after the user gives a direct, specific model + amount authorization in a Claude session.",
+  "existing_user_authorization_on_record": {
+    "model": "gpt-6.1-sol",
+    "verbatim_user_instructions_2026-12-04": ["不用核实了，直接做", "拿6.1sol跑"],
+    "scope": "run gpt-6.1-sol at a token cap with USD cost unknown; does NOT extend to other models or to raising amounts"
+  },
+  "usd_pricing": "UNAVAILABLE -- no USD unit price is recorded in the repo or .env for any endpoint; cost is reported in tokens only. A USD quote requires the user to supply per-endpoint pricing.",
+  "candidate_services": [
+    {
+      "role": "baseline",
+      "service_alias": "gpt-6.1-sol",
+      "endpoint_host": "xdcn.top (READ endpoint; third-party proxy)",
+      "status": "in use, covered by existing authorization",
+      "underlying_model_family_verified": false,
+      "family_note": "service alias only; underlying model family/version not independently verifiable via this proxy"
+    },
+    {
+      "role": "candidate_2",
+      "service_alias": "gpt-6.2-sol",
+      "endpoint_host": "api.xi-ai.cn (WP4 endpoint; third-party proxy; configured, used earlier as second_labeler)",
+      "status": "NOT authorized for this experiment; requires user authorization",
+      "underlying_model_family_verified": false,
+      "family_note": "both gpt-6.1-sol and gpt-6.2-sol are 'sol' aliases on third-party proxies; whether they are DISTINCT model families is NOT verified. Per plan section 4, aliases of the same underlying model must not be counted as different families. Treating 6.2-sol as an independent family requires verification the proxies do not provide."
+    },
+    {
+      "role": "candidate_3",
+      "service_alias": "<to be named by user>",
+      "endpoint_host": "<not configured>",
+      "status": "requires the user to provide a genuinely different-vendor endpoint + model + pricing",
+      "underlying_model_family_verified": false,
+      "family_note": "a cross-FAMILY comparison needs at least one clearly different vendor/family; none beyond the two 'sol' aliases is configured in this repo"
+    }
+  ],
+  "call_matrix_per_model": {
+    "design": "12 families x 3 units (T+/T0/T-) x 2 rules (R0/R1) x 2 byte-identical repeats = 144 calls per model",
+    "models_cap": 3,
+    "gross_cap_calls": 432,
+    "reuse": "if C-stage and D-stage share identical full_request_sha256 + model version + scorer version, gpt-6.1-sol may reuse its 36 C-stage calls; net new <= 396. Reuse is NOT counted as new independent evidence.",
+    "retries": "failed retries billed and counted separately; up to 2 retries per cell"
+  },
+  "token_estimate_not_a_price": {
+    "per_model_capacity_upper_bound_tokens": 230000,
+    "basis": "144 x (input ~1200 + output ~400); calibration inputs are small (1-2 short passages). Provider hidden reasoning tokens, failures and retries counted at real meter.",
+    "three_model_upper_bound_tokens": 690000,
+    "worst_case_with_retries_tokens": 830000
+  },
+  "budget_against_existing_caps": {
+    "mechanism_1_8M_used_v2_plus_S": 1264106,
+    "mechanism_1_8M_remaining_if_S_usage_verified": 535894,
+    "cumulative_2a_5_5M": 5500000,
+    "note": "gpt-6.1-sol portion of D draws on the shared mechanism budget; shared-corpus prior usage is NOT reset by the new directory. New models do NOT 'inherit' leftover budget to expand scope.",
+    "new_amount_requested_usd": "unknown (no unit price); user must authorize new-model spend explicitly"
+  },
+  "execution_cap_if_authorized": "to be set jointly with the user once a specific model + amount is authorized; D will not auto-start and does not block A/B/C."
+}

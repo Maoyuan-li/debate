@@ -1,0 +1,69 @@
+{
+  "source_file": "data_v06_pilot/usage.jsonl",
+  "note": "provider-reported usage only; NOT third-party billing confirmation; NO USD unit price recorded -> USD cost unknown. Empty-usage rows are errored attempts (retried); they are reported, never silently counted as 0 and never dropped.",
+  "families": {
+    "decision_limits_ping": {
+      "attempts": 1,
+      "charged_rows": 1,
+      "errored_attempts": 0,
+      "empty_usage_rows": 0,
+      "prompt_tokens": 32,
+      "completion_tokens": 17,
+      "total_tokens": 49,
+      "cached_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "dl2_stage2": {
+      "attempts": 258,
+      "charged_rows": 253,
+      "errored_attempts": 5,
+      "empty_usage_rows": 5,
+      "prompt_tokens": 1120635,
+      "completion_tokens": 22399,
+      "total_tokens": 1143034,
+      "cached_tokens": 413440,
+      "reasoning_tokens": 12029
+    },
+    "dlm2_mechanism_v2": {
+      "attempts": 105,
+      "charged_rows": 105,
+      "errored_attempts": 0,
+      "empty_usage_rows": 0,
+      "prompt_tokens": 525112,
+      "completion_tokens": 22422,
+      "total_tokens": 547534,
+      "cached_tokens": 200572,
+      "reasoning_tokens": 5977
+    },
+    "dls_experiment_S": {
+      "attempts": 158,
+      "charged_rows": 144,
+      "errored_attempts": 14,
+      "empty_usage_rows": 14,
+      "prompt_tokens": 676750,
+      "completion_tokens": 39822,
+      "total_tokens": 716572,
+      "cached_tokens": 243429,
+      "reasoning_tokens": 12528
+    }
+  },
+  "experiment_S_crosscheck": {
+    "usage_log_attempts_dls": 158,
+    "usage_log_charged_rows_dls": 144,
+    "usage_log_errored_attempts_dls": 14,
+    "runlog_final_records": 144,
+    "runlog_retry_count": 14,
+    "expected_attempts = final + retries": 158,
+    "matches": true,
+    "S_total_tokens": 716572
+  },
+  "grand_total_tokens_all_families": 2407189,
+  "grand_total_attempts": 522,
+  "mechanism_budget_1_8M": {
+    "mechanism_v2_used": 547534,
+    "experiment_S_used": 716572,
+    "mechanism_used_v2_plus_S": 1264106,
+    "mechanism_remaining_if_verified": 535894
+  },
+  "cumulative_2a_cap": 5500000
+}

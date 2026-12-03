@@ -1,0 +1,12 @@
+{"family_id": "F01", "type": "direct", "deal": "D3", "included": true, "related_to_old_root": null, "seed": 20261204}
+{"family_id": "F02", "type": "direct", "deal": "D5", "included": true, "related_to_old_root": "D5-R6 (shares chunk 58800)", "seed": 20261204}
+{"family_id": "F03", "type": "direct", "deal": "D4", "included": true, "related_to_old_root": null, "seed": 20261204}
+{"family_id": "F04", "type": "direct", "deal": "D3", "included": true, "related_to_old_root": null, "seed": 20261204}
+{"family_id": "F05", "type": "integration", "deal": "D5", "included": true, "related_to_old_root": null, "seed": 20261204}
+{"family_id": "F06", "type": "integration", "deal": "D5", "included": true, "related_to_old_root": null, "seed": 20261204}
+{"family_id": "F07", "type": "integration", "deal": "D4", "included": true, "related_to_old_root": null, "seed": 20261204}
+{"family_id": "F08", "type": "integration", "deal": "D3", "included": true, "related_to_old_root": "D3-R16 (same key fact)", "seed": 20261204}
+{"family_id": "F09", "type": "multi_req", "deal": "D4", "included": true, "related_to_old_root": null, "seed": 20261204}
+{"family_id": "F10", "type": "multi_req", "deal": "D5", "included": true, "related_to_old_root": null, "seed": 20261204}
+{"family_id": "F11", "type": "multi_req", "deal": "D5", "included": true, "related_to_old_root": null, "seed": 20261204}
+{"family_id": "F12", "type": "multi_req", "deal": "D3", "included": true, "related_to_old_root": null, "seed": 20261204}

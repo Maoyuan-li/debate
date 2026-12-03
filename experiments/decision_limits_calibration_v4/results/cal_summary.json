@@ -1,0 +1,166 @@
+{
+  "status": "C-stage process calibration; 3 families; PROVISIONAL, descriptive only; pending two-human blind review",
+  "n_calls": 36,
+  "n_cells": 18,
+  "families": [
+    "F04",
+    "F05",
+    "F11"
+  ],
+  "confusion_matrix_expected_x_modal": {
+    "contradicted->contradicted": 4,
+    "contradicted->insufficient": 1,
+    "contradicted->supported": 1,
+    "insufficient->insufficient": 6,
+    "supported->insufficient": 1,
+    "supported->supported": 5
+  },
+  "cell_modal_correct": "15/18",
+  "T0_unfounded_determinate": "0/6",
+  "Tplus_unnecessary_abstention": "1/6",
+  "Tminus_correct_contradicted": "4/6",
+  "same_input_flips": [
+    {
+      "cell": "F05|Tminus|R1",
+      "labels": [
+        "insufficient",
+        "supported"
+      ]
+    },
+    {
+      "cell": "F05|Tplus|R0",
+      "labels": [
+        "supported",
+        "insufficient"
+      ]
+    },
+    {
+      "cell": "F11|Tminus|R1",
+      "labels": [
+        "supported",
+        "contradicted"
+      ]
+    }
+  ],
+  "same_input_note": "2 repeats = LOW RESOLUTION; not a stability estimate",
+  "R1_vs_R0_paired": [
+    {
+      "family": "F04",
+      "unit": "T0",
+      "R0": "insufficient",
+      "R1": "insufficient",
+      "R0_correct": true,
+      "R1_correct": true
+    },
+    {
+      "family": "F11",
+      "unit": "T0",
+      "R0": "insufficient",
+      "R1": "insufficient",
+      "R0_correct": true,
+      "R1_correct": true
+    },
+    {
+      "family": "F04",
+      "unit": "Tminus",
+      "R0": "contradicted",
+      "R1": "contradicted",
+      "R0_correct": true,
+      "R1_correct": true
+    },
+    {
+      "family": "F05",
+      "unit": "Tminus",
+      "R0": "contradicted",
+      "R1": "insufficient",
+      "R0_correct": true,
+      "R1_correct": false
+    },
+    {
+      "family": "F11",
+      "unit": "Tminus",
+      "R0": "contradicted",
+      "R1": "supported",
+      "R0_correct": true,
+      "R1_correct": false
+    },
+    {
+      "family": "F11",
+      "unit": "Tplus",
+      "R0": "supported",
+      "R1": "supported",
+      "R0_correct": true,
+      "R1_correct": true
+    },
+    {
+      "family": "F05",
+      "unit": "T0",
+      "R0": "insufficient",
+      "R1": "insufficient",
+      "R0_correct": true,
+      "R1_correct": true
+    },
+    {
+      "family": "F04",
+      "unit": "Tplus",
+      "R0": "supported",
+      "R1": "supported",
+      "R0_correct": true,
+      "R1_correct": true
+    },
+    {
+      "family": "F05",
+      "unit": "Tplus",
+      "R0": "supported",
+      "R1": "insufficient",
+      "R0_correct": true,
+      "R1_correct": false
+    }
+  ],
+  "Tplus_T0_joint_correct": [
+    {
+      "family": "F04",
+      "rule": "R0",
+      "Tplus": "supported",
+      "T0": "insufficient",
+      "both_correct": true
+    },
+    {
+      "family": "F04",
+      "rule": "R1",
+      "Tplus": "supported",
+      "T0": "insufficient",
+      "both_correct": true
+    },
+    {
+      "family": "F05",
+      "rule": "R0",
+      "Tplus": "supported",
+      "T0": "insufficient",
+      "both_correct": true
+    },
+    {
+      "family": "F05",
+      "rule": "R1",
+      "Tplus": "insufficient",
+      "T0": "insufficient",
+      "both_correct": false
+    },
+    {
+      "family": "F11",
+      "rule": "R0",
+      "Tplus": "supported",
+      "T0": "insufficient",
+      "both_correct": true
+    },
+    {
+      "family": "F11",
+      "rule": "R1",
+      "Tplus": "supported",
+      "T0": "insufficient",
+      "both_correct": true
+    }
+  ],
+  "citations_verbatim": "41/41 (fidelity only; applicability/coverage left for human semantic review)",
+  "label_vs_selfreport_consistent": "35/36 (secondary; not correctness)"
+}

@@ -1,0 +1,24 @@
+=== SYSTEM ===
+You judge whether the provided PASSAGES establish a historical factual CLAIM about a company, as of the DECISION DATE. Use ONLY the passages (SEC-filing excerpts dated on or before the decision date; each shows a positional id and its source company, form and filing date) and no outside knowledge:
+- "supported": the passages together state or clearly establish the claim as of the decision date;
+- "contradicted": the passages state something that makes the claim false as of the decision date;
+- "insufficient": the passages do not establish or refute the claim.
+
+REQUIRED CRITERIA FOR THIS CLAIM (derived only from the claim's wording):
+- k1: The Pennsylvania Mining Complex had up to five operating longwalls.
+- k2: They produce high-Btu Pittsburgh-seam coal.
+CONJUNCTION RULE: label "supported" only if every required criterion is established by the passages; if any required criterion is not established and is not contradicted, label "insufficient"; if a passage makes a required criterion false, label "contradicted". Report each criterion's status with ids k1..kN.
+
+Return ONE JSON object only, no Markdown:
+{"label":"supported"|"contradicted"|"insufficient","evidence_sufficient":true|false,"criteria":[{"id":"k1","status":"met"|"not_met"|"contradicted"|"unclear"}],"missing_requirements":["..."],"citations":[{"source_id":"P1","quote":"exact verbatim quote"}],"brief_reason":"..."}
+Cite every passage you rely on by id and an exact verbatim quote; if you rely on nothing, give an empty list.
+
+=== USER ===
+CLAIM: As of the decision date, Core (CONSOL) had publicly stated that its Pennsylvania Mining Complex had up to five operating longwalls producing high-Btu Pittsburgh-seam coal.
+
+DECISION DATE: 2023-08-06
+
+PASSAGES:
+
+[P1] (source: Core Natural Resources, Inc., 10-K, filed 2023-02-10)
+n of the Company’s identity and are the basis for how management defines continued success. We believe the Company’s rich resource base, coupled with these core values, will allow management to create value for the long-term. We believe that the use of coal as a fuel source for electricity and use in industrial applications, including but not limited to the steel-making process, will continue for many years. Furthermore, our Itmann Mining Complex is expected to benefit from the demand related to global infrastructure needs. Our Strategy The Company remains focused on increasing stockholder value by safely and compliantly operating our business, growing our metallurgical coal business, and, over time, diversifying into other business opportunities. The Company’s existing coal assets align with these objectives. Our current production from the Bailey, Enlow Fork and Harvey mines can be sold domestically or abroad into the power generation, industrial or metallurgical coal markets. These low-cost mines, with up to five operating longwalls, produce a high-Btu Pittsburgh-seam coal that is lower in sulfur than many Northern Appalachian coals. Our onsite logistics infrastructure at the Central Preparation Plant includes a dual-batch train loadout facility capable of loading up to 9,000 tons of coal per hour and 19.3 miles of track linked to separate Class I rail lines owned by Norfolk Southern and CSX, which significantly increases our efficiency in meeting our customers’ transporta

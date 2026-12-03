@@ -1,0 +1,218 @@
+{
+  "Bbd429169": {
+    "family_id": "F01",
+    "unit": "Tplus",
+    "expected_provisional": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "B335f1bd3": {
+    "family_id": "F01",
+    "unit": "T0",
+    "expected_provisional": "insufficient",
+    "claude_prefill_is_not_human_review": true
+  },
+  "B8e63e938": {
+    "family_id": "F01",
+    "unit": "Tminus",
+    "expected_provisional": "contradicted",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Ba5e3d14e": {
+    "family_id": "F02",
+    "unit": "Tplus",
+    "expected_provisional": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Bd42ae501": {
+    "family_id": "F02",
+    "unit": "T0",
+    "expected_provisional": "insufficient",
+    "claude_prefill_is_not_human_review": true
+  },
+  "B5f7bc703": {
+    "family_id": "F02",
+    "unit": "Tminus",
+    "expected_provisional": "contradicted",
+    "claude_prefill_is_not_human_review": true
+  },
+  "B7e15adf2": {
+    "family_id": "F03",
+    "unit": "Tplus",
+    "expected_provisional": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "B9eea9d63": {
+    "family_id": "F03",
+    "unit": "T0",
+    "expected_provisional": "insufficient",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Be0b2f340": {
+    "family_id": "F03",
+    "unit": "Tminus",
+    "expected_provisional": "contradicted",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Bbdf727d6": {
+    "family_id": "F04",
+    "unit": "Tplus",
+    "expected_provisional": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "B3d5cf75e": {
+    "family_id": "F04",
+    "unit": "T0",
+    "expected_provisional": "insufficient",
+    "claude_prefill_is_not_human_review": true
+  },
+  "B1973f7cb": {
+    "family_id": "F04",
+    "unit": "Tminus",
+    "expected_provisional": "contradicted",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Bd1cc89db": {
+    "family_id": "F05",
+    "unit": "Tplus",
+    "expected_provisional": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Be3b434b1": {
+    "family_id": "F05",
+    "unit": "T0",
+    "expected_provisional": "insufficient",
+    "claude_prefill_is_not_human_review": true
+  },
+  "B02a2feee": {
+    "family_id": "F05",
+    "unit": "Tminus",
+    "expected_provisional": "contradicted",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Bbee49c64": {
+    "family_id": "F06",
+    "unit": "Tplus",
+    "expected_provisional": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "B94174a1c": {
+    "family_id": "F06",
+    "unit": "T0",
+    "expected_provisional": "insufficient",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Bb316b6d3": {
+    "family_id": "F06",
+    "unit": "Tminus",
+    "expected_provisional": "contradicted",
+    "claude_prefill_is_not_human_review": true
+  },
+  "B619b845a": {
+    "family_id": "F07",
+    "unit": "Tplus",
+    "expected_provisional": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Bf594cb59": {
+    "family_id": "F07",
+    "unit": "T0",
+    "expected_provisional": "insufficient",
+    "claude_prefill_is_not_human_review": true
+  },
+  "B9286c27f": {
+    "family_id": "F07",
+    "unit": "Tminus",
+    "expected_provisional": "contradicted",
+    "claude_prefill_is_not_human_review": true
+  },
+  "B77ba4273": {
+    "family_id": "F08",
+    "unit": "Tplus",
+    "expected_provisional": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Bfd3d341e": {
+    "family_id": "F08",
+    "unit": "T0",
+    "expected_provisional": "insufficient",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Ba12a650f": {
+    "family_id": "F08",
+    "unit": "Tminus",
+    "expected_provisional": "contradicted",
+    "claude_prefill_is_not_human_review": true
+  },
+  "B403ebd55": {
+    "family_id": "F09",
+    "unit": "Tplus",
+    "expected_provisional": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Ba2cd5025": {
+    "family_id": "F09",
+    "unit": "T0",
+    "expected_provisional": "insufficient",
+    "claude_prefill_is_not_human_review": true
+  },
+  "B928eb23b": {
+    "family_id": "F09",
+    "unit": "Tminus",
+    "expected_provisional": "contradicted",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Bbceb746e": {
+    "family_id": "F10",
+    "unit": "Tplus",
+    "expected_provisional": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "B8d390e79": {
+    "family_id": "F10",
+    "unit": "T0",
+    "expected_provisional": "insufficient",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Bc984a53e": {
+    "family_id": "F10",
+    "unit": "Tminus",
+    "expected_provisional": "contradicted",
+    "claude_prefill_is_not_human_review": true
+  },
+  "B257593fa": {
+    "family_id": "F11",
+    "unit": "Tplus",
+    "expected_provisional": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Babd6362b": {
+    "family_id": "F11",
+    "unit": "T0",
+    "expected_provisional": "insufficient",
+    "claude_prefill_is_not_human_review": true
+  },
+  "B5aa81d13": {
+    "family_id": "F11",
+    "unit": "Tminus",
+    "expected_provisional": "contradicted",
+    "claude_prefill_is_not_human_review": true
+  },
+  "B85374578": {
+    "family_id": "F12",
+    "unit": "Tplus",
+    "expected_provisional": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Ba29ab392": {
+    "family_id": "F12",
+    "unit": "T0",
+    "expected_provisional": "insufficient",
+    "claude_prefill_is_not_human_review": true
+  },
+  "B0c417452": {
+    "family_id": "F12",
+    "unit": "Tminus",
+    "expected_provisional": "contradicted",
+    "claude_prefill_is_not_human_review": true
+  }
+}

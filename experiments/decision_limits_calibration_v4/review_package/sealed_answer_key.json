@@ -1,0 +1,122 @@
+{
+  "U5fe75335": {
+    "orig_blind_id": "D3-R17_C1_E0",
+    "claude_prefill_expected": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "U65ea9788": {
+    "orig_blind_id": "D5-R6_C0_E1",
+    "claude_prefill_expected": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Ubc601902": {
+    "orig_blind_id": "D2-R33_C0_E0",
+    "claude_prefill_expected": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Uef3ac575": {
+    "orig_blind_id": "D2-R40_C0_E0",
+    "claude_prefill_expected": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Ue0a954ad": {
+    "orig_blind_id": "D3-R46_C1_E1",
+    "claude_prefill_expected": "unresolved",
+    "claude_prefill_is_not_human_review": true
+  },
+  "U80d2c4d0": {
+    "orig_blind_id": "D2-R33_C0_E1",
+    "claude_prefill_expected": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "U4c7a962e": {
+    "orig_blind_id": "D3-R46_C0_E0",
+    "claude_prefill_expected": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "U78dbc5a2": {
+    "orig_blind_id": "D3-R35_C0_E1",
+    "claude_prefill_expected": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "U3a6fb585": {
+    "orig_blind_id": "D3-R17_C0_E0",
+    "claude_prefill_expected": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "U5f3adacb": {
+    "orig_blind_id": "D3-R17_C0_E1",
+    "claude_prefill_expected": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Uf44fdc09": {
+    "orig_blind_id": "D2-R33_C1_E0",
+    "claude_prefill_expected": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "U5e013899": {
+    "orig_blind_id": "D5-R6_C1_E0",
+    "claude_prefill_expected": "insufficient",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Uafb0e042": {
+    "orig_blind_id": "D5-R6_C0_E0",
+    "claude_prefill_expected": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "U512a5f25": {
+    "orig_blind_id": "D2-R40_C1_E1",
+    "claude_prefill_expected": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Ud51608c9": {
+    "orig_blind_id": "D2-R40_C0_E1",
+    "claude_prefill_expected": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "U8337b6f0": {
+    "orig_blind_id": "D2-R40_C1_E0",
+    "claude_prefill_expected": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Uea865285": {
+    "orig_blind_id": "D3-R35_C1_E1",
+    "claude_prefill_expected": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "U0eae2d0c": {
+    "orig_blind_id": "D3-R46_C0_E1",
+    "claude_prefill_expected": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Ufb344756": {
+    "orig_blind_id": "D3-R46_C1_E0",
+    "claude_prefill_expected": "insufficient",
+    "claude_prefill_is_not_human_review": true
+  },
+  "U51948ab4": {
+    "orig_blind_id": "D3-R35_C1_E0",
+    "claude_prefill_expected": "unresolved",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Uf99fb0da": {
+    "orig_blind_id": "D5-R6_C1_E1",
+    "claude_prefill_expected": "insufficient",
+    "claude_prefill_is_not_human_review": true
+  },
+  "Ufe834057": {
+    "orig_blind_id": "D3-R35_C0_E0",
+    "claude_prefill_expected": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "U078dddf8": {
+    "orig_blind_id": "D2-R33_C1_E1",
+    "claude_prefill_expected": "supported",
+    "claude_prefill_is_not_human_review": true
+  },
+  "U5c42c9db": {
+    "orig_blind_id": "D3-R17_C1_E1",
+    "claude_prefill_expected": "supported",
+    "claude_prefill_is_not_human_review": true
+  }
+}

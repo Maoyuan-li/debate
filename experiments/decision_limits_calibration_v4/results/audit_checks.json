@@ -1,0 +1,56 @@
+{
+  "section_5_2_checks": {
+    "no_answer_or_evidence_status_hint_in_prompt": {
+      "pass": false,
+      "failures": [
+        "D5-R6|C1|R1|* : checklist k3 states 'no disclosure found ... UNSUPPORTED'",
+        "D3-R46|C1|R1|* : checklist notes 'fast-growing has no threshold ... evaluative/underspecified'"
+      ],
+      "note": "these cells cannot test autonomous gap detection; marked exploratory, excluded from clean R1 effect"
+    },
+    "R0_is_truly_neutral_filler": {
+      "pass": false,
+      "note": "R0 note included 'read every passage', 'do not infer facts not written', 'treat each passage independently' -> substantive process/judging instructions, not neutral. v4 B-stage R0 is fixed to share identical task rules."
+    },
+    "checklist_semantics_match_claim": {
+      "pass": false,
+      "failures": [
+        "D3-R35|C1|R1|* : added 'broader than the single misclassification'; original 'including' does not uniquely require a second independent problem -> possible semantic change"
+      ],
+      "note": "re-examine R35 C1 wording in v4"
+    },
+    "three_labels_present_in_expected": {
+      "pass": false,
+      "note": "S expected labels are only supported/insufficient/unresolved; NO 'contradicted' unit exists. v4 B-stage adds T- (contradicted) units so all three labels are testable."
+    },
+    "blind_package_has_no_prefilled_answer_or_condition_key": {
+      "pass": false,
+      "note": "v3 adjudication_blind.jsonl embedded claude_prefill_expected, C/E in blind_id, and evidence-insufficiency hints inside criteria -> NOT a valid blind UI. Fixed here: reviewer_units.jsonl + sealed_answer_key.json."
+    },
+    "control_C0_C1_logical_equivalence_proven": {
+      "pass": false,
+      "note": "D2-R33 / D3-R17 C0 vs C1 equivalence was asserted, not proven; claim retracted."
+    },
+    "full_request_hash_recomputes": {
+      "pass": true,
+      "note": "48 distinct full_request_sha256; recomputable from manifest system+user+model+params."
+    },
+    "usage_includes_all_retries": {
+      "pass": true,
+      "note": "usage_all.jsonl: dls_ 158 attempts = 144 final + 14 retries; empty-usage rows kept."
+    },
+    "citation_id_mapping_correct": {
+      "pass": true,
+      "note": "P-id->chunk mapping from passage_order; 259/260 verbatim (fidelity only, not applicability)."
+    }
+  },
+  "retractions": [
+    "RETRACT: '0/48 over-acceptance => model will not fabricate support'. 38/48 cells expected supported; the insufficient/unresolved-expected cells are exactly the prompt-impure exploratory C1 cells; no clean opportunity to fabricate was presented. unresolved is NOT counted as insufficient.",
+    "RETRACT: 'H2 cleanly refuted / checklist ineffective'. KEEP only: 'this round did not observe R1 reducing label flips' (R0/R1 each 4/72 differing replicate-pairs; descriptive diff 0). Prompt impurity + small n remain.",
+    "RETRACT (soften): 'R17 instability is a reasonable reflection of ambiguity, not randomness' is an unidentified causal claim; retain competing explanations (evidence ambiguity, information repetition, judgment threshold, service params, routing).",
+    "CLARIFY: 34/38 modal-correct counts 4 deviating CONDITIONS (all D3-R17), not 4 calls. All labels provisional.",
+    "CLARIFY: cross-round 'narrowing fixed over-abstention' is confounded: S R35 E0 changed material vs v2, so claim AND material both changed; report as a NEW-condition observation, not a clean claim-only effect.",
+    "CLARIFY: citation 259/260 and self-report/label 144/144 are fidelity/consistency only, NOT correctness or subject/event/period applicability or full-requirement coverage."
+  ],
+  "positive_result_kept": "three diagnostic roots' C0: 36 supported outputs (stable); retained as a positive observation, provisional."
+}

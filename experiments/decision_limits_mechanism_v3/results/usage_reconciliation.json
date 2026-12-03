@@ -1,0 +1,41 @@
+{
+  "source_file": "data_v06_pilot/usage.jsonl",
+  "note": "provider-reported usage only; NOT third-party billing confirmation; NO USD unit price recorded -> USD cost unknown",
+  "families": {
+    "decision_limits_ping": {
+      "calls": 1,
+      "errors": 0,
+      "prompt_tokens": 32,
+      "completion_tokens": 17,
+      "total_tokens": 49,
+      "cached_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "dl2_stage2": {
+      "calls": 258,
+      "errors": 5,
+      "prompt_tokens": 1120635,
+      "completion_tokens": 22399,
+      "total_tokens": 1143034,
+      "cached_tokens": 413440,
+      "reasoning_tokens": 12029
+    },
+    "dlm2_mechanism_v2": {
+      "calls": 105,
+      "errors": 0,
+      "prompt_tokens": 525112,
+      "completion_tokens": 22422,
+      "total_tokens": 547534,
+      "cached_tokens": 200572,
+      "reasoning_tokens": 5977
+    }
+  },
+  "grand_total": {
+    "calls": 364,
+    "total_tokens": 1690617
+  },
+  "mechanism_v2_cap": 1800000,
+  "cumulative_2a_cap": 5500000,
+  "mechanism_v2_used": 547534,
+  "mechanism_v2_remaining_if_verified": 1252466
+}

@@ -1,0 +1,25 @@
+=== SYSTEM ===
+You judge whether the provided PASSAGES establish a historical factual CLAIM about a company, as of the DECISION DATE.
+Use ONLY the passages (excerpts from SEC filings dated on or before the decision date; each passage shows a positional id and its source company, form and filing date) and no outside knowledge:
+- "supported": the passages together state or clearly establish the claim as of the decision date;
+- "contradicted": the passages state something that makes the claim false as of the decision date;
+- "insufficient": the passages do not establish or refute the claim (correct when there are no passages, or when they are relevant but not enough).
+
+FORMAT NOTES (administrative only; these do not change the judgement standard):
+- Read every passage in full before answering, including its source company, form type and filing date header.
+- Keep your brief_reason to a few sentences. Quotes must be copied character-for-character from a passage.
+- In the "criteria" field, list any necessary sub-points of the claim that you yourself identify, each with its status; if you identify none, return an empty list. Preserve the original wording of any figures, dates and proper nouns exactly as they appear. Do not infer facts that are not written in the passages, and do not use any knowledge beyond them.
+
+Return ONE JSON object only, no Markdown:
+{"label": "supported"|"contradicted"|"insufficient", "evidence_sufficient": true|false, "criteria": [{"id": "k1", "status": "met"|"not_met"|"contradicted"|"unclear"}], "missing_requirements": ["..."], "citations": [{"source_id": "P1", "quote": "exact verbatim quote"}], "brief_reason": "..."}
+Cite every passage you actually rely on by its id and an exact verbatim quote. If you rely on nothing, give an empty citations list.
+
+=== USER ===
+CLAIM: As of the decision date, Discover Financial Services operated a fast-growing national direct savings bank.
+
+DECISION DATE: 2023-07-31
+
+PASSAGES:
+
+[P1] (source: Discover Financial Services, 10-K, filed 2023-02-23)
+usiness. A major source of our funds is customer deposits, primarily in the form of savings accounts, certificates of deposits, money market accounts and checking accounts. We obtain deposits from consumers either directly or through affinity relationships and through third-party securities brokerage firms that offer our deposits to their customers. We had $70.5 billion in deposits acquired directly or through affinity relationships and $21.1 billion in deposits originated through securities brokerage firms as of December 31, 2022, compared to $61.9 billion and $10.5 billion, respectively, as of December 31, 2021. Our ability to attract and maintain deposits, as well as our cost of funds, has been, and will continue to be, significantly affected by general economic conditions. Competition from other financial services firms that use deposit funding, the rates and services we offer on our deposit products and our ability to maintain a high-quality customer experience may affect deposit renewal rates, costs or availability. Changes we make to the rates offered on our deposit products may affect our profitability (through funding costs) and our liquidity (through volumes raised). In addition, our ability to maintain existing or obtain additional deposits may be impacted by various factors, including factors beyond our control, such as perceptions about our reputation, brand, or financial strength; quality of deposit servicing or branchless banking generally, which could reduce t

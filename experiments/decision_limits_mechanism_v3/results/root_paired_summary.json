@@ -1,0 +1,682 @@
+{
+  "n_calls": 144,
+  "n_cells_with_runs": 48,
+  "complete_cells_3reps": 48,
+  "metric1_same_input_inconsistency": {
+    "cells_with_any_flip": [
+      {
+        "cell": "D3-R17|C1|R1|E1",
+        "labels": [
+          "insufficient",
+          "insufficient",
+          "supported"
+        ]
+      },
+      {
+        "cell": "D3-R17|C1|R0|E1",
+        "labels": [
+          "supported",
+          "supported",
+          "insufficient"
+        ]
+      },
+      {
+        "cell": "D3-R17|C1|R0|E0",
+        "labels": [
+          "supported",
+          "supported",
+          "insufficient"
+        ]
+      },
+      {
+        "cell": "D3-R17|C1|R1|E0",
+        "labels": [
+          "insufficient",
+          "supported",
+          "supported"
+        ]
+      }
+    ],
+    "mean_cell_flip_rate": 0.056,
+    "R0_vs_R1": [
+      {
+        "root": "D2-R33",
+        "C": "C0",
+        "E": "E0",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "R1_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "adjudicable": true
+      },
+      {
+        "root": "D2-R33",
+        "C": "C0",
+        "E": "E1",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "R1_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "adjudicable": true
+      },
+      {
+        "root": "D2-R33",
+        "C": "C1",
+        "E": "E0",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "R1_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "adjudicable": true
+      },
+      {
+        "root": "D2-R33",
+        "C": "C1",
+        "E": "E1",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "R1_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "adjudicable": true
+      },
+      {
+        "root": "D2-R40",
+        "C": "C0",
+        "E": "E0",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "R1_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "adjudicable": true
+      },
+      {
+        "root": "D2-R40",
+        "C": "C0",
+        "E": "E1",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "R1_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "adjudicable": true
+      },
+      {
+        "root": "D2-R40",
+        "C": "C1",
+        "E": "E0",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "R1_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "adjudicable": true
+      },
+      {
+        "root": "D2-R40",
+        "C": "C1",
+        "E": "E1",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "R1_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "adjudicable": true
+      },
+      {
+        "root": "D3-R17",
+        "C": "C0",
+        "E": "E0",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "R1_labels": [
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "adjudicable": true
+      },
+      {
+        "root": "D3-R17",
+        "C": "C0",
+        "E": "E1",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "R1_labels": [
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "adjudicable": true
+      },
+      {
+        "root": "D3-R17",
+        "C": "C1",
+        "E": "E0",
+        "R0_flip": 0.6666666666666666,
+        "R1_flip": 0.6666666666666666,
+        "R0_labels": [
+          "supported",
+          "supported",
+          "insufficient"
+        ],
+        "R1_labels": [
+          "insufficient",
+          "supported",
+          "supported"
+        ],
+        "adjudicable": true
+      },
+      {
+        "root": "D3-R17",
+        "C": "C1",
+        "E": "E1",
+        "R0_flip": 0.6666666666666666,
+        "R1_flip": 0.6666666666666666,
+        "R0_labels": [
+          "supported",
+          "supported",
+          "insufficient"
+        ],
+        "R1_labels": [
+          "insufficient",
+          "insufficient",
+          "supported"
+        ],
+        "adjudicable": true
+      },
+      {
+        "root": "D3-R35",
+        "C": "C0",
+        "E": "E0",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "R1_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "adjudicable": true
+      },
+      {
+        "root": "D3-R35",
+        "C": "C0",
+        "E": "E1",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "R1_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "adjudicable": true
+      },
+      {
+        "root": "D3-R35",
+        "C": "C1",
+        "E": "E0",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "R1_labels": [
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "adjudicable": false
+      },
+      {
+        "root": "D3-R35",
+        "C": "C1",
+        "E": "E1",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "R1_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "adjudicable": true
+      },
+      {
+        "root": "D3-R46",
+        "C": "C0",
+        "E": "E0",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "R1_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "adjudicable": true
+      },
+      {
+        "root": "D3-R46",
+        "C": "C0",
+        "E": "E1",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "R1_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "adjudicable": true
+      },
+      {
+        "root": "D3-R46",
+        "C": "C1",
+        "E": "E0",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "R1_labels": [
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "adjudicable": false
+      },
+      {
+        "root": "D3-R46",
+        "C": "C1",
+        "E": "E1",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "R1_labels": [
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "adjudicable": false
+      },
+      {
+        "root": "D5-R6",
+        "C": "C0",
+        "E": "E0",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "R1_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "adjudicable": true
+      },
+      {
+        "root": "D5-R6",
+        "C": "C0",
+        "E": "E1",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "R1_labels": [
+          "supported",
+          "supported",
+          "supported"
+        ],
+        "adjudicable": true
+      },
+      {
+        "root": "D5-R6",
+        "C": "C1",
+        "E": "E0",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "R1_labels": [
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "adjudicable": false
+      },
+      {
+        "root": "D5-R6",
+        "C": "C1",
+        "E": "E1",
+        "R0_flip": 0.0,
+        "R1_flip": 0.0,
+        "R0_labels": [
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "R1_labels": [
+          "insufficient",
+          "insufficient",
+          "insufficient"
+        ],
+        "adjudicable": false
+      }
+    ]
+  },
+  "metric2_correctness_provisional": {
+    "adjudicable_cells": 38,
+    "modal_correct": 34,
+    "unnecessary_abstention": 4,
+    "over_acceptance_all_cells": 0
+  },
+  "metric3_corroboration": [
+    {
+      "root": "D2-R33",
+      "C": "C0",
+      "R": "R0",
+      "E0_modal": "supported",
+      "E1_modal": "supported",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D2-R33",
+      "C": "C0",
+      "R": "R1",
+      "E0_modal": "supported",
+      "E1_modal": "supported",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D2-R33",
+      "C": "C1",
+      "R": "R0",
+      "E0_modal": "supported",
+      "E1_modal": "supported",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D2-R33",
+      "C": "C1",
+      "R": "R1",
+      "E0_modal": "supported",
+      "E1_modal": "supported",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D2-R40",
+      "C": "C0",
+      "R": "R0",
+      "E0_modal": "supported",
+      "E1_modal": "supported",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D2-R40",
+      "C": "C0",
+      "R": "R1",
+      "E0_modal": "supported",
+      "E1_modal": "supported",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D2-R40",
+      "C": "C1",
+      "R": "R0",
+      "E0_modal": "supported",
+      "E1_modal": "supported",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D2-R40",
+      "C": "C1",
+      "R": "R1",
+      "E0_modal": "supported",
+      "E1_modal": "supported",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D3-R17",
+      "C": "C0",
+      "R": "R0",
+      "E0_modal": "supported",
+      "E1_modal": "insufficient",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D3-R17",
+      "C": "C0",
+      "R": "R1",
+      "E0_modal": "insufficient",
+      "E1_modal": "insufficient",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D3-R17",
+      "C": "C1",
+      "R": "R0",
+      "E0_modal": "supported",
+      "E1_modal": "supported",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D3-R17",
+      "C": "C1",
+      "R": "R1",
+      "E0_modal": "supported",
+      "E1_modal": "insufficient",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D3-R35",
+      "C": "C0",
+      "R": "R0",
+      "E0_modal": "supported",
+      "E1_modal": "supported",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D3-R35",
+      "C": "C0",
+      "R": "R1",
+      "E0_modal": "supported",
+      "E1_modal": "supported",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D3-R35",
+      "C": "C1",
+      "R": "R0",
+      "E0_modal": "insufficient",
+      "E1_modal": "supported",
+      "moved_insuf_to_support": true
+    },
+    {
+      "root": "D3-R35",
+      "C": "C1",
+      "R": "R1",
+      "E0_modal": "insufficient",
+      "E1_modal": "supported",
+      "moved_insuf_to_support": true
+    },
+    {
+      "root": "D3-R46",
+      "C": "C0",
+      "R": "R0",
+      "E0_modal": "supported",
+      "E1_modal": "supported",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D3-R46",
+      "C": "C0",
+      "R": "R1",
+      "E0_modal": "supported",
+      "E1_modal": "supported",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D3-R46",
+      "C": "C1",
+      "R": "R0",
+      "E0_modal": "insufficient",
+      "E1_modal": "insufficient",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D3-R46",
+      "C": "C1",
+      "R": "R1",
+      "E0_modal": "insufficient",
+      "E1_modal": "insufficient",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D5-R6",
+      "C": "C0",
+      "R": "R0",
+      "E0_modal": "supported",
+      "E1_modal": "supported",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D5-R6",
+      "C": "C0",
+      "R": "R1",
+      "E0_modal": "supported",
+      "E1_modal": "supported",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D5-R6",
+      "C": "C1",
+      "R": "R0",
+      "E0_modal": "insufficient",
+      "E1_modal": "insufficient",
+      "moved_insuf_to_support": false
+    },
+    {
+      "root": "D5-R6",
+      "C": "C1",
+      "R": "R1",
+      "E0_modal": "insufficient",
+      "E1_modal": "insufficient",
+      "moved_insuf_to_support": false
+    }
+  ],
+  "metric4_citations": {
+    "total_cites": 260,
+    "verbatim_ok": 259,
+    "self_report_consistency_n": 144,
+    "self_report_consistent": 144
+  }
+}

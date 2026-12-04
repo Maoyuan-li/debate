@@ -1,0 +1,57 @@
+{
+  "authorizations": [
+    {
+      "name": "mechanism_total",
+      "scope": "shared mechanism experiments (v2 + S + C)",
+      "total": 1800000,
+      "used": 1452483,
+      "used_breakdown": {
+        "v2_dlm2": 547534,
+        "S_dls": 716572,
+        "C_dlc": 188377
+      },
+      "reserved": 0,
+      "remaining": 347517,
+      "cumulative": true
+    },
+    {
+      "name": "C_stage_subcap",
+      "scope": "C calibration stage incl. retries (v4 plan section 3)",
+      "total": 300000,
+      "used": 188377,
+      "reserved": 0,
+      "remaining": 111623,
+      "cumulative": true,
+      "note": "a renamed repair rerun is STILL the C stage; it does NOT get a fresh 300k."
+    },
+    {
+      "name": "cumulative_2a_cap",
+      "scope": "stage-2a cumulative ceiling (context)",
+      "total": 5500000,
+      "used_context": {
+        "dl2_stage2": 1143034
+      },
+      "remaining": "not the binding cap here"
+    }
+  ],
+  "user_direct_authorization_on_record": {
+    "model": "gpt-6.1-sol",
+    "verbatim_2026-12-04": [
+      "不用核实了，直接做",
+      "拿6.1sol跑"
+    ],
+    "scope": "run gpt-6.1-sol at a token cap, USD unknown; does NOT raise any cap and does NOT extend to other models.",
+    "note": "a Claude paraphrase is NOT user authorization; cited verbatim here, not re-requested."
+  },
+  "binding_usable_budget": {
+    "mechanism_remaining": 347517,
+    "C_subcap_remaining": 111623,
+    "usable = min": 111623,
+    "unknown_usage_reserve": "subtract a conservative hold before committing; not yet applied here"
+  },
+  "planning_means_not_a_price": {
+    "per_call_mean": 5232.7,
+    "per_call_observed_max": 19436,
+    "usd_unit_price": "UNAVAILABLE -> cost in tokens only"
+  }
+}

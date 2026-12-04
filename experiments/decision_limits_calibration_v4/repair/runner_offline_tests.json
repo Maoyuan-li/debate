@@ -1,0 +1,28 @@
+{
+  "T1_no_request_when_insufficient": {
+    "status": "PASS",
+    "llm_calls": 0,
+    "usable": 1000
+  },
+  "T2_recheck_before_retry": {
+    "status": "PASS",
+    "llm_calls": 2,
+    "reservations": 2
+  },
+  "T3_unknown_usage_not_zeroed": {
+    "status": "PASS",
+    "spent": 15000,
+    "unknown_holds": 3
+  },
+  "T4_settle_releases_and_books": {
+    "status": "PASS",
+    "spent": 4300,
+    "reserved": 0
+  },
+  "T5_resumable_no_double_charge": {
+    "status": "PASS",
+    "reloaded_spent": 4300,
+    "second_llm_calls": 0
+  },
+  "_note": "All tests use MockLLM; NO real/paid request was issued. These verify reservation behaviour only."
+}

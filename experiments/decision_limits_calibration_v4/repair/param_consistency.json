@@ -1,0 +1,20 @@
+{
+  "scope": "18 executed C cells x 2 repeats = 36 runlog rows (original run).",
+  "method": "de-keyed build_request() reconstructs the exact outbound body offline; compared to manifest params and runlog hash.",
+  "outbound_params_consistent": true,
+  "n_rows_checked": 36,
+  "n_consistent": 36,
+  "mismatches": [],
+  "verified": {
+    "temperature": "0 (manifest + outbound body agree)",
+    "max_tokens": "manifest max_output_tokens=1200 maps to outbound body max_tokens=1200 (same value, different key name)",
+    "model_requested": "gpt-6.1-sol",
+    "endpoint": "read",
+    "full_request_sha256": "manifest == runlog for every executed cell; recomputable from recorded canonical fields"
+  },
+  "known_gaps_not_waiting_for_human": {
+    "returned_model_field": "the OLD runlog recorded the REQUESTED model only; the service-RETURNED model field was NOT captured -> it is 'unavailable' for the old run. The de-keyed wrapper now logs requested_model vs returned_model separately; any future run must record both. This is an engineering gap, not a human-review item.",
+    "actual_vs_logged": "the original runner logged the recorded params object, not an independent capture of the bytes on the wire; build_request shows what call() constructs, but a true wire capture still requires a logged outbound payload from a real run. Marked for the next real run, NOT claimed as already proven.",
+    "service_alias_identity": "gpt-6.1-sol / gpt-6.2-sol are proxy 'sol' aliases; underlying model family is NOT provable from the proxy. Any cross-alias comparison is labelled a 'service comparison', never two families."
+  }
+}

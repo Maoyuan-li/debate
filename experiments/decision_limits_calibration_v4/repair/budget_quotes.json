@@ -1,0 +1,30 @@
+{
+  "no_call_made_this_round": true,
+  "usable_budget_tokens": 111623,
+  "quote_A_full_36_paired_rerun": {
+    "design": "re-run all 18 executed C cells under v2 x 2 repeats = 36 calls (full T+/T0/T- x R0/R1 x 2 structure for F04/F05/F11).",
+    "estimated_new_tokens_mean": 188377,
+    "estimated_new_tokens_conservative": 699696,
+    "C_used_so_far": 188377,
+    "old_plus_new_vs_subcap": {
+      "sum": 376754,
+      "C_subcap": 300000,
+      "exceeds_subcap": true,
+      "subcap_topup_needed_tokens": 76754
+    },
+    "requires": "an explicit user sub-cap top-up (>= ~76754 tokens, plus a retry/unknown reserve); does NOT fit the current C sub-cap.",
+    "will_run": false
+  },
+  "quote_B_within_balance_process_acceptance": {
+    "design": "keep a chosen family's full T+/T0/T- x R0/R1 x 2 structure (12 calls/family); size to the usable balance under a CONSERVATIVE per-call reserve.",
+    "per_call_reserve_used": 19436,
+    "usable_budget": 111623,
+    "families_that_fit_conservative": 0,
+    "families_that_fit_mean": 1,
+    "calls_if_1_families": 12,
+    "est_tokens_conservative": 233232,
+    "claim_scope": "engineering-behaviour check ONLY; does NOT claim three-task coverage or any statistical conclusion.",
+    "will_run": false
+  },
+  "note": "usable = min of applicable caps = 111623. Means are planning only; no plan is guaranteed under cap. No cap is raised by this file; a top-up or any cross-model run needs explicit user model+amount authorization."
+}

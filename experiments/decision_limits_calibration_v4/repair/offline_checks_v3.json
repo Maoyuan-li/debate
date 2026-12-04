@@ -1,0 +1,85 @@
+{
+  "C1_tminus_no_tplus_reuse": {
+    "status": "PASS",
+    "offending": []
+  },
+  "C2_variant_token_in_tminus_criteria": {
+    "status": "PASS",
+    "offending": []
+  },
+  "C3_refute_anchor_in_tminus_passage_body": {
+    "status": "PASS",
+    "offending": [],
+    "note": "checked PASSAGE bodies only (parsed by source_id), not the whole user block."
+  },
+  "C4_t0_directed_removal_body_scope": {
+    "status": "PASS",
+    "offending": [],
+    "note": "v2 bug fixed: searched passage bodies by source_id, not the whole user (which contained the claim). Lexical absence only; 'no alternative sufficient evidence' is a HUMAN-review item (see adjudication_protocol)."
+  },
+  "C5_hashes_distinct_and_recomputable": {
+    "status": "PASS",
+    "n": 72
+  },
+  "C6_conjunction_precedence_text": {
+    "status": "PASS",
+    "offending": []
+  },
+  "C7_negative_tests_shared_fn": {
+    "status": "PASS",
+    "cases": {
+      "wrong_passage": {
+        "ok": false,
+        "expect": false
+      },
+      "claim_only": {
+        "ok": false,
+        "only_in_claim_or_system": true,
+        "expect_ok": false
+      },
+      "invalid_pid": {
+        "ok": false,
+        "invalid_pid": true,
+        "expect": false
+      },
+      "empty_or_short": {
+        "empty_ok": false,
+        "short_ok": false,
+        "expect_both": false
+      },
+      "valid": {
+        "ok": true,
+        "expect": true
+      },
+      "one_refute_one_missing": {
+        "implied": "contradicted",
+        "expect": "contradicted"
+      },
+      "all_met": {
+        "implied": "supported",
+        "expect": "supported"
+      },
+      "one_missing": {
+        "implied": "insufficient",
+        "expect": "insufficient"
+      },
+      "empty_criteria": {
+        "implied": null,
+        "expect": null
+      },
+      "invalid_label": {
+        "is_valid": false,
+        "expect": false
+      },
+      "two_outputs_differ_mixed": {
+        "mixed": true,
+        "expect": true
+      }
+    },
+    "note": "exercises the SAME cal_score_lib functions used by the scorer."
+  },
+  "C10_retry_budget_reservation": {
+    "status": "PASS",
+    "note": "budget_guard reserves before each call AND retry; unknown usage not zeroed; resumable. 5/5 offline mock tests pass."
+  }
+}

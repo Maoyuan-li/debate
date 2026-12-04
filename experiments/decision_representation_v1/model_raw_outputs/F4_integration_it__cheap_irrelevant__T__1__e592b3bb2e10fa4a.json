@@ -1,0 +1,20 @@
+{
+  "ukey": "F4_integration_it|cheap_irrelevant|T|1|e592b3bb2e10fa4a",
+  "family_id": "F4_integration_it",
+  "condition": "cheap_irrelevant",
+  "repr": "T",
+  "replicate": 1,
+  "full_request_sha256": "e592b3bb2e10fa4a565824cfdd2fd255fbdb46938bfa13f20633b66475bdb18c",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 347,
+    "completion_tokens": 111,
+    "total_tokens": 458,
+    "completion_tokens_details": {
+      "reasoning_tokens": 69
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has expected value 25, exceeding the report option’s net value of 17 because the report is uninformative.\"}"
+}

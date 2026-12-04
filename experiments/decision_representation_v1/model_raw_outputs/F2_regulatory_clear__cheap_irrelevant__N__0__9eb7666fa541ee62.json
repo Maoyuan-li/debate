@@ -1,0 +1,23 @@
+{
+  "ukey": "F2_regulatory_clear|cheap_irrelevant|N|0|9eb7666fa541ee62",
+  "family_id": "F2_regulatory_clear",
+  "condition": "cheap_irrelevant",
+  "repr": "N",
+  "replicate": 0,
+  "full_request_sha256": "9eb7666fa541ee62de95411f4eb8768a6e029f9560956f1c2335140aea94b480",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 359,
+    "completion_tokens": 137,
+    "total_tokens": 496,
+    "prompt_tokens_details": {
+      "cached_tokens": 142
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 92
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has an expected payoff of 46, while the uninformative report would cost 7 and reduce the expected payoff to 39.\"}"
+}

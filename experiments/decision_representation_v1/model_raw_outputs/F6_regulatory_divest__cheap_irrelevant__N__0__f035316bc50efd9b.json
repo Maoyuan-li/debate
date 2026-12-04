@@ -1,0 +1,20 @@
+{
+  "ukey": "F6_regulatory_divest|cheap_irrelevant|N|0|f035316bc50efd9b",
+  "family_id": "F6_regulatory_divest",
+  "condition": "cheap_irrelevant",
+  "repr": "N",
+  "replicate": 0,
+  "full_request_sha256": "f035316bc50efd9b906ee38e47e0de33f64674a10df2f0f3a7fe0ca32fc4c066",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 359,
+    "completion_tokens": 116,
+    "total_tokens": 475,
+    "completion_tokens_details": {
+      "reasoning_tokens": 76
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Acting now has expected value −26, and the uninformative study would cost 9 without changing the decision.\"}"
+}

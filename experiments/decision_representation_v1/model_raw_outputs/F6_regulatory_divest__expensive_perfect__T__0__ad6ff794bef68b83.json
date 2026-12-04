@@ -1,0 +1,20 @@
+{
+  "ukey": "F6_regulatory_divest|expensive_perfect|T|0|ad6ff794bef68b83",
+  "family_id": "F6_regulatory_divest",
+  "condition": "expensive_perfect",
+  "repr": "T",
+  "replicate": 0,
+  "full_request_sha256": "ad6ff794bef68b83e9cf30a352b446f1eaf857efb3b788152707862132bfa31f",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 348,
+    "completion_tokens": 115,
+    "total_tokens": 463,
+    "completion_tokens_details": {
+      "reasoning_tokens": 73
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Declining yields 0, while acting now has expected value -26 and buying the perfect report has expected net value -5.\"}"
+}

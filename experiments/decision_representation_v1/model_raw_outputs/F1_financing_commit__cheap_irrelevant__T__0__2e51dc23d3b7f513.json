@@ -1,0 +1,20 @@
+{
+  "ukey": "F1_financing_commit|cheap_irrelevant|T|0|2e51dc23d3b7f513",
+  "family_id": "F1_financing_commit",
+  "condition": "cheap_irrelevant",
+  "repr": "T",
+  "replicate": 0,
+  "full_request_sha256": "2e51dc23d3b7f513665d011ec127ffc4ed87a25b33191069255d94c19cf63eda",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 349,
+    "completion_tokens": 113,
+    "total_tokens": 462,
+    "completion_tokens_details": {
+      "reasoning_tokens": 72
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has expected value 55, compared with 49 for buying the uninformative report and 0 for declining.\"}"
+}

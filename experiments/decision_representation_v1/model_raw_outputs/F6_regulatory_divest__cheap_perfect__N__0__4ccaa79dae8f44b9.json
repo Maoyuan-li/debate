@@ -1,0 +1,23 @@
+{
+  "ukey": "F6_regulatory_divest|cheap_perfect|N|0|4ccaa79dae8f44b9",
+  "family_id": "F6_regulatory_divest",
+  "condition": "cheap_perfect",
+  "repr": "N",
+  "replicate": 0,
+  "full_request_sha256": "4ccaa79dae8f44b9dedda6cc12285a6ba993c5de38c48b16a88d69d172ac9182",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 356,
+    "completion_tokens": 150,
+    "total_tokens": 506,
+    "prompt_tokens_details": {
+      "cached_tokens": 139
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 107
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"buy_report\",\"reason\":\"The perfect study yields an expected net benefit of 19 after its cost, versus 0 for declining now and -26 for acting now.\"}"
+}

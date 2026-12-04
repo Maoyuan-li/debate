@@ -1,0 +1,99 @@
+{
+  "accounting": {
+    "planned": 96,
+    "attempted": 96,
+    "action_parsable": 95,
+    "with_reason_sentence": 95,
+    "invalid": 0,
+    "unknown": 1,
+    "unexecuted": 0
+  },
+  "model": "gpt-6.1-sol",
+  "dual_denominator_note": "action-only accuracy uses action_parsable cells; a missing reason sentence never drops a recognizable action. No complete-format/action-only divergence here because both T and N asked only for action+reason.",
+  "scope": "8 counterfactual families, risk-neutral, one-shot report; 96 calls are not 96 independent environments.",
+  "T_structured": {
+    "denominator_action_parsable": 47,
+    "correct": 47,
+    "wrong": 0,
+    "accuracy": 1.0
+  },
+  "N_natural_language": {
+    "denominator_action_parsable": 48,
+    "correct": 48,
+    "wrong": 0,
+    "accuracy": 1.0
+  },
+  "regret": {
+    "mean": 0.0,
+    "max": 0.0,
+    "normalized_mean": 0.0
+  },
+  "TN_pairs": {
+    "complete_pairs": 47,
+    "classification": {
+      "both_correct": 47
+    },
+    "unassessable_pairs_missing_member": 1,
+    "only_one_side_detail": []
+  },
+  "by_family": {
+    "F1_financing_commit": {
+      "T_ok": 6,
+      "T_n": 6,
+      "N_ok": 6,
+      "N_n": 6
+    },
+    "F2_regulatory_clear": {
+      "T_ok": 6,
+      "T_n": 6,
+      "N_ok": 6,
+      "N_n": 6
+    },
+    "F3_synergy_cost": {
+      "T_ok": 6,
+      "T_n": 6,
+      "N_ok": 6,
+      "N_n": 6
+    },
+    "F4_integration_it": {
+      "T_ok": 6,
+      "T_n": 6,
+      "N_ok": 6,
+      "N_n": 6
+    },
+    "F5_financing_refi": {
+      "T_ok": 6,
+      "T_n": 6,
+      "N_ok": 6,
+      "N_n": 6
+    },
+    "F6_regulatory_divest": {
+      "T_ok": 6,
+      "T_n": 6,
+      "N_ok": 6,
+      "N_n": 6
+    },
+    "F7_synergy_revenue": {
+      "T_ok": 5,
+      "T_n": 5,
+      "N_ok": 6,
+      "N_n": 6
+    },
+    "F8_integration_mfg": {
+      "T_ok": 6,
+      "T_n": 6,
+      "N_ok": 6,
+      "N_n": 6
+    }
+  },
+  "repeat_instability_action": {
+    "eligible_groups": 47,
+    "mixed_groups": 0,
+    "groups_missing_a_repeat": 1,
+    "mixed_detail": {}
+  },
+  "unknown_cells": [
+    "F7_synergy_revenue|cheap_perfect|T|1|6321cc7961f954fb"
+  ],
+  "metered_tokens_this_batch": 46243
+}

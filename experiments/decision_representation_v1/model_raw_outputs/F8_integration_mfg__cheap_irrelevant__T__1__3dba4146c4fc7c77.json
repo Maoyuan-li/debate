@@ -1,0 +1,23 @@
+{
+  "ukey": "F8_integration_mfg|cheap_irrelevant|T|1|3dba4146c4fc7c77",
+  "family_id": "F8_integration_mfg",
+  "condition": "cheap_irrelevant",
+  "repr": "T",
+  "replicate": 1,
+  "full_request_sha256": "3dba4146c4fc7c77e2d0cc1ea3e059ff8617c2794f58a9e3a063807c7f50b80e",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 101,
+    "total_tokens": 447,
+    "prompt_tokens_details": {
+      "cached_tokens": 139
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 59
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Acting now has expected value -14, while buying an uninformative report costs 10 and yields no benefit over declining.\"}"
+}

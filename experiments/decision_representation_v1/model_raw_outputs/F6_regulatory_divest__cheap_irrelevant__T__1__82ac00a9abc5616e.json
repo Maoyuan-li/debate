@@ -1,0 +1,20 @@
+{
+  "ukey": "F6_regulatory_divest|cheap_irrelevant|T|1|82ac00a9abc5616e",
+  "family_id": "F6_regulatory_divest",
+  "condition": "cheap_irrelevant",
+  "repr": "T",
+  "replicate": 1,
+  "full_request_sha256": "82ac00a9abc5616e34faee0e044d30dba1e97f5b3ec53b9e0838ace79d1e91e8",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 349,
+    "completion_tokens": 98,
+    "total_tokens": 447,
+    "completion_tokens_details": {
+      "reasoning_tokens": 53
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Acting now has an expected payoff of -26, and the uninformative report would cost 9 without changing the optimal decision to decline.\"}"
+}

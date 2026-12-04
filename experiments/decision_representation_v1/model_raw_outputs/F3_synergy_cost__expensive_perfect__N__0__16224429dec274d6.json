@@ -1,0 +1,23 @@
+{
+  "ukey": "F3_synergy_cost|expensive_perfect|N|0|16224429dec274d6",
+  "family_id": "F3_synergy_cost",
+  "condition": "expensive_perfect",
+  "repr": "N",
+  "replicate": 0,
+  "full_request_sha256": "16224429dec274d63e93d7aa953d386aef76946060ccca6277f898725ed80d2b",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 353,
+    "completion_tokens": 118,
+    "total_tokens": 471,
+    "prompt_tokens_details": {
+      "cached_tokens": 145
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 78
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has an expected value of 56, versus 46 after buying the perfect report and 0 for declining.\"}"
+}

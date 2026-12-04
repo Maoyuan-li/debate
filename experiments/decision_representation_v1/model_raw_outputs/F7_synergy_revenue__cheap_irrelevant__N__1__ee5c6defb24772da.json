@@ -1,0 +1,20 @@
+{
+  "ukey": "F7_synergy_revenue|cheap_irrelevant|N|1|ee5c6defb24772da",
+  "family_id": "F7_synergy_revenue",
+  "condition": "cheap_irrelevant",
+  "repr": "N",
+  "replicate": 1,
+  "full_request_sha256": "ee5c6defb24772daa17f56fd3c4e3b96cc7586552a106583bbdb2aea57599a08",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 355,
+    "completion_tokens": 125,
+    "total_tokens": 480,
+    "completion_tokens_details": {
+      "reasoning_tokens": 84
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Acting now has expected value −8, and the uninformative study costs 12, so declining now is best.\"}"
+}

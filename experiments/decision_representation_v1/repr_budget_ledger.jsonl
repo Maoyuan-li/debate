@@ -1,0 +1,192 @@
+{"type": "reserve", "attempt_id": "F1_financing_commit|expensive_perfect|T|0|bdb229276f45249d", "amount": 1500}
+{"type": "settle", "attempt_id": "F1_financing_commit|expensive_perfect|T|0|bdb229276f45249d", "request_hash": "bdb229276f45249d6710ac660f1850d9e11f1ccfb3388f687af203972fd5d98c", "replicate": 0, "actual": 455}
+{"type": "reserve", "attempt_id": "F1_financing_commit|cheap_perfect|N|0|4ba7620af1882f65", "amount": 1500}
+{"type": "settle", "attempt_id": "F1_financing_commit|cheap_perfect|N|0|4ba7620af1882f65", "request_hash": "4ba7620af1882f6563924c79e0963a601764ca6a8ac34b2f767f58a61ead3419", "replicate": 0, "actual": 476}
+{"type": "reserve", "attempt_id": "F1_financing_commit|expensive_perfect|N|1|da449a1574773ce8", "amount": 1500}
+{"type": "settle", "attempt_id": "F1_financing_commit|expensive_perfect|N|1|da449a1574773ce8", "request_hash": "da449a1574773ce8a9e738e022a9e3d43f1fb054b3b47a45d3885c0ac53c6027", "replicate": 1, "actual": 497}
+{"type": "reserve", "attempt_id": "F1_financing_commit|cheap_perfect|T|1|4294766149e6283e", "amount": 1500}
+{"type": "settle", "attempt_id": "F1_financing_commit|cheap_perfect|T|1|4294766149e6283e", "request_hash": "4294766149e6283e63379591a23530c08b4bfd840a488ffd935ccaed240fa1fb", "replicate": 1, "actual": 457}
+{"type": "reserve", "attempt_id": "F1_financing_commit|cheap_irrelevant|N|0|3691a64a7bfdc121", "amount": 1500}
+{"type": "settle", "attempt_id": "F1_financing_commit|cheap_irrelevant|N|0|3691a64a7bfdc121", "request_hash": "3691a64a7bfdc1210d1acafb1b52a0e0328e7663915397c7e52dea860eeb798d", "replicate": 0, "actual": 475}
+{"type": "reserve", "attempt_id": "F1_financing_commit|cheap_perfect|N|1|4ba7620af1882f65", "amount": 1500}
+{"type": "settle", "attempt_id": "F1_financing_commit|cheap_perfect|N|1|4ba7620af1882f65", "request_hash": "4ba7620af1882f6563924c79e0963a601764ca6a8ac34b2f767f58a61ead3419", "replicate": 1, "actual": 460}
+{"type": "reserve", "attempt_id": "F1_financing_commit|expensive_perfect|T|1|bdb229276f45249d", "amount": 1500}
+{"type": "settle", "attempt_id": "F1_financing_commit|expensive_perfect|T|1|bdb229276f45249d", "request_hash": "bdb229276f45249d6710ac660f1850d9e11f1ccfb3388f687af203972fd5d98c", "replicate": 1, "actual": 452}
+{"type": "reserve", "attempt_id": "F1_financing_commit|cheap_irrelevant|T|0|2e51dc23d3b7f513", "amount": 1500}
+{"type": "settle", "attempt_id": "F1_financing_commit|cheap_irrelevant|T|0|2e51dc23d3b7f513", "request_hash": "2e51dc23d3b7f513665d011ec127ffc4ed87a25b33191069255d94c19cf63eda", "replicate": 0, "actual": 462}
+{"type": "reserve", "attempt_id": "F1_financing_commit|cheap_irrelevant|N|1|3691a64a7bfdc121", "amount": 1500}
+{"type": "settle", "attempt_id": "F1_financing_commit|cheap_irrelevant|N|1|3691a64a7bfdc121", "request_hash": "3691a64a7bfdc1210d1acafb1b52a0e0328e7663915397c7e52dea860eeb798d", "replicate": 1, "actual": 470}
+{"type": "reserve", "attempt_id": "F1_financing_commit|cheap_irrelevant|T|1|2e51dc23d3b7f513", "amount": 1500}
+{"type": "settle", "attempt_id": "F1_financing_commit|cheap_irrelevant|T|1|2e51dc23d3b7f513", "request_hash": "2e51dc23d3b7f513665d011ec127ffc4ed87a25b33191069255d94c19cf63eda", "replicate": 1, "actual": 454}
+{"type": "reserve", "attempt_id": "F1_financing_commit|expensive_perfect|N|0|da449a1574773ce8", "amount": 1500}
+{"type": "settle", "attempt_id": "F1_financing_commit|expensive_perfect|N|0|da449a1574773ce8", "request_hash": "da449a1574773ce8a9e738e022a9e3d43f1fb054b3b47a45d3885c0ac53c6027", "replicate": 0, "actual": 489}
+{"type": "reserve", "attempt_id": "F1_financing_commit|cheap_perfect|T|0|4294766149e6283e", "amount": 1500}
+{"type": "settle", "attempt_id": "F1_financing_commit|cheap_perfect|T|0|4294766149e6283e", "request_hash": "4294766149e6283e63379591a23530c08b4bfd840a488ffd935ccaed240fa1fb", "replicate": 0, "actual": 446}
+{"type": "reserve", "attempt_id": "F2_regulatory_clear|expensive_perfect|N|0|f0f92b197523985e", "amount": 1500}
+{"type": "settle", "attempt_id": "F2_regulatory_clear|expensive_perfect|N|0|f0f92b197523985e", "request_hash": "f0f92b197523985e3eeaff14f10bd917c61b91dda40196af59ccb9012377165f", "replicate": 0, "actual": 473}
+{"type": "reserve", "attempt_id": "F2_regulatory_clear|cheap_perfect|N|0|1b6996244f8af955", "amount": 1500}
+{"type": "settle", "attempt_id": "F2_regulatory_clear|cheap_perfect|N|0|1b6996244f8af955", "request_hash": "1b6996244f8af955c559bcb7131852c4eb84a6c057489fe4ea28e2c0b44fd445", "replicate": 0, "actual": 477}
+{"type": "reserve", "attempt_id": "F2_regulatory_clear|cheap_irrelevant|N|1|9eb7666fa541ee62", "amount": 1500}
+{"type": "settle", "attempt_id": "F2_regulatory_clear|cheap_irrelevant|N|1|9eb7666fa541ee62", "request_hash": "9eb7666fa541ee62de95411f4eb8768a6e029f9560956f1c2335140aea94b480", "replicate": 1, "actual": 486}
+{"type": "reserve", "attempt_id": "F2_regulatory_clear|cheap_perfect|T|0|d2c6e9fa031563e0", "amount": 1500}
+{"type": "settle", "attempt_id": "F2_regulatory_clear|cheap_perfect|T|0|d2c6e9fa031563e0", "request_hash": "d2c6e9fa031563e0bbae2e4679380566ef4d31ed18590dc5be226af6837117c8", "replicate": 0, "actual": 451}
+{"type": "reserve", "attempt_id": "F2_regulatory_clear|cheap_irrelevant|N|0|9eb7666fa541ee62", "amount": 1500}
+{"type": "settle", "attempt_id": "F2_regulatory_clear|cheap_irrelevant|N|0|9eb7666fa541ee62", "request_hash": "9eb7666fa541ee62de95411f4eb8768a6e029f9560956f1c2335140aea94b480", "replicate": 0, "actual": 496}
+{"type": "reserve", "attempt_id": "F2_regulatory_clear|expensive_perfect|N|1|f0f92b197523985e", "amount": 1500}
+{"type": "settle", "attempt_id": "F2_regulatory_clear|expensive_perfect|N|1|f0f92b197523985e", "request_hash": "f0f92b197523985e3eeaff14f10bd917c61b91dda40196af59ccb9012377165f", "replicate": 1, "actual": 496}
+{"type": "reserve", "attempt_id": "F2_regulatory_clear|cheap_perfect|N|1|1b6996244f8af955", "amount": 1500}
+{"type": "settle", "attempt_id": "F2_regulatory_clear|cheap_perfect|N|1|1b6996244f8af955", "request_hash": "1b6996244f8af955c559bcb7131852c4eb84a6c057489fe4ea28e2c0b44fd445", "replicate": 1, "actual": 465}
+{"type": "reserve", "attempt_id": "F2_regulatory_clear|cheap_irrelevant|T|0|93218b3024ff8b03", "amount": 1500}
+{"type": "settle", "attempt_id": "F2_regulatory_clear|cheap_irrelevant|T|0|93218b3024ff8b03", "request_hash": "93218b3024ff8b032f7034fcc383efe9da42ffbf8e53980d14224ee5695d64f1", "replicate": 0, "actual": 460}
+{"type": "reserve", "attempt_id": "F2_regulatory_clear|expensive_perfect|T|1|c2f23f91054d68ff", "amount": 1500}
+{"type": "settle", "attempt_id": "F2_regulatory_clear|expensive_perfect|T|1|c2f23f91054d68ff", "request_hash": "c2f23f91054d68ff1a769d6f6398fc67ac48e0acd4c0d6dd62ad29b3849289e3", "replicate": 1, "actual": 464}
+{"type": "reserve", "attempt_id": "F2_regulatory_clear|expensive_perfect|T|0|c2f23f91054d68ff", "amount": 1500}
+{"type": "settle", "attempt_id": "F2_regulatory_clear|expensive_perfect|T|0|c2f23f91054d68ff", "request_hash": "c2f23f91054d68ff1a769d6f6398fc67ac48e0acd4c0d6dd62ad29b3849289e3", "replicate": 0, "actual": 457}
+{"type": "reserve", "attempt_id": "F2_regulatory_clear|cheap_perfect|T|1|d2c6e9fa031563e0", "amount": 1500}
+{"type": "settle", "attempt_id": "F2_regulatory_clear|cheap_perfect|T|1|d2c6e9fa031563e0", "request_hash": "d2c6e9fa031563e0bbae2e4679380566ef4d31ed18590dc5be226af6837117c8", "replicate": 1, "actual": 462}
+{"type": "reserve", "attempt_id": "F2_regulatory_clear|cheap_irrelevant|T|1|93218b3024ff8b03", "amount": 1500}
+{"type": "settle", "attempt_id": "F2_regulatory_clear|cheap_irrelevant|T|1|93218b3024ff8b03", "request_hash": "93218b3024ff8b032f7034fcc383efe9da42ffbf8e53980d14224ee5695d64f1", "replicate": 1, "actual": 464}
+{"type": "reserve", "attempt_id": "F3_synergy_cost|expensive_perfect|N|1|16224429dec274d6", "amount": 1500}
+{"type": "settle", "attempt_id": "F3_synergy_cost|expensive_perfect|N|1|16224429dec274d6", "request_hash": "16224429dec274d63e93d7aa953d386aef76946060ccca6277f898725ed80d2b", "replicate": 1, "actual": 465}
+{"type": "reserve", "attempt_id": "F3_synergy_cost|cheap_irrelevant|N|0|16d143108ded484c", "amount": 1500}
+{"type": "settle", "attempt_id": "F3_synergy_cost|cheap_irrelevant|N|0|16d143108ded484c", "request_hash": "16d143108ded484cbf19ad2103861f3674e91d373bbbc4733a810852957be564", "replicate": 0, "actual": 471}
+{"type": "reserve", "attempt_id": "F3_synergy_cost|cheap_perfect|N|1|a484f61731fc41cf", "amount": 1500}
+{"type": "settle", "attempt_id": "F3_synergy_cost|cheap_perfect|N|1|a484f61731fc41cf", "request_hash": "a484f61731fc41cf682eff66a63614eeea20219ecf9909cc0f3d4ad942a88c61", "replicate": 1, "actual": 487}
+{"type": "reserve", "attempt_id": "F3_synergy_cost|expensive_perfect|T|0|83334400d517ab71", "amount": 1500}
+{"type": "settle", "attempt_id": "F3_synergy_cost|expensive_perfect|T|0|83334400d517ab71", "request_hash": "83334400d517ab71a591aeecc142b3c7a4a6ca0e1797be692b0eacfe1b93bc35", "replicate": 0, "actual": 456}
+{"type": "reserve", "attempt_id": "F3_synergy_cost|cheap_perfect|T|0|c931739fff117f3d", "amount": 1500}
+{"type": "settle", "attempt_id": "F3_synergy_cost|cheap_perfect|T|0|c931739fff117f3d", "request_hash": "c931739fff117f3d4fae0c5ba557780b7d58751b218b1ad70298fa55682b0e23", "replicate": 0, "actual": 456}
+{"type": "reserve", "attempt_id": "F3_synergy_cost|expensive_perfect|N|0|16224429dec274d6", "amount": 1500}
+{"type": "settle", "attempt_id": "F3_synergy_cost|expensive_perfect|N|0|16224429dec274d6", "request_hash": "16224429dec274d63e93d7aa953d386aef76946060ccca6277f898725ed80d2b", "replicate": 0, "actual": 471}
+{"type": "reserve", "attempt_id": "F3_synergy_cost|cheap_irrelevant|T|0|7696fdb7d06d59ad", "amount": 1500}
+{"type": "settle", "attempt_id": "F3_synergy_cost|cheap_irrelevant|T|0|7696fdb7d06d59ad", "request_hash": "7696fdb7d06d59adad3540f976110b88f351dfaa071ef7d4aaa7e3188dc4a96c", "replicate": 0, "actual": 463}
+{"type": "reserve", "attempt_id": "F3_synergy_cost|expensive_perfect|T|1|83334400d517ab71", "amount": 1500}
+{"type": "settle", "attempt_id": "F3_synergy_cost|expensive_perfect|T|1|83334400d517ab71", "request_hash": "83334400d517ab71a591aeecc142b3c7a4a6ca0e1797be692b0eacfe1b93bc35", "replicate": 1, "actual": 456}
+{"type": "reserve", "attempt_id": "F3_synergy_cost|cheap_irrelevant|T|1|7696fdb7d06d59ad", "amount": 1500}
+{"type": "settle", "attempt_id": "F3_synergy_cost|cheap_irrelevant|T|1|7696fdb7d06d59ad", "request_hash": "7696fdb7d06d59adad3540f976110b88f351dfaa071ef7d4aaa7e3188dc4a96c", "replicate": 1, "actual": 467}
+{"type": "reserve", "attempt_id": "F3_synergy_cost|cheap_irrelevant|N|1|16d143108ded484c", "amount": 1500}
+{"type": "settle", "attempt_id": "F3_synergy_cost|cheap_irrelevant|N|1|16d143108ded484c", "request_hash": "16d143108ded484cbf19ad2103861f3674e91d373bbbc4733a810852957be564", "replicate": 1, "actual": 452}
+{"type": "reserve", "attempt_id": "F3_synergy_cost|cheap_perfect|T|1|c931739fff117f3d", "amount": 1500}
+{"type": "settle", "attempt_id": "F3_synergy_cost|cheap_perfect|T|1|c931739fff117f3d", "request_hash": "c931739fff117f3d4fae0c5ba557780b7d58751b218b1ad70298fa55682b0e23", "replicate": 1, "actual": 447}
+{"type": "reserve", "attempt_id": "F3_synergy_cost|cheap_perfect|N|0|a484f61731fc41cf", "amount": 1500}
+{"type": "settle", "attempt_id": "F3_synergy_cost|cheap_perfect|N|0|a484f61731fc41cf", "request_hash": "a484f61731fc41cf682eff66a63614eeea20219ecf9909cc0f3d4ad942a88c61", "replicate": 0, "actual": 490}
+{"type": "reserve", "attempt_id": "F4_integration_it|expensive_perfect|N|0|27f6a820dcd9fc10", "amount": 1500}
+{"type": "settle", "attempt_id": "F4_integration_it|expensive_perfect|N|0|27f6a820dcd9fc10", "request_hash": "27f6a820dcd9fc10437a16183276c4b07758f7df2a7bb690bac60b1349c2f584", "replicate": 0, "actual": 513}
+{"type": "reserve", "attempt_id": "F4_integration_it|cheap_perfect|T|1|7d7f6cbc6d4424da", "amount": 1500}
+{"type": "settle", "attempt_id": "F4_integration_it|cheap_perfect|T|1|7d7f6cbc6d4424da", "request_hash": "7d7f6cbc6d4424dafe1c3b8a263092c136c190003b2f16c0b3e5914728c50b6f", "replicate": 1, "actual": 450}
+{"type": "reserve", "attempt_id": "F4_integration_it|expensive_perfect|N|1|27f6a820dcd9fc10", "amount": 1500}
+{"type": "settle", "attempt_id": "F4_integration_it|expensive_perfect|N|1|27f6a820dcd9fc10", "request_hash": "27f6a820dcd9fc10437a16183276c4b07758f7df2a7bb690bac60b1349c2f584", "replicate": 1, "actual": 474}
+{"type": "reserve", "attempt_id": "F4_integration_it|cheap_perfect|N|1|b4d33287ddf9b7c6", "amount": 1500}
+{"type": "settle", "attempt_id": "F4_integration_it|cheap_perfect|N|1|b4d33287ddf9b7c6", "request_hash": "b4d33287ddf9b7c6253c99e3b240b0f4c1332634479c0129ed2fe518acbb24af", "replicate": 1, "actual": 461}
+{"type": "reserve", "attempt_id": "F4_integration_it|expensive_perfect|T|0|42fc9ea613eae8aa", "amount": 1500}
+{"type": "settle", "attempt_id": "F4_integration_it|expensive_perfect|T|0|42fc9ea613eae8aa", "request_hash": "42fc9ea613eae8aa5de17195a81d34c87db9ca6f580f6f1bfb5717bc28645174", "replicate": 0, "actual": 466}
+{"type": "reserve", "attempt_id": "F4_integration_it|cheap_irrelevant|T|1|e592b3bb2e10fa4a", "amount": 1500}
+{"type": "settle", "attempt_id": "F4_integration_it|cheap_irrelevant|T|1|e592b3bb2e10fa4a", "request_hash": "e592b3bb2e10fa4a565824cfdd2fd255fbdb46938bfa13f20633b66475bdb18c", "replicate": 1, "actual": 458}
+{"type": "reserve", "attempt_id": "F4_integration_it|cheap_irrelevant|N|0|c6e1884aed5bc47d", "amount": 1500}
+{"type": "settle", "attempt_id": "F4_integration_it|cheap_irrelevant|N|0|c6e1884aed5bc47d", "request_hash": "c6e1884aed5bc47d91419f01ed57bdc574d6e32780b2de5a3773ee8bceddc8bf", "replicate": 0, "actual": 484}
+{"type": "reserve", "attempt_id": "F4_integration_it|expensive_perfect|T|1|42fc9ea613eae8aa", "amount": 1500}
+{"type": "settle", "attempt_id": "F4_integration_it|expensive_perfect|T|1|42fc9ea613eae8aa", "request_hash": "42fc9ea613eae8aa5de17195a81d34c87db9ca6f580f6f1bfb5717bc28645174", "replicate": 1, "actual": 455}
+{"type": "reserve", "attempt_id": "F4_integration_it|cheap_irrelevant|N|1|c6e1884aed5bc47d", "amount": 1500}
+{"type": "settle", "attempt_id": "F4_integration_it|cheap_irrelevant|N|1|c6e1884aed5bc47d", "request_hash": "c6e1884aed5bc47d91419f01ed57bdc574d6e32780b2de5a3773ee8bceddc8bf", "replicate": 1, "actual": 493}
+{"type": "reserve", "attempt_id": "F4_integration_it|cheap_perfect|T|0|7d7f6cbc6d4424da", "amount": 1500}
+{"type": "settle", "attempt_id": "F4_integration_it|cheap_perfect|T|0|7d7f6cbc6d4424da", "request_hash": "7d7f6cbc6d4424dafe1c3b8a263092c136c190003b2f16c0b3e5914728c50b6f", "replicate": 0, "actual": 450}
+{"type": "reserve", "attempt_id": "F4_integration_it|cheap_perfect|N|0|b4d33287ddf9b7c6", "amount": 1500}
+{"type": "settle", "attempt_id": "F4_integration_it|cheap_perfect|N|0|b4d33287ddf9b7c6", "request_hash": "b4d33287ddf9b7c6253c99e3b240b0f4c1332634479c0129ed2fe518acbb24af", "replicate": 0, "actual": 474}
+{"type": "reserve", "attempt_id": "F4_integration_it|cheap_irrelevant|T|0|e592b3bb2e10fa4a", "amount": 1500}
+{"type": "settle", "attempt_id": "F4_integration_it|cheap_irrelevant|T|0|e592b3bb2e10fa4a", "request_hash": "e592b3bb2e10fa4a565824cfdd2fd255fbdb46938bfa13f20633b66475bdb18c", "replicate": 0, "actual": 465}
+{"type": "reserve", "attempt_id": "F5_financing_refi|cheap_perfect|T|1|68e53a1868bb5adf", "amount": 1500}
+{"type": "settle", "attempt_id": "F5_financing_refi|cheap_perfect|T|1|68e53a1868bb5adf", "request_hash": "68e53a1868bb5adffc0f7fe6070e574ef67f15b86bb4b307f66b910509265947", "replicate": 1, "actual": 450}
+{"type": "reserve", "attempt_id": "F5_financing_refi|cheap_perfect|T|0|68e53a1868bb5adf", "amount": 1500}
+{"type": "settle", "attempt_id": "F5_financing_refi|cheap_perfect|T|0|68e53a1868bb5adf", "request_hash": "68e53a1868bb5adffc0f7fe6070e574ef67f15b86bb4b307f66b910509265947", "replicate": 0, "actual": 453}
+{"type": "reserve", "attempt_id": "F5_financing_refi|cheap_perfect|N|1|7713f0cf97cf4d6c", "amount": 1500}
+{"type": "settle", "attempt_id": "F5_financing_refi|cheap_perfect|N|1|7713f0cf97cf4d6c", "request_hash": "7713f0cf97cf4d6cd410efeb1d38732b3d3c0e011d320df558325ecab8638437", "replicate": 1, "actual": 472}
+{"type": "reserve", "attempt_id": "F5_financing_refi|cheap_perfect|N|0|7713f0cf97cf4d6c", "amount": 1500}
+{"type": "settle", "attempt_id": "F5_financing_refi|cheap_perfect|N|0|7713f0cf97cf4d6c", "request_hash": "7713f0cf97cf4d6cd410efeb1d38732b3d3c0e011d320df558325ecab8638437", "replicate": 0, "actual": 476}
+{"type": "reserve", "attempt_id": "F5_financing_refi|expensive_perfect|N|1|8e99ee6f316b2434", "amount": 1500}
+{"type": "settle", "attempt_id": "F5_financing_refi|expensive_perfect|N|1|8e99ee6f316b2434", "request_hash": "8e99ee6f316b2434b90c64b9bbdbb0ef0d5222c30619eed9a81e6d247aa1106e", "replicate": 1, "actual": 479}
+{"type": "reserve", "attempt_id": "F5_financing_refi|cheap_irrelevant|T|1|239ccad168c1f467", "amount": 1500}
+{"type": "settle", "attempt_id": "F5_financing_refi|cheap_irrelevant|T|1|239ccad168c1f467", "request_hash": "239ccad168c1f467595b6eb47ec8f1f5337ec84730475736fbe4c31d3b7a88ee", "replicate": 1, "actual": 475}
+{"type": "reserve", "attempt_id": "F5_financing_refi|cheap_irrelevant|N|0|9c89e8ae2f3edbdf", "amount": 1500}
+{"type": "settle", "attempt_id": "F5_financing_refi|cheap_irrelevant|N|0|9c89e8ae2f3edbdf", "request_hash": "9c89e8ae2f3edbdfe65cb3303b6b0d2cf886e3c5226cba2b5bb2b6971a5dfea4", "replicate": 0, "actual": 500}
+{"type": "reserve", "attempt_id": "F5_financing_refi|cheap_irrelevant|N|1|9c89e8ae2f3edbdf", "amount": 1500}
+{"type": "settle", "attempt_id": "F5_financing_refi|cheap_irrelevant|N|1|9c89e8ae2f3edbdf", "request_hash": "9c89e8ae2f3edbdfe65cb3303b6b0d2cf886e3c5226cba2b5bb2b6971a5dfea4", "replicate": 1, "actual": 475}
+{"type": "reserve", "attempt_id": "F5_financing_refi|cheap_irrelevant|T|0|239ccad168c1f467", "amount": 1500}
+{"type": "settle", "attempt_id": "F5_financing_refi|cheap_irrelevant|T|0|239ccad168c1f467", "request_hash": "239ccad168c1f467595b6eb47ec8f1f5337ec84730475736fbe4c31d3b7a88ee", "replicate": 0, "actual": 467}
+{"type": "reserve", "attempt_id": "F5_financing_refi|expensive_perfect|N|0|8e99ee6f316b2434", "amount": 1500}
+{"type": "settle", "attempt_id": "F5_financing_refi|expensive_perfect|N|0|8e99ee6f316b2434", "request_hash": "8e99ee6f316b2434b90c64b9bbdbb0ef0d5222c30619eed9a81e6d247aa1106e", "replicate": 0, "actual": 505}
+{"type": "reserve", "attempt_id": "F5_financing_refi|expensive_perfect|T|1|79961bc2b420f702", "amount": 1500}
+{"type": "settle", "attempt_id": "F5_financing_refi|expensive_perfect|T|1|79961bc2b420f702", "request_hash": "79961bc2b420f70243bcacf66547872ead5cb1f0ec18023c39b77d19f18f35b5", "replicate": 1, "actual": 455}
+{"type": "reserve", "attempt_id": "F5_financing_refi|expensive_perfect|T|0|79961bc2b420f702", "amount": 1500}
+{"type": "settle", "attempt_id": "F5_financing_refi|expensive_perfect|T|0|79961bc2b420f702", "request_hash": "79961bc2b420f70243bcacf66547872ead5cb1f0ec18023c39b77d19f18f35b5", "replicate": 0, "actual": 458}
+{"type": "reserve", "attempt_id": "F6_regulatory_divest|cheap_irrelevant|N|0|f035316bc50efd9b", "amount": 1500}
+{"type": "settle", "attempt_id": "F6_regulatory_divest|cheap_irrelevant|N|0|f035316bc50efd9b", "request_hash": "f035316bc50efd9b906ee38e47e0de33f64674a10df2f0f3a7fe0ca32fc4c066", "replicate": 0, "actual": 475}
+{"type": "reserve", "attempt_id": "F6_regulatory_divest|cheap_perfect|T|0|15aafdb4f6f94269", "amount": 1500}
+{"type": "settle", "attempt_id": "F6_regulatory_divest|cheap_perfect|T|0|15aafdb4f6f94269", "request_hash": "15aafdb4f6f9426993e7ae7c897d3ed2cce8f964c6276435f50831f45c8bb773", "replicate": 0, "actual": 446}
+{"type": "reserve", "attempt_id": "F6_regulatory_divest|expensive_perfect|N|0|9f7611b0102390e5", "amount": 1500}
+{"type": "settle", "attempt_id": "F6_regulatory_divest|expensive_perfect|N|0|9f7611b0102390e5", "request_hash": "9f7611b0102390e5fae67fff976d55e1e885ed5e99930dc30cc8fb56be93f258", "replicate": 0, "actual": 480}
+{"type": "reserve", "attempt_id": "F6_regulatory_divest|cheap_perfect|N|0|4ccaa79dae8f44b9", "amount": 1500}
+{"type": "settle", "attempt_id": "F6_regulatory_divest|cheap_perfect|N|0|4ccaa79dae8f44b9", "request_hash": "4ccaa79dae8f44b9dedda6cc12285a6ba993c5de38c48b16a88d69d172ac9182", "replicate": 0, "actual": 506}
+{"type": "reserve", "attempt_id": "F6_regulatory_divest|cheap_irrelevant|N|1|f035316bc50efd9b", "amount": 1500}
+{"type": "settle", "attempt_id": "F6_regulatory_divest|cheap_irrelevant|N|1|f035316bc50efd9b", "request_hash": "f035316bc50efd9b906ee38e47e0de33f64674a10df2f0f3a7fe0ca32fc4c066", "replicate": 1, "actual": 511}
+{"type": "reserve", "attempt_id": "F6_regulatory_divest|cheap_perfect|T|1|15aafdb4f6f94269", "amount": 1500}
+{"type": "settle", "attempt_id": "F6_regulatory_divest|cheap_perfect|T|1|15aafdb4f6f94269", "request_hash": "15aafdb4f6f9426993e7ae7c897d3ed2cce8f964c6276435f50831f45c8bb773", "replicate": 1, "actual": 452}
+{"type": "reserve", "attempt_id": "F6_regulatory_divest|expensive_perfect|T|1|ad6ff794bef68b83", "amount": 1500}
+{"type": "settle", "attempt_id": "F6_regulatory_divest|expensive_perfect|T|1|ad6ff794bef68b83", "request_hash": "ad6ff794bef68b83e9cf30a352b446f1eaf857efb3b788152707862132bfa31f", "replicate": 1, "actual": 456}
+{"type": "reserve", "attempt_id": "F6_regulatory_divest|cheap_perfect|N|1|4ccaa79dae8f44b9", "amount": 1500}
+{"type": "settle", "attempt_id": "F6_regulatory_divest|cheap_perfect|N|1|4ccaa79dae8f44b9", "request_hash": "4ccaa79dae8f44b9dedda6cc12285a6ba993c5de38c48b16a88d69d172ac9182", "replicate": 1, "actual": 500}
+{"type": "reserve", "attempt_id": "F6_regulatory_divest|cheap_irrelevant|T|1|82ac00a9abc5616e", "amount": 1500}
+{"type": "settle", "attempt_id": "F6_regulatory_divest|cheap_irrelevant|T|1|82ac00a9abc5616e", "request_hash": "82ac00a9abc5616e34faee0e044d30dba1e97f5b3ec53b9e0838ace79d1e91e8", "replicate": 1, "actual": 447}
+{"type": "reserve", "attempt_id": "F6_regulatory_divest|expensive_perfect|N|1|9f7611b0102390e5", "amount": 1500}
+{"type": "settle", "attempt_id": "F6_regulatory_divest|expensive_perfect|N|1|9f7611b0102390e5", "request_hash": "9f7611b0102390e5fae67fff976d55e1e885ed5e99930dc30cc8fb56be93f258", "replicate": 1, "actual": 484}
+{"type": "reserve", "attempt_id": "F6_regulatory_divest|expensive_perfect|T|0|ad6ff794bef68b83", "amount": 1500}
+{"type": "settle", "attempt_id": "F6_regulatory_divest|expensive_perfect|T|0|ad6ff794bef68b83", "request_hash": "ad6ff794bef68b83e9cf30a352b446f1eaf857efb3b788152707862132bfa31f", "replicate": 0, "actual": 463}
+{"type": "reserve", "attempt_id": "F6_regulatory_divest|cheap_irrelevant|T|0|82ac00a9abc5616e", "amount": 1500}
+{"type": "settle", "attempt_id": "F6_regulatory_divest|cheap_irrelevant|T|0|82ac00a9abc5616e", "request_hash": "82ac00a9abc5616e34faee0e044d30dba1e97f5b3ec53b9e0838ace79d1e91e8", "replicate": 0, "actual": 455}
+{"type": "reserve", "attempt_id": "F7_synergy_revenue|cheap_irrelevant|N|1|ee5c6defb24772da", "amount": 1500}
+{"type": "settle", "attempt_id": "F7_synergy_revenue|cheap_irrelevant|N|1|ee5c6defb24772da", "request_hash": "ee5c6defb24772daa17f56fd3c4e3b96cc7586552a106583bbdb2aea57599a08", "replicate": 1, "actual": 480}
+{"type": "reserve", "attempt_id": "F7_synergy_revenue|cheap_perfect|T|0|6321cc7961f954fb", "amount": 1500}
+{"type": "settle", "attempt_id": "F7_synergy_revenue|cheap_perfect|T|0|6321cc7961f954fb", "request_hash": "6321cc7961f954fba42adc72b68d9612194208227663caad97c51abb081c79e2", "replicate": 0, "actual": 1895}
+{"type": "reserve", "attempt_id": "F7_synergy_revenue|cheap_irrelevant|N|0|ee5c6defb24772da", "amount": 1500}
+{"type": "settle", "attempt_id": "F7_synergy_revenue|cheap_irrelevant|N|0|ee5c6defb24772da", "request_hash": "ee5c6defb24772daa17f56fd3c4e3b96cc7586552a106583bbdb2aea57599a08", "replicate": 0, "actual": 476}
+{"type": "reserve", "attempt_id": "F7_synergy_revenue|cheap_irrelevant|T|1|1e99a68f86989a51", "amount": 1500}
+{"type": "settle", "attempt_id": "F7_synergy_revenue|cheap_irrelevant|T|1|1e99a68f86989a51", "request_hash": "1e99a68f86989a51c294ad9da826ae3c009aa58beee4e6f53742d439471a95ad", "replicate": 1, "actual": 447}
+{"type": "reserve", "attempt_id": "F7_synergy_revenue|expensive_perfect|N|0|a0f547589041914d", "amount": 1500}
+{"type": "settle", "attempt_id": "F7_synergy_revenue|expensive_perfect|N|0|a0f547589041914d", "request_hash": "a0f547589041914d19dde98a60043c1262a340c3f2bb7231e44159f960b9fadb", "replicate": 0, "actual": 510}
+{"type": "reserve", "attempt_id": "F7_synergy_revenue|cheap_perfect|N|1|9e6f5fe260b10530", "amount": 1500}
+{"type": "settle", "attempt_id": "F7_synergy_revenue|cheap_perfect|N|1|9e6f5fe260b10530", "request_hash": "9e6f5fe260b105304713d6287cec1c6c9b8b5a4822af90754288b7b482356fcb", "replicate": 1, "actual": 450}
+{"type": "reserve", "attempt_id": "F7_synergy_revenue|expensive_perfect|T|1|c5275c6ab70c66af", "amount": 1500}
+{"type": "settle", "attempt_id": "F7_synergy_revenue|expensive_perfect|T|1|c5275c6ab70c66af", "request_hash": "c5275c6ab70c66afac6182a5e4ecf59c8368187b2767165eb1fcd98d66baa2aa", "replicate": 1, "actual": 482}
+{"type": "reserve", "attempt_id": "F7_synergy_revenue|cheap_irrelevant|T|0|1e99a68f86989a51", "amount": 1500}
+{"type": "settle", "attempt_id": "F7_synergy_revenue|cheap_irrelevant|T|0|1e99a68f86989a51", "request_hash": "1e99a68f86989a51c294ad9da826ae3c009aa58beee4e6f53742d439471a95ad", "replicate": 0, "actual": 444}
+{"type": "reserve", "attempt_id": "F7_synergy_revenue|expensive_perfect|T|0|c5275c6ab70c66af", "amount": 1500}
+{"type": "settle", "attempt_id": "F7_synergy_revenue|expensive_perfect|T|0|c5275c6ab70c66af", "request_hash": "c5275c6ab70c66afac6182a5e4ecf59c8368187b2767165eb1fcd98d66baa2aa", "replicate": 0, "actual": 472}
+{"type": "reserve", "attempt_id": "F7_synergy_revenue|cheap_perfect|T|1|6321cc7961f954fb", "amount": 1500}
+{"type": "hold_unknown", "attempt_id": "F7_synergy_revenue|cheap_perfect|T|1|6321cc7961f954fb", "amount": 1500}
+{"type": "reserve", "attempt_id": "F7_synergy_revenue|cheap_perfect|N|0|9e6f5fe260b10530", "amount": 1500}
+{"type": "settle", "attempt_id": "F7_synergy_revenue|cheap_perfect|N|0|9e6f5fe260b10530", "request_hash": "9e6f5fe260b105304713d6287cec1c6c9b8b5a4822af90754288b7b482356fcb", "replicate": 0, "actual": 479}
+{"type": "reserve", "attempt_id": "F7_synergy_revenue|expensive_perfect|N|1|a0f547589041914d", "amount": 1500}
+{"type": "settle", "attempt_id": "F7_synergy_revenue|expensive_perfect|N|1|a0f547589041914d", "request_hash": "a0f547589041914d19dde98a60043c1262a340c3f2bb7231e44159f960b9fadb", "replicate": 1, "actual": 487}
+{"type": "reserve", "attempt_id": "F8_integration_mfg|cheap_irrelevant|T|0|3dba4146c4fc7c77", "amount": 1500}
+{"type": "settle", "attempt_id": "F8_integration_mfg|cheap_irrelevant|T|0|3dba4146c4fc7c77", "request_hash": "3dba4146c4fc7c77e2d0cc1ea3e059ff8617c2794f58a9e3a063807c7f50b80e", "replicate": 0, "actual": 460}
+{"type": "reserve", "attempt_id": "F8_integration_mfg|expensive_perfect|N|1|5af4508af2e71c69", "amount": 1500}
+{"type": "settle", "attempt_id": "F8_integration_mfg|expensive_perfect|N|1|5af4508af2e71c69", "request_hash": "5af4508af2e71c69d2bfc2e6d455c719ecb3f0a7a4491cfa1cc0e643331bf570", "replicate": 1, "actual": 486}
+{"type": "reserve", "attempt_id": "F8_integration_mfg|cheap_irrelevant|T|1|3dba4146c4fc7c77", "amount": 1500}
+{"type": "settle", "attempt_id": "F8_integration_mfg|cheap_irrelevant|T|1|3dba4146c4fc7c77", "request_hash": "3dba4146c4fc7c77e2d0cc1ea3e059ff8617c2794f58a9e3a063807c7f50b80e", "replicate": 1, "actual": 447}
+{"type": "reserve", "attempt_id": "F8_integration_mfg|cheap_perfect|T|0|5419770a6910100e", "amount": 1500}
+{"type": "settle", "attempt_id": "F8_integration_mfg|cheap_perfect|T|0|5419770a6910100e", "request_hash": "5419770a6910100efd96d0e5aa08a4c604b9d0ca8822befd43335bf103cb07a4", "replicate": 0, "actual": 478}
+{"type": "reserve", "attempt_id": "F8_integration_mfg|cheap_perfect|N|1|fb0c487722593982", "amount": 1500}
+{"type": "settle", "attempt_id": "F8_integration_mfg|cheap_perfect|N|1|fb0c487722593982", "request_hash": "fb0c48772259398289580ac8e94845e4582bae3fcc256452beab5a4d86e8aef4", "replicate": 1, "actual": 481}
+{"type": "reserve", "attempt_id": "F8_integration_mfg|expensive_perfect|N|0|5af4508af2e71c69", "amount": 1500}
+{"type": "settle", "attempt_id": "F8_integration_mfg|expensive_perfect|N|0|5af4508af2e71c69", "request_hash": "5af4508af2e71c69d2bfc2e6d455c719ecb3f0a7a4491cfa1cc0e643331bf570", "replicate": 0, "actual": 506}
+{"type": "reserve", "attempt_id": "F8_integration_mfg|expensive_perfect|T|1|2f863b395965e7bc", "amount": 1500}
+{"type": "settle", "attempt_id": "F8_integration_mfg|expensive_perfect|T|1|2f863b395965e7bc", "request_hash": "2f863b395965e7bc3c0d42e2560eaf0e96c810f888142911dc7caa8f852fd113", "replicate": 1, "actual": 490}
+{"type": "reserve", "attempt_id": "F8_integration_mfg|cheap_perfect|N|0|fb0c487722593982", "amount": 1500}
+{"type": "settle", "attempt_id": "F8_integration_mfg|cheap_perfect|N|0|fb0c487722593982", "request_hash": "fb0c48772259398289580ac8e94845e4582bae3fcc256452beab5a4d86e8aef4", "replicate": 0, "actual": 483}
+{"type": "reserve", "attempt_id": "F8_integration_mfg|cheap_perfect|T|1|5419770a6910100e", "amount": 1500}
+{"type": "settle", "attempt_id": "F8_integration_mfg|cheap_perfect|T|1|5419770a6910100e", "request_hash": "5419770a6910100efd96d0e5aa08a4c604b9d0ca8822befd43335bf103cb07a4", "replicate": 1, "actual": 481}
+{"type": "reserve", "attempt_id": "F8_integration_mfg|cheap_irrelevant|N|0|f390fbcaa7f74637", "amount": 1500}
+{"type": "settle", "attempt_id": "F8_integration_mfg|cheap_irrelevant|N|0|f390fbcaa7f74637", "request_hash": "f390fbcaa7f74637c99e06f8c4d79b492eea86b1696143bde8beef45709db69e", "replicate": 0, "actual": 548}
+{"type": "reserve", "attempt_id": "F8_integration_mfg|cheap_irrelevant|N|1|f390fbcaa7f74637", "amount": 1500}
+{"type": "settle", "attempt_id": "F8_integration_mfg|cheap_irrelevant|N|1|f390fbcaa7f74637", "request_hash": "f390fbcaa7f74637c99e06f8c4d79b492eea86b1696143bde8beef45709db69e", "replicate": 1, "actual": 465}
+{"type": "reserve", "attempt_id": "F8_integration_mfg|expensive_perfect|T|0|2f863b395965e7bc", "amount": 1500}
+{"type": "settle", "attempt_id": "F8_integration_mfg|expensive_perfect|T|0|2f863b395965e7bc", "request_hash": "2f863b395965e7bc3c0d42e2560eaf0e96c810f888142911dc7caa8f852fd113", "replicate": 0, "actual": 488}

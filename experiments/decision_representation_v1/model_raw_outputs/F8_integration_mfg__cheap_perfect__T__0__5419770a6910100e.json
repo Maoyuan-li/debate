@@ -1,0 +1,23 @@
+{
+  "ukey": "F8_integration_mfg|cheap_perfect|T|0|5419770a6910100e",
+  "family_id": "F8_integration_mfg",
+  "condition": "cheap_perfect",
+  "repr": "T",
+  "replicate": 0,
+  "full_request_sha256": "5419770a6910100efd96d0e5aa08a4c604b9d0ca8822befd43335bf103cb07a4",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 345,
+    "completion_tokens": 133,
+    "total_tokens": 478,
+    "prompt_tokens_details": {
+      "cached_tokens": 143
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 83
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"buy_report\",\"reason\":\"The perfect report yields an expected net benefit of 0.35×90−10=21.5, exceeding declining now (0) and acting now (−14).\"}"
+}

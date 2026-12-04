@@ -1,0 +1,20 @@
+{
+  "ukey": "F1_financing_commit|cheap_irrelevant|N|0|3691a64a7bfdc121",
+  "family_id": "F1_financing_commit",
+  "condition": "cheap_irrelevant",
+  "repr": "N",
+  "replicate": 0,
+  "full_request_sha256": "3691a64a7bfdc1210d1acafb1b52a0e0328e7663915397c7e52dea860eeb798d",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 359,
+    "completion_tokens": 116,
+    "total_tokens": 475,
+    "completion_tokens_details": {
+      "reasoning_tokens": 75
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has an expected payoff of 55; the uninformative report would reduce this to 49 after its cost.\"}"
+}

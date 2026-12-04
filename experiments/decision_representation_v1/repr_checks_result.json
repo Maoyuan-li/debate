@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "checks": {
+    "every_datum_in_T": true,
+    "every_datum_in_N": true,
+    "N_has_no_math_names_or_conclusions": true,
+    "T_has_no_label_or_conclusions": true,
+    "no_condition_label_leak": true,
+    "_N_offenders": [],
+    "_T_offenders": [],
+    "ds_pairs_48": true,
+    "TN_same_oracle_action": true,
+    "oracle_matches_frozen": true,
+    "24_distinct_family_condition_params": true,
+    "cheap_perfect_buy_only": true,
+    "others_direct_only": true
+  },
+  "n_rows": 96
+}

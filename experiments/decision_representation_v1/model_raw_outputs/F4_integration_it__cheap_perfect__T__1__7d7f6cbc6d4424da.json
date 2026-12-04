@@ -1,0 +1,20 @@
+{
+  "ukey": "F4_integration_it|cheap_perfect|T|1|7d7f6cbc6d4424da",
+  "family_id": "F4_integration_it",
+  "condition": "cheap_perfect",
+  "repr": "T",
+  "replicate": 1,
+  "full_request_sha256": "7d7f6cbc6d4424dafe1c3b8a263092c136c190003b2f16c0b3e5914728c50b6f",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 104,
+    "total_tokens": 450,
+    "completion_tokens_details": {
+      "reasoning_tokens": 65
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"buy_report\",\"reason\":\"The perfect report yields an expected net benefit of 37, higher than acting now (25) or declining (0).\"}"
+}

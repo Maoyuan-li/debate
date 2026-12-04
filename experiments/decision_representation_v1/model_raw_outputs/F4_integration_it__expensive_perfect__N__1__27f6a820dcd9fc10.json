@@ -1,0 +1,20 @@
+{
+  "ukey": "F4_integration_it|expensive_perfect|N|1|27f6a820dcd9fc10",
+  "family_id": "F4_integration_it",
+  "condition": "expensive_perfect",
+  "repr": "N",
+  "replicate": 1,
+  "full_request_sha256": "27f6a820dcd9fc10437a16183276c4b07758f7df2a7bb690bac60b1349c2f584",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 354,
+    "completion_tokens": 120,
+    "total_tokens": 474,
+    "completion_tokens_details": {
+      "reasoning_tokens": 78
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has expected value 25, higher than declining (0) or buying the perfect study (15 net of its cost).\"}"
+}

@@ -1,0 +1,20 @@
+{
+  "ukey": "F8_integration_mfg|expensive_perfect|N|0|5af4508af2e71c69",
+  "family_id": "F8_integration_mfg",
+  "condition": "expensive_perfect",
+  "repr": "N",
+  "replicate": 0,
+  "full_request_sha256": "5af4508af2e71c69d2bfc2e6d455c719ecb3f0a7a4491cfa1cc0e643331bf570",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 353,
+    "completion_tokens": 153,
+    "total_tokens": 506,
+    "completion_tokens_details": {
+      "reasoning_tokens": 105
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Acting now has expected value −14, and the perfectly informative report yields expected net value −3.5 after its cost, so declining now is best.\"}"
+}

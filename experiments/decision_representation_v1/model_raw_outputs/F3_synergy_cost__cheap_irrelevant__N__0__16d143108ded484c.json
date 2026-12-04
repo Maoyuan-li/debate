@@ -1,0 +1,20 @@
+{
+  "ukey": "F3_synergy_cost|cheap_irrelevant|N|0|16d143108ded484c",
+  "family_id": "F3_synergy_cost",
+  "condition": "cheap_irrelevant",
+  "repr": "N",
+  "replicate": 0,
+  "full_request_sha256": "16d143108ded484cbf19ad2103861f3674e91d373bbbc4733a810852957be564",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 356,
+    "completion_tokens": 115,
+    "total_tokens": 471,
+    "completion_tokens_details": {
+      "reasoning_tokens": 72
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has an expected payoff of 56, higher than declining (0) or buying the uninformative report (51 net).\"}"
+}

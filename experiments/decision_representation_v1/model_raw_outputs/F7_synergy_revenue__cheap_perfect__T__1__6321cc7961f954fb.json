@@ -1,0 +1,13 @@
+{
+  "ukey": "F7_synergy_revenue|cheap_perfect|T|1|6321cc7961f954fb",
+  "family_id": "F7_synergy_revenue",
+  "condition": "cheap_perfect",
+  "repr": "T",
+  "replicate": 1,
+  "full_request_sha256": "6321cc7961f954fba42adc72b68d9612194208227663caad97c51abb081c79e2",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": null,
+  "usage": {},
+  "err": "error_ConnectionError",
+  "raw": ""
+}

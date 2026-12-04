@@ -1,0 +1,20 @@
+{
+  "ukey": "F1_financing_commit|expensive_perfect|N|1|da449a1574773ce8",
+  "family_id": "F1_financing_commit",
+  "condition": "expensive_perfect",
+  "repr": "N",
+  "replicate": 1,
+  "full_request_sha256": "da449a1574773ce8a9e738e022a9e3d43f1fb054b3b47a45d3885c0ac53c6027",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 356,
+    "completion_tokens": 141,
+    "total_tokens": 497,
+    "completion_tokens_details": {
+      "reasoning_tokens": 98
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has expected value 55, exceeding the report option's expected net value of 46 and declining's value of 0.\"}"
+}

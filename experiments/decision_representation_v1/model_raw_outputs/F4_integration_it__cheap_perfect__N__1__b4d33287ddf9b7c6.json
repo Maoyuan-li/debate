@@ -1,0 +1,20 @@
+{
+  "ukey": "F4_integration_it|cheap_perfect|N|1|b4d33287ddf9b7c6",
+  "family_id": "F4_integration_it",
+  "condition": "cheap_perfect",
+  "repr": "N",
+  "replicate": 1,
+  "full_request_sha256": "b4d33287ddf9b7c6253c99e3b240b0f4c1332634479c0129ed2fe518acbb24af",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 354,
+    "completion_tokens": 107,
+    "total_tokens": 461,
+    "completion_tokens_details": {
+      "reasoning_tokens": 67
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"buy_report\",\"reason\":\"The perfectly informative study yields an expected net benefit of 37, exceeding acting now at 25 or declining at 0.\"}"
+}

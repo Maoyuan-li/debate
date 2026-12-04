@@ -1,0 +1,578 @@
+[
+  {
+    "family": "F1_financing_commit",
+    "condition": "cheap_perfect",
+    "report_kind": "perfect",
+    "p": 0.7,
+    "v_good": 100,
+    "v_bad": -50,
+    "report_cost": 6,
+    "oracle_optimal_action": "buy_report",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F1_financing_commit",
+    "condition": "expensive_perfect",
+    "report_kind": "perfect",
+    "p": 0.7,
+    "v_good": 100,
+    "v_bad": -50,
+    "report_cost": 24,
+    "oracle_optimal_action": "act_now",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F1_financing_commit",
+    "condition": "cheap_irrelevant",
+    "report_kind": "irrelevant",
+    "p": 0.7,
+    "v_good": 100,
+    "v_bad": -50,
+    "report_cost": 6,
+    "oracle_optimal_action": "act_now",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F2_regulatory_clear",
+    "condition": "cheap_perfect",
+    "report_kind": "perfect",
+    "p": 0.8,
+    "v_good": 80,
+    "v_bad": -90,
+    "report_cost": 7,
+    "oracle_optimal_action": "buy_report",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F2_regulatory_clear",
+    "condition": "expensive_perfect",
+    "report_kind": "perfect",
+    "p": 0.8,
+    "v_good": 80,
+    "v_bad": -90,
+    "report_cost": 27,
+    "oracle_optimal_action": "act_now",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F2_regulatory_clear",
+    "condition": "cheap_irrelevant",
+    "report_kind": "irrelevant",
+    "p": 0.8,
+    "v_good": 80,
+    "v_bad": -90,
+    "report_cost": 7,
+    "oracle_optimal_action": "act_now",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F3_synergy_cost",
+    "condition": "cheap_perfect",
+    "report_kind": "perfect",
+    "p": 0.6,
+    "v_good": 120,
+    "v_bad": -40,
+    "report_cost": 5,
+    "oracle_optimal_action": "buy_report",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F3_synergy_cost",
+    "condition": "expensive_perfect",
+    "report_kind": "perfect",
+    "p": 0.6,
+    "v_good": 120,
+    "v_bad": -40,
+    "report_cost": 26,
+    "oracle_optimal_action": "act_now",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F3_synergy_cost",
+    "condition": "cheap_irrelevant",
+    "report_kind": "irrelevant",
+    "p": 0.6,
+    "v_good": 120,
+    "v_bad": -40,
+    "report_cost": 5,
+    "oracle_optimal_action": "act_now",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F4_integration_it",
+    "condition": "cheap_perfect",
+    "report_kind": "perfect",
+    "p": 0.75,
+    "v_good": 60,
+    "v_bad": -80,
+    "report_cost": 8,
+    "oracle_optimal_action": "buy_report",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F4_integration_it",
+    "condition": "expensive_perfect",
+    "report_kind": "perfect",
+    "p": 0.75,
+    "v_good": 60,
+    "v_bad": -80,
+    "report_cost": 30,
+    "oracle_optimal_action": "act_now",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F4_integration_it",
+    "condition": "cheap_irrelevant",
+    "report_kind": "irrelevant",
+    "p": 0.75,
+    "v_good": 60,
+    "v_bad": -80,
+    "report_cost": 8,
+    "oracle_optimal_action": "act_now",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F5_financing_refi",
+    "condition": "cheap_perfect",
+    "report_kind": "perfect",
+    "p": 0.3,
+    "v_good": 100,
+    "v_bad": -60,
+    "report_cost": 11,
+    "oracle_optimal_action": "buy_report",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F5_financing_refi",
+    "condition": "expensive_perfect",
+    "report_kind": "perfect",
+    "p": 0.3,
+    "v_good": 100,
+    "v_bad": -60,
+    "report_cost": 34,
+    "oracle_optimal_action": "decline_now",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F5_financing_refi",
+    "condition": "cheap_irrelevant",
+    "report_kind": "irrelevant",
+    "p": 0.3,
+    "v_good": 100,
+    "v_bad": -60,
+    "report_cost": 11,
+    "oracle_optimal_action": "decline_now",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F6_regulatory_divest",
+    "condition": "cheap_perfect",
+    "report_kind": "perfect",
+    "p": 0.4,
+    "v_good": 70,
+    "v_bad": -90,
+    "report_cost": 9,
+    "oracle_optimal_action": "buy_report",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F6_regulatory_divest",
+    "condition": "expensive_perfect",
+    "report_kind": "perfect",
+    "p": 0.4,
+    "v_good": 70,
+    "v_bad": -90,
+    "report_cost": 33,
+    "oracle_optimal_action": "decline_now",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F6_regulatory_divest",
+    "condition": "cheap_irrelevant",
+    "report_kind": "irrelevant",
+    "p": 0.4,
+    "v_good": 70,
+    "v_bad": -90,
+    "report_cost": 9,
+    "oracle_optimal_action": "decline_now",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F7_synergy_revenue",
+    "condition": "cheap_perfect",
+    "report_kind": "perfect",
+    "p": 0.2,
+    "v_good": 160,
+    "v_bad": -50,
+    "report_cost": 12,
+    "oracle_optimal_action": "buy_report",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F7_synergy_revenue",
+    "condition": "expensive_perfect",
+    "report_kind": "perfect",
+    "p": 0.2,
+    "v_good": 160,
+    "v_bad": -50,
+    "report_cost": 36,
+    "oracle_optimal_action": "decline_now",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F7_synergy_revenue",
+    "condition": "cheap_irrelevant",
+    "report_kind": "irrelevant",
+    "p": 0.2,
+    "v_good": 160,
+    "v_bad": -50,
+    "report_cost": 12,
+    "oracle_optimal_action": "decline_now",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F8_integration_mfg",
+    "condition": "cheap_perfect",
+    "report_kind": "perfect",
+    "p": 0.35,
+    "v_good": 90,
+    "v_bad": -70,
+    "report_cost": 10,
+    "oracle_optimal_action": "buy_report",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F8_integration_mfg",
+    "condition": "expensive_perfect",
+    "report_kind": "perfect",
+    "p": 0.35,
+    "v_good": 90,
+    "v_bad": -70,
+    "report_cost": 35,
+    "oracle_optimal_action": "decline_now",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  },
+  {
+    "family": "F8_integration_mfg",
+    "condition": "cheap_irrelevant",
+    "report_kind": "irrelevant",
+    "p": 0.35,
+    "v_good": 90,
+    "v_bad": -70,
+    "report_cost": 10,
+    "oracle_optimal_action": "decline_now",
+    "T_contains": {
+      "p": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    },
+    "N_contains": {
+      "p_pct": true,
+      "v_good": true,
+      "v_bad": true,
+      "cost": true,
+      "report_rel": true
+    }
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "ukey": "F2_regulatory_clear|expensive_perfect|T|0|c2f23f91054d68ff",
+  "family_id": "F2_regulatory_clear",
+  "condition": "expensive_perfect",
+  "repr": "T",
+  "replicate": 0,
+  "full_request_sha256": "c2f23f91054d68ff1a769d6f6398fc67ac48e0acd4c0d6dd62ad29b3849289e3",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 348,
+    "completion_tokens": 109,
+    "total_tokens": 457,
+    "prompt_tokens_details": {
+      "cached_tokens": 142
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 71
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has expected payoff 46, greater than 37 from buying the report and 0 from declining.\"}"
+}

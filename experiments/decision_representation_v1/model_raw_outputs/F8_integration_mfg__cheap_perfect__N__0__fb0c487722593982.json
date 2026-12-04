@@ -1,0 +1,23 @@
+{
+  "ukey": "F8_integration_mfg|cheap_perfect|N|0|fb0c487722593982",
+  "family_id": "F8_integration_mfg",
+  "condition": "cheap_perfect",
+  "repr": "N",
+  "replicate": 0,
+  "full_request_sha256": "fb0c48772259398289580ac8e94845e4582bae3fcc256452beab5a4d86e8aef4",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 353,
+    "completion_tokens": 130,
+    "total_tokens": 483,
+    "prompt_tokens_details": {
+      "cached_tokens": 142
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 79
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"buy_report\",\"reason\":\"The perfect study has expected net value 0.35×90−10=21.5, exceeding the value of declining now (0) and acting now (−14).\"}"
+}

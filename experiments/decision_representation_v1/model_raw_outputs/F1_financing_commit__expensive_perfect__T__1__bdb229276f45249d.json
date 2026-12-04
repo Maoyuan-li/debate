@@ -1,0 +1,20 @@
+{
+  "ukey": "F1_financing_commit|expensive_perfect|T|1|bdb229276f45249d",
+  "family_id": "F1_financing_commit",
+  "condition": "expensive_perfect",
+  "repr": "T",
+  "replicate": 1,
+  "full_request_sha256": "bdb229276f45249d6710ac660f1850d9e11f1ccfb3388f687af203972fd5d98c",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 348,
+    "completion_tokens": 104,
+    "total_tokens": 452,
+    "completion_tokens_details": {
+      "reasoning_tokens": 66
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has expected value 55, higher than 46 for buying the report and 0 for declining.\"}"
+}

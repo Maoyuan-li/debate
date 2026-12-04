@@ -1,0 +1,20 @@
+{
+  "ukey": "F1_financing_commit|cheap_perfect|T|1|4294766149e6283e",
+  "family_id": "F1_financing_commit",
+  "condition": "cheap_perfect",
+  "repr": "T",
+  "replicate": 1,
+  "full_request_sha256": "4294766149e6283e63379591a23530c08b4bfd840a488ffd935ccaed240fa1fb",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 348,
+    "completion_tokens": 109,
+    "total_tokens": 457,
+    "completion_tokens_details": {
+      "reasoning_tokens": 70
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"buy_report\",\"reason\":\"The perfect report yields an expected net benefit of 64, exceeding acting now at 55 and declining at 0.\"}"
+}

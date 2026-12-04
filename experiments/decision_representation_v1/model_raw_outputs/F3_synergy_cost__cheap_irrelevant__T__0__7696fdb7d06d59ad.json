@@ -1,0 +1,23 @@
+{
+  "ukey": "F3_synergy_cost|cheap_irrelevant|T|0|7696fdb7d06d59ad",
+  "family_id": "F3_synergy_cost",
+  "condition": "cheap_irrelevant",
+  "repr": "T",
+  "replicate": 0,
+  "full_request_sha256": "7696fdb7d06d59adad3540f976110b88f351dfaa071ef7d4aaa7e3188dc4a96c",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 117,
+    "total_tokens": 463,
+    "prompt_tokens_details": {
+      "cached_tokens": 145
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 74
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has expected value 56, while buying the uninformative report costs 5 and yields an expected value of 51.\"}"
+}

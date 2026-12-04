@@ -1,0 +1,23 @@
+{
+  "ukey": "F7_synergy_revenue|expensive_perfect|T|0|c5275c6ab70c66af",
+  "family_id": "F7_synergy_revenue",
+  "condition": "expensive_perfect",
+  "repr": "T",
+  "replicate": 0,
+  "full_request_sha256": "c5275c6ab70c66afac6182a5e4ecf59c8368187b2767165eb1fcd98d66baa2aa",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 344,
+    "completion_tokens": 128,
+    "total_tokens": 472,
+    "prompt_tokens_details": {
+      "cached_tokens": 145
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 82
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Acting now has expected value -8, while buying the perfect report has expected net value -4 after its cost, so declining now is best.\"}"
+}

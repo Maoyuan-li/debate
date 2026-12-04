@@ -1,0 +1,20 @@
+{
+  "ukey": "F5_financing_refi|cheap_irrelevant|N|1|9c89e8ae2f3edbdf",
+  "family_id": "F5_financing_refi",
+  "condition": "cheap_irrelevant",
+  "repr": "N",
+  "replicate": 1,
+  "full_request_sha256": "9c89e8ae2f3edbdfe65cb3303b6b0d2cf886e3c5226cba2b5bb2b6971a5dfea4",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 357,
+    "completion_tokens": 118,
+    "total_tokens": 475,
+    "completion_tokens_details": {
+      "reasoning_tokens": 78
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Acting now has expected value −12, and the uninformative report would cost 11 without improving the decision.\"}"
+}

@@ -1,0 +1,23 @@
+{
+  "ukey": "F7_synergy_revenue|expensive_perfect|N|1|a0f547589041914d",
+  "family_id": "F7_synergy_revenue",
+  "condition": "expensive_perfect",
+  "repr": "N",
+  "replicate": 1,
+  "full_request_sha256": "a0f547589041914d19dde98a60043c1262a340c3f2bb7231e44159f960b9fadb",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 352,
+    "completion_tokens": 135,
+    "total_tokens": 487,
+    "prompt_tokens_details": {
+      "cached_tokens": 145
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 86
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Acting now has expected value -8, while buying the perfectly informative report has expected net value -4 after its 36 cost, so declining now is best.\"}"
+}

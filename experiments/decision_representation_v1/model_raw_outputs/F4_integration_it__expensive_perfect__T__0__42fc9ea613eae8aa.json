@@ -1,0 +1,20 @@
+{
+  "ukey": "F4_integration_it|expensive_perfect|T|0|42fc9ea613eae8aa",
+  "family_id": "F4_integration_it",
+  "condition": "expensive_perfect",
+  "repr": "T",
+  "replicate": 0,
+  "full_request_sha256": "42fc9ea613eae8aa5de17195a81d34c87db9ca6f580f6f1bfb5717bc28645174",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 120,
+    "total_tokens": 466,
+    "completion_tokens_details": {
+      "reasoning_tokens": 80
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has an expected payoff of 25, higher than 15 for buying the report or 0 for declining.\"}"
+}

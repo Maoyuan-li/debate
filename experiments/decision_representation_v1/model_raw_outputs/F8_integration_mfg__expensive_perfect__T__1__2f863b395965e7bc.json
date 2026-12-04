@@ -1,0 +1,20 @@
+{
+  "ukey": "F8_integration_mfg|expensive_perfect|T|1|2f863b395965e7bc",
+  "family_id": "F8_integration_mfg",
+  "condition": "expensive_perfect",
+  "repr": "T",
+  "replicate": 1,
+  "full_request_sha256": "2f863b395965e7bc3c0d42e2560eaf0e96c810f888142911dc7caa8f852fd113",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 345,
+    "completion_tokens": 145,
+    "total_tokens": 490,
+    "completion_tokens_details": {
+      "reasoning_tokens": 92
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Acting now has expected value -14, while buying the perfect report has expected net value -3.5 after its cost, so declining now yields the highest value of 0.\"}"
+}

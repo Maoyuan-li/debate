@@ -1,0 +1,20 @@
+{
+  "ukey": "F7_synergy_revenue|cheap_irrelevant|T|1|1e99a68f86989a51",
+  "family_id": "F7_synergy_revenue",
+  "condition": "cheap_irrelevant",
+  "repr": "T",
+  "replicate": 1,
+  "full_request_sha256": "1e99a68f86989a51c294ad9da826ae3c009aa58beee4e6f53742d439471a95ad",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 345,
+    "completion_tokens": 102,
+    "total_tokens": 447,
+    "completion_tokens_details": {
+      "reasoning_tokens": 65
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Acting now has an expected payoff of -8, and the uninformative report costs 12.\"}"
+}

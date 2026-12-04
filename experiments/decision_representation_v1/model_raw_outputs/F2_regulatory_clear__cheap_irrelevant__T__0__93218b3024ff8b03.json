@@ -1,0 +1,20 @@
+{
+  "ukey": "F2_regulatory_clear|cheap_irrelevant|T|0|93218b3024ff8b03",
+  "family_id": "F2_regulatory_clear",
+  "condition": "cheap_irrelevant",
+  "repr": "T",
+  "replicate": 0,
+  "full_request_sha256": "93218b3024ff8b032f7034fcc383efe9da42ffbf8e53980d14224ee5695d64f1",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 349,
+    "completion_tokens": 111,
+    "total_tokens": 460,
+    "completion_tokens_details": {
+      "reasoning_tokens": 68
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has expected payoff 46, exceeding the report option's net expected payoff of 39 because the report is uninformative.\"}"
+}

@@ -1,0 +1,23 @@
+{
+  "ukey": "F3_synergy_cost|cheap_irrelevant|T|1|7696fdb7d06d59ad",
+  "family_id": "F3_synergy_cost",
+  "condition": "cheap_irrelevant",
+  "repr": "T",
+  "replicate": 1,
+  "full_request_sha256": "7696fdb7d06d59adad3540f976110b88f351dfaa071ef7d4aaa7e3188dc4a96c",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 121,
+    "total_tokens": 467,
+    "prompt_tokens_details": {
+      "cached_tokens": 143
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 76
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has expected value 56, higher than declining at 0 or buying the uninformative report and then acting for net 51.\"}"
+}

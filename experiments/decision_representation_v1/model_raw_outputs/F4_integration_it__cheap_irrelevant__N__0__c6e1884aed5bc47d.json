@@ -1,0 +1,20 @@
+{
+  "ukey": "F4_integration_it|cheap_irrelevant|N|0|c6e1884aed5bc47d",
+  "family_id": "F4_integration_it",
+  "condition": "cheap_irrelevant",
+  "repr": "N",
+  "replicate": 0,
+  "full_request_sha256": "c6e1884aed5bc47d91419f01ed57bdc574d6e32780b2de5a3773ee8bceddc8bf",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 357,
+    "completion_tokens": 127,
+    "total_tokens": 484,
+    "completion_tokens_details": {
+      "reasoning_tokens": 82
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has an expected payoff of 25, higher than declining (0) or buying the uninformative report (17 net of cost).\"}"
+}

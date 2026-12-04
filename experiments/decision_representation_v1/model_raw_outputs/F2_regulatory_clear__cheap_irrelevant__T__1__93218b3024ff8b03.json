@@ -1,0 +1,20 @@
+{
+  "ukey": "F2_regulatory_clear|cheap_irrelevant|T|1|93218b3024ff8b03",
+  "family_id": "F2_regulatory_clear",
+  "condition": "cheap_irrelevant",
+  "repr": "T",
+  "replicate": 1,
+  "full_request_sha256": "93218b3024ff8b032f7034fcc383efe9da42ffbf8e53980d14224ee5695d64f1",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 349,
+    "completion_tokens": 115,
+    "total_tokens": 464,
+    "completion_tokens_details": {
+      "reasoning_tokens": 73
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has expected payoff 46, exceeding declining (0) and buying the uninformative report (39 net of cost).\"}"
+}

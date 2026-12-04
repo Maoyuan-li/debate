@@ -1,0 +1,20 @@
+{
+  "ukey": "F8_integration_mfg|cheap_irrelevant|N|1|f390fbcaa7f74637",
+  "family_id": "F8_integration_mfg",
+  "condition": "cheap_irrelevant",
+  "repr": "N",
+  "replicate": 1,
+  "full_request_sha256": "f390fbcaa7f74637c99e06f8c4d79b492eea86b1696143bde8beef45709db69e",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 356,
+    "completion_tokens": 109,
+    "total_tokens": 465,
+    "completion_tokens_details": {
+      "reasoning_tokens": 67
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Acting now has an expected payoff of -14, and the uninformative study would cost 10 without changing the decision.\"}"
+}

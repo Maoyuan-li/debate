@@ -1,0 +1,20 @@
+{
+  "ukey": "F5_financing_refi|expensive_perfect|T|0|79961bc2b420f702",
+  "family_id": "F5_financing_refi",
+  "condition": "expensive_perfect",
+  "repr": "T",
+  "replicate": 0,
+  "full_request_sha256": "79961bc2b420f70243bcacf66547872ead5cb1f0ec18023c39b77d19f18f35b5",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 346,
+    "completion_tokens": 112,
+    "total_tokens": 458,
+    "completion_tokens_details": {
+      "reasoning_tokens": 66
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Acting now has expected value −12, while buying the perfect report has expected net value −4 after its cost; declining now yields 0.\"}"
+}

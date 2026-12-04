@@ -1,0 +1,20 @@
+{
+  "ukey": "F6_regulatory_divest|expensive_perfect|N|1|9f7611b0102390e5",
+  "family_id": "F6_regulatory_divest",
+  "condition": "expensive_perfect",
+  "repr": "N",
+  "replicate": 1,
+  "full_request_sha256": "9f7611b0102390e5fae67fff976d55e1e885ed5e99930dc30cc8fb56be93f258",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 356,
+    "completion_tokens": 128,
+    "total_tokens": 484,
+    "completion_tokens_details": {
+      "reasoning_tokens": 77
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Acting now has expected value −26, and the perfect report’s expected net value after its cost is −5, so declining now yields the best value of 0.\"}"
+}

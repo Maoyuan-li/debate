@@ -1,0 +1,24 @@
+=== SYSTEM ===
+You judge whether the provided PASSAGES establish a historical factual CLAIM about a company, as of the DECISION DATE. Use ONLY the passages (SEC-filing excerpts dated on or before the decision date; each shows a positional id and its source company, form and filing date) and no outside knowledge:
+- "supported": the passages together state or clearly establish the claim as of the decision date;
+- "contradicted": a passage states something that makes the claim false as of the decision date;
+- "insufficient": the passages neither establish nor refute the claim.
+Precedence: if any necessary part of the claim is contradicted by a passage, the overall label is "contradicted" even if another part is merely unestablished. If no part is contradicted but some necessary part is not established, the label is "insufficient". Only if every necessary part is established is the label "supported".
+
+REQUIRED CRITERIA FOR THIS CLAIM (derived only from the claim's wording):
+- k1: Spirit had NOT been awarded significant work for Boeing's P-8 and KC-46 Tanker.
+CONJUNCTION RULE (same precedence as above): if a passage makes any required criterion false, label "contradicted"; else if any required criterion is not established, label "insufficient"; else label "supported". Report each criterion's status with ids k1..kN.
+
+Return ONE JSON object only, no Markdown:
+{"label":"supported"|"contradicted"|"insufficient","evidence_sufficient":true|false,"criteria":[{"id":"k1","status":"met"|"not_met"|"contradicted"|"unclear"}],"missing_requirements":["..."],"citations":[{"source_id":"P1","quote":"exact verbatim quote"}],"brief_reason":"..."}
+Cite every passage you rely on by its P-id and an exact verbatim quote drawn from that passage; if you rely on nothing, give an empty list.
+
+=== USER ===
+CLAIM: As of the decision date, Spirit AeroSystems had publicly stated that it had NOT been awarded any significant work for Boeing's P-8 and KC-46 Tanker.
+
+DECISION DATE: 2024-01-16
+
+PASSAGES:
+
+[P1] (source: Spirit AeroSystems Holdings, Inc., 10-K, filed 2023-02-17)
+xpand into new addressable commercial, defense, space and transportation markets and customers. 5 Table of Contents Defense & Space Business In addition to providing aerostructures for commercial aircraft, we also design, engineer and manufacture structural components for military aircraft. We have been awarded a significant amount of work for Boeing’s P-8 and KC-46 Tanker. The Boeing P-8 and KC-46 Tanker are commercial aircraft modified for military use. Other military programs for which we provide products and services are the forward cockpit and cabin for the Sikorsky CH-53K Helicopter and development work of the B-21 Raider. In 2022 we were awarded several contracts, including the Nacelle and Pylon for the B-52 Commercial Engine Replacement Program (“CERP”), Horizontal Stabilizer for KC-135, Cargo Module for Sierra Space’s Dream chaser, and BAE Systems next generation aircraft programs. With the acquisition of T.E.A.M., Inc. in November 2022, we expect to expand our ability to develop affordable carbon-carbon solutions for application in a wide range of hypersonics, missile, interceptor, and target programs. We are also under contract to complete the Future Vertical Lift Capability Set III Competitive Demonstration and Risk Reduction efforts. This phase is the competitive Pre-EMD efforts prior to a program of record contract award. Our statement of work is the fuselage structure for the Bell Helicopter V-280 Valor tilt-rotor offering. We have contracts on multiple funded

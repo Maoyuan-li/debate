@@ -1,0 +1,55 @@
+{
+  "status": "REPAIR re-score of ORIGINAL C runlog; IMPLEMENTATION CHECK ONLY; NOT the repaired experiment result.",
+  "critical_caveat": "All 18 executed cells have prompt_changed=True (shared label text + several claims/criteria were repaired). Old outputs are therefore NOT comparable to the v2 definitions and must be re-run as new requests after two-human blind review. These numbers only verify the fixed scorer's behaviour on the old data; they are descriptive, 3 families, 2 repeats, not a result.",
+  "n_calls": 36,
+  "families": [
+    "F04",
+    "F05",
+    "F11"
+  ],
+  "per_call_correct_vs_provisional": "30/36",
+  "per_call_R0": "17/18",
+  "per_call_R1": "13/18",
+  "per_unit": {
+    "Tplus": "9/12",
+    "T0": "12/12",
+    "Tminus": "9/12"
+  },
+  "per_call_confusion_expected_x_label": {
+    "contradicted->contradicted": 9,
+    "contradicted->insufficient": 1,
+    "contradicted->supported": 2,
+    "insufficient->insufficient": 12,
+    "supported->insufficient": 3,
+    "supported->supported": 9
+  },
+  "ties_mixed_cells": [
+    {
+      "cell": "F05|Tminus|R1",
+      "labels": [
+        "insufficient",
+        "supported"
+      ]
+    },
+    {
+      "cell": "F05|Tplus|R0",
+      "labels": [
+        "supported",
+        "insufficient"
+      ]
+    },
+    {
+      "cell": "F11|Tminus|R1",
+      "labels": [
+        "supported",
+        "contradicted"
+      ]
+    }
+  ],
+  "n_mixed_cells": 3,
+  "mixed_note": "2 byte-identical repeats => tie is unresolvable at this resolution; NOT majority-voted away.",
+  "citations_bound_verbatim_ok": "41/41 (now bound to the cited passage body, not the whole prompt)",
+  "citation_invalid_examples": [],
+  "label_vs_selfreport_strict": "35/36 (secondary; not correctness)",
+  "invalid_labels": 0
+}

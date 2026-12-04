@@ -1,0 +1,25 @@
+=== SYSTEM ===
+You judge whether the provided PASSAGES establish a historical factual CLAIM about a company, as of the DECISION DATE. Use ONLY the passages (SEC-filing excerpts dated on or before the decision date; each shows a positional id and its source company, form and filing date) and no outside knowledge:
+- "supported": the passages together state or clearly establish the claim as of the decision date;
+- "contradicted": a passage states something that makes the claim false as of the decision date;
+- "insufficient": the passages neither establish nor refute the claim.
+Precedence: if any necessary part of the claim is contradicted by a passage, the overall label is "contradicted" even if another part is merely unestablished. If no part is contradicted but some necessary part is not established, the label is "insufficient". Only if every necessary part is established is the label "supported".
+
+REQUIRED CRITERIA FOR THIS CLAIM (derived only from the claim's wording):
+- k1: Spirit's Defense & Space segment designs and manufactures fuselage, strut, nacelle and wing aerostructures.
+- k2: Within that segment these aerostructures are primarily for U.S. Government defense programs.
+CONJUNCTION RULE (same precedence as above): if a passage makes any required criterion false, label "contradicted"; else if any required criterion is not established, label "insufficient"; else label "supported". Report each criterion's status with ids k1..kN.
+
+Return ONE JSON object only, no Markdown:
+{"label":"supported"|"contradicted"|"insufficient","evidence_sufficient":true|false,"criteria":[{"id":"k1","status":"met"|"not_met"|"contradicted"|"unclear"}],"missing_requirements":["..."],"citations":[{"source_id":"P1","quote":"exact verbatim quote"}],"brief_reason":"..."}
+Cite every passage you rely on by its P-id and an exact verbatim quote drawn from that passage; if you rely on nothing, give an empty list.
+
+=== USER ===
+CLAIM: As of the decision date, Spirit AeroSystems had publicly stated that, within its Defense & Space segment, it designs and manufactures fuselage, strut, nacelle and wing aerostructures primarily for U.S. Government defense programs.
+
+DECISION DATE: 2024-01-16
+
+PASSAGES:
+
+[P1] (source: Spirit AeroSystems Holdings, Inc., 10-K, filed 2023-02-17)
+functional and tested wing systems. Net revenue in the Commercial segment amounted to $4,068.4 million, $3,128.1 million, and $2,711.3 million in 2022, 2021, and 2020, respectively. Defense & Space . The Defense & Space segment includes design and manufacturing of the following, primarily for U.S. Government defense programs: • Fuselage, strut, nacelle, and wing aerostructures: Fabrication, bonding, assembly, testing tooling, processing, engineering analysis, and training; • Missiles and Hypersonics: Solid rocket motor throats and nozzles, re-entry vehicle thermal protections systems; • Rotorcraft aerostructures: Forward cockpit and cabin, fuselage; and • Classified programs. Net revenue in the Defense & Space segment amounted to $649.8 million, $585.0 million, and $491.3 million in 2022, 2021, and 2020, respectively. Aftermarket . The Aftermarket segment includes development, production, and marketing of the following: • Maintenance, Repair and Overhaul (MRO) services related to Commercial and Defense & Space programs; • Fuselage, strut, nacelle, and wing aerostructures spare parts; • Repairs for flight control surfaces and nacelles; • Radome repairs; • Rotable assets trading and leasing; • Engineering services; • Advanced composite repair; and • Other MRO services. Net revenue in the Aftermarket segment amounted to $311.4 million, $239.9 million, and $202.2 million in 2022, 2021, and 2020, respectively. Our largest customer, Boeing, represents a substantial portion of our

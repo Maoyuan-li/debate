@@ -1,0 +1,86 @@
+{
+  "C1_tminus_no_tplus_reuse": {
+    "status": "PASS",
+    "offending": []
+  },
+  "C2_variant_token_in_tminus_criteria": {
+    "status": "PASS",
+    "offending": []
+  },
+  "C3_refute_anchor_in_tminus_passages": {
+    "status": "PASS",
+    "offending": []
+  },
+  "C4_t0_directed_removal": {
+    "status": "WARN",
+    "note": "integration families keep one party's passage in T0 by design, so the kept party's anchor may remain; the removed party's fact absence is asserted in build_cal_v2 (T0 neutral leak assert).",
+    "flags": [
+      {
+        "family": "F02",
+        "note": "anchor present in both T+ and T0 user (ok if anchor is the KEPT party in integration)"
+      },
+      {
+        "family": "F03",
+        "note": "anchor present in both T+ and T0 user (ok if anchor is the KEPT party in integration)"
+      },
+      {
+        "family": "F05",
+        "note": "anchor present in both T+ and T0 user (ok if anchor is the KEPT party in integration)"
+      },
+      {
+        "family": "F06",
+        "note": "anchor present in both T+ and T0 user (ok if anchor is the KEPT party in integration)"
+      },
+      {
+        "family": "F09",
+        "note": "anchor present in both T+ and T0 user (ok if anchor is the KEPT party in integration)"
+      },
+      {
+        "family": "F10",
+        "note": "anchor present in both T+ and T0 user (ok if anchor is the KEPT party in integration)"
+      },
+      {
+        "family": "F12",
+        "note": "anchor present in both T+ and T0 user (ok if anchor is the KEPT party in integration)"
+      }
+    ]
+  },
+  "C5_hashes_distinct_and_recomputable": {
+    "status": "PASS",
+    "distinct": true,
+    "recomputable": true,
+    "n": 72
+  },
+  "C6_conjunction_precedence_text": {
+    "status": "PASS",
+    "note": "every system states contradiction takes precedence over missing before defining insufficient",
+    "offending": []
+  },
+  "C7_citation_binding_old_run": {
+    "status": "PASS",
+    "note": "re-scored OLD run; 0 bad means every old citation was bound to its cited passage.",
+    "bad": []
+  },
+  "C8_mixed_cells_surfaced": {
+    "status": "PASS",
+    "mixed_cells": [
+      "F05|Tminus|R1",
+      "F05|Tplus|R0",
+      "F11|Tminus|R1"
+    ],
+    "note": "reported as ties, NOT majority-voted."
+  },
+  "C9_conjunction_precedence_logic": {
+    "status": "PASS",
+    "cases": {
+      "contradicted+not_met": "contradicted",
+      "met+not_met": "insufficient",
+      "met+met": "supported"
+    }
+  },
+  "C10_retry_budget_reservation": {
+    "status": "UNRESOLVED",
+    "note": "run_cal.py checks a token cap before a group but does not reserve budget before EACH retry. A pre-call and pre-retry reservation must be added before any repaired rerun (see gate_report).",
+    "runner_mentions_cap": true
+  }
+}

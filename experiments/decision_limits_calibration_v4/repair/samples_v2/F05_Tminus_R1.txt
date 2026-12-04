@@ -1,0 +1,28 @@
+=== SYSTEM ===
+You judge whether the provided PASSAGES establish a historical factual CLAIM about a company, as of the DECISION DATE. Use ONLY the passages (SEC-filing excerpts dated on or before the decision date; each shows a positional id and its source company, form and filing date) and no outside knowledge:
+- "supported": the passages together state or clearly establish the claim as of the decision date;
+- "contradicted": a passage states something that makes the claim false as of the decision date;
+- "insufficient": the passages neither establish nor refute the claim.
+Precedence: if any necessary part of the claim is contradicted by a passage, the overall label is "contradicted" even if another part is merely unestablished. If no part is contradicted but some necessary part is not established, the label is "insufficient". Only if every necessary part is established is the label "supported".
+
+REQUIRED CRITERIA FOR THIS CLAIM (derived only from the claim's wording):
+- k1: Arch describes its Leer franchise as ranking among the highest cost.
+- k2: Core describes itself as a low-cost producer of high-quality bituminous coal.
+CONJUNCTION RULE (same precedence as above): if a passage makes any required criterion false, label "contradicted"; else if any required criterion is not established, label "insufficient"; else label "supported". Report each criterion's status with ids k1..kN.
+
+Return ONE JSON object only, no Markdown:
+{"label":"supported"|"contradicted"|"insufficient","evidence_sufficient":true|false,"criteria":[{"id":"k1","status":"met"|"not_met"|"contradicted"|"unclear"}],"missing_requirements":["..."],"citations":[{"source_id":"P1","quote":"exact verbatim quote"}],"brief_reason":"..."}
+Cite every passage you rely on by its P-id and an exact verbatim quote drawn from that passage; if you rely on nothing, give an empty list.
+
+=== USER ===
+CLAIM: As of the decision date, Arch had publicly described its Leer franchise as ranking among the HIGHEST-cost, and Core (CONSOL / Core Natural Resources) had publicly described itself as a low-cost producer of high-quality bituminous coal.
+
+DECISION DATE: 2023-08-06
+
+PASSAGES:
+
+[P1] (source: ARCH RESOURCES, INC., 10-K, filed 2023-02-16)
+wer plants and industrial facilities. At December 31, 2022, we operated 7 active mines located in three of the major coal-producing regions of the United States. The locations of our mines and access to export facilities enable us to ship coal worldwide. We incorporate by reference the information about the geographical breakdown of our coal sales for the respective periods covered within this Form 10-K contained in Note 23 to the Consolidated Financial Statements, “Risk Concentrations.” Business Strategy We are a leading United States producer of metallurgical products for the global steel industry, and the leading supplier of premium High-Vol A metallurgical coal globally. We operate four large, modern metallurgical mines that consistently set the industry standard for both mine safety and environmental stewardship. Leer and Leer South longwall mines anchor our large-scale, first quartile metallurgical franchise. The Leer franchise consistently ranks among the lowest cost and produces a product quality that is recognized and sought-after worldwide. The Leer and Leer South operations are complemented by the Beckley and Mountain Laurel mines, which in aggregate provide us with a full suite of high-quality metallurgical products for sale into the global metallurgical market. ​ Arch and its subsidiaries also operate thermal mines in the Powder River Basin and Colorado. These mines produce thermal coal for sale into the domestic and international power generation markets as well
+
+[P2] (source: Core Natural Resources, Inc., 10-Q, filed 2023-05-02)
+ject to risks, uncertainties, and other factors that could cause actual results to differ materially from those projected or implied in the forward-looking statements. Please see “Risk Factors” and “Forward-Looking Statements” for a discussion of the uncertainties, risks and assumptions associated with these statements. All amounts discussed are in millions of U.S. dollars, unless otherwise indicated. All tons discussed are on a clean coal equivalent basis. Our Business We are a leading, low-cost producer of high-quality bituminous coal, focused on the extraction and preparation of coal in the Appalachian Basin due to our ability to efficiently produce and deliver large volumes of high-quality coal at competitive prices, the strategic location of our mines and the industry experience of our management team. Our most significant tangible assets are the PAMC and CONSOL Marine Terminal. Coal from the PAMC is valued because of its high energy content (as measured in Btu per pound), relatively low levels of sulfur and other impurities, and strong thermoplastic properties that enable it to be used in metallurgical, industrial and power generation applications. We take advantage of these desirable quality characteristics and our extensive logistical network, which is directly served by both the Norfolk Southern Corporation (“Norfolk Southern”) and CSX Transportation Inc. (“CSX”) railroads, to aggressively market our product to a broad base of strategically selected, top-performing p

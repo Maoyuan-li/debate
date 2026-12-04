@@ -1,0 +1,112 @@
+{
+  "source_file": "data_v06_pilot/usage.jsonl",
+  "fix_note": "export_usage_all.py had no dlc_ branch -> C's 40 attempts were omitted (same class of bug as the earlier dls_ omission). dlc_ is now included; C total is independently reconciled against runlog_cal.",
+  "provider_note": "provider-reported usage only; NOT third-party billing confirmation; NO USD unit price recorded -> USD cost UNKNOWN. Empty-usage rows are errored attempts (retried); reported, never silently 0.",
+  "families": {
+    "pilot_v06": {
+      "attempts": 1068,
+      "charged_rows": 1061,
+      "errored_attempts": 7,
+      "empty_usage_rows": 7,
+      "prompt_tokens": 11309476,
+      "completion_tokens": 675217,
+      "total_tokens": 11984693,
+      "cached_tokens": 2566758,
+      "reasoning_tokens": 281194
+    },
+    "decision_limits_ping": {
+      "attempts": 1,
+      "charged_rows": 1,
+      "errored_attempts": 0,
+      "empty_usage_rows": 0,
+      "prompt_tokens": 32,
+      "completion_tokens": 17,
+      "total_tokens": 49,
+      "cached_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "dl2_stage2": {
+      "attempts": 258,
+      "charged_rows": 253,
+      "errored_attempts": 5,
+      "empty_usage_rows": 5,
+      "prompt_tokens": 1120635,
+      "completion_tokens": 22399,
+      "total_tokens": 1143034,
+      "cached_tokens": 413440,
+      "reasoning_tokens": 12029
+    },
+    "dlm2_mechanism_v2": {
+      "attempts": 105,
+      "charged_rows": 105,
+      "errored_attempts": 0,
+      "empty_usage_rows": 0,
+      "prompt_tokens": 525112,
+      "completion_tokens": 22422,
+      "total_tokens": 547534,
+      "cached_tokens": 200572,
+      "reasoning_tokens": 5977
+    },
+    "dls_experiment_S": {
+      "attempts": 158,
+      "charged_rows": 144,
+      "errored_attempts": 14,
+      "empty_usage_rows": 14,
+      "prompt_tokens": 676750,
+      "completion_tokens": 39822,
+      "total_tokens": 716572,
+      "cached_tokens": 243429,
+      "reasoning_tokens": 12528
+    },
+    "dlc_calibration_C": {
+      "attempts": 40,
+      "charged_rows": 36,
+      "errored_attempts": 4,
+      "empty_usage_rows": 4,
+      "prompt_tokens": 178086,
+      "completion_tokens": 10291,
+      "total_tokens": 188377,
+      "cached_tokens": 60105,
+      "reasoning_tokens": 5244
+    }
+  },
+  "C_crosscheck": {
+    "usage_log_attempts_dlc": 40,
+    "usage_log_charged_rows": 36,
+    "usage_log_empty_usage_rows": 4,
+    "runlog_final": 36,
+    "runlog_retries": 4,
+    "expected_attempts = final + retries": 40,
+    "matches": true,
+    "C_total_tokens": 188377,
+    "distinct_dlc_purposes": 36
+  },
+  "S_crosscheck": {
+    "usage_log_attempts_dls": 158,
+    "runlog_final": 144,
+    "runlog_retries": 14,
+    "matches": true,
+    "S_total_tokens": 716572
+  },
+  "mechanism_budget_1_8M": {
+    "v2_dlm2": 547534,
+    "S_dls": 716572,
+    "C_dlc": 188377,
+    "used_v2_plus_S_plus_C": 1452483,
+    "remaining_if_all_verified": 347517,
+    "old_quote_claimed_remaining": 535894,
+    "old_quote_error": "old budget_quote.json subtracted only v2+S and OMITTED C; corrected remaining is lower."
+  },
+  "C_measured_means_not_a_price": {
+    "per_call_total_token_mean_final": 5232.7,
+    "n_final_calls": 36
+  },
+  "separate_budgets": {
+    "stage2_dl2": 1143034,
+    "pilot_v06": 11984693,
+    "cumulative_2a_cap": 5500000,
+    "note": "dl2_/pilot draw on other caps, not the mechanism 1.8M; listed for completeness."
+  },
+  "grand_total_tokens_all_families": 14580259,
+  "grand_total_attempts": 1630
+}

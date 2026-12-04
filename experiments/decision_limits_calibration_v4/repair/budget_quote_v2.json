@@ -1,0 +1,47 @@
+{
+  "stage": "D (cross-model calibration) -- PREPARATION ONLY; status = waiting_for_model_budget (unchanged).",
+  "supersedes": "budget_quote.json (which omitted C usage and used an unsupported 230k/model upper bound).",
+  "corrections_applied_from_audit_2026-12-04": [
+    "C usage (dlc_, 188,377 tokens) is now in the ledger and subtracted from the mechanism budget.",
+    "Per-model estimate is a MEASURED conditional mean, not a hard cap: not a price.",
+    "Repaired (v2) requests all have new full_request_sha256, so NO old C call may be reused as evidence."
+  ],
+  "existing_user_authorization_on_record": {
+    "model": "gpt-6.1-sol",
+    "verbatim_user_instructions_2026-12-04": ["不用核实了，直接做", "拿6.1sol跑"],
+    "scope": "run gpt-6.1-sol at a token cap, USD cost unknown; does NOT extend to other models, and does NOT raise the mechanism 1.8M cap."
+  },
+  "usd_pricing": "UNAVAILABLE -- no USD unit price recorded for any endpoint; cost reported in tokens only.",
+  "ledger_now": {
+    "mechanism_1_8M_used": {"v2_dlm2": 547534, "S_dls": 716572, "C_dlc": 188377, "total": 1452483},
+    "mechanism_1_8M_remaining_if_all_verified": 347517,
+    "note": "old quote claimed 535,894 remaining because it forgot to subtract C (188,377)."
+  },
+  "measured_token_means_not_a_price": {
+    "C_per_call_total_token_mean_final": 5232.7,
+    "basis": "188,377 total tokens / 36 final calls; includes provider cached + reasoning tokens as metered.",
+    "projection_full_B_per_model": "144 calls x 5,232.7 ~= 753,500 tokens (conditional mean extrapolation, NOT a cap)",
+    "projection_three_models": "~2,260,500 tokens",
+    "with_retries_risk": "add up to 2 retries/cell; worst case materially higher. Unknown billing upper bound -> reserve conservatively."
+  },
+  "critical_budget_finding": {
+    "full_B_single_baseline_exceeds_remaining_mechanism_budget": true,
+    "detail": "A full repaired-B run on the baseline gpt-6.1-sol alone (~753,500 tokens) EXCEEDS the remaining mechanism budget of 347,517. Therefore even the single-model full calibration cannot proceed under the current cap; a cross-model (D) run cannot proceed at all without an explicit new budget. This round makes NO such call."
+  },
+  "limited_repair_acceptance_rerun": {
+    "scope": "re-run ONLY the 18 executed C cells under v2 definitions (the audit's 'repair-related units'), 2 byte-identical repeats = 36 calls, gpt-6.1-sol only.",
+    "estimated_tokens": "~188,000 (same size as original C)",
+    "fits_remaining_mechanism_budget": true,
+    "gated_on": ["two-human blind review of the v2 reviewer package completed and adjudicated",
+                 "out-bound request params (temperature/max_output/model) verified against manifest via a de-keyed wrapper or logged params",
+                 "a pre-call and pre-retry budget reservation added to the runner"],
+    "will_run_this_round": false,
+    "reason_not_run": "human review not yet done; per audit 3.B, do not use paid calls to paper over missing human/param evidence. This file does not raise any token/USD cap."
+  },
+  "cross_model_matrix_if_ever_authorized": {
+    "design": "<=12 families x 3 units x 2 rules x 2 repeats = 144 calls/model; <=3 models/services",
+    "reuse": "none from old C (all prompts changed in v2).",
+    "service_family_distinctness": "gpt-6.1-sol and gpt-6.2-sol are both 'sol' aliases on third-party proxies; distinct-family status NOT verified; do not count two aliases as two families.",
+    "requires": "user names a specific model + a specific amount, AND a genuinely different-vendor endpoint for any cross-FAMILY claim, AND per-endpoint USD pricing for a USD quote."
+  }
+}

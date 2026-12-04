@@ -1,0 +1,67 @@
+{
+  "per_round": {
+    "R1_evidence_to_action": {
+      "attempted": 96,
+      "schema_valid": 94,
+      "action_parsable": 94,
+      "invalid": 0,
+      "unknown": 2,
+      "unknown_keys": [
+        "C_D3_F08|both|E|0(error_ConnectionError)",
+        "C_D5_F05|second_only|O|1(http_524)"
+      ],
+      "action_correct_vs_oracle": 94,
+      "metered_tokens": 85387
+    },
+    "R2_value_of_information": {
+      "attempted": 96,
+      "schema_valid": 94,
+      "action_parsable": 96,
+      "invalid": 2,
+      "unknown": 0,
+      "unknown_keys": [],
+      "action_correct_vs_oracle": 96,
+      "metered_tokens": 47338
+    },
+    "R3_representation": {
+      "attempted": 96,
+      "schema_valid": 95,
+      "action_parsable": 95,
+      "invalid": 0,
+      "unknown": 1,
+      "unknown_keys": [
+        "F7_synergy_revenue|cheap_perfect|T|1(error_ConnectionError)"
+      ],
+      "action_correct_vs_oracle": 95,
+      "metered_tokens": 46243
+    }
+  },
+  "totals": {
+    "attempted": 288,
+    "schema_valid": 283,
+    "action_parsable": 285,
+    "invalid": 2,
+    "unknown": 3,
+    "metered_tokens_known": 178968
+  },
+  "budget": {
+    "known_tokens_three_rounds": 178968,
+    "unknown_reserves": {
+      "R1_holds": 7000,
+      "R2_holds": 0,
+      "R3_holds": 1500,
+      "total": 8500
+    },
+    "exec_envelope_200k_left": 12532,
+    "mechanism_1_8M": {
+      "prior_known": 1452483,
+      "after_three_rounds_known": 1631451,
+      "book_remaining": 168549,
+      "historical_errored_reserve_planning": 91728,
+      "planning_available": 68321
+    },
+    "note": "reserves (91,728 historical; 8,500 this-session unknown) are PLANNING reserves, not confirmed cost ceilings; USD unit price unknown."
+  },
+  "sample_dependence": "R2 and R3 share 8 counterfactual families; R1 uses 3 development deals; the three oracles differ in meaning and trust. 285 action-parsable matches are NOT 285 independent correct cases.",
+  "reconciliation_note": "285 action-parsable = R1 94 + R2 96 (incl. 2 schema-invalid that still named an action) + R3 95; 283 complete-schema-valid = 94+94+95; 3 unknown = 2+0+1."
+}

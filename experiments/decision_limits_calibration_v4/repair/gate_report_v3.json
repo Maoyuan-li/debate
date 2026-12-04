@@ -1,0 +1,30 @@
+{
+  "round": "4721bf5",
+  "verdict": "Runner/budget bugs fixed and the evidence->action prototype drafted; all gates proven OFFLINE only. No paid run, no human adjudication -> the three BLOCKED gates stay blocked.",
+  "no_api_this_round": true,
+  "independence_note": "A2/A3 are RE-DERIVED this round by scripts/accept_runner.py (regenerates runner_acceptance.json; does NOT reuse the v2 PASS). Do not read this as a cumulative pass of the paid-run gates.",
+  "binding_usable_budget_tokens": 111623,
+  "gates": [
+    {"item": "A2 budget guard: 3 reproduced bugs fixed (fail-known booking, reserve replay on restart, idempotent settle)",
+     "state": "completed", "status": "PASS_OFFLINE",
+     "evidence": "budget_ledger_lib.py; accept_runner.py CE1 fail-known+success=1100, CE2 reserve survives restart=5000, CE3 idempotent settle=600; EX1 exhausted blocks retry, EX2 unknown hold->reconcile no double count, EX3 history loaded=111623, EX4 single-process lock, EX5 truncated-tail-safe. 0 network calls."},
+    {"item": "A3 integrated runner entry (not a stub) via dependency-injected transport",
+     "state": "completed", "status": "PASS_OFFLINE",
+     "evidence": "run_cal_v3.run imports build_request + BudgetGuard + cal_score_lib; FakeTransport records de-keyed request and never touches network (network_calls=0); refuses real=True on FakeTransport and dry-run on HttpTransport (EX6). HttpTransport is a STUB that raises -> real wire still not implemented."},
+    {"item": "A/scorer: production scorer imports the shared lib",
+     "state": "completed", "status": "PASS_OFFLINE",
+     "evidence": "score_cal_v3.py and run_cal_v3.py both 'from cal_score_lib import ...' (EX7). Reproduces per-call 30/36, R0 17/18, R1 13/18, 3 mixed cells, 41/41 citations on the OLD recorded outputs."},
+    {"item": "B oracle + evidence->action prototype drafted (runnable, not executed)",
+     "state": "completed", "status": "PASS_DRAFT_PROVISIONAL_GOLD",
+     "evidence": "oracle_tests.py 18/18 synthetic cells PASS, demo AND!=OR action change + negative control; build_prototype.py emits 3 cases, 12 evidence packs (all removal_ok), 96 paired E/O candidates (48 distinct hashes), executed:false. gold_version provisional; model_raw_outputs empty by design."},
+    {"item": "C budget decision table + human-review handoff",
+     "state": "completed", "status": "PASS_PENDING_HUMAN",
+     "evidence": "budget_decision_table.json (options A/B/C/D vs caps, conservative 20k unknown-history hold -> spendable ~91623); human_review_handoff.md (who owns each item, fill steps, ambiguous items flagged). Nothing re-marked passed because of engineering tests."},
+    {"item": "two-human blind review executed + adjudicated", "state": "blocked", "status": "UNRESOLVED",
+     "evidence": "sheets ready (reviewer_sheet_A/B); needs two humans + adjudicator. Prototype gold also provisional."},
+    {"item": "real out-bound wire capture + returned_model", "state": "blocked", "status": "UNRESOLVED",
+     "evidence": "HttpTransport is a stub; FakeTransport proves integration offline only. Real logged bytes pending an authorized run."},
+    {"item": "paid repaired rerun / prototype run / cross-model", "state": "blocked", "status": "UNRESOLVED",
+     "evidence": "Option A needs a C-subcap top-up (~76754); Option C (96 calls) worst-case output exceeds the book balance. Needs explicit user model+amount authorization. No cap raised here."}
+  ]
+}

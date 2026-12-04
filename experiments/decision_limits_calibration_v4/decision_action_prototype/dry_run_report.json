@@ -1,0 +1,14 @@
+{
+  "status": "DRY RUN — candidates GENERATED, NOT executed. No API call. gold_version=provisional (pending human).",
+  "n_cases": 3,
+  "n_evidence_packs_per_case": 4,
+  "candidate_matrix": "3 cases x 4 packs x 2 rules x 2 paths x 2 repeats = 96 candidate calls",
+  "n_candidate_requests": 96,
+  "cap_statement": "<=96; NOT stacked with old C 36 as pre-authorized.",
+  "directed_removal_all_ok": true,
+  "feasible_statuses_note": "real packs give supported/insufficient combos; contradicted not fabricated; full 9-state space covered only by synthetic oracle_tests.",
+  "distinct_request_hashes": 48,
+  "demo_rule_change": "see oracle_tests_result.json (facts fixed supported+insufficient; AND->gather_more_information, OR->advance_to_next_review).",
+  "negative_control": "facts supported+supported -> AND and OR both advance_to_next_review.",
+  "execution": "none; model_raw_outputs/ empty by design."
+}

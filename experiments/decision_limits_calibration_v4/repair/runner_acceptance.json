@@ -1,0 +1,63 @@
+{
+  "CE1_fail_known_then_success": {
+    "spent": 1100,
+    "expect": 1100,
+    "status": "PASS"
+  },
+  "CE2_reserve_survives_restart": {
+    "usable_after_restart": 5000,
+    "expect": 5000,
+    "in_flight": [
+      "a0"
+    ],
+    "status": "PASS"
+  },
+  "CE3_idempotent_settle": {
+    "spent": 600,
+    "expect": 600,
+    "first_booked": true,
+    "second_booked": false,
+    "status": "PASS"
+  },
+  "EX1_exhausted_blocks_retry": {
+    "blocked": true,
+    "status": "PASS"
+  },
+  "EX2_unknown_hold_then_reconcile": {
+    "held": 5000,
+    "after_reconcile": 4200,
+    "dup_reconcile": false,
+    "status": "PASS"
+  },
+  "EX3_history_loaded": {
+    "usable": 111623,
+    "expect": 111623,
+    "status": "PASS"
+  },
+  "EX4_single_process_lock": {
+    "second_process_blocked": true,
+    "status": "PASS"
+  },
+  "EX5_truncated_tail_safe": {
+    "spent": 600,
+    "bad_lines": 1,
+    "status": "PASS"
+  },
+  "EX6_integrated_entry_zero_network": {
+    "network_calls": 0,
+    "requests_captured": 4,
+    "builder_hashes_match": true,
+    "dry_real_gating": true,
+    "status": "PASS"
+  },
+  "EX7_scorer_imports_shared_lib": {
+    "score_cal_v3_imports": true,
+    "run_cal_v3_imports": true,
+    "status": "PASS"
+  },
+  "_meta": {
+    "network_calls_total": 0,
+    "note": "All transports are FakeTransport; no real/paid request issued.",
+    "independent": "regenerated; does NOT reuse prior A2/A3 PASS."
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "n_cells": 18,
+  "rule_checks": {
+    "AND_both_supported": true,
+    "AND_one_contradicted": true,
+    "AND_one_insufficient": true,
+    "AND_contradicted_beats_insufficient": true,
+    "OR_one_supported": true,
+    "OR_both_insufficient": true,
+    "OR_both_contradicted": true,
+    "OR_insufficient_beats_contradicted": true
+  },
+  "demo_rule_change": {
+    "fact1": "supported",
+    "fact2": "insufficient",
+    "AND_action": "gather_more_information",
+    "OR_action": "advance_to_next_review",
+    "action_changed": true
+  },
+  "negative_control": {
+    "fact1": "supported",
+    "fact2": "supported",
+    "AND_action": "advance_to_next_review",
+    "OR_action": "advance_to_next_review",
+    "action_same": true
+  },
+  "paired_cells_action_changes_AND_vs_OR": {
+    "n_change": 6,
+    "n_same": 3,
+    "detail": [
+      {
+        "fact1": "supported",
+        "fact2": "supported",
+        "AND": "advance_to_next_review",
+        "OR": "advance_to_next_review",
+        "changes": false
+      },
+      {
+        "fact1": "supported",
+        "fact2": "contradicted",
+        "AND": "do_not_advance_on_this_path",
+        "OR": "advance_to_next_review",
+        "changes": true
+      },
+      {
+        "fact1": "supported",
+        "fact2": "insufficient",
+        "AND": "gather_more_information",
+        "OR": "advance_to_next_review",
+        "changes": true
+      },
+      {
+        "fact1": "contradicted",
+        "fact2": "supported",
+        "AND": "do_not_advance_on_this_path",
+        "OR": "advance_to_next_review",
+        "changes": true
+      },
+      {
+        "fact1": "contradicted",
+        "fact2": "contradicted",
+        "AND": "do_not_advance_on_this_path",
+        "OR": "do_not_advance_on_this_path",
+        "changes": false
+      },
+      {
+        "fact1": "contradicted",
+        "fact2": "insufficient",
+        "AND": "do_not_advance_on_this_path",
+        "OR": "gather_more_information",
+        "changes": true
+      },
+      {
+        "fact1": "insufficient",
+        "fact2": "supported",
+        "AND": "gather_more_information",
+        "OR": "advance_to_next_review",
+        "changes": true
+      },
+      {
+        "fact1": "insufficient",
+        "fact2": "contradicted",
+        "AND": "do_not_advance_on_this_path",
+        "OR": "gather_more_information",
+        "changes": true
+      },
+      {
+        "fact1": "insufficient",
+        "fact2": "insufficient",
+        "AND": "gather_more_information",
+        "OR": "gather_more_information",
+        "changes": false
+      }
+    ]
+  },
+  "note": "18 cells are SYNTHETIC logic tests, not SEC evidence or real samples."
+}

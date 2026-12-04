@@ -1,0 +1,68 @@
+{
+  "purpose": "Single decision table for what MAY run next and under which cap (GPT audit 4721bf5 Task C). No call is made by writing this file; nothing here raises a cap.",
+  "caps_affected": {
+    "mechanism_total": {"total": 1800000, "used": 1452483, "remaining": 347517, "scope": "shared v2+S+C"},
+    "C_stage_subcap": {"total": 300000, "used": 188377, "remaining": 111623, "scope": "C calibration incl. retries; a renamed repair rerun is STILL the C stage"},
+    "cumulative_2a_cap": {"total": 5500000, "note": "not the binding cap here"}
+  },
+  "binding_usable_book_balance_tokens": 111623,
+  "book_vs_spendable": "111623 is a BOOK balance (total - recorded used). It is NOT confirmed spendable: historical 'used' was reconstructed from usage.jsonl, which may undercount any call whose usage dict was missing/partial. Apply a conservative reserve before committing.",
+  "conservative_reserve": {
+    "rationale": "cover (a) unknown/undercounted historical usage and (b) per-call variance up to the observed max.",
+    "per_call_observed_max_tokens": 19436,
+    "recommended_unknown_history_hold_tokens": 20000,
+    "spendable_after_hold_tokens": 91623,
+    "note": "20000 is an ARBITRARY safety hold chosen by Claude (~1 observed-max call rounded up), not a measured figure; adjust if the user prefers a different margin."
+  },
+  "options": [
+    {
+      "id": "A_old_C_full_36_rerun",
+      "what": "re-run all 18 executed C cells x 2 repeats = 36 paired calls (full T+/T0/T- x R0/R1 x2 for F04/F05/F11)",
+      "est_new_tokens_mean": 188377,
+      "est_new_tokens_conservative": 699696,
+      "old_plus_new_vs_subcap": {"sum_mean": 376754, "C_subcap": 300000, "exceeds_subcap": true, "topup_needed_mean_tokens": 76754},
+      "fits_current_caps": false,
+      "requires": "explicit user C-subcap top-up (>= ~76754 tokens by mean, more conservatively) AND it still shares the 347517 mechanism remaining.",
+      "recommend": "DO NOT run now; needs authorization."
+    },
+    {
+      "id": "B_minimal_process_acceptance",
+      "what": "one family's full T+/T0/T- x R0/R1 x2 = 12 calls, engineering-behaviour check only",
+      "est_tokens_mean": 62792,
+      "est_tokens_conservative": 233232,
+      "fits_mean": true,
+      "fits_conservative": false,
+      "claim_scope": "runner/budget/scorer behave end-to-end on real calls; NOT a statistical or three-task claim.",
+      "recommend": "smallest real-call option that fits the book balance by mean; still needs the user's go-ahead to spend."
+    },
+    {
+      "id": "C_decision_action_prototype_full",
+      "what": "all 96 generated candidate calls (3 cases x 4 packs x 2 rules x 2 paths x 2 repeats)",
+      "est_input_proxy_tokens": 71948,
+      "est_output_if_every_call_maxes_1200": 115200,
+      "est_total_worstcase_tokens": 187148,
+      "est_total_realistic_output_200_each_tokens": 91148,
+      "vs_usable": {"usable_book": 111623, "worstcase_exceeds": true, "realistic_fits_but_leaves_near_zero": true},
+      "fits_current_caps": false,
+      "requires": "explicit model+amount authorization; also pending human-adjudicated gold before results mean anything.",
+      "recommend": "DO NOT run now."
+    },
+    {
+      "id": "D_prototype_smoke",
+      "what": "a tiny prototype subset, e.g. 1 case x 4 packs x 2 rules x 2 paths x1 repeat = 16 calls",
+      "est_input_proxy_tokens": 12000,
+      "est_output_if_maxed": 19200,
+      "est_total_worstcase_tokens": 31200,
+      "fits_current_caps": true,
+      "claim_scope": "smoke test of the E/O harness only; gold still provisional.",
+      "recommend": "if any prototype call is wanted at all, this is the only one that fits comfortably under the hold."
+    }
+  ],
+  "recommended_order": [
+    "1. Run nothing until the user authorizes a specific option + token amount (model gpt-6.1-sol already authorized; amount is not).",
+    "2. If one real-call check is wanted within the existing book balance: Option B (12 calls, mean ~62792) or Option D (16 prototype smoke calls, worst-case ~31200).",
+    "3. Option A and Option C both need a cap top-up and should wait for human-adjudicated gold; do not stack them.",
+    "4. Re-measure 'used' against usage.jsonl before any commit so the book balance reflects actual recorded usage."
+  ],
+  "authorization_on_record": "user said run gpt-6.1-sol ('拿6.1sol跑', '不用核实了直接做'); this authorizes the MODEL, not any specific token amount and does not raise a cap."
+}

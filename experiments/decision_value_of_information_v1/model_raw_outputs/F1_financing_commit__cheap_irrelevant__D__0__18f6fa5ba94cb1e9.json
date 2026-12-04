@@ -1,0 +1,20 @@
+{
+  "ukey": "F1_financing_commit|cheap_irrelevant|D|0|18f6fa5ba94cb1e9",
+  "family_id": "F1_financing_commit",
+  "condition": "cheap_irrelevant",
+  "mode": "D",
+  "replicate": 0,
+  "full_request_sha256": "18f6fa5ba94cb1e900ef9595cf24554ced70016f4803eea0cbb54bd16ecf82f4",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 324,
+    "completion_tokens": 99,
+    "total_tokens": 423,
+    "completion_tokens_details": {
+      "reasoning_tokens": 57
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has expected value 55, exceeding the report’s expected net value of 49 and declining’s value of 0.\"}"
+}

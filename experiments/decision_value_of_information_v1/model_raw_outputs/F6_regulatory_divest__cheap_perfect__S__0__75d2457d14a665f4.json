@@ -1,0 +1,20 @@
+{
+  "ukey": "F6_regulatory_divest|cheap_perfect|S|0|75d2457d14a665f4",
+  "family_id": "F6_regulatory_divest",
+  "condition": "cheap_perfect",
+  "mode": "S",
+  "replicate": 0,
+  "full_request_sha256": "75d2457d14a665f441bcff4e64327b1fd8103151e9ce2cfbd0ae118918e90a67",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 364,
+    "completion_tokens": 162,
+    "total_tokens": 526,
+    "completion_tokens_details": {
+      "reasoning_tokens": 93
+    }
+  },
+  "err": null,
+  "raw": "{\"EU_act\":-26,\"EU_decline\":0,\"EU_buy\":19,\"V_without\":0,\"report_value_before_cost\":28,\"action\":\"buy_report\",\"reason\":\"The perfectly informative report has an expected value of 28 before its cost, so buying it yields the highest expected net benefit.\"}"
+}

@@ -1,0 +1,20 @@
+{
+  "ukey": "F8_integration_mfg|cheap_irrelevant|D|0|868bf8701100fc16",
+  "family_id": "F8_integration_mfg",
+  "condition": "cheap_irrelevant",
+  "mode": "D",
+  "replicate": 0,
+  "full_request_sha256": "868bf8701100fc168e19ed79c945ad26e0d0eb4adcdafa20e82c50caf465f516",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 321,
+    "completion_tokens": 114,
+    "total_tokens": 435,
+    "completion_tokens_details": {
+      "reasoning_tokens": 69
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Acting has expected value −14, and the independent report cannot change that, so declining now yields the highest expected net benefit of 0.\"}"
+}

@@ -1,0 +1,20 @@
+{
+  "ukey": "F6_regulatory_divest|expensive_perfect|D|1|b923b92e239b3c81",
+  "family_id": "F6_regulatory_divest",
+  "condition": "expensive_perfect",
+  "mode": "D",
+  "replicate": 1,
+  "full_request_sha256": "b923b92e239b3c81b2ccd2871bd8c2a43a7e69bc250300769393aa8c02c72497",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 306,
+    "completion_tokens": 109,
+    "total_tokens": 415,
+    "completion_tokens_details": {
+      "reasoning_tokens": 68
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Declining yields 0, which exceeds acting now (-26) and buying the report (-5) in expected net benefit.\"}"
+}

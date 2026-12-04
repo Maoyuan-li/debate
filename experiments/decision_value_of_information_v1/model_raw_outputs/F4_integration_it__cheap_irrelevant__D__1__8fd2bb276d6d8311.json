@@ -1,0 +1,20 @@
+{
+  "ukey": "F4_integration_it|cheap_irrelevant|D|1|8fd2bb276d6d8311",
+  "family_id": "F4_integration_it",
+  "condition": "cheap_irrelevant",
+  "mode": "D",
+  "replicate": 1,
+  "full_request_sha256": "8fd2bb276d6d8311249b676f6efdec8ffb2e1e076c51a64872f9e669f574cff0",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 322,
+    "completion_tokens": 123,
+    "total_tokens": 445,
+    "completion_tokens_details": {
+      "reasoning_tokens": 80
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has expected value 25, higher than buying the uninformative report (net value 17) or declining (0).\"}"
+}

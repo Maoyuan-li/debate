@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "checks": {
+    "no_tie_all_96": true,
+    "clear_gap_all_96": true,
+    "oracle_matches_frozen_label_all_96": true,
+    "cheap_perfect_all_buy": true,
+    "expensive_perfect_all_direct": true,
+    "cheap_irrelevant_all_direct": true,
+    "ds_pairs_48": true,
+    "ds_task_identical": true,
+    "ds_only_output_differs": true,
+    "within_family_only_cost_or_report_varies": true,
+    "example_EU_act_20": true,
+    "example_Vperfect_50": true,
+    "example_EVPI_30": true,
+    "example_cheap_buys": true,
+    "example_expensive_direct": true,
+    "example_independent_direct": true,
+    "example_not_in_prompts": true,
+    "regret_zero_for_optimal": true
+  },
+  "n_rows": 96,
+  "worked_example": {
+    "EU_act": 20.0,
+    "V_after_report": 50.0,
+    "EVPI": 30.0,
+    "optimal_initial_action": "buy_report"
+  }
+}

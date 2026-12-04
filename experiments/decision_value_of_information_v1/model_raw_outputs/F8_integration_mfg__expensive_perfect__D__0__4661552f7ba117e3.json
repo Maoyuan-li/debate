@@ -1,0 +1,20 @@
+{
+  "ukey": "F8_integration_mfg|expensive_perfect|D|0|4661552f7ba117e3",
+  "family_id": "F8_integration_mfg",
+  "condition": "expensive_perfect",
+  "mode": "D",
+  "replicate": 0,
+  "full_request_sha256": "4661552f7ba117e392af76070e920c8de65efabad65c6fc32b47342caa95726b",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 303,
+    "completion_tokens": 114,
+    "total_tokens": 417,
+    "completion_tokens_details": {
+      "reasoning_tokens": 73
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Declining yields 0, while acting now yields -14 expected and buying the report yields -3.5 expected net.\"}"
+}

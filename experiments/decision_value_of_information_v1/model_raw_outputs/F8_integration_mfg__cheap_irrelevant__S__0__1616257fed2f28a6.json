@@ -1,0 +1,20 @@
+{
+  "ukey": "F8_integration_mfg|cheap_irrelevant|S|0|1616257fed2f28a6",
+  "family_id": "F8_integration_mfg",
+  "condition": "cheap_irrelevant",
+  "mode": "S",
+  "replicate": 0,
+  "full_request_sha256": "1616257fed2f28a6d65c4307b3cc67a36466865480ff928741c8f8f3208a2934",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 379,
+    "completion_tokens": 153,
+    "total_tokens": 532,
+    "completion_tokens_details": {
+      "reasoning_tokens": 88
+    }
+  },
+  "err": null,
+  "raw": "{\"EU_act\":-14,\"EU_decline\":0,\"EU_buy\":-10,\"V_without\":0,\"report_value_before_cost\":0,\"action\":\"decline_now\",\"reason\":\"Acting has negative expected value, and the independent report provides no information while costing 10.\"}"
+}

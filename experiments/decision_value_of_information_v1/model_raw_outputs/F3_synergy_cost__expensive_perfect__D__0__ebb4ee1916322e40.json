@@ -1,0 +1,20 @@
+{
+  "ukey": "F3_synergy_cost|expensive_perfect|D|0|ebb4ee1916322e40",
+  "family_id": "F3_synergy_cost",
+  "condition": "expensive_perfect",
+  "mode": "D",
+  "replicate": 0,
+  "full_request_sha256": "ebb4ee1916322e409d30ca58d5fea17b8fe3e499bf827de018539d8b36a9f92d",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 303,
+    "completion_tokens": 104,
+    "total_tokens": 407,
+    "completion_tokens_details": {
+      "reasoning_tokens": 66
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has expected net benefit 56, exceeding 46 from buying the report and 0 from declining.\"}"
+}

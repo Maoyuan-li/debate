@@ -1,0 +1,20 @@
+{
+  "ukey": "F7_synergy_revenue|expensive_perfect|D|1|2f9b6eb715b98675",
+  "family_id": "F7_synergy_revenue",
+  "condition": "expensive_perfect",
+  "mode": "D",
+  "replicate": 1,
+  "full_request_sha256": "2f9b6eb715b986752ce7e75d8aaf332a15472cfc58b2bec2c985bd890a294ac3",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 302,
+    "completion_tokens": 114,
+    "total_tokens": 416,
+    "completion_tokens_details": {
+      "reasoning_tokens": 73
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Declining yields 0, better than acting now (-8) or buying the report (-4) in expected net benefit.\"}"
+}

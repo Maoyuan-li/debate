@@ -1,0 +1,20 @@
+{
+  "ukey": "F7_synergy_revenue|cheap_perfect|D|1|c4981ae7782f3eaa",
+  "family_id": "F7_synergy_revenue",
+  "condition": "cheap_perfect",
+  "mode": "D",
+  "replicate": 1,
+  "full_request_sha256": "c4981ae7782f3eaaaef63f6e1861cea28281573a25d1a38afc74078bb8f21382",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 302,
+    "completion_tokens": 101,
+    "total_tokens": 403,
+    "completion_tokens_details": {
+      "reasoning_tokens": 63
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"buy_report\",\"reason\":\"The report yields an expected net benefit of 20, exceeding 0 from declining and -8 from acting now.\"}"
+}

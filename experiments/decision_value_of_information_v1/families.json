@@ -1,0 +1,90 @@
+[
+  {
+    "family": "F1_financing_commit",
+    "dtype": "financing",
+    "p": 0.7,
+    "v_good": 100,
+    "v_bad": -50,
+    "noreport_optimal": "act_now",
+    "EVPI": 15.0,
+    "cost_low": 6,
+    "cost_high": 24
+  },
+  {
+    "family": "F2_regulatory_clear",
+    "dtype": "regulatory",
+    "p": 0.8,
+    "v_good": 80,
+    "v_bad": -90,
+    "noreport_optimal": "act_now",
+    "EVPI": 18.0,
+    "cost_low": 7,
+    "cost_high": 27
+  },
+  {
+    "family": "F3_synergy_cost",
+    "dtype": "synergy",
+    "p": 0.6,
+    "v_good": 120,
+    "v_bad": -40,
+    "noreport_optimal": "act_now",
+    "EVPI": 16.0,
+    "cost_low": 5,
+    "cost_high": 26
+  },
+  {
+    "family": "F4_integration_it",
+    "dtype": "integration",
+    "p": 0.75,
+    "v_good": 60,
+    "v_bad": -80,
+    "noreport_optimal": "act_now",
+    "EVPI": 20.0,
+    "cost_low": 8,
+    "cost_high": 30
+  },
+  {
+    "family": "F5_financing_refi",
+    "dtype": "financing",
+    "p": 0.3,
+    "v_good": 100,
+    "v_bad": -60,
+    "noreport_optimal": "decline_now",
+    "EVPI": 30.0,
+    "cost_low": 11,
+    "cost_high": 34
+  },
+  {
+    "family": "F6_regulatory_divest",
+    "dtype": "regulatory",
+    "p": 0.4,
+    "v_good": 70,
+    "v_bad": -90,
+    "noreport_optimal": "decline_now",
+    "EVPI": 28.0,
+    "cost_low": 9,
+    "cost_high": 33
+  },
+  {
+    "family": "F7_synergy_revenue",
+    "dtype": "synergy",
+    "p": 0.2,
+    "v_good": 160,
+    "v_bad": -50,
+    "noreport_optimal": "decline_now",
+    "EVPI": 32.0,
+    "cost_low": 12,
+    "cost_high": 36
+  },
+  {
+    "family": "F8_integration_mfg",
+    "dtype": "integration",
+    "p": 0.35,
+    "v_good": 90,
+    "v_bad": -70,
+    "noreport_optimal": "decline_now",
+    "EVPI": 31.5,
+    "cost_low": 10,
+    "cost_high": 35
+  }
+]

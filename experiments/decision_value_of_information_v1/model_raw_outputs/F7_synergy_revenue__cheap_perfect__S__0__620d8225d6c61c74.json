@@ -1,0 +1,20 @@
+{
+  "ukey": "F7_synergy_revenue|cheap_perfect|S|0|620d8225d6c61c74",
+  "family_id": "F7_synergy_revenue",
+  "condition": "cheap_perfect",
+  "mode": "S",
+  "replicate": 0,
+  "full_request_sha256": "620d8225d6c61c746798df1ccb3cb8128b580e41a55dd07fcd590aea9e77c925",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 360,
+    "completion_tokens": 170,
+    "total_tokens": 530,
+    "completion_tokens_details": {
+      "reasoning_tokens": 98
+    }
+  },
+  "err": null,
+  "raw": "{\"EU_act\":-8,\"EU_decline\":0,\"EU_buy\":20,\"V_without\":0,\"report_value_before_cost\":32,\"action\":\"buy_report\",\"reason\":\"The report’s expected value before cost is 32, so after its cost the expected net benefit is 20, higher than declining now.\"}"
+}

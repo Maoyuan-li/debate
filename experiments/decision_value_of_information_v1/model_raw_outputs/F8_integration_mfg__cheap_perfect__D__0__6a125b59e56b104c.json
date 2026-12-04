@@ -1,0 +1,23 @@
+{
+  "ukey": "F8_integration_mfg|cheap_perfect|D|0|6a125b59e56b104c",
+  "family_id": "F8_integration_mfg",
+  "condition": "cheap_perfect",
+  "mode": "D",
+  "replicate": 0,
+  "full_request_sha256": "6a125b59e56b104c2e9067da7cebd4c3b16dd915b422d4d524fc5e5719693619",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 303,
+    "completion_tokens": 129,
+    "total_tokens": 432,
+    "prompt_tokens_details": {
+      "cached_tokens": 145
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 84
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"buy_report\",\"reason\":\"A perfectly informative report yields an expected net benefit of 21.5 after its cost, exceeding declining now (0) and acting now (-14).\"}"
+}

@@ -1,0 +1,20 @@
+{
+  "ukey": "F3_synergy_cost|cheap_perfect|D|0|6e4d0cb7b5360472",
+  "family_id": "F3_synergy_cost",
+  "condition": "cheap_perfect",
+  "mode": "D",
+  "replicate": 0,
+  "full_request_sha256": "6e4d0cb7b536047248265ff65cbf379f1534c00cb787d5e104b658c17271974b",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 297,
+    "completion_tokens": 47,
+    "total_tokens": 344,
+    "completion_tokens_details": {
+      "reasoning_tokens": 10
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"buy_report\",\"reason\":\"The report's expected net benefit is 67, exceeding acting now at 56 and declining at 0.\"}"
+}

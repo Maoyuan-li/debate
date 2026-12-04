@@ -1,0 +1,20 @@
+{
+  "ukey": "F2_regulatory_clear|cheap_perfect|D|1|ab395550047bc85e",
+  "family_id": "F2_regulatory_clear",
+  "condition": "cheap_perfect",
+  "mode": "D",
+  "replicate": 1,
+  "full_request_sha256": "ab395550047bc85e3ea74b0bd395a1e32e26e6fbfa13519528ded2618bbe3d4a",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 306,
+    "completion_tokens": 103,
+    "total_tokens": 409,
+    "completion_tokens_details": {
+      "reasoning_tokens": 64
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"buy_report\",\"reason\":\"The report yields an expected net benefit of 57, exceeding the 46 from acting now and 0 from declining.\"}"
+}

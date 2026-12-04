@@ -1,0 +1,20 @@
+{
+  "ukey": "F7_synergy_revenue|cheap_irrelevant|S|0|9d8a54b1e4b4f050",
+  "family_id": "F7_synergy_revenue",
+  "condition": "cheap_irrelevant",
+  "mode": "S",
+  "replicate": 0,
+  "full_request_sha256": "9d8a54b1e4b4f05042e7a6404bc9e03e5dac31393b75203b4fcf251512dd0ffc",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 378,
+    "completion_tokens": 198,
+    "total_tokens": 576,
+    "completion_tokens_details": {
+      "reasoning_tokens": 135
+    }
+  },
+  "err": null,
+  "raw": "{\"EU_act\":-8,\"EU_decline\":0,\"EU_buy\":-12,\"V_without\":0,\"report_value_before_cost\":0,\"action\":\"decline_now\",\"reason\":\"The report is independent of the outcome, so it adds no value before its cost.\"}"
+}

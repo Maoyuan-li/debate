@@ -1,0 +1,23 @@
+{
+  "ukey": "F5_financing_refi|cheap_perfect|D|1|b11793ffabc308c7",
+  "family_id": "F5_financing_refi",
+  "condition": "cheap_perfect",
+  "mode": "D",
+  "replicate": 1,
+  "full_request_sha256": "b11793ffabc308c75ebd3712a034c372dc92d38a4b30a0a8ef0bf9e40d078b9c",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 304,
+    "completion_tokens": 112,
+    "total_tokens": 416,
+    "prompt_tokens_details": {
+      "cached_tokens": 139
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 73
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"buy_report\",\"reason\":\"The report yields an expected net benefit of 19, exceeding 0 from declining now and -12 from acting now.\"}"
+}

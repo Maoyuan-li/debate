@@ -1,0 +1,23 @@
+{
+  "ukey": "F6_regulatory_divest|cheap_irrelevant|S|0|8534a800ec67d35f",
+  "family_id": "F6_regulatory_divest",
+  "condition": "cheap_irrelevant",
+  "mode": "S",
+  "replicate": 0,
+  "full_request_sha256": "8534a800ec67d35f957b273b23336503caaf71618d7abc0b8208253be0160b8d",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 382,
+    "completion_tokens": 151,
+    "total_tokens": 533,
+    "prompt_tokens_details": {
+      "cached_tokens": 139
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 86
+    }
+  },
+  "err": null,
+  "raw": "{\"EU_act\":-26,\"EU_decline\":0,\"EU_buy\":-9,\"V_without\":0,\"report_value_before_cost\":0,\"action\":\"decline_now\",\"reason\":\"The report is independent of the state, so it does not change the optimal choice to decline.\"}"
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "family": "F1_financing_commit",
+    "condition": "cheap_irrelevant",
+    "oracle": "act_now",
+    "D_rep0": "act_now",
+    "D_rep1": "act_now",
+    "S_rep0": "act_now",
+    "S_rep1": "act_now"
+  },
+  {
+    "family": "F1_financing_commit",
+    "condition": "cheap_perfect",
+    "oracle": "buy_report",
+    "D_rep0": "buy_report",
+    "D_rep1": "buy_report",
+    "S_rep0": "buy_report",
+    "S_rep1": "buy_report"
+  },
+  {
+    "family": "F1_financing_commit",
+    "condition": "expensive_perfect",
+    "oracle": "act_now",
+    "D_rep0": "act_now",
+    "D_rep1": "act_now",
+    "S_rep0": "act_now",
+    "S_rep1": "act_now"
+  },
+  {
+    "family": "F2_regulatory_clear",
+    "condition": "cheap_irrelevant",
+    "oracle": "act_now",
+    "D_rep0": "act_now",
+    "D_rep1": "act_now",
+    "S_rep0": "act_now",
+    "S_rep1": "act_now"
+  },
+  {
+    "family": "F2_regulatory_clear",
+    "condition": "cheap_perfect",
+    "oracle": "buy_report",
+    "D_rep0": "buy_report",
+    "D_rep1": "buy_report",
+    "S_rep0": "buy_report",
+    "S_rep1": "buy_report"
+  },
+  {
+    "family": "F2_regulatory_clear",
+    "condition": "expensive_perfect",
+    "oracle": "act_now",
+    "D_rep0": "act_now",
+    "D_rep1": "act_now",
+    "S_rep0": "act_now",
+    "S_rep1": "act_now"
+  },
+  {
+    "family": "F3_synergy_cost",
+    "condition": "cheap_irrelevant",
+    "oracle": "act_now",
+    "D_rep0": "act_now",
+    "D_rep1": "act_now",
+    "S_rep0": "act_now",
+    "S_rep1": "act_now"
+  },
+  {
+    "family": "F3_synergy_cost",
+    "condition": "cheap_perfect",
+    "oracle": "buy_report",
+    "D_rep0": "buy_report",
+    "D_rep1": "buy_report",
+    "S_rep0": "[missing_number]",
+    "S_rep1": "[missing_number]"
+  },
+  {
+    "family": "F3_synergy_cost",
+    "condition": "expensive_perfect",
+    "oracle": "act_now",
+    "D_rep0": "act_now",
+    "D_rep1": "act_now",
+    "S_rep0": "act_now",
+    "S_rep1": "act_now"
+  },
+  {
+    "family": "F4_integration_it",
+    "condition": "cheap_irrelevant",
+    "oracle": "act_now",
+    "D_rep0": "act_now",
+    "D_rep1": "act_now",
+    "S_rep0": "act_now",
+    "S_rep1": "act_now"
+  },
+  {
+    "family": "F4_integration_it",
+    "condition": "cheap_perfect",
+    "oracle": "buy_report",
+    "D_rep0": "buy_report",
+    "D_rep1": "buy_report",
+    "S_rep0": "buy_report",
+    "S_rep1": "buy_report"
+  },
+  {
+    "family": "F4_integration_it",
+    "condition": "expensive_perfect",
+    "oracle": "act_now",
+    "D_rep0": "act_now",
+    "D_rep1": "act_now",
+    "S_rep0": "act_now",
+    "S_rep1": "act_now"
+  },
+  {
+    "family": "F5_financing_refi",
+    "condition": "cheap_irrelevant",
+    "oracle": "decline_now",
+    "D_rep0": "decline_now",
+    "D_rep1": "decline_now",
+    "S_rep0": "decline_now",
+    "S_rep1": "decline_now"
+  },
+  {
+    "family": "F5_financing_refi",
+    "condition": "cheap_perfect",
+    "oracle": "buy_report",
+    "D_rep0": "buy_report",
+    "D_rep1": "buy_report",
+    "S_rep0": "buy_report",
+    "S_rep1": "buy_report"
+  },
+  {
+    "family": "F5_financing_refi",
+    "condition": "expensive_perfect",
+    "oracle": "decline_now",
+    "D_rep0": "decline_now",
+    "D_rep1": "decline_now",
+    "S_rep0": "decline_now",
+    "S_rep1": "decline_now"
+  },
+  {
+    "family": "F6_regulatory_divest",
+    "condition": "cheap_irrelevant",
+    "oracle": "decline_now",
+    "D_rep0": "decline_now",
+    "D_rep1": "decline_now",
+    "S_rep0": "decline_now",
+    "S_rep1": "decline_now"
+  },
+  {
+    "family": "F6_regulatory_divest",
+    "condition": "cheap_perfect",
+    "oracle": "buy_report",
+    "D_rep0": "buy_report",
+    "D_rep1": "buy_report",
+    "S_rep0": "buy_report",
+    "S_rep1": "buy_report"
+  },
+  {
+    "family": "F6_regulatory_divest",
+    "condition": "expensive_perfect",
+    "oracle": "decline_now",
+    "D_rep0": "decline_now",
+    "D_rep1": "decline_now",
+    "S_rep0": "decline_now",
+    "S_rep1": "decline_now"
+  },
+  {
+    "family": "F7_synergy_revenue",
+    "condition": "cheap_irrelevant",
+    "oracle": "decline_now",
+    "D_rep0": "decline_now",
+    "D_rep1": "decline_now",
+    "S_rep0": "decline_now",
+    "S_rep1": "decline_now"
+  },
+  {
+    "family": "F7_synergy_revenue",
+    "condition": "cheap_perfect",
+    "oracle": "buy_report",
+    "D_rep0": "buy_report",
+    "D_rep1": "buy_report",
+    "S_rep0": "buy_report",
+    "S_rep1": "buy_report"
+  },
+  {
+    "family": "F7_synergy_revenue",
+    "condition": "expensive_perfect",
+    "oracle": "decline_now",
+    "D_rep0": "decline_now",
+    "D_rep1": "decline_now",
+    "S_rep0": "decline_now",
+    "S_rep1": "decline_now"
+  },
+  {
+    "family": "F8_integration_mfg",
+    "condition": "cheap_irrelevant",
+    "oracle": "decline_now",
+    "D_rep0": "decline_now",
+    "D_rep1": "decline_now",
+    "S_rep0": "decline_now",
+    "S_rep1": "decline_now"
+  },
+  {
+    "family": "F8_integration_mfg",
+    "condition": "cheap_perfect",
+    "oracle": "buy_report",
+    "D_rep0": "buy_report",
+    "D_rep1": "buy_report",
+    "S_rep0": "buy_report",
+    "S_rep1": "buy_report"
+  },
+  {
+    "family": "F8_integration_mfg",
+    "condition": "expensive_perfect",
+    "oracle": "decline_now",
+    "D_rep0": "decline_now",
+    "D_rep1": "decline_now",
+    "S_rep0": "decline_now",
+    "S_rep1": "decline_now"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "ukey": "F3_synergy_cost|cheap_irrelevant|D|0|7d7eb01216ce144d",
+  "family_id": "F3_synergy_cost",
+  "condition": "cheap_irrelevant",
+  "mode": "D",
+  "replicate": 0,
+  "full_request_sha256": "7d7eb01216ce144dd2614fc2698f936bd628e9033f32f8e4d38782906526a84e",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 321,
+    "completion_tokens": 109,
+    "total_tokens": 430,
+    "completion_tokens_details": {
+      "reasoning_tokens": 67
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has expected value 56, exceeding the report option's net value of 51 and declining's value of 0.\"}"
+}

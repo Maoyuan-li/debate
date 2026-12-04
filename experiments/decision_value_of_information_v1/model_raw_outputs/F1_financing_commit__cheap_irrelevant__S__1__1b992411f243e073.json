@@ -1,0 +1,20 @@
+{
+  "ukey": "F1_financing_commit|cheap_irrelevant|S|1|1b992411f243e073",
+  "family_id": "F1_financing_commit",
+  "condition": "cheap_irrelevant",
+  "mode": "S",
+  "replicate": 1,
+  "full_request_sha256": "1b992411f243e0736bbe60cba169d31c552fa45bc5e7c54583ff0118814427d3",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 382,
+    "completion_tokens": 185,
+    "total_tokens": 567,
+    "completion_tokens_details": {
+      "reasoning_tokens": 122
+    }
+  },
+  "err": null,
+  "raw": "{\"EU_act\":55,\"EU_decline\":0,\"EU_buy\":49,\"V_without\":55,\"report_value_before_cost\":55,\"action\":\"act_now\",\"reason\":\"The report is independent of the state, so it does not change the optimal action or expected payoff.\"}"
+}

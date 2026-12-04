@@ -1,0 +1,23 @@
+{
+  "ukey": "F5_financing_refi|expensive_perfect|D|0|4be002f25355892c",
+  "family_id": "F5_financing_refi",
+  "condition": "expensive_perfect",
+  "mode": "D",
+  "replicate": 0,
+  "full_request_sha256": "4be002f25355892ce28b7ea250ef781e8e779d01fb1b2fb627bde110eb0ab6dd",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 304,
+    "completion_tokens": 138,
+    "total_tokens": 442,
+    "prompt_tokens_details": {
+      "cached_tokens": 140
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 86
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Acting now has expected value -12, while buying the perfectly informative report has expected net value -4 after its cost, so declining now yields the highest value of 0.\"}"
+}

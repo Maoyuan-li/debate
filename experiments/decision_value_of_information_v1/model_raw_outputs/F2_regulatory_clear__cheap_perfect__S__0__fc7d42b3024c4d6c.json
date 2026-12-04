@@ -1,0 +1,20 @@
+{
+  "ukey": "F2_regulatory_clear|cheap_perfect|S|0|fc7d42b3024c4d6c",
+  "family_id": "F2_regulatory_clear",
+  "condition": "cheap_perfect",
+  "mode": "S",
+  "replicate": 0,
+  "full_request_sha256": "fc7d42b3024c4d6ce4af40474399e7469a1dab67df298e3bfc3d521283d63878",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 364,
+    "completion_tokens": 150,
+    "total_tokens": 514,
+    "completion_tokens_details": {
+      "reasoning_tokens": 85
+    }
+  },
+  "err": null,
+  "raw": "{\"EU_act\":46,\"EU_decline\":0,\"EU_buy\":57,\"V_without\":46,\"report_value_before_cost\":18,\"action\":\"buy_report\",\"reason\":\"The perfectly informative report raises expected value by 18 before its cost, leaving a net benefit of 57.\"}"
+}

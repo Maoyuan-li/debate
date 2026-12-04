@@ -1,0 +1,20 @@
+{
+  "ukey": "F6_regulatory_divest|expensive_perfect|S|0|954021b66fa775ab",
+  "family_id": "F6_regulatory_divest",
+  "condition": "expensive_perfect",
+  "mode": "S",
+  "replicate": 0,
+  "full_request_sha256": "954021b66fa775abc10c2ce811569325c49c8d4ac9016b75692f730fdf13a6df",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 364,
+    "completion_tokens": 192,
+    "total_tokens": 556,
+    "completion_tokens_details": {
+      "reasoning_tokens": 120
+    }
+  },
+  "err": null,
+  "raw": "{\"EU_act\":-26,\"EU_decline\":0,\"EU_buy\":-5,\"V_without\":0,\"report_value_before_cost\":28,\"action\":\"decline_now\",\"reason\":\"The report’s value before its cost is 28, so after the cost its net value is -5, below declining now.\"}"
+}

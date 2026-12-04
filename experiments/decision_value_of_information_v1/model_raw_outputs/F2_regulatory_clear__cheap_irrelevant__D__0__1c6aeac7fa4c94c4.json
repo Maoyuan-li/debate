@@ -1,0 +1,20 @@
+{
+  "ukey": "F2_regulatory_clear|cheap_irrelevant|D|0|1c6aeac7fa4c94c4",
+  "family_id": "F2_regulatory_clear",
+  "condition": "cheap_irrelevant",
+  "mode": "D",
+  "replicate": 0,
+  "full_request_sha256": "1c6aeac7fa4c94c427ebe88e781ce2297583ffd9b335d416ac36f3461fd9d192",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 324,
+    "completion_tokens": 113,
+    "total_tokens": 437,
+    "completion_tokens_details": {
+      "reasoning_tokens": 72
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has expected value 46, exceeding the report's net value of 39 and declining's value of 0.\"}"
+}

@@ -1,0 +1,20 @@
+{
+  "ukey": "F4_integration_it|cheap_irrelevant|S|1|ca88f8d1d1c2eb77",
+  "family_id": "F4_integration_it",
+  "condition": "cheap_irrelevant",
+  "mode": "S",
+  "replicate": 1,
+  "full_request_sha256": "ca88f8d1d1c2eb7776644aa977f74ee078737cd4e9c1f068b02addbf243b8c78",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 380,
+    "completion_tokens": 155,
+    "total_tokens": 535,
+    "completion_tokens_details": {
+      "reasoning_tokens": 92
+    }
+  },
+  "err": null,
+  "raw": "{\"EU_act\":25,\"EU_decline\":0,\"EU_buy\":17,\"V_without\":25,\"report_value_before_cost\":25,\"action\":\"act_now\",\"reason\":\"The independent report does not change the decision, and buying it reduces expected net benefit by its cost.\"}"
+}

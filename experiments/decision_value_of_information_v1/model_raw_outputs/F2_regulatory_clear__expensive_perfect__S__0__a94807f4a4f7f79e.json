@@ -1,0 +1,23 @@
+{
+  "ukey": "F2_regulatory_clear|expensive_perfect|S|0|a94807f4a4f7f79e",
+  "family_id": "F2_regulatory_clear",
+  "condition": "expensive_perfect",
+  "mode": "S",
+  "replicate": 0,
+  "full_request_sha256": "a94807f4a4f7f79ec77effba6c3d52c1706c6104f026286fccb081ff08df7966",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 364,
+    "completion_tokens": 198,
+    "total_tokens": 562,
+    "prompt_tokens_details": {
+      "cached_tokens": 145
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 138
+    }
+  },
+  "err": null,
+  "raw": "{\"EU_act\":46,\"EU_decline\":0,\"EU_buy\":37,\"V_without\":46,\"report_value_before_cost\":64,\"action\":\"act_now\",\"reason\":\"Act now has the highest expected net benefit, exceeding buying the report by 9.\"}"
+}

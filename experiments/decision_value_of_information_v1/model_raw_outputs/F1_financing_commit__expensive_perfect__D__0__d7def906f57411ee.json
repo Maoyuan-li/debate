@@ -1,0 +1,20 @@
+{
+  "ukey": "F1_financing_commit|expensive_perfect|D|0|d7def906f57411ee",
+  "family_id": "F1_financing_commit",
+  "condition": "expensive_perfect",
+  "mode": "D",
+  "replicate": 0,
+  "full_request_sha256": "d7def906f57411ee1bfc9d6279f35ff365fdeedae81c6fb31cee50d7cd351090",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 306,
+    "completion_tokens": 103,
+    "total_tokens": 409,
+    "completion_tokens_details": {
+      "reasoning_tokens": 63
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has an expected net benefit of 55, exceeding 0 from declining and 46 from buying the report.\"}"
+}

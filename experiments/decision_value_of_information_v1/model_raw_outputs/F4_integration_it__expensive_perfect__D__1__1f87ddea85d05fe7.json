@@ -1,0 +1,20 @@
+{
+  "ukey": "F4_integration_it|expensive_perfect|D|1|1f87ddea85d05fe7",
+  "family_id": "F4_integration_it",
+  "condition": "expensive_perfect",
+  "mode": "D",
+  "replicate": 1,
+  "full_request_sha256": "1f87ddea85d05fe7148c3f9bf0b780366e0f52915dba6542cbbcb5cfb94ca928",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 304,
+    "completion_tokens": 118,
+    "total_tokens": 422,
+    "completion_tokens_details": {
+      "reasoning_tokens": 80
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has expected value 25, exceeding 0 from declining and 15 net of the report cost.\"}"
+}

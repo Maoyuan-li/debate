@@ -1,0 +1,20 @@
+{
+  "ukey": "F2_regulatory_clear|cheap_irrelevant|S|0|7f412770bd166978",
+  "family_id": "F2_regulatory_clear",
+  "condition": "cheap_irrelevant",
+  "mode": "S",
+  "replicate": 0,
+  "full_request_sha256": "7f412770bd1669784cb3187ecef6c7465fa761e0fafb0f4f63d85fe1f71a8e2b",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 382,
+    "completion_tokens": 294,
+    "total_tokens": 676,
+    "completion_tokens_details": {
+      "reasoning_tokens": 230
+    }
+  },
+  "err": null,
+  "raw": "{\"EU_act\":46,\"EU_decline\":0,\"EU_buy\":39,\"V_without\":46,\"report_value_before_cost\":46,\"action\":\"act_now\",\"reason\":\"The report is independent of the outcome, so it does not improve the decision and only costs 7.\"}"
+}

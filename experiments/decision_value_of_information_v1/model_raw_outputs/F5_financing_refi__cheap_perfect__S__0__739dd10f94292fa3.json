@@ -1,0 +1,23 @@
+{
+  "ukey": "F5_financing_refi|cheap_perfect|S|0|739dd10f94292fa3",
+  "family_id": "F5_financing_refi",
+  "condition": "cheap_perfect",
+  "mode": "S",
+  "replicate": 0,
+  "full_request_sha256": "739dd10f94292fa36689b18931f3aa083200209720c29e9613f6c373ade93bdc",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 362,
+    "completion_tokens": 179,
+    "total_tokens": 541,
+    "prompt_tokens_details": {
+      "cached_tokens": 145
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 111
+    }
+  },
+  "err": null,
+  "raw": "{\"EU_act\":-12,\"EU_decline\":0,\"EU_buy\":19,\"V_without\":0,\"report_value_before_cost\":30,\"action\":\"buy_report\",\"reason\":\"The perfectly informative report enables acting only in the good state, yielding an expected net benefit of 19 after its cost.\"}"
+}

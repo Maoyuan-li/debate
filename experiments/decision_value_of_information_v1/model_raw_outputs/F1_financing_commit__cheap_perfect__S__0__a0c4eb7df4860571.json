@@ -1,0 +1,20 @@
+{
+  "ukey": "F1_financing_commit|cheap_perfect|S|0|a0c4eb7df4860571",
+  "family_id": "F1_financing_commit",
+  "condition": "cheap_perfect",
+  "mode": "S",
+  "replicate": 0,
+  "full_request_sha256": "a0c4eb7df486057105307fda1e99dec849f8c72bb42f7c78e3547a26a148d6fa",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 364,
+    "completion_tokens": 140,
+    "total_tokens": 504,
+    "completion_tokens_details": {
+      "reasoning_tokens": 84
+    }
+  },
+  "err": null,
+  "raw": "{\"EU_act\":55,\"EU_decline\":0,\"EU_buy\":64,\"V_without\":55,\"report_value_before_cost\":70,\"action\":\"buy_report\",\"reason\":\"The report raises expected net benefit from 55 to 64.\"}"
+}

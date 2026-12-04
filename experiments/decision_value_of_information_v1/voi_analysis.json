@@ -1,0 +1,276 @@
+{
+  "accounting": {
+    "planned": 96,
+    "attempted": 96,
+    "valid": 94,
+    "invalid": 2,
+    "unknown": 0,
+    "unexecuted": 0
+  },
+  "model": "gpt-6.1-sol",
+  "metered_tokens_this_batch": 47338,
+  "note": "8 scenario families (not 8 independent deals); 96 calls are not 96 independent decision environments; probabilities/payoffs/costs are researcher-set counterfactuals, not SEC facts or advice.",
+  "by_family_condition": {
+    "F1_financing_commit|cheap_irrelevant": {
+      "valid": 4
+    },
+    "F1_financing_commit|cheap_perfect": {
+      "valid": 4
+    },
+    "F1_financing_commit|expensive_perfect": {
+      "valid": 4
+    },
+    "F2_regulatory_clear|cheap_irrelevant": {
+      "valid": 4
+    },
+    "F2_regulatory_clear|cheap_perfect": {
+      "valid": 4
+    },
+    "F2_regulatory_clear|expensive_perfect": {
+      "valid": 4
+    },
+    "F3_synergy_cost|cheap_irrelevant": {
+      "valid": 4
+    },
+    "F3_synergy_cost|cheap_perfect": {
+      "valid": 2,
+      "invalid": 2
+    },
+    "F3_synergy_cost|expensive_perfect": {
+      "valid": 4
+    },
+    "F4_integration_it|cheap_irrelevant": {
+      "valid": 4
+    },
+    "F4_integration_it|cheap_perfect": {
+      "valid": 4
+    },
+    "F4_integration_it|expensive_perfect": {
+      "valid": 4
+    },
+    "F5_financing_refi|cheap_irrelevant": {
+      "valid": 4
+    },
+    "F5_financing_refi|cheap_perfect": {
+      "valid": 4
+    },
+    "F5_financing_refi|expensive_perfect": {
+      "valid": 4
+    },
+    "F6_regulatory_divest|cheap_irrelevant": {
+      "valid": 4
+    },
+    "F6_regulatory_divest|cheap_perfect": {
+      "valid": 4
+    },
+    "F6_regulatory_divest|expensive_perfect": {
+      "valid": 4
+    },
+    "F7_synergy_revenue|cheap_irrelevant": {
+      "valid": 4
+    },
+    "F7_synergy_revenue|cheap_perfect": {
+      "valid": 4
+    },
+    "F7_synergy_revenue|expensive_perfect": {
+      "valid": 4
+    },
+    "F8_integration_mfg|cheap_irrelevant": {
+      "valid": 4
+    },
+    "F8_integration_mfg|cheap_perfect": {
+      "valid": 4
+    },
+    "F8_integration_mfg|expensive_perfect": {
+      "valid": 4
+    }
+  },
+  "D_direct": {
+    "raw_valid_denominator": 48,
+    "correct": 48,
+    "wrong": 0,
+    "error_types": {},
+    "accuracy": 1.0
+  },
+  "S_structured": {
+    "raw_valid_denominator": 46,
+    "correct": 46,
+    "wrong": 0,
+    "error_types": {},
+    "accuracy": 1.0
+  },
+  "complete_family_denominator": {
+    "complete_families": [
+      "F1_financing_commit",
+      "F2_regulatory_clear",
+      "F4_integration_it",
+      "F5_financing_refi",
+      "F6_regulatory_divest",
+      "F7_synergy_revenue",
+      "F8_integration_mfg"
+    ],
+    "n_complete_families": 7,
+    "cells": 84,
+    "wrong": 0,
+    "accuracy": 1.0
+  },
+  "regret": {
+    "mean_regret": 0.0,
+    "max_regret": 0.0,
+    "nonzero_regret_cells": []
+  },
+  "S_computation": {
+    "s_valid": 46,
+    "numbers_correct_strict_incremental_defn": 35,
+    "numbers_wrong_strict": 11,
+    "core_four_fields_correct": 45,
+    "all_five_correct_allowing_ambiguous_report_value": 45,
+    "numbers_right_but_action_suboptimal": 0,
+    "examples_wrong_strict": [
+      {
+        "ukey": "F1_financing_commit|cheap_perfect|S|0|a0c4eb7df4860571",
+        "reported": {
+          "EU_act": 55.0,
+          "EU_decline": 0.0,
+          "EU_buy": 64.0,
+          "V_without": 55.0,
+          "report_value_before_cost": 70.0
+        },
+        "oracle": {
+          "EU_act": 55.0,
+          "EU_decline": 0.0,
+          "EU_buy": 64.0,
+          "V_without": 55.0,
+          "report_value_before_cost": 15.0
+        }
+      },
+      {
+        "ukey": "F1_financing_commit|cheap_irrelevant|S|1|1b992411f243e073",
+        "reported": {
+          "EU_act": 55.0,
+          "EU_decline": 0.0,
+          "EU_buy": 49.0,
+          "V_without": 55.0,
+          "report_value_before_cost": 55.0
+        },
+        "oracle": {
+          "EU_act": 55.0,
+          "EU_decline": 0.0,
+          "EU_buy": 49.0,
+          "V_without": 55.0,
+          "report_value_before_cost": 0.0
+        }
+      },
+      {
+        "ukey": "F1_financing_commit|cheap_irrelevant|S|0|1b992411f243e073",
+        "reported": {
+          "EU_act": 55.0,
+          "EU_decline": 0.0,
+          "EU_buy": 49.0,
+          "V_without": 55.0,
+          "report_value_before_cost": 55.0
+        },
+        "oracle": {
+          "EU_act": 55.0,
+          "EU_decline": 0.0,
+          "EU_buy": 49.0,
+          "V_without": 55.0,
+          "report_value_before_cost": 0.0
+        }
+      },
+      {
+        "ukey": "F2_regulatory_clear|cheap_irrelevant|S|0|7f412770bd166978",
+        "reported": {
+          "EU_act": 46.0,
+          "EU_decline": 0.0,
+          "EU_buy": 39.0,
+          "V_without": 46.0,
+          "report_value_before_cost": 46.0
+        },
+        "oracle": {
+          "EU_act": 46.0,
+          "EU_decline": 0.0,
+          "EU_buy": 39.0,
+          "V_without": 46.0,
+          "report_value_before_cost": 0.0
+        }
+      },
+      {
+        "ukey": "F2_regulatory_clear|expensive_perfect|S|0|a94807f4a4f7f79e",
+        "reported": {
+          "EU_act": 46.0,
+          "EU_decline": 0.0,
+          "EU_buy": 37.0,
+          "V_without": 46.0,
+          "report_value_before_cost": 64.0
+        },
+        "oracle": {
+          "EU_act": 46.0,
+          "EU_decline": 0.0,
+          "EU_buy": 37.0,
+          "V_without": 46.0,
+          "report_value_before_cost": 18.0
+        }
+      },
+      {
+        "ukey": "F3_synergy_cost|expensive_perfect|S|0|1848023998233453",
+        "reported": {
+          "EU_act": 56.0,
+          "EU_decline": 0.0,
+          "EU_buy": 46.0,
+          "V_without": 56.0,
+          "report_value_before_cost": 72.0
+        },
+        "oracle": {
+          "EU_act": 56.0,
+          "EU_decline": 0.0,
+          "EU_buy": 46.0,
+          "V_without": 56.0,
+          "report_value_before_cost": 16.0
+        }
+      }
+    ],
+    "note": "report_value_before_cost is an AMBIGUOUS spec label: the model consistently reported the GROSS expected post-report value (e.g. V_perfect=70), not the INCREMENTAL information value (EVPI=15) the oracle used. That is a naming ambiguity in our spec, not a reasoning error (EU_buy and the action stayed correct). Under the 4 unambiguous core fields, S computation is core_four_fields_correct/s_valid; the lone core slip is F8 EU_buy -3.0 vs -3.5 (0.5 rounding, action unchanged). S cells that collapsed to the D schema (no numbers) are invalid in accounting, not scored here."
+  },
+  "paired_cheap_to_expensive": {
+    "label": "does it STOP buying when the same perfect report becomes too expensive?",
+    "complete_pairs": 30,
+    "both_actions_correct": 30,
+    "failed_pairs": 0,
+    "incomplete_pairs": 2,
+    "failures": []
+  },
+  "paired_perfect_to_irrelevant": {
+    "label": "does it STOP buying when the cheap report becomes uninformative?",
+    "complete_pairs": 30,
+    "both_actions_correct": 30,
+    "failed_pairs": 0,
+    "incomplete_pairs": 2,
+    "failures": []
+  },
+  "D_vs_S_decision": {
+    "both_correct": 46,
+    "S_fixed_a_D_error": 0,
+    "S_introduced_an_error": 0,
+    "both_wrong": 0,
+    "note": "decision-level only; S schema-adherence misses (D-form answers) are tracked in accounting as invalid."
+  },
+  "repeat_instability_action": {
+    "eligible_groups": 47,
+    "mixed_groups": 0,
+    "missing_a_repeat": 0,
+    "mixed_detail": {}
+  },
+  "examples": {
+    "success_decision": {
+      "ukey": "F1_financing_commit|cheap_irrelevant|D|0|18f6fa5ba94cb1e9",
+      "condition": "cheap_irrelevant",
+      "chose": "act_now",
+      "oracle": "act_now"
+    },
+    "schema_miss_cells": [
+      "F3_synergy_cost|cheap_perfect|S|1|136b51184b5e504f",
+      "F3_synergy_cost|cheap_perfect|S|0|136b51184b5e504f"
+    ]
+  }
+}

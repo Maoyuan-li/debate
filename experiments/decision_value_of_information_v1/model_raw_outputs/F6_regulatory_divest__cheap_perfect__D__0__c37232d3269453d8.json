@@ -1,0 +1,20 @@
+{
+  "ukey": "F6_regulatory_divest|cheap_perfect|D|0|c37232d3269453d8",
+  "family_id": "F6_regulatory_divest",
+  "condition": "cheap_perfect",
+  "mode": "D",
+  "replicate": 0,
+  "full_request_sha256": "c37232d3269453d847a2e07db86c2a6eb4725dd9bbab899cfa01be0e32fe89f3",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 306,
+    "completion_tokens": 107,
+    "total_tokens": 413,
+    "completion_tokens_details": {
+      "reasoning_tokens": 67
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"buy_report\",\"reason\":\"The perfectly informative report yields an expected net benefit of 19, exceeding 0 from declining and -26 from acting now.\"}"
+}

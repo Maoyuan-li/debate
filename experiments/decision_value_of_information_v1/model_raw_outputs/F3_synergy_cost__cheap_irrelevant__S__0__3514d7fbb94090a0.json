@@ -1,0 +1,20 @@
+{
+  "ukey": "F3_synergy_cost|cheap_irrelevant|S|0|3514d7fbb94090a0",
+  "family_id": "F3_synergy_cost",
+  "condition": "cheap_irrelevant",
+  "mode": "S",
+  "replicate": 0,
+  "full_request_sha256": "3514d7fbb94090a01e8b84b4dc742f108d2838b7cace57a54fad16ceaaef0577",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 379,
+    "completion_tokens": 148,
+    "total_tokens": 527,
+    "completion_tokens_details": {
+      "reasoning_tokens": 87
+    }
+  },
+  "err": null,
+  "raw": "{\"EU_act\":56,\"EU_decline\":0,\"EU_buy\":51,\"V_without\":56,\"report_value_before_cost\":56,\"action\":\"act_now\",\"reason\":\"The report is uninformative, so buying it only reduces expected value by its cost.\"}"
+}

@@ -1,0 +1,20 @@
+{
+  "ukey": "F1_financing_commit|cheap_irrelevant|D|1|18f6fa5ba94cb1e9",
+  "family_id": "F1_financing_commit",
+  "condition": "cheap_irrelevant",
+  "mode": "D",
+  "replicate": 1,
+  "full_request_sha256": "18f6fa5ba94cb1e900ef9595cf24554ced70016f4803eea0cbb54bd16ecf82f4",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 324,
+    "completion_tokens": 106,
+    "total_tokens": 430,
+    "completion_tokens_details": {
+      "reasoning_tokens": 64
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"act_now\",\"reason\":\"Acting now has expected benefit 55, exceeding declining at 0 and buying the uninformative report before acting at 49.\"}"
+}

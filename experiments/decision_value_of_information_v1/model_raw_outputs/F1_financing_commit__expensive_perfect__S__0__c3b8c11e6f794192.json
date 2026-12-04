@@ -1,0 +1,23 @@
+{
+  "ukey": "F1_financing_commit|expensive_perfect|S|0|c3b8c11e6f794192",
+  "family_id": "F1_financing_commit",
+  "condition": "expensive_perfect",
+  "mode": "S",
+  "replicate": 0,
+  "full_request_sha256": "c3b8c11e6f7941925e79313f5f47ffaea61b85a20d771dd3287658813d1be400",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 364,
+    "completion_tokens": 193,
+    "total_tokens": 557,
+    "prompt_tokens_details": {
+      "cached_tokens": 139
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 126
+    }
+  },
+  "err": null,
+  "raw": "{\"EU_act\":55,\"EU_decline\":0,\"EU_buy\":46,\"V_without\":55,\"report_value_before_cost\":15,\"action\":\"act_now\",\"reason\":\"Acting now has the highest expected net benefit (55), exceeding buying the report (46) and declining (0).\"}"
+}

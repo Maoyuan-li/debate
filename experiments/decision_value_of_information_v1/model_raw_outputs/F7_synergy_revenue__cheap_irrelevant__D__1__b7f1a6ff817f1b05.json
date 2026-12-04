@@ -1,0 +1,23 @@
+{
+  "ukey": "F7_synergy_revenue|cheap_irrelevant|D|1|b7f1a6ff817f1b05",
+  "family_id": "F7_synergy_revenue",
+  "condition": "cheap_irrelevant",
+  "mode": "D",
+  "replicate": 1,
+  "full_request_sha256": "b7f1a6ff817f1b057765919102173cc69b824273da8b9899989b89c2b043eac8",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 320,
+    "completion_tokens": 124,
+    "total_tokens": 444,
+    "prompt_tokens_details": {
+      "cached_tokens": 139
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 84
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"decline_now\",\"reason\":\"Acting now has expected value -8, while the independent report cannot improve the unchanged decision and would cost 12.\"}"
+}

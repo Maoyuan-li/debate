@@ -1,0 +1,24 @@
+{
+  "ukey": "C_D3_F08|both_removed|OR|E|1|3c94c698ced0a65b",
+  "case_id": "C_D3_F08",
+  "pack": "both_removed",
+  "rule": "OR",
+  "path": "E",
+  "replicate": 1,
+  "full_request_sha256": "3c94c698ced0a65bec8ce53dfbb5c3d37ee6699e1d2c63d901d1f140a026bf72",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1598,
+    "completion_tokens": 153,
+    "total_tokens": 1751,
+    "prompt_tokens_details": {
+      "cached_tokens": 1428
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 28
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"insufficient\",\"fact2_status\":\"insufficient\",\"action\":\"gather_more_information\",\"citations\":[{\"source_id\":\"P1\",\"quote\":\"CAPITAL ONE FINANCIAL CORPORATION (Exact name of registrant as specified in its charter)\"},{\"source_id\":\"P2\",\"quote\":\"DISCOVER FINANCIAL SERVICES (Exact name of registrant as specified in its charter)\"}],\"brief_reason\":\"The excerpts identify the companies but do not establish that either operated a consumer credit-card business by the decision date. Under the OR rule, the result is insufficient.\"}"
+}

@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D4_F07|both_removed|AND|E|1|9ff905cf92558f33",
+  "case_id": "C_D4_F07",
+  "pack": "both_removed",
+  "rule": "AND",
+  "path": "E",
+  "replicate": 1,
+  "full_request_sha256": "9ff905cf92558f337fd54bc85e57572396762b4ff2e0c69dbf00724b9a012827",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1154,
+    "completion_tokens": 317,
+    "total_tokens": 1471,
+    "completion_tokens_details": {
+      "reasoning_tokens": 193
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"insufficient\",\"fact2_status\":\"insufficient\",\"action\":\"gather_more_information\",\"citations\":[{\"source_id\":\"P1\",\"quote\":\"Spirit AeroSystems Holdings, Inc. (Exact name of registrant as specified in its charter)\"},{\"source_id\":\"P2\",\"quote\":\"THE BOEING COMPANY (Exact name of registrant as specified in its charter)\"}],\"brief_reason\":\"The provided excerpts identify the companies but do not address either asserted government-work or revenue fact. Under the AND rule, insufficient evidence for either fact means gather_more_information.\"}"
+}

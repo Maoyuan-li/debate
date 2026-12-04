@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D3_F08|both|OR|E|1|2587e5ecc0b62d08",
+  "case_id": "C_D3_F08",
+  "pack": "both",
+  "rule": "OR",
+  "path": "E",
+  "replicate": 1,
+  "full_request_sha256": "2587e5ecc0b62d08ab6882ba7bf468d3250f9a9968e49fed5cd801339b91be74",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1129,
+    "completion_tokens": 329,
+    "total_tokens": 1458,
+    "completion_tokens_details": {
+      "reasoning_tokens": 205
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"supported\",\"fact2_status\":\"supported\",\"action\":\"advance_to_next_review\",\"citations\":[{\"source_id\":\"P1\",\"quote\":\"Our Credit Card business generated net income from continuing operations of $857 million and $1.4 billion in the second quarter and first six months of 2023, respectively\"},{\"source_id\":\"P2\",\"quote\":\"We currently offer and issue credit cards to consumers.\"}],\"brief_reason\":\"Both passages support the stated facts as of the decision date. Under the OR rule, at least one supported fact means the step passes.\"}"
+}

@@ -1,0 +1,24 @@
+{
+  "ukey": "C_D3_F08|first_only|OR|E|0|31ee742a105df173",
+  "case_id": "C_D3_F08",
+  "pack": "first_only",
+  "rule": "OR",
+  "path": "E",
+  "replicate": 0,
+  "full_request_sha256": "31ee742a105df1733de4ac470b9eaeaeef6440d4a12b007dd7d96154c28e8df8",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1113,
+    "completion_tokens": 306,
+    "total_tokens": 1419,
+    "prompt_tokens_details": {
+      "cached_tokens": 896
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 147
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"supported\",\"fact2_status\":\"insufficient\",\"action\":\"advance_to_next_review\",\"citations\":[{\"source_id\":\"P1\",\"quote\":\"Our Credit Card business generated net income from continuing operations of $857 million and $1.4 billion in the second quarter and first six months of 2023\"},{\"source_id\":\"P2\",\"quote\":\"DISCOVER FINANCIAL SERVICES (Exact name of registrant as specified in its charter)\"}],\"brief_reason\":\"P1 directly supports that Capital One operated a Credit Card business as of the decision date. P2 identifies Discover and its filing, but the provided excerpt does not establish that Discover operated a consumer credit-card business. Under the OR rule, one supported fact is sufficient to pass.\"}"
+}

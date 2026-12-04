@@ -1,0 +1,24 @@
+{
+  "ukey": "C_D3_F08|both_removed|AND|E|1|35169a11c69d2ce8",
+  "case_id": "C_D3_F08",
+  "pack": "both_removed",
+  "rule": "AND",
+  "path": "E",
+  "replicate": 1,
+  "full_request_sha256": "35169a11c69d2ce8d9e5a36832b9cc8bfa7cf80458eec8ee64997ae796cd6379",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1085,
+    "completion_tokens": 304,
+    "total_tokens": 1389,
+    "prompt_tokens_details": {
+      "cached_tokens": 868
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 206
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"insufficient\",\"fact2_status\":\"insufficient\",\"action\":\"gather_more_information\",\"citations\":[{\"source_id\":\"P1\",\"quote\":\"CAPITAL ONE FINANCIAL CORP ORATION\"},{\"source_id\":\"P2\",\"quote\":\"DISCOVER FINANCIAL SERVICES\"}],\"brief_reason\":\"The provided excerpts identify the companies and their filings but do not establish whether either operated a consumer credit-card business as of the decision date.\"}"
+}

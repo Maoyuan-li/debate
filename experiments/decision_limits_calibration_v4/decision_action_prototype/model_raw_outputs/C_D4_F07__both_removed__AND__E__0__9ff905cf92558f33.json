@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D4_F07|both_removed|AND|E|0|9ff905cf92558f33",
+  "case_id": "C_D4_F07",
+  "pack": "both_removed",
+  "rule": "AND",
+  "path": "E",
+  "replicate": 0,
+  "full_request_sha256": "9ff905cf92558f337fd54bc85e57572396762b4ff2e0c69dbf00724b9a012827",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1154,
+    "completion_tokens": 277,
+    "total_tokens": 1431,
+    "completion_tokens_details": {
+      "reasoning_tokens": 213
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"insufficient\",\"fact2_status\":\"insufficient\",\"action\":\"gather_more_information\",\"citations\":[],\"brief_reason\":\"The supplied excerpts contain filing headers but no information establishing either Spirit’s Defense & Space customer mix or Boeing’s U.S. Government revenue share.\"}"
+}

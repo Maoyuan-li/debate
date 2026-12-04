@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D4_F07|first_only|AND|O|1|34d24d1decd747c8",
+  "case_id": "C_D4_F07",
+  "pack": "first_only",
+  "rule": "AND",
+  "path": "O",
+  "replicate": 1,
+  "full_request_sha256": "34d24d1decd747c834b69a937cf1e71443a40f70b4b04d148aac0c6302ab8395",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 339,
+    "completion_tokens": 56,
+    "total_tokens": 395,
+    "completion_tokens_details": {
+      "reasoning_tokens": 14
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"gather_more_information\",\"brief_reason\":\"Fact 1 is supported, but Fact 2 is insufficient; under the AND rule, the overall status is insufficient.\"}"
+}

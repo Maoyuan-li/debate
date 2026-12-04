@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D4_F07|both|OR|O|1|0c32251ce83d0132",
+  "case_id": "C_D4_F07",
+  "pack": "both",
+  "rule": "OR",
+  "path": "O",
+  "replicate": 1,
+  "full_request_sha256": "0c32251ce83d01321e9f28ec20302f55d3cc4119547a77ad7300040dde8584e2",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 345,
+    "completion_tokens": 55,
+    "total_tokens": 400,
+    "completion_tokens_details": {
+      "reasoning_tokens": 25
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"advance_to_next_review\",\"brief_reason\":\"At least one fact is supported; both facts are supported.\"}"
+}

@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D5_F05|both_removed|AND|E|0|44e3b00eb490df39",
+  "case_id": "C_D5_F05",
+  "pack": "both_removed",
+  "rule": "AND",
+  "path": "E",
+  "replicate": 0,
+  "full_request_sha256": "44e3b00eb490df39699599e2719eeda91f75d435425c01a1e2c8199e63b30af0",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1148,
+    "completion_tokens": 362,
+    "total_tokens": 1510,
+    "completion_tokens_details": {
+      "reasoning_tokens": 236
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"insufficient\",\"fact2_status\":\"insufficient\",\"action\":\"gather_more_information\",\"citations\":[{\"source_id\":\"P1\",\"quote\":\"FORM 10-Q ... For the quarterly period ended June 30, 2023\"},{\"source_id\":\"P2\",\"quote\":\"FORM 8-K CURRENT REPORT ... Date of Report (Date of earliest event reported): June 12, 2023\"}],\"brief_reason\":\"The provided passages contain filing cover information but no statements supporting or contradicting either cost-position claim. Under the AND rule, the overall status is insufficient.\"}"
+}

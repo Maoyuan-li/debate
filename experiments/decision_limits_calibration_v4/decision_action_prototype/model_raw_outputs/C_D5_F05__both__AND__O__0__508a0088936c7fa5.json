@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D5_F05|both|AND|O|0|508a0088936c7fa5",
+  "case_id": "C_D5_F05",
+  "pack": "both",
+  "rule": "AND",
+  "path": "O",
+  "replicate": 0,
+  "full_request_sha256": "508a0088936c7fa59c5e13cf0b8103445c76327e4256d03c6efc2fceeb259bb3",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 331,
+    "completion_tokens": 54,
+    "total_tokens": 385,
+    "completion_tokens_details": {
+      "reasoning_tokens": 24
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"advance_to_next_review\",\"brief_reason\":\"Both facts are supported, so the AND condition is satisfied.\"}"
+}

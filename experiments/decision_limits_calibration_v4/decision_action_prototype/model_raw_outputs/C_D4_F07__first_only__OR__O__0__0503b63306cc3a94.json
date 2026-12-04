@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D4_F07|first_only|OR|O|0|0503b63306cc3a94",
+  "case_id": "C_D4_F07",
+  "pack": "first_only",
+  "rule": "OR",
+  "path": "O",
+  "replicate": 0,
+  "full_request_sha256": "0503b63306cc3a943f44229160b0320b22f275c60409b3014c038bee03bf5c88",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 345,
+    "completion_tokens": 59,
+    "total_tokens": 404,
+    "completion_tokens_details": {
+      "reasoning_tokens": 27
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"advance_to_next_review\",\"brief_reason\":\"At least one fact is supported, so the OR rule is satisfied.\"}"
+}

@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D3_F08|second_only|AND|E|0|45c858ac4ea5e166",
+  "case_id": "C_D3_F08",
+  "pack": "second_only",
+  "rule": "AND",
+  "path": "E",
+  "replicate": 0,
+  "full_request_sha256": "45c858ac4ea5e166eeb3bbcc46480576235a9d5014cf0bdabd847c4c6a4314b3",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 992,
+    "completion_tokens": 332,
+    "total_tokens": 1324,
+    "completion_tokens_details": {
+      "reasoning_tokens": 243
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"insufficient\",\"fact2_status\":\"supported\",\"action\":\"gather_more_information\",\"citations\":[{\"source_id\":\"P2\",\"quote\":\"We currently offer and issue credit cards to consumers.\"}],\"brief_reason\":\"P2 supports Discover operating a consumer credit-card business. The provided P1 excerpt does not establish whether Capital One operated one, so under AND the overall status is insufficient.\"}"
+}

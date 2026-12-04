@@ -1,0 +1,24 @@
+{
+  "ukey": "C_D5_F05|second_only|AND|E|0|f8c4996254541827",
+  "case_id": "C_D5_F05",
+  "pack": "second_only",
+  "rule": "AND",
+  "path": "E",
+  "replicate": 0,
+  "full_request_sha256": "f8c49962545418278270f514b0e7be6889fa0d50facb9c076b464f60d59ff212",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1176,
+    "completion_tokens": 329,
+    "total_tokens": 1505,
+    "prompt_tokens_details": {
+      "cached_tokens": 12
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 235
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"insufficient\",\"fact2_status\":\"supported\",\"action\":\"gather_more_information\",\"citations\":[{\"source_id\":\"P2\",\"quote\":\"We are a leading, low-cost producer of high-quality bituminous coal\"}],\"brief_reason\":\"P2 supports Fact 2. The provided P1 excerpt does not establish Arch’s Leer ranking, so Fact 1 is insufficient; under AND, the step is insufficient.\"}"
+}

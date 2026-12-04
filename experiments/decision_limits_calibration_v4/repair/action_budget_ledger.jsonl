@@ -1,0 +1,192 @@
+{"type": "reserve", "attempt_id": "C_D3_F08|both|AND|E|0|680d17391a544842", "amount": 3500}
+{"type": "hold_unknown", "attempt_id": "C_D3_F08|both|AND|E|0|680d17391a544842", "amount": 3500}
+{"type": "reserve", "attempt_id": "C_D3_F08|both|AND|E|1|680d17391a544842", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|both|AND|E|1|680d17391a544842", "request_hash": "680d17391a5448424fc797566e48b2255da30ff1d321ac4fe4c7f3591fdf56f2", "replicate": 1, "actual": 1351}
+{"type": "reserve", "attempt_id": "C_D3_F08|both|AND|O|0|e752d36a16b0dfa7", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|both|AND|O|0|e752d36a16b0dfa7", "request_hash": "e752d36a16b0dfa7c8ac812b2d77a2c6e050f35d75051048f030665b000bb526", "replicate": 0, "actual": 372}
+{"type": "reserve", "attempt_id": "C_D3_F08|both|AND|O|1|e752d36a16b0dfa7", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|both|AND|O|1|e752d36a16b0dfa7", "request_hash": "e752d36a16b0dfa7c8ac812b2d77a2c6e050f35d75051048f030665b000bb526", "replicate": 1, "actual": 372}
+{"type": "reserve", "attempt_id": "C_D3_F08|both|OR|E|0|2587e5ecc0b62d08", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|both|OR|E|0|2587e5ecc0b62d08", "request_hash": "2587e5ecc0b62d08ab6882ba7bf468d3250f9a9968e49fed5cd801339b91be74", "replicate": 0, "actual": 2113}
+{"type": "reserve", "attempt_id": "C_D3_F08|both|OR|E|1|2587e5ecc0b62d08", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|both|OR|E|1|2587e5ecc0b62d08", "request_hash": "2587e5ecc0b62d08ab6882ba7bf468d3250f9a9968e49fed5cd801339b91be74", "replicate": 1, "actual": 1458}
+{"type": "reserve", "attempt_id": "C_D3_F08|both|OR|O|0|e80968ca6279775a", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|both|OR|O|0|e80968ca6279775a", "request_hash": "e80968ca6279775af9f3c539c47446d48fd6ee5ac261f54d1e7a53b0508be465", "replicate": 0, "actual": 380}
+{"type": "reserve", "attempt_id": "C_D3_F08|both|OR|O|1|e80968ca6279775a", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|both|OR|O|1|e80968ca6279775a", "request_hash": "e80968ca6279775af9f3c539c47446d48fd6ee5ac261f54d1e7a53b0508be465", "replicate": 1, "actual": 369}
+{"type": "reserve", "attempt_id": "C_D3_F08|both_removed|AND|E|0|35169a11c69d2ce8", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|both_removed|AND|E|0|35169a11c69d2ce8", "request_hash": "35169a11c69d2ce8d9e5a36832b9cc8bfa7cf80458eec8ee64997ae796cd6379", "replicate": 0, "actual": 1356}
+{"type": "reserve", "attempt_id": "C_D3_F08|both_removed|AND|E|1|35169a11c69d2ce8", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|both_removed|AND|E|1|35169a11c69d2ce8", "request_hash": "35169a11c69d2ce8d9e5a36832b9cc8bfa7cf80458eec8ee64997ae796cd6379", "replicate": 1, "actual": 1389}
+{"type": "reserve", "attempt_id": "C_D3_F08|both_removed|AND|O|0|dba8cfd7c33d7ece", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|both_removed|AND|O|0|dba8cfd7c33d7ece", "request_hash": "dba8cfd7c33d7ece57d702e44b19670f3dd5e462463ae00e94deaf27b4c0819d", "replicate": 0, "actual": 382}
+{"type": "reserve", "attempt_id": "C_D3_F08|both_removed|AND|O|1|dba8cfd7c33d7ece", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|both_removed|AND|O|1|dba8cfd7c33d7ece", "request_hash": "dba8cfd7c33d7ece57d702e44b19670f3dd5e462463ae00e94deaf27b4c0819d", "replicate": 1, "actual": 377}
+{"type": "reserve", "attempt_id": "C_D3_F08|both_removed|OR|E|0|3c94c698ced0a65b", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|both_removed|OR|E|0|3c94c698ced0a65b", "request_hash": "3c94c698ced0a65bec8ce53dfbb5c3d37ee6699e1d2c63d901d1f140a026bf72", "replicate": 0, "actual": 1424}
+{"type": "reserve", "attempt_id": "C_D3_F08|both_removed|OR|E|1|3c94c698ced0a65b", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|both_removed|OR|E|1|3c94c698ced0a65b", "request_hash": "3c94c698ced0a65bec8ce53dfbb5c3d37ee6699e1d2c63d901d1f140a026bf72", "replicate": 1, "actual": 1751}
+{"type": "reserve", "attempt_id": "C_D3_F08|both_removed|OR|O|0|dcfd6bb0e62b0027", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|both_removed|OR|O|0|dcfd6bb0e62b0027", "request_hash": "dcfd6bb0e62b0027c43d2af657c0c08f726ec2aaffd085a33fd2d5c51b0d0744", "replicate": 0, "actual": 388}
+{"type": "reserve", "attempt_id": "C_D3_F08|both_removed|OR|O|1|dcfd6bb0e62b0027", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|both_removed|OR|O|1|dcfd6bb0e62b0027", "request_hash": "dcfd6bb0e62b0027c43d2af657c0c08f726ec2aaffd085a33fd2d5c51b0d0744", "replicate": 1, "actual": 383}
+{"type": "reserve", "attempt_id": "C_D3_F08|first_only|AND|E|0|e6db30c16663dbdf", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|first_only|AND|E|0|e6db30c16663dbdf", "request_hash": "e6db30c16663dbdfdb0e3f4c31d376f6375dcf5a7836c5ebf949c977e9c9ba27", "replicate": 0, "actual": 1674}
+{"type": "reserve", "attempt_id": "C_D3_F08|first_only|AND|E|1|e6db30c16663dbdf", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|first_only|AND|E|1|e6db30c16663dbdf", "request_hash": "e6db30c16663dbdfdb0e3f4c31d376f6375dcf5a7836c5ebf949c977e9c9ba27", "replicate": 1, "actual": 1454}
+{"type": "reserve", "attempt_id": "C_D3_F08|first_only|AND|O|0|f60d4bc4f9d084df", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|first_only|AND|O|0|f60d4bc4f9d084df", "request_hash": "f60d4bc4f9d084df82ffb16eb8fd40911cf9813cacd05df84644cefc4594fb1a", "replicate": 0, "actual": 387}
+{"type": "reserve", "attempt_id": "C_D3_F08|first_only|AND|O|1|f60d4bc4f9d084df", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|first_only|AND|O|1|f60d4bc4f9d084df", "request_hash": "f60d4bc4f9d084df82ffb16eb8fd40911cf9813cacd05df84644cefc4594fb1a", "replicate": 1, "actual": 383}
+{"type": "reserve", "attempt_id": "C_D3_F08|first_only|OR|E|0|31ee742a105df173", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|first_only|OR|E|0|31ee742a105df173", "request_hash": "31ee742a105df1733de4ac470b9eaeaeef6440d4a12b007dd7d96154c28e8df8", "replicate": 0, "actual": 1419}
+{"type": "reserve", "attempt_id": "C_D3_F08|first_only|OR|E|1|31ee742a105df173", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|first_only|OR|E|1|31ee742a105df173", "request_hash": "31ee742a105df1733de4ac470b9eaeaeef6440d4a12b007dd7d96154c28e8df8", "replicate": 1, "actual": 1550}
+{"type": "reserve", "attempt_id": "C_D3_F08|first_only|OR|O|0|273b025b36c699b1", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|first_only|OR|O|0|273b025b36c699b1", "request_hash": "273b025b36c699b1c1a0f2bf5386c4ca43abaf6f4be19a3f71b600388b58ed80", "replicate": 0, "actual": 394}
+{"type": "reserve", "attempt_id": "C_D3_F08|first_only|OR|O|1|273b025b36c699b1", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|first_only|OR|O|1|273b025b36c699b1", "request_hash": "273b025b36c699b1c1a0f2bf5386c4ca43abaf6f4be19a3f71b600388b58ed80", "replicate": 1, "actual": 379}
+{"type": "reserve", "attempt_id": "C_D3_F08|second_only|AND|E|0|45c858ac4ea5e166", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|second_only|AND|E|0|45c858ac4ea5e166", "request_hash": "45c858ac4ea5e166eeb3bbcc46480576235a9d5014cf0bdabd847c4c6a4314b3", "replicate": 0, "actual": 1324}
+{"type": "reserve", "attempt_id": "C_D3_F08|second_only|AND|E|1|45c858ac4ea5e166", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|second_only|AND|E|1|45c858ac4ea5e166", "request_hash": "45c858ac4ea5e166eeb3bbcc46480576235a9d5014cf0bdabd847c4c6a4314b3", "replicate": 1, "actual": 1294}
+{"type": "reserve", "attempt_id": "C_D3_F08|second_only|AND|O|0|89694fb5940792e6", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|second_only|AND|O|0|89694fb5940792e6", "request_hash": "89694fb5940792e6de53f3fedeeb4a3e5248283246612886ea4c30addb356052", "replicate": 0, "actual": 389}
+{"type": "reserve", "attempt_id": "C_D3_F08|second_only|AND|O|1|89694fb5940792e6", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|second_only|AND|O|1|89694fb5940792e6", "request_hash": "89694fb5940792e6de53f3fedeeb4a3e5248283246612886ea4c30addb356052", "replicate": 1, "actual": 386}
+{"type": "reserve", "attempt_id": "C_D3_F08|second_only|OR|E|0|3435c3511b7d21d0", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|second_only|OR|E|0|3435c3511b7d21d0", "request_hash": "3435c3511b7d21d0e958baa317cc5432f72f06bd0c1434ec73682c94269a6958", "replicate": 0, "actual": 1224}
+{"type": "reserve", "attempt_id": "C_D3_F08|second_only|OR|E|1|3435c3511b7d21d0", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|second_only|OR|E|1|3435c3511b7d21d0", "request_hash": "3435c3511b7d21d0e958baa317cc5432f72f06bd0c1434ec73682c94269a6958", "replicate": 1, "actual": 1319}
+{"type": "reserve", "attempt_id": "C_D3_F08|second_only|OR|O|0|5333c1ecbd73d3eb", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|second_only|OR|O|0|5333c1ecbd73d3eb", "request_hash": "5333c1ecbd73d3eb89890001c308ca2247e9268616193bdec07be43216df709c", "replicate": 0, "actual": 382}
+{"type": "reserve", "attempt_id": "C_D3_F08|second_only|OR|O|1|5333c1ecbd73d3eb", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D3_F08|second_only|OR|O|1|5333c1ecbd73d3eb", "request_hash": "5333c1ecbd73d3eb89890001c308ca2247e9268616193bdec07be43216df709c", "replicate": 1, "actual": 382}
+{"type": "reserve", "attempt_id": "C_D4_F07|both|AND|E|0|728fb99b71d3f35a", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|both|AND|E|0|728fb99b71d3f35a", "request_hash": "728fb99b71d3f35a27e343fd5aa9643e496955ad894621f90a88bb965fa6d586", "replicate": 0, "actual": 1262}
+{"type": "reserve", "attempt_id": "C_D4_F07|both|AND|E|1|728fb99b71d3f35a", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|both|AND|E|1|728fb99b71d3f35a", "request_hash": "728fb99b71d3f35a27e343fd5aa9643e496955ad894621f90a88bb965fa6d586", "replicate": 1, "actual": 1243}
+{"type": "reserve", "attempt_id": "C_D4_F07|both|AND|O|0|4aa325f362fe2fee", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|both|AND|O|0|4aa325f362fe2fee", "request_hash": "4aa325f362fe2feec5abe183f84c0425ee2630ca077ebf08dd0ef6a2b27e6ee7", "replicate": 0, "actual": 402}
+{"type": "reserve", "attempt_id": "C_D4_F07|both|AND|O|1|4aa325f362fe2fee", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|both|AND|O|1|4aa325f362fe2fee", "request_hash": "4aa325f362fe2feec5abe183f84c0425ee2630ca077ebf08dd0ef6a2b27e6ee7", "replicate": 1, "actual": 395}
+{"type": "reserve", "attempt_id": "C_D4_F07|both|OR|E|0|a9066c1a9a0f0550", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|both|OR|E|0|a9066c1a9a0f0550", "request_hash": "a9066c1a9a0f0550c7453c2673e94fed084cea77c7cdaee87a3e9c4051c97922", "replicate": 0, "actual": 1221}
+{"type": "reserve", "attempt_id": "C_D4_F07|both|OR|E|1|a9066c1a9a0f0550", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|both|OR|E|1|a9066c1a9a0f0550", "request_hash": "a9066c1a9a0f0550c7453c2673e94fed084cea77c7cdaee87a3e9c4051c97922", "replicate": 1, "actual": 1234}
+{"type": "reserve", "attempt_id": "C_D4_F07|both|OR|O|0|0c32251ce83d0132", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|both|OR|O|0|0c32251ce83d0132", "request_hash": "0c32251ce83d01321e9f28ec20302f55d3cc4119547a77ad7300040dde8584e2", "replicate": 0, "actual": 416}
+{"type": "reserve", "attempt_id": "C_D4_F07|both|OR|O|1|0c32251ce83d0132", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|both|OR|O|1|0c32251ce83d0132", "request_hash": "0c32251ce83d01321e9f28ec20302f55d3cc4119547a77ad7300040dde8584e2", "replicate": 1, "actual": 400}
+{"type": "reserve", "attempt_id": "C_D4_F07|both_removed|AND|E|0|9ff905cf92558f33", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|both_removed|AND|E|0|9ff905cf92558f33", "request_hash": "9ff905cf92558f337fd54bc85e57572396762b4ff2e0c69dbf00724b9a012827", "replicate": 0, "actual": 1431}
+{"type": "reserve", "attempt_id": "C_D4_F07|both_removed|AND|E|1|9ff905cf92558f33", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|both_removed|AND|E|1|9ff905cf92558f33", "request_hash": "9ff905cf92558f337fd54bc85e57572396762b4ff2e0c69dbf00724b9a012827", "replicate": 1, "actual": 1471}
+{"type": "reserve", "attempt_id": "C_D4_F07|both_removed|AND|O|0|9c63ab051081bb16", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|both_removed|AND|O|0|9c63ab051081bb16", "request_hash": "9c63ab051081bb167f141d21150b4869f2ee7e88c212ed154d172b083191378a", "replicate": 0, "actual": 405}
+{"type": "reserve", "attempt_id": "C_D4_F07|both_removed|AND|O|1|9c63ab051081bb16", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|both_removed|AND|O|1|9c63ab051081bb16", "request_hash": "9c63ab051081bb167f141d21150b4869f2ee7e88c212ed154d172b083191378a", "replicate": 1, "actual": 400}
+{"type": "reserve", "attempt_id": "C_D4_F07|both_removed|OR|E|0|57a2c2a7db69ffd2", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|both_removed|OR|E|0|57a2c2a7db69ffd2", "request_hash": "57a2c2a7db69ffd2926e501109199662afc96ee85414b00f4553a6c8b7b14684", "replicate": 0, "actual": 1542}
+{"type": "reserve", "attempt_id": "C_D4_F07|both_removed|OR|E|1|57a2c2a7db69ffd2", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|both_removed|OR|E|1|57a2c2a7db69ffd2", "request_hash": "57a2c2a7db69ffd2926e501109199662afc96ee85414b00f4553a6c8b7b14684", "replicate": 1, "actual": 1559}
+{"type": "reserve", "attempt_id": "C_D4_F07|both_removed|OR|O|0|4e4061ffac21bbab", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|both_removed|OR|O|0|4e4061ffac21bbab", "request_hash": "4e4061ffac21bbab009ce91f531ee1c52facd003878ff63e7151e5be004863a8", "replicate": 0, "actual": 412}
+{"type": "reserve", "attempt_id": "C_D4_F07|both_removed|OR|O|1|4e4061ffac21bbab", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|both_removed|OR|O|1|4e4061ffac21bbab", "request_hash": "4e4061ffac21bbab009ce91f531ee1c52facd003878ff63e7151e5be004863a8", "replicate": 1, "actual": 400}
+{"type": "reserve", "attempt_id": "C_D4_F07|first_only|AND|E|0|96c52eab269eabf2", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|first_only|AND|E|0|96c52eab269eabf2", "request_hash": "96c52eab269eabf2d2a9d03d237fc1e2f3357acf839b681cf0df47d05e71239c", "replicate": 0, "actual": 1403}
+{"type": "reserve", "attempt_id": "C_D4_F07|first_only|AND|E|1|96c52eab269eabf2", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|first_only|AND|E|1|96c52eab269eabf2", "request_hash": "96c52eab269eabf2d2a9d03d237fc1e2f3357acf839b681cf0df47d05e71239c", "replicate": 1, "actual": 1445}
+{"type": "reserve", "attempt_id": "C_D4_F07|first_only|AND|O|0|34d24d1decd747c8", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|first_only|AND|O|0|34d24d1decd747c8", "request_hash": "34d24d1decd747c834b69a937cf1e71443a40f70b4b04d148aac0c6302ab8395", "replicate": 0, "actual": 426}
+{"type": "reserve", "attempt_id": "C_D4_F07|first_only|AND|O|1|34d24d1decd747c8", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|first_only|AND|O|1|34d24d1decd747c8", "request_hash": "34d24d1decd747c834b69a937cf1e71443a40f70b4b04d148aac0c6302ab8395", "replicate": 1, "actual": 395}
+{"type": "reserve", "attempt_id": "C_D4_F07|first_only|OR|E|0|edbd524937be6545", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|first_only|OR|E|0|edbd524937be6545", "request_hash": "edbd524937be6545ead7e071c14340da6717f29afa16812308939b1f2d247029", "replicate": 0, "actual": 1374}
+{"type": "reserve", "attempt_id": "C_D4_F07|first_only|OR|E|1|edbd524937be6545", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|first_only|OR|E|1|edbd524937be6545", "request_hash": "edbd524937be6545ead7e071c14340da6717f29afa16812308939b1f2d247029", "replicate": 1, "actual": 1425}
+{"type": "reserve", "attempt_id": "C_D4_F07|first_only|OR|O|0|0503b63306cc3a94", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|first_only|OR|O|0|0503b63306cc3a94", "request_hash": "0503b63306cc3a943f44229160b0320b22f275c60409b3014c038bee03bf5c88", "replicate": 0, "actual": 404}
+{"type": "reserve", "attempt_id": "C_D4_F07|first_only|OR|O|1|0503b63306cc3a94", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|first_only|OR|O|1|0503b63306cc3a94", "request_hash": "0503b63306cc3a943f44229160b0320b22f275c60409b3014c038bee03bf5c88", "replicate": 1, "actual": 400}
+{"type": "reserve", "attempt_id": "C_D4_F07|second_only|AND|E|0|50fa26124fc6e464", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|second_only|AND|E|0|50fa26124fc6e464", "request_hash": "50fa26124fc6e4645b89c5db917f7d55011dff13d5e69ee31fc961b95107b7ef", "replicate": 0, "actual": 1588}
+{"type": "reserve", "attempt_id": "C_D4_F07|second_only|AND|E|1|50fa26124fc6e464", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|second_only|AND|E|1|50fa26124fc6e464", "request_hash": "50fa26124fc6e4645b89c5db917f7d55011dff13d5e69ee31fc961b95107b7ef", "replicate": 1, "actual": 1418}
+{"type": "reserve", "attempt_id": "C_D4_F07|second_only|AND|O|0|0d540973ebff7c90", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|second_only|AND|O|0|0d540973ebff7c90", "request_hash": "0d540973ebff7c9029e9bd905b14cd7069d722baba29b3bd9ac269abcb7f8091", "replicate": 0, "actual": 421}
+{"type": "reserve", "attempt_id": "C_D4_F07|second_only|AND|O|1|0d540973ebff7c90", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|second_only|AND|O|1|0d540973ebff7c90", "request_hash": "0d540973ebff7c9029e9bd905b14cd7069d722baba29b3bd9ac269abcb7f8091", "replicate": 1, "actual": 424}
+{"type": "reserve", "attempt_id": "C_D4_F07|second_only|OR|E|0|0b016fe17fc86cf1", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|second_only|OR|E|0|0b016fe17fc86cf1", "request_hash": "0b016fe17fc86cf1d242266299774a21d84749cb1a2436865ef945237fe402db", "replicate": 0, "actual": 1257}
+{"type": "reserve", "attempt_id": "C_D4_F07|second_only|OR|E|1|0b016fe17fc86cf1", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|second_only|OR|E|1|0b016fe17fc86cf1", "request_hash": "0b016fe17fc86cf1d242266299774a21d84749cb1a2436865ef945237fe402db", "replicate": 1, "actual": 1364}
+{"type": "reserve", "attempt_id": "C_D4_F07|second_only|OR|O|0|5fc9d8dbd65b4b4d", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|second_only|OR|O|0|5fc9d8dbd65b4b4d", "request_hash": "5fc9d8dbd65b4b4db473965746ac93359b4c252abce762cb346377854e267e7f", "replicate": 0, "actual": 407}
+{"type": "reserve", "attempt_id": "C_D4_F07|second_only|OR|O|1|5fc9d8dbd65b4b4d", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D4_F07|second_only|OR|O|1|5fc9d8dbd65b4b4d", "request_hash": "5fc9d8dbd65b4b4db473965746ac93359b4c252abce762cb346377854e267e7f", "replicate": 1, "actual": 408}
+{"type": "reserve", "attempt_id": "C_D5_F05|both|AND|E|0|270b250a1be4124d", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|both|AND|E|0|270b250a1be4124d", "request_hash": "270b250a1be4124db81991fb3f36c9d426e47d8d21459a9dd9887cab86891940", "replicate": 0, "actual": 1203}
+{"type": "reserve", "attempt_id": "C_D5_F05|both|AND|E|1|270b250a1be4124d", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|both|AND|E|1|270b250a1be4124d", "request_hash": "270b250a1be4124db81991fb3f36c9d426e47d8d21459a9dd9887cab86891940", "replicate": 1, "actual": 1173}
+{"type": "reserve", "attempt_id": "C_D5_F05|both|AND|O|0|508a0088936c7fa5", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|both|AND|O|0|508a0088936c7fa5", "request_hash": "508a0088936c7fa59c5e13cf0b8103445c76327e4256d03c6efc2fceeb259bb3", "replicate": 0, "actual": 385}
+{"type": "reserve", "attempt_id": "C_D5_F05|both|AND|O|1|508a0088936c7fa5", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|both|AND|O|1|508a0088936c7fa5", "request_hash": "508a0088936c7fa59c5e13cf0b8103445c76327e4256d03c6efc2fceeb259bb3", "replicate": 1, "actual": 382}
+{"type": "reserve", "attempt_id": "C_D5_F05|both|OR|E|0|4f1eececace291e5", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|both|OR|E|0|4f1eececace291e5", "request_hash": "4f1eececace291e5c7c9cc46593c51cdab8e53a48c0de71b33aab07dba837617", "replicate": 0, "actual": 1138}
+{"type": "reserve", "attempt_id": "C_D5_F05|both|OR|E|1|4f1eececace291e5", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|both|OR|E|1|4f1eececace291e5", "request_hash": "4f1eececace291e5c7c9cc46593c51cdab8e53a48c0de71b33aab07dba837617", "replicate": 1, "actual": 1176}
+{"type": "reserve", "attempt_id": "C_D5_F05|both|OR|O|0|287cd8128761051d", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|both|OR|O|0|287cd8128761051d", "request_hash": "287cd8128761051d5fbe8cdf9a928a53d99263921bcc07e69b92677dfac2c308", "replicate": 0, "actual": 413}
+{"type": "reserve", "attempt_id": "C_D5_F05|both|OR|O|1|287cd8128761051d", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|both|OR|O|1|287cd8128761051d", "request_hash": "287cd8128761051d5fbe8cdf9a928a53d99263921bcc07e69b92677dfac2c308", "replicate": 1, "actual": 390}
+{"type": "reserve", "attempt_id": "C_D5_F05|both_removed|AND|E|0|44e3b00eb490df39", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|both_removed|AND|E|0|44e3b00eb490df39", "request_hash": "44e3b00eb490df39699599e2719eeda91f75d435425c01a1e2c8199e63b30af0", "replicate": 0, "actual": 1510}
+{"type": "reserve", "attempt_id": "C_D5_F05|both_removed|AND|E|1|44e3b00eb490df39", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|both_removed|AND|E|1|44e3b00eb490df39", "request_hash": "44e3b00eb490df39699599e2719eeda91f75d435425c01a1e2c8199e63b30af0", "replicate": 1, "actual": 1540}
+{"type": "reserve", "attempt_id": "C_D5_F05|both_removed|AND|O|0|0d3efe8b47b19401", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|both_removed|AND|O|0|0d3efe8b47b19401", "request_hash": "0d3efe8b47b19401a3f255977d99fec12bbc42c0f0b4a4011122acdbac71341f", "replicate": 0, "actual": 382}
+{"type": "reserve", "attempt_id": "C_D5_F05|both_removed|AND|O|1|0d3efe8b47b19401", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|both_removed|AND|O|1|0d3efe8b47b19401", "request_hash": "0d3efe8b47b19401a3f255977d99fec12bbc42c0f0b4a4011122acdbac71341f", "replicate": 1, "actual": 392}
+{"type": "reserve", "attempt_id": "C_D5_F05|both_removed|OR|E|0|c714dcf4622acebc", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|both_removed|OR|E|0|c714dcf4622acebc", "request_hash": "c714dcf4622acebcdcc4c6a869b8541e8c2a05df45a7ddc3f0aab82888e49fe8", "replicate": 0, "actual": 1399}
+{"type": "reserve", "attempt_id": "C_D5_F05|both_removed|OR|E|1|c714dcf4622acebc", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|both_removed|OR|E|1|c714dcf4622acebc", "request_hash": "c714dcf4622acebcdcc4c6a869b8541e8c2a05df45a7ddc3f0aab82888e49fe8", "replicate": 1, "actual": 1422}
+{"type": "reserve", "attempt_id": "C_D5_F05|both_removed|OR|O|0|43e520de14b3bb21", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|both_removed|OR|O|0|43e520de14b3bb21", "request_hash": "43e520de14b3bb216b374815c0f1d8822a6f9954cf80f9f6764d6e60ba46791d", "replicate": 0, "actual": 401}
+{"type": "reserve", "attempt_id": "C_D5_F05|both_removed|OR|O|1|43e520de14b3bb21", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|both_removed|OR|O|1|43e520de14b3bb21", "request_hash": "43e520de14b3bb216b374815c0f1d8822a6f9954cf80f9f6764d6e60ba46791d", "replicate": 1, "actual": 392}
+{"type": "reserve", "attempt_id": "C_D5_F05|first_only|AND|E|0|5add41e679333154", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|first_only|AND|E|0|5add41e679333154", "request_hash": "5add41e679333154809ea52410e30a5a6973b1f374f8b5d37b9891afd34e58b7", "replicate": 0, "actual": 1554}
+{"type": "reserve", "attempt_id": "C_D5_F05|first_only|AND|E|1|5add41e679333154", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|first_only|AND|E|1|5add41e679333154", "request_hash": "5add41e679333154809ea52410e30a5a6973b1f374f8b5d37b9891afd34e58b7", "replicate": 1, "actual": 1641}
+{"type": "reserve", "attempt_id": "C_D5_F05|first_only|AND|O|0|29224bfa078388b4", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|first_only|AND|O|0|29224bfa078388b4", "request_hash": "29224bfa078388b47b06d9202f908057e67f0f1a9a87083d2901324bdb176a94", "replicate": 0, "actual": 420}
+{"type": "reserve", "attempt_id": "C_D5_F05|first_only|AND|O|1|29224bfa078388b4", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|first_only|AND|O|1|29224bfa078388b4", "request_hash": "29224bfa078388b47b06d9202f908057e67f0f1a9a87083d2901324bdb176a94", "replicate": 1, "actual": 402}
+{"type": "reserve", "attempt_id": "C_D5_F05|first_only|OR|E|0|0f006619dda3e6a7", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|first_only|OR|E|0|0f006619dda3e6a7", "request_hash": "0f006619dda3e6a76478c2fd3e7c5bad78ca7f5c1dcd6bae1625f7136d075473", "replicate": 0, "actual": 1401}
+{"type": "reserve", "attempt_id": "C_D5_F05|first_only|OR|E|1|0f006619dda3e6a7", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|first_only|OR|E|1|0f006619dda3e6a7", "request_hash": "0f006619dda3e6a76478c2fd3e7c5bad78ca7f5c1dcd6bae1625f7136d075473", "replicate": 1, "actual": 1432}
+{"type": "reserve", "attempt_id": "C_D5_F05|first_only|OR|O|0|46f2173b902ce9c2", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|first_only|OR|O|0|46f2173b902ce9c2", "request_hash": "46f2173b902ce9c23ca825749ae29f46fa1e7cd901cfd26a544de3dbb4a7b8b9", "replicate": 0, "actual": 386}
+{"type": "reserve", "attempt_id": "C_D5_F05|first_only|OR|O|1|46f2173b902ce9c2", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|first_only|OR|O|1|46f2173b902ce9c2", "request_hash": "46f2173b902ce9c23ca825749ae29f46fa1e7cd901cfd26a544de3dbb4a7b8b9", "replicate": 1, "actual": 365}
+{"type": "reserve", "attempt_id": "C_D5_F05|second_only|AND|E|0|f8c4996254541827", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|second_only|AND|E|0|f8c4996254541827", "request_hash": "f8c49962545418278270f514b0e7be6889fa0d50facb9c076b464f60d59ff212", "replicate": 0, "actual": 1505}
+{"type": "reserve", "attempt_id": "C_D5_F05|second_only|AND|E|1|f8c4996254541827", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|second_only|AND|E|1|f8c4996254541827", "request_hash": "f8c49962545418278270f514b0e7be6889fa0d50facb9c076b464f60d59ff212", "replicate": 1, "actual": 1681}
+{"type": "reserve", "attempt_id": "C_D5_F05|second_only|AND|O|0|0c7cd6b641928cf3", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|second_only|AND|O|0|0c7cd6b641928cf3", "request_hash": "0c7cd6b641928cf35eca64c3c5a4f36d1e36888498bf626e56825d0e2e38b43a", "replicate": 0, "actual": 400}
+{"type": "reserve", "attempt_id": "C_D5_F05|second_only|AND|O|1|0c7cd6b641928cf3", "amount": 3500}
+{"type": "hold_unknown", "attempt_id": "C_D5_F05|second_only|AND|O|1|0c7cd6b641928cf3", "amount": 3500}
+{"type": "reserve", "attempt_id": "C_D5_F05|second_only|OR|E|0|b71066b0cf3b2101", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|second_only|OR|E|0|b71066b0cf3b2101", "request_hash": "b71066b0cf3b2101fc481a7182997028038716677735b0b9fff6e62644b0d3a5", "replicate": 0, "actual": 1478}
+{"type": "reserve", "attempt_id": "C_D5_F05|second_only|OR|E|1|b71066b0cf3b2101", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|second_only|OR|E|1|b71066b0cf3b2101", "request_hash": "b71066b0cf3b2101fc481a7182997028038716677735b0b9fff6e62644b0d3a5", "replicate": 1, "actual": 1293}
+{"type": "reserve", "attempt_id": "C_D5_F05|second_only|OR|O|0|d5893d23c92d82a6", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|second_only|OR|O|0|d5893d23c92d82a6", "request_hash": "d5893d23c92d82a68b7791201f3aa7dbc1878a1cec5b94d0df63f68540e41067", "replicate": 0, "actual": 388}
+{"type": "reserve", "attempt_id": "C_D5_F05|second_only|OR|O|1|d5893d23c92d82a6", "amount": 3500}
+{"type": "settle", "attempt_id": "C_D5_F05|second_only|OR|O|1|d5893d23c92d82a6", "request_hash": "d5893d23c92d82a68b7791201f3aa7dbc1878a1cec5b94d0df63f68540e41067", "replicate": 1, "actual": 386}

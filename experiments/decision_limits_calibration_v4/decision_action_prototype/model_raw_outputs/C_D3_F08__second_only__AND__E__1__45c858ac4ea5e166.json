@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D3_F08|second_only|AND|E|1|45c858ac4ea5e166",
+  "case_id": "C_D3_F08",
+  "pack": "second_only",
+  "rule": "AND",
+  "path": "E",
+  "replicate": 1,
+  "full_request_sha256": "45c858ac4ea5e166eeb3bbcc46480576235a9d5014cf0bdabd847c4c6a4314b3",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 992,
+    "completion_tokens": 302,
+    "total_tokens": 1294,
+    "completion_tokens_details": {
+      "reasoning_tokens": 180
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"insufficient\",\"fact2_status\":\"supported\",\"action\":\"gather_more_information\",\"citations\":[{\"source_id\":\"P1\",\"quote\":\"CAPITAL ONE FINANCIAL CORP ORATION\"},{\"source_id\":\"P2\",\"quote\":\"We currently offer and issue credit cards to consumers.\"}],\"brief_reason\":\"P1 identifies Capital One but does not establish that it operated a consumer credit-card business. P2 directly supports that Discover issued credit cards to consumers. Under the AND rule, the insufficient evidence for Fact 1 means more information is needed.\"}"
+}

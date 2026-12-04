@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D4_F07|first_only|OR|E|0|edbd524937be6545",
+  "case_id": "C_D4_F07",
+  "pack": "first_only",
+  "rule": "OR",
+  "path": "E",
+  "replicate": 0,
+  "full_request_sha256": "edbd524937be6545ead7e071c14340da6717f29afa16812308939b1f2d247029",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1143,
+    "completion_tokens": 231,
+    "total_tokens": 1374,
+    "completion_tokens_details": {
+      "reasoning_tokens": 121
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"supported\",\"fact2_status\":\"insufficient\",\"action\":\"advance_to_next_review\",\"citations\":[{\"source_id\":\"P1\",\"quote\":\"The Defense & Space segment includes design and manufacturing of the following, primarily for U.S. Government defense programs\"}],\"brief_reason\":\"Fact 1 is supported by P1. The provided P2 excerpt does not establish whether Boeing derives a substantial portion of its revenue from the U.S. Government. Under OR, one supported fact is sufficient to advance.\"}"
+}

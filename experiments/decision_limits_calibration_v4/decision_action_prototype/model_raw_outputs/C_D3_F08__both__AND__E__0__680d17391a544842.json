@@ -1,0 +1,14 @@
+{
+  "ukey": "C_D3_F08|both|AND|E|0|680d17391a544842",
+  "case_id": "C_D3_F08",
+  "pack": "both",
+  "rule": "AND",
+  "path": "E",
+  "replicate": 0,
+  "full_request_sha256": "680d17391a5448424fc797566e48b2255da30ff1d321ac4fe4c7f3591fdf56f2",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": null,
+  "usage": {},
+  "err": "error_ConnectionError",
+  "raw": ""
+}

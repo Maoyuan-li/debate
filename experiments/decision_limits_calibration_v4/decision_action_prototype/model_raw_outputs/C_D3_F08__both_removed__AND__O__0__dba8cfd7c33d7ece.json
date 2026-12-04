@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D3_F08|both_removed|AND|O|0|dba8cfd7c33d7ece",
+  "case_id": "C_D3_F08",
+  "pack": "both_removed",
+  "rule": "AND",
+  "path": "O",
+  "replicate": 0,
+  "full_request_sha256": "dba8cfd7c33d7ece57d702e44b19670f3dd5e462463ae00e94deaf27b4c0819d",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 317,
+    "completion_tokens": 65,
+    "total_tokens": 382,
+    "completion_tokens_details": {
+      "reasoning_tokens": 33
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"gather_more_information\",\"brief_reason\":\"Both facts are insufficient; under AND, the overall status is insufficient.\"}"
+}

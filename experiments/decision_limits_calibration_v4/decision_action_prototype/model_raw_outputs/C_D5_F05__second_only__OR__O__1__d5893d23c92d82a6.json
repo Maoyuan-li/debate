@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D5_F05|second_only|OR|O|1|d5893d23c92d82a6",
+  "case_id": "C_D5_F05",
+  "pack": "second_only",
+  "rule": "OR",
+  "path": "O",
+  "replicate": 1,
+  "full_request_sha256": "d5893d23c92d82a68b7791201f3aa7dbc1878a1cec5b94d0df63f68540e41067",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 333,
+    "completion_tokens": 53,
+    "total_tokens": 386,
+    "completion_tokens_details": {
+      "reasoning_tokens": 21
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"advance_to_next_review\",\"brief_reason\":\"At least one fact is supported, so the OR rule is satisfied.\"}"
+}

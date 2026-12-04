@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D4_F07|second_only|OR|E|0|0b016fe17fc86cf1",
+  "case_id": "C_D4_F07",
+  "pack": "second_only",
+  "rule": "OR",
+  "path": "E",
+  "replicate": 0,
+  "full_request_sha256": "0b016fe17fc86cf1d242266299774a21d84749cb1a2436865ef945237fe402db",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1045,
+    "completion_tokens": 212,
+    "total_tokens": 1257,
+    "completion_tokens_details": {
+      "reasoning_tokens": 101
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"insufficient\",\"fact2_status\":\"supported\",\"action\":\"advance_to_next_review\",\"citations\":[{\"source_id\":\"P2\",\"quote\":\"We derive a substantial portion of our revenue from the U.S. government, primarily from defense related programs with the United States Department of Defense (U.S. DoD).\"}],\"brief_reason\":\"P1 does not provide information to assess Fact 1. P2 directly supports Fact 2, so at least one fact is supported under the OR rule.\"}"
+}

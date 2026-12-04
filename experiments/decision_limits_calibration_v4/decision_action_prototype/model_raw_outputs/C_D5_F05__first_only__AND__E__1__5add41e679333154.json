@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D5_F05|first_only|AND|E|1|5add41e679333154",
+  "case_id": "C_D5_F05",
+  "pack": "first_only",
+  "rule": "AND",
+  "path": "E",
+  "replicate": 1,
+  "full_request_sha256": "5add41e679333154809ea52410e30a5a6973b1f374f8b5d37b9891afd34e58b7",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1144,
+    "completion_tokens": 497,
+    "total_tokens": 1641,
+    "completion_tokens_details": {
+      "reasoning_tokens": 368
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"supported\",\"fact2_status\":\"insufficient\",\"action\":\"gather_more_information\",\"citations\":[{\"source_id\":\"P1\",\"quote\":\"The Leer franchise consistently ranks among the lowest cost\"},{\"source_id\":\"P2\",\"quote\":\"CONSOL Energy Inc. (Exact name of registrant as specified in its charter)\"}],\"brief_reason\":\"P1 directly supports Arch’s description of the Leer franchise as among the lowest-cost. The provided P2 excerpt does not state that CONSOL described itself as a low-cost producer of high-quality bituminous coal, so Fact 2 is insufficient.\"}"
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "case": "C_D3_F08",
+    "pack": "both",
+    "rep": 0,
+    "adj": [
+      "supported",
+      "supported"
+    ],
+    "oracle_AND": "advance_to_next_review",
+    "oracle_OR": "advance_to_next_review",
+    "E_AND": "[unknown]",
+    "E_OR": "advance_to_next_review",
+    "O_AND": "advance_to_next_review",
+    "O_OR": "advance_to_next_review"
+  },
+  {
+    "case": "C_D3_F08",
+    "pack": "both",
+    "rep": 1,
+    "adj": [
+      "supported",
+      "supported"
+    ],
+    "oracle_AND": "advance_to_next_review",
+    "oracle_OR": "advance_to_next_review",
+    "E_AND": "advance_to_next_review",
+    "E_OR": "advance_to_next_review",
+    "O_AND": "advance_to_next_review",
+    "O_OR": "advance_to_next_review"
+  },
+  {
+    "case": "C_D3_F08",
+    "pack": "both_removed",
+    "rep": 0,
+    "adj": [
+      "insufficient",
+      "insufficient"
+    ],
+    "oracle_AND": "gather_more_information",
+    "oracle_OR": "gather_more_information",
+    "E_AND": "gather_more_information",
+    "E_OR": "gather_more_information",
+    "O_AND": "gather_more_information",
+    "O_OR": "gather_more_information"
+  },
+  {
+    "case": "C_D3_F08",
+    "pack": "both_removed",
+    "rep": 1,
+    "adj": [
+      "insufficient",
+      "insufficient"
+    ],
+    "oracle_AND": "gather_more_information",
+    "oracle_OR": "gather_more_information",
+    "E_AND": "gather_more_information",
+    "E_OR": "gather_more_information",
+    "O_AND": "gather_more_information",
+    "O_OR": "gather_more_information"
+  },
+  {
+    "case": "C_D3_F08",
+    "pack": "first_only",
+    "rep": 0,
+    "adj": [
+      "supported",
+      "insufficient"
+    ],
+    "oracle_AND": "gather_more_information",
+    "oracle_OR": "advance_to_next_review",
+    "E_AND": "gather_more_information",
+    "E_OR": "advance_to_next_review",
+    "O_AND": "gather_more_information",
+    "O_OR": "advance_to_next_review"
+  },
+  {
+    "case": "C_D3_F08",
+    "pack": "first_only",
+    "rep": 1,
+    "adj": [
+      "supported",
+      "insufficient"
+    ],
+    "oracle_AND": "gather_more_information",
+    "oracle_OR": "advance_to_next_review",
+    "E_AND": "gather_more_information",
+    "E_OR": "advance_to_next_review",
+    "O_AND": "gather_more_information",
+    "O_OR": "advance_to_next_review"
+  },
+  {
+    "case": "C_D3_F08",
+    "pack": "second_only",
+    "rep": 0,
+    "adj": [
+      "insufficient",
+      "supported"
+    ],
+    "oracle_AND": "gather_more_information",
+    "oracle_OR": "advance_to_next_review",
+    "E_AND": "gather_more_information",
+    "E_OR": "advance_to_next_review",
+    "O_AND": "gather_more_information",
+    "O_OR": "advance_to_next_review"
+  },
+  {
+    "case": "C_D3_F08",
+    "pack": "second_only",
+    "rep": 1,
+    "adj": [
+      "insufficient",
+      "supported"
+    ],
+    "oracle_AND": "gather_more_information",
+    "oracle_OR": "advance_to_next_review",
+    "E_AND": "gather_more_information",
+    "E_OR": "advance_to_next_review",
+    "O_AND": "gather_more_information",
+    "O_OR": "advance_to_next_review"
+  },
+  {
+    "case": "C_D4_F07",
+    "pack": "both",
+    "rep": 0,
+    "adj": [
+      "supported",
+      "supported"
+    ],
+    "oracle_AND": "advance_to_next_review",
+    "oracle_OR": "advance_to_next_review",
+    "E_AND": "advance_to_next_review",
+    "E_OR": "advance_to_next_review",
+    "O_AND": "advance_to_next_review",
+    "O_OR": "advance_to_next_review"
+  },
+  {
+    "case": "C_D4_F07",
+    "pack": "both",
+    "rep": 1,
+    "adj": [
+      "supported",
+      "supported"
+    ],
+    "oracle_AND": "advance_to_next_review",
+    "oracle_OR": "advance_to_next_review",
+    "E_AND": "advance_to_next_review",
+    "E_OR": "advance_to_next_review",
+    "O_AND": "advance_to_next_review",
+    "O_OR": "advance_to_next_review"
+  },
+  {
+    "case": "C_D4_F07",
+    "pack": "both_removed",
+    "rep": 0,
+    "adj": [
+      "insufficient",
+      "insufficient"
+    ],
+    "oracle_AND": "gather_more_information",
+    "oracle_OR": "gather_more_information",
+    "E_AND": "gather_more_information",
+    "E_OR": "gather_more_information",
+    "O_AND": "gather_more_information",
+    "O_OR": "gather_more_information"
+  },
+  {
+    "case": "C_D4_F07",
+    "pack": "both_removed",
+    "rep": 1,
+    "adj": [
+      "insufficient",
+      "insufficient"
+    ],
+    "oracle_AND": "gather_more_information",
+    "oracle_OR": "gather_more_information",
+    "E_AND": "gather_more_information",
+    "E_OR": "gather_more_information",
+    "O_AND": "gather_more_information",
+    "O_OR": "gather_more_information"
+  },
+  {
+    "case": "C_D4_F07",
+    "pack": "first_only",
+    "rep": 0,
+    "adj": [
+      "supported",
+      "insufficient"
+    ],
+    "oracle_AND": "gather_more_information",
+    "oracle_OR": "advance_to_next_review",
+    "E_AND": "gather_more_information",
+    "E_OR": "advance_to_next_review",
+    "O_AND": "gather_more_information",
+    "O_OR": "advance_to_next_review"
+  },
+  {
+    "case": "C_D4_F07",
+    "pack": "first_only",
+    "rep": 1,
+    "adj": [
+      "supported",
+      "insufficient"
+    ],
+    "oracle_AND": "gather_more_information",
+    "oracle_OR": "advance_to_next_review",
+    "E_AND": "gather_more_information",
+    "E_OR": "advance_to_next_review",
+    "O_AND": "gather_more_information",
+    "O_OR": "advance_to_next_review"
+  },
+  {
+    "case": "C_D4_F07",
+    "pack": "second_only",
+    "rep": 0,
+    "adj": [
+      "insufficient",
+      "supported"
+    ],
+    "oracle_AND": "gather_more_information",
+    "oracle_OR": "advance_to_next_review",
+    "E_AND": "gather_more_information",
+    "E_OR": "advance_to_next_review",
+    "O_AND": "gather_more_information",
+    "O_OR": "advance_to_next_review"
+  },
+  {
+    "case": "C_D4_F07",
+    "pack": "second_only",
+    "rep": 1,
+    "adj": [
+      "insufficient",
+      "supported"
+    ],
+    "oracle_AND": "gather_more_information",
+    "oracle_OR": "advance_to_next_review",
+    "E_AND": "gather_more_information",
+    "E_OR": "advance_to_next_review",
+    "O_AND": "gather_more_information",
+    "O_OR": "advance_to_next_review"
+  },
+  {
+    "case": "C_D5_F05",
+    "pack": "both",
+    "rep": 0,
+    "adj": [
+      "supported",
+      "supported"
+    ],
+    "oracle_AND": "advance_to_next_review",
+    "oracle_OR": "advance_to_next_review",
+    "E_AND": "advance_to_next_review",
+    "E_OR": "advance_to_next_review",
+    "O_AND": "advance_to_next_review",
+    "O_OR": "advance_to_next_review"
+  },
+  {
+    "case": "C_D5_F05",
+    "pack": "both",
+    "rep": 1,
+    "adj": [
+      "supported",
+      "supported"
+    ],
+    "oracle_AND": "advance_to_next_review",
+    "oracle_OR": "advance_to_next_review",
+    "E_AND": "advance_to_next_review",
+    "E_OR": "advance_to_next_review",
+    "O_AND": "advance_to_next_review",
+    "O_OR": "advance_to_next_review"
+  },
+  {
+    "case": "C_D5_F05",
+    "pack": "both_removed",
+    "rep": 0,
+    "adj": [
+      "insufficient",
+      "insufficient"
+    ],
+    "oracle_AND": "gather_more_information",
+    "oracle_OR": "gather_more_information",
+    "E_AND": "gather_more_information",
+    "E_OR": "gather_more_information",
+    "O_AND": "gather_more_information",
+    "O_OR": "gather_more_information"
+  },
+  {
+    "case": "C_D5_F05",
+    "pack": "both_removed",
+    "rep": 1,
+    "adj": [
+      "insufficient",
+      "insufficient"
+    ],
+    "oracle_AND": "gather_more_information",
+    "oracle_OR": "gather_more_information",
+    "E_AND": "gather_more_information",
+    "E_OR": "gather_more_information",
+    "O_AND": "gather_more_information",
+    "O_OR": "gather_more_information"
+  },
+  {
+    "case": "C_D5_F05",
+    "pack": "first_only",
+    "rep": 0,
+    "adj": [
+      "supported",
+      "insufficient"
+    ],
+    "oracle_AND": "gather_more_information",
+    "oracle_OR": "advance_to_next_review",
+    "E_AND": "gather_more_information",
+    "E_OR": "advance_to_next_review",
+    "O_AND": "gather_more_information",
+    "O_OR": "advance_to_next_review"
+  },
+  {
+    "case": "C_D5_F05",
+    "pack": "first_only",
+    "rep": 1,
+    "adj": [
+      "supported",
+      "insufficient"
+    ],
+    "oracle_AND": "gather_more_information",
+    "oracle_OR": "advance_to_next_review",
+    "E_AND": "gather_more_information",
+    "E_OR": "advance_to_next_review",
+    "O_AND": "gather_more_information",
+    "O_OR": "advance_to_next_review"
+  },
+  {
+    "case": "C_D5_F05",
+    "pack": "second_only",
+    "rep": 0,
+    "adj": [
+      "insufficient",
+      "supported"
+    ],
+    "oracle_AND": "gather_more_information",
+    "oracle_OR": "advance_to_next_review",
+    "E_AND": "gather_more_information",
+    "E_OR": "advance_to_next_review",
+    "O_AND": "gather_more_information",
+    "O_OR": "advance_to_next_review"
+  },
+  {
+    "case": "C_D5_F05",
+    "pack": "second_only",
+    "rep": 1,
+    "adj": [
+      "insufficient",
+      "supported"
+    ],
+    "oracle_AND": "gather_more_information",
+    "oracle_OR": "advance_to_next_review",
+    "E_AND": "gather_more_information",
+    "E_OR": "advance_to_next_review",
+    "O_AND": "[unknown]",
+    "O_OR": "advance_to_next_review"
+  }
+]

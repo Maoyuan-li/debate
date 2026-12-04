@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D4_F07|first_only|AND|E|1|96c52eab269eabf2",
+  "case_id": "C_D4_F07",
+  "pack": "first_only",
+  "rule": "AND",
+  "path": "E",
+  "replicate": 1,
+  "full_request_sha256": "96c52eab269eabf2d2a9d03d237fc1e2f3357acf839b681cf0df47d05e71239c",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1141,
+    "completion_tokens": 304,
+    "total_tokens": 1445,
+    "completion_tokens_details": {
+      "reasoning_tokens": 189
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"supported\",\"fact2_status\":\"insufficient\",\"action\":\"gather_more_information\",\"citations\":[{\"source_id\":\"P1\",\"quote\":\"The Defense & Space segment includes design and manufacturing of the following, primarily for U.S. Government defense programs\"}],\"brief_reason\":\"P1 supports Fact 1. The provided P2 excerpt does not establish whether Boeing derives a substantial portion of its revenue from the U.S. Government, so Fact 2 is insufficient. Under the AND rule, the step is insufficient overall.\"}"
+}

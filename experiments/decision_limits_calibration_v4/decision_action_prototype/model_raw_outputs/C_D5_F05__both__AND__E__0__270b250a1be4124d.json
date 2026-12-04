@@ -1,0 +1,24 @@
+{
+  "ukey": "C_D5_F05|both|AND|E|0|270b250a1be4124d",
+  "case_id": "C_D5_F05",
+  "pack": "both",
+  "rule": "AND",
+  "path": "E",
+  "replicate": 0,
+  "full_request_sha256": "270b250a1be4124db81991fb3f36c9d426e47d8d21459a9dd9887cab86891940",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 940,
+    "completion_tokens": 263,
+    "total_tokens": 1203,
+    "prompt_tokens_details": {
+      "cached_tokens": 778
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 138
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"supported\",\"fact2_status\":\"supported\",\"action\":\"advance_to_next_review\",\"citations\":[{\"source_id\":\"P1\",\"quote\":\"Leer and Leer South longwall mines anchor our large-scale, first quartile metallurgical franchise. The Leer franchise consistently ranks among the lowest cost\"},{\"source_id\":\"P2\",\"quote\":\"We are a leading, low-cost producer of high-quality bituminous coal\"}],\"brief_reason\":\"Both facts are directly supported by SEC filings dated before the 2023-08-06 decision date; under the AND rule, the step passes.\"}"
+}

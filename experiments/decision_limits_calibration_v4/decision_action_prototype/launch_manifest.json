@@ -1,0 +1,46 @@
+{
+  "created": "2026-12-05",
+  "model": "gpt-6.1-sol",
+  "endpoint": "read",
+  "max_tokens": 1200,
+  "temperature": 0,
+  "token_cap_new_exec": 200000,
+  "cap_origin": "GPT exec-order a7a6af2 section 5",
+  "case_order": [
+    "C_D3_F08",
+    "C_D4_F07",
+    "C_D5_F05"
+  ],
+  "case_order_rationale": "C_D3_F08 first = the only case the human_review_handoff flags NO fact-scope dispute on; C_D4_F07 (Boeing anchor body-vs-heading) and C_D5_F05 (Core/CEIX entity attribution) carry flagged ambiguities -> after.",
+  "block_size_per_case": 32,
+  "total_planned": 96,
+  "serial": true,
+  "max_tries": 1,
+  "auto_retry": false,
+  "resume_resend": false,
+  "unique_key_fields": [
+    "case_id",
+    "pack",
+    "rule",
+    "path",
+    "replicate",
+    "full_request_sha256[:16]"
+  ],
+  "n_by_case": {
+    "C_D3_F08": 32,
+    "C_D4_F07": 32,
+    "C_D5_F05": 32
+  },
+  "stop_conditions": [
+    "about to exceed any applicable cap",
+    "cannot send to existing service",
+    "block-1 technical-error/invalid > 20%",
+    "gold/prompt answer leak detected"
+  ],
+  "not_stop_conditions": [
+    "model judged a fact wrong",
+    "model chose wrong action",
+    "results not significant",
+    "isolated format error"
+  ]
+}

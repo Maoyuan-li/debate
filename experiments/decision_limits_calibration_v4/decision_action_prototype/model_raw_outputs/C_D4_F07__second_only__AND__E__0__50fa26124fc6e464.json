@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D4_F07|second_only|AND|E|0|50fa26124fc6e464",
+  "case_id": "C_D4_F07",
+  "pack": "second_only",
+  "rule": "AND",
+  "path": "E",
+  "replicate": 0,
+  "full_request_sha256": "50fa26124fc6e4645b89c5db917f7d55011dff13d5e69ee31fc961b95107b7ef",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1043,
+    "completion_tokens": 545,
+    "total_tokens": 1588,
+    "completion_tokens_details": {
+      "reasoning_tokens": 417
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"insufficient\",\"fact2_status\":\"supported\",\"action\":\"gather_more_information\",\"citations\":[{\"source_id\":\"P2\",\"quote\":\"We derive a substantial portion of our revenue from the U.S. government, primarily from defense related programs with the United States Department of Defense (U.S. DoD).\"}],\"brief_reason\":\"The provided P1 excerpt does not establish that Spirit's Defense & Space work is primarily for U.S. Government defense programs. P2 directly supports Fact 2; under the AND rule, Fact 1 being insufficient makes the overall result insufficient.\"}"
+}

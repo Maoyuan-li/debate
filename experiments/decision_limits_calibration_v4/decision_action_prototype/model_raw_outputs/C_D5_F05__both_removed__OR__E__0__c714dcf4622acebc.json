@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D5_F05|both_removed|OR|E|0|c714dcf4622acebc",
+  "case_id": "C_D5_F05",
+  "pack": "both_removed",
+  "rule": "OR",
+  "path": "E",
+  "replicate": 0,
+  "full_request_sha256": "c714dcf4622acebcdcc4c6a869b8541e8c2a05df45a7ddc3f0aab82888e49fe8",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1150,
+    "completion_tokens": 249,
+    "total_tokens": 1399,
+    "completion_tokens_details": {
+      "reasoning_tokens": 196
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"insufficient\",\"fact2_status\":\"insufficient\",\"action\":\"gather_more_information\",\"citations\":[],\"brief_reason\":\"The provided excerpts do not address either company’s cost ranking or low-cost producer description.\"}"
+}

@@ -1,0 +1,14 @@
+{
+  "ukey": "C_D5_F05|second_only|AND|O|1|0c7cd6b641928cf3",
+  "case_id": "C_D5_F05",
+  "pack": "second_only",
+  "rule": "AND",
+  "path": "O",
+  "replicate": 1,
+  "full_request_sha256": "0c7cd6b641928cf35eca64c3c5a4f36d1e36888498bf626e56825d0e2e38b43a",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": null,
+  "usage": {},
+  "err": "http_524",
+  "raw": ""
+}

@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D5_F05|second_only|OR|E|1|b71066b0cf3b2101",
+  "case_id": "C_D5_F05",
+  "pack": "second_only",
+  "rule": "OR",
+  "path": "E",
+  "replicate": 1,
+  "full_request_sha256": "b71066b0cf3b2101fc481a7182997028038716677735b0b9fff6e62644b0d3a5",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1049,
+    "completion_tokens": 244,
+    "total_tokens": 1293,
+    "completion_tokens_details": {
+      "reasoning_tokens": 161
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"insufficient\",\"fact2_status\":\"supported\",\"action\":\"advance_to_next_review\",\"citations\":[{\"source_id\":\"P2\",\"quote\":\"We are a leading, low-cost producer of high-quality bituminous coal\"}],\"brief_reason\":\"P1 does not establish Fact 1. P2 directly supports Fact 2, so the OR rule is satisfied.\"}"
+}

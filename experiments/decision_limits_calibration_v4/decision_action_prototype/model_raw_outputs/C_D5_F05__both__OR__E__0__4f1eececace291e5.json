@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D5_F05|both|OR|E|0|4f1eececace291e5",
+  "case_id": "C_D5_F05",
+  "pack": "both",
+  "rule": "OR",
+  "path": "E",
+  "replicate": 0,
+  "full_request_sha256": "4f1eececace291e5c7c9cc46593c51cdab8e53a48c0de71b33aab07dba837617",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 942,
+    "completion_tokens": 196,
+    "total_tokens": 1138,
+    "completion_tokens_details": {
+      "reasoning_tokens": 93
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"supported\",\"fact2_status\":\"supported\",\"action\":\"advance_to_next_review\",\"citations\":[{\"source_id\":\"P1\",\"quote\":\"The Leer franchise consistently ranks among the lowest cost\"},{\"source_id\":\"P2\",\"quote\":\"We are a leading, low-cost producer of high-quality bituminous coal\"}],\"brief_reason\":\"Both facts are supported by passages filed before the decision date. Under the OR rule, at least one supported fact means the step passes.\"}"
+}

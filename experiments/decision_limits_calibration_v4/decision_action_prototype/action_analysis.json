@@ -1,0 +1,144 @@
+{
+  "accounting": {
+    "planned": 96,
+    "attempted": 96,
+    "valid": 94,
+    "invalid": 0,
+    "unknown": 2,
+    "unexecuted": 0
+  },
+  "model": "gpt-6.1-sol",
+  "gold_version": "provisional",
+  "note": "3 deals, development material; no held-out set; repeats are byte-identical; repeats shown mixed, not voted.",
+  "disputed_units_flagged": [
+    "C_D4_F07|fact2",
+    "C_D5_F05|fact2"
+  ],
+  "fact_extraction_error_E": {
+    "clean": {
+      "bad": 1,
+      "n": 30
+    },
+    "disputed_separate": {
+      "bad": 0,
+      "n": 64
+    }
+  },
+  "Q1_fact_right_action_wrong_E": {
+    "clean": {
+      "bad": 0,
+      "n": 14,
+      "examples": []
+    },
+    "disputed_separate": {
+      "bad": 0,
+      "n": 32,
+      "examples": []
+    }
+  },
+  "Q2_rule_application_error_O": {
+    "clean": {
+      "bad": 0,
+      "n": 16,
+      "examples": []
+    },
+    "disputed_separate": {
+      "bad": 0,
+      "n": 31,
+      "examples": []
+    }
+  },
+  "end_to_end_action_error_E": {
+    "clean": {
+      "bad": 0,
+      "n": 15
+    },
+    "disputed_separate": {
+      "bad": 0,
+      "n": 32
+    }
+  },
+  "Q3_rule_response_E": {
+    "should_change_but_didnt": {
+      "bad": 0,
+      "n": 4
+    },
+    "shouldnt_change_but_did": {
+      "bad": 0,
+      "n": 3
+    },
+    "incomplete_pairs": 1,
+    "examples": []
+  },
+  "Q3_rule_response_O": {
+    "should_change_but_didnt": {
+      "bad": 0,
+      "n": 4
+    },
+    "shouldnt_change_but_did": {
+      "bad": 0,
+      "n": 4
+    },
+    "incomplete_pairs": 0,
+    "examples": []
+  },
+  "Q4_action_by_pack_E": {
+    "clean": {
+      "both": {
+        "advance_to_next_review": 3
+      },
+      "both_removed": {
+        "gather_more_information": 4
+      },
+      "first_only": {
+        "gather_more_information": 2,
+        "advance_to_next_review": 2
+      },
+      "second_only": {
+        "gather_more_information": 2,
+        "advance_to_next_review": 2
+      }
+    },
+    "disputed_separate": {
+      "both": {
+        "advance_to_next_review": 8
+      },
+      "both_removed": {
+        "gather_more_information": 8
+      },
+      "first_only": {
+        "gather_more_information": 4,
+        "advance_to_next_review": 4
+      },
+      "second_only": {
+        "gather_more_information": 4,
+        "advance_to_next_review": 4
+      }
+    },
+    "note": "real packs only realise supported/insufficient; 'contradicted'/do_not_advance not expected from real text."
+  },
+  "Q4_action_by_pack_O": {
+    "clean": {
+      "both": {
+        "advance_to_next_review": 4
+      },
+      "both_removed": {
+        "gather_more_information": 4
+      },
+      "first_only": {
+        "gather_more_information": 2,
+        "advance_to_next_review": 2
+      },
+      "second_only": {
+        "gather_more_information": 2,
+        "advance_to_next_review": 2
+      }
+    }
+  },
+  "Q5_repeat_instability": {
+    "eligible_groups": 46,
+    "mixed_groups": 0,
+    "groups_missing_a_repeat": 2,
+    "mixed_detail": {}
+  }
+}

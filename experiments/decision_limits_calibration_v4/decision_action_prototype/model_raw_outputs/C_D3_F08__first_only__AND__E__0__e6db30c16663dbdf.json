@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D3_F08|first_only|AND|E|0|e6db30c16663dbdf",
+  "case_id": "C_D3_F08",
+  "pack": "first_only",
+  "rule": "AND",
+  "path": "E",
+  "replicate": 0,
+  "full_request_sha256": "e6db30c16663dbdfdb0e3f4c31d376f6375dcf5a7836c5ebf949c977e9c9ba27",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1111,
+    "completion_tokens": 563,
+    "total_tokens": 1674,
+    "completion_tokens_details": {
+      "reasoning_tokens": 416
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"supported\",\"fact2_status\":\"insufficient\",\"action\":\"gather_more_information\",\"citations\":[{\"source_id\":\"P1\",\"quote\":\"Our Credit Card business generated net income from continuing operations of $857 million and $1.4 billion in the second quarter and first six months of 2023, respectively\"},{\"source_id\":\"P2\",\"quote\":\"DISCOVER FINANCIAL SERVICES (Exact name of registrant as specified in its charter)\"}],\"brief_reason\":\"P1 reports Capital One’s Credit Card business. P2 identifies Discover Financial Services but does not establish that it operated a consumer credit-card business. Under AND, the insufficient fact makes the overall status insufficient.\"}"
+}

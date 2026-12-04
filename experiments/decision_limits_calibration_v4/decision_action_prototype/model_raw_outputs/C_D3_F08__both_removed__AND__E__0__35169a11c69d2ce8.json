@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D3_F08|both_removed|AND|E|0|35169a11c69d2ce8",
+  "case_id": "C_D3_F08",
+  "pack": "both_removed",
+  "rule": "AND",
+  "path": "E",
+  "replicate": 0,
+  "full_request_sha256": "35169a11c69d2ce8d9e5a36832b9cc8bfa7cf80458eec8ee64997ae796cd6379",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1085,
+    "completion_tokens": 271,
+    "total_tokens": 1356,
+    "completion_tokens_details": {
+      "reasoning_tokens": 144
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"insufficient\",\"fact2_status\":\"insufficient\",\"action\":\"gather_more_information\",\"citations\":[{\"source_id\":\"P1\",\"quote\":\"CAPITAL ONE FINANCIAL CORP ORATION (Exact name of registrant as specified in its charter)\"},{\"source_id\":\"P2\",\"quote\":\"DISCOVER FINANCIAL SERVICES (Exact name of registrant as specified in its charter)\"}],\"brief_reason\":\"The provided excerpts identify the registrants and filings but do not establish whether either operated a consumer credit-card business. Under the AND rule, the step is insufficient.\"}"
+}

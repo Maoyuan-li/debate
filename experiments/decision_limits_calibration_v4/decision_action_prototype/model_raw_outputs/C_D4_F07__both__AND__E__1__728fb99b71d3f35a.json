@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D4_F07|both|AND|E|1|728fb99b71d3f35a",
+  "case_id": "C_D4_F07",
+  "pack": "both",
+  "rule": "AND",
+  "path": "E",
+  "replicate": 1,
+  "full_request_sha256": "728fb99b71d3f35a27e343fd5aa9643e496955ad894621f90a88bb965fa6d586",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1030,
+    "completion_tokens": 213,
+    "total_tokens": 1243,
+    "completion_tokens_details": {
+      "reasoning_tokens": 89
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"supported\",\"fact2_status\":\"supported\",\"action\":\"advance_to_next_review\",\"citations\":[{\"source_id\":\"P1\",\"quote\":\"The Defense & Space segment includes design and manufacturing of the following, primarily for U.S. Government defense programs\"},{\"source_id\":\"P2\",\"quote\":\"We derive a substantial portion of our revenue from the U.S. government, primarily from defense related programs with the United States Department of Defense (U.S. DoD).\"}],\"brief_reason\":\"Both facts are supported by the cited SEC excerpts, so the AND step passes.\"}"
+}

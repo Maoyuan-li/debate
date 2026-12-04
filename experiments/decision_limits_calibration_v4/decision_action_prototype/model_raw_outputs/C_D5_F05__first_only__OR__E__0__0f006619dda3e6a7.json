@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D5_F05|first_only|OR|E|0|0f006619dda3e6a7",
+  "case_id": "C_D5_F05",
+  "pack": "first_only",
+  "rule": "OR",
+  "path": "E",
+  "replicate": 0,
+  "full_request_sha256": "0f006619dda3e6a76478c2fd3e7c5bad78ca7f5c1dcd6bae1625f7136d075473",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1144,
+    "completion_tokens": 257,
+    "total_tokens": 1401,
+    "completion_tokens_details": {
+      "reasoning_tokens": 146
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"supported\",\"fact2_status\":\"insufficient\",\"action\":\"advance_to_next_review\",\"citations\":[{\"source_id\":\"P1\",\"quote\":\"The Leer franchise consistently ranks among the lowest cost and produces a product quality that is recognized and sought-after worldwide.\"}],\"brief_reason\":\"P1 directly supports Fact 1. P2 does not provide the asserted low-cost, high-quality bituminous coal description, so Fact 2 is insufficient. Under the OR rule, one supported fact passes the step.\"}"
+}

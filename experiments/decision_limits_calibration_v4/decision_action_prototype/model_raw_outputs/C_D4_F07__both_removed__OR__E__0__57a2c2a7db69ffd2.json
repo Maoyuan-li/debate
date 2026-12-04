@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D4_F07|both_removed|OR|E|0|57a2c2a7db69ffd2",
+  "case_id": "C_D4_F07",
+  "pack": "both_removed",
+  "rule": "OR",
+  "path": "E",
+  "replicate": 0,
+  "full_request_sha256": "57a2c2a7db69ffd2926e501109199662afc96ee85414b00f4553a6c8b7b14684",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1156,
+    "completion_tokens": 386,
+    "total_tokens": 1542,
+    "completion_tokens_details": {
+      "reasoning_tokens": 264
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"insufficient\",\"fact2_status\":\"insufficient\",\"action\":\"gather_more_information\",\"citations\":[{\"source_id\":\"P1\",\"quote\":\"Spirit AeroSystems Holdings, Inc.\"},{\"source_id\":\"P2\",\"quote\":\"THE BOEING COMPANY\"}],\"brief_reason\":\"The provided excerpts contain filing headers but do not state whether Spirit's Defense & Space work is primarily for U.S. Government defense programs or whether Boeing derives a substantial portion of revenue from the U.S. Government. Under the OR rule, two insufficient facts produce an insufficient result.\"}"
+}

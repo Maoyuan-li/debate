@@ -1,0 +1,24 @@
+{
+  "ukey": "C_D3_F08|both|OR|E|0|2587e5ecc0b62d08",
+  "case_id": "C_D3_F08",
+  "pack": "both",
+  "rule": "OR",
+  "path": "E",
+  "replicate": 0,
+  "full_request_sha256": "2587e5ecc0b62d08ab6882ba7bf468d3250f9a9968e49fed5cd801339b91be74",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1129,
+    "completion_tokens": 984,
+    "total_tokens": 2113,
+    "prompt_tokens_details": {
+      "cached_tokens": 246
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 844
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"insufficient\",\"fact2_status\":\"supported\",\"action\":\"advance_to_next_review\",\"citations\":[{\"source_id\":\"P1\",\"quote\":\"Our Credit Card business generated net income from continuing operations of $857 million and $1.4 billion in the second quarter and first six months of 2023\"},{\"source_id\":\"P2\",\"quote\":\"We currently offer and issue credit cards to consumers.\"}],\"brief_reason\":\"P1 confirms Capital One operated a credit-card business but does not specify that it was consumer-focused. P2 explicitly supports Discover's consumer credit-card business. Under the OR rule, one supported fact is sufficient to advance.\"}"
+}

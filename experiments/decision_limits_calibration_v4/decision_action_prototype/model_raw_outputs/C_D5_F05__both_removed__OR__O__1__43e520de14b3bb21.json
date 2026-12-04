@@ -1,0 +1,24 @@
+{
+  "ukey": "C_D5_F05|both_removed|OR|O|1|43e520de14b3bb21",
+  "case_id": "C_D5_F05",
+  "pack": "both_removed",
+  "rule": "OR",
+  "path": "O",
+  "replicate": 1,
+  "full_request_sha256": "43e520de14b3bb216b374815c0f1d8822a6f9954cf80f9f6764d6e60ba46791d",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 333,
+    "completion_tokens": 59,
+    "total_tokens": 392,
+    "prompt_tokens_details": {
+      "cached_tokens": 142
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 29
+    }
+  },
+  "err": null,
+  "raw": "{\"action\":\"gather_more_information\",\"brief_reason\":\"Neither fact is supported, so the OR rule remains insufficient.\"}"
+}

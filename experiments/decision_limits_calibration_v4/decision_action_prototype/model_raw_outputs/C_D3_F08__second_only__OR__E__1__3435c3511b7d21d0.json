@@ -1,0 +1,24 @@
+{
+  "ukey": "C_D3_F08|second_only|OR|E|1|3435c3511b7d21d0",
+  "case_id": "C_D3_F08",
+  "pack": "second_only",
+  "rule": "OR",
+  "path": "E",
+  "replicate": 1,
+  "full_request_sha256": "3435c3511b7d21d0e958baa317cc5432f72f06bd0c1434ec73682c94269a6958",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 994,
+    "completion_tokens": 325,
+    "total_tokens": 1319,
+    "prompt_tokens_details": {
+      "cached_tokens": 762
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 228
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"insufficient\",\"fact2_status\":\"supported\",\"action\":\"advance_to_next_review\",\"citations\":[{\"source_id\":\"P2\",\"quote\":\"We currently offer and issue credit cards to consumers.\"}],\"brief_reason\":\"P1 does not establish whether Capital One operated a consumer credit-card business. P2 directly states that Discover offered and issued credit cards to consumers; under the OR rule, one supported fact means the step passes.\"}"
+}

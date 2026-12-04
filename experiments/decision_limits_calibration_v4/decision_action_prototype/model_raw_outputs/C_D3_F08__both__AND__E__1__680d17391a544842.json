@@ -1,0 +1,24 @@
+{
+  "ukey": "C_D3_F08|both|AND|E|1|680d17391a544842",
+  "case_id": "C_D3_F08",
+  "pack": "both",
+  "rule": "AND",
+  "path": "E",
+  "replicate": 1,
+  "full_request_sha256": "680d17391a5448424fc797566e48b2255da30ff1d321ac4fe4c7f3591fdf56f2",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1129,
+    "completion_tokens": 222,
+    "total_tokens": 1351,
+    "prompt_tokens_details": {
+      "cached_tokens": 881
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 105
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"supported\",\"fact2_status\":\"supported\",\"action\":\"advance_to_next_review\",\"citations\":[{\"source_id\":\"P1\",\"quote\":\"Our Credit Card business generated net income from continuing operations of $857 million and $1.4 billion in the second quarter and first six months of 2023, respectively\"},{\"source_id\":\"P2\",\"quote\":\"We currently offer and issue credit cards to consumers.\"}],\"brief_reason\":\"Both facts are supported by SEC filings available before the decision date, so the AND rule is satisfied.\"}"
+}

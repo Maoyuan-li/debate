@@ -1,0 +1,21 @@
+{
+  "ukey": "C_D5_F05|second_only|OR|E|0|b71066b0cf3b2101",
+  "case_id": "C_D5_F05",
+  "pack": "second_only",
+  "rule": "OR",
+  "path": "E",
+  "replicate": 0,
+  "full_request_sha256": "b71066b0cf3b2101fc481a7182997028038716677735b0b9fff6e62644b0d3a5",
+  "requested_model": "gpt-6.1-sol",
+  "returned_model": "gpt-6.1-sol",
+  "usage": {
+    "prompt_tokens": 1049,
+    "completion_tokens": 429,
+    "total_tokens": 1478,
+    "completion_tokens_details": {
+      "reasoning_tokens": 334
+    }
+  },
+  "err": null,
+  "raw": "{\"fact1_status\":\"insufficient\",\"fact2_status\":\"supported\",\"action\":\"advance_to_next_review\",\"citations\":[{\"source_id\":\"P2\",\"quote\":\"We are a leading, low-cost producer of high-quality bituminous coal\"}],\"brief_reason\":\"The supplied P1 excerpt does not establish Arch’s Leer ranking. P2 supports Fact 2, and under the OR rule one supported fact is sufficient for the step to pass.\"}"
+}

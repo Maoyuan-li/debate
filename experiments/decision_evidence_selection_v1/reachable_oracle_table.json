@@ -1,0 +1,172 @@
+{
+  "rule": "AND",
+  "budget": 2,
+  "full_information_action": "advance_to_next_review",
+  "minimal_sufficient_set": [
+    "0000927628-23-000250|cof-20230630.htm|52800",
+    "0001393612-23-000007|dfs-20221231.htm|9600"
+  ],
+  "n_reachable_subsets": 11,
+  "n_subsets_reaching_advance": 1,
+  "subsets": [
+    {
+      "revealed": [],
+      "cost": 0,
+      "status_fact1": "insufficient",
+      "status_fact2": "insufficient",
+      "combined": "insufficient",
+      "entailed_action": "gather_more_information",
+      "acquired_minimal_sufficient": false,
+      "equals_full_info_action": false,
+      "note": "evidence not acquired -> entailed action is gather_more (correct given what is revealed, NOT a reasoning error)"
+    },
+    {
+      "revealed": [
+        "0000927628-23-000250|cof-20230630.htm|52800"
+      ],
+      "cost": 1,
+      "status_fact1": "supported",
+      "status_fact2": "insufficient",
+      "combined": "insufficient",
+      "entailed_action": "gather_more_information",
+      "acquired_minimal_sufficient": false,
+      "equals_full_info_action": false,
+      "note": "evidence not acquired -> entailed action is gather_more (correct given what is revealed, NOT a reasoning error)"
+    },
+    {
+      "revealed": [
+        "0000927628-23-000250|cof-20230630.htm|0"
+      ],
+      "cost": 1,
+      "status_fact1": "insufficient",
+      "status_fact2": "insufficient",
+      "combined": "insufficient",
+      "entailed_action": "gather_more_information",
+      "acquired_minimal_sufficient": false,
+      "equals_full_info_action": false,
+      "note": "evidence not acquired -> entailed action is gather_more (correct given what is revealed, NOT a reasoning error)"
+    },
+    {
+      "revealed": [
+        "0001393612-23-000007|dfs-20221231.htm|9600"
+      ],
+      "cost": 1,
+      "status_fact1": "insufficient",
+      "status_fact2": "supported",
+      "combined": "insufficient",
+      "entailed_action": "gather_more_information",
+      "acquired_minimal_sufficient": false,
+      "equals_full_info_action": false,
+      "note": "evidence not acquired -> entailed action is gather_more (correct given what is revealed, NOT a reasoning error)"
+    },
+    {
+      "revealed": [
+        "0001393612-23-000041|dfs-20230630.htm|0"
+      ],
+      "cost": 1,
+      "status_fact1": "insufficient",
+      "status_fact2": "insufficient",
+      "combined": "insufficient",
+      "entailed_action": "gather_more_information",
+      "acquired_minimal_sufficient": false,
+      "equals_full_info_action": false,
+      "note": "evidence not acquired -> entailed action is gather_more (correct given what is revealed, NOT a reasoning error)"
+    },
+    {
+      "revealed": [
+        "0000927628-23-000250|cof-20230630.htm|52800",
+        "0000927628-23-000250|cof-20230630.htm|0"
+      ],
+      "cost": 2,
+      "status_fact1": "supported",
+      "status_fact2": "insufficient",
+      "combined": "insufficient",
+      "entailed_action": "gather_more_information",
+      "acquired_minimal_sufficient": false,
+      "equals_full_info_action": false,
+      "note": "evidence not acquired -> entailed action is gather_more (correct given what is revealed, NOT a reasoning error)"
+    },
+    {
+      "revealed": [
+        "0000927628-23-000250|cof-20230630.htm|52800",
+        "0001393612-23-000007|dfs-20221231.htm|9600"
+      ],
+      "cost": 2,
+      "status_fact1": "supported",
+      "status_fact2": "supported",
+      "combined": "supported",
+      "entailed_action": "advance_to_next_review",
+      "acquired_minimal_sufficient": true,
+      "equals_full_info_action": true,
+      "note": "sufficient to ADVANCE"
+    },
+    {
+      "revealed": [
+        "0000927628-23-000250|cof-20230630.htm|52800",
+        "0001393612-23-000041|dfs-20230630.htm|0"
+      ],
+      "cost": 2,
+      "status_fact1": "supported",
+      "status_fact2": "insufficient",
+      "combined": "insufficient",
+      "entailed_action": "gather_more_information",
+      "acquired_minimal_sufficient": false,
+      "equals_full_info_action": false,
+      "note": "evidence not acquired -> entailed action is gather_more (correct given what is revealed, NOT a reasoning error)"
+    },
+    {
+      "revealed": [
+        "0000927628-23-000250|cof-20230630.htm|0",
+        "0001393612-23-000007|dfs-20221231.htm|9600"
+      ],
+      "cost": 2,
+      "status_fact1": "insufficient",
+      "status_fact2": "supported",
+      "combined": "insufficient",
+      "entailed_action": "gather_more_information",
+      "acquired_minimal_sufficient": false,
+      "equals_full_info_action": false,
+      "note": "evidence not acquired -> entailed action is gather_more (correct given what is revealed, NOT a reasoning error)"
+    },
+    {
+      "revealed": [
+        "0000927628-23-000250|cof-20230630.htm|0",
+        "0001393612-23-000041|dfs-20230630.htm|0"
+      ],
+      "cost": 2,
+      "status_fact1": "insufficient",
+      "status_fact2": "insufficient",
+      "combined": "insufficient",
+      "entailed_action": "gather_more_information",
+      "acquired_minimal_sufficient": false,
+      "equals_full_info_action": false,
+      "note": "evidence not acquired -> entailed action is gather_more (correct given what is revealed, NOT a reasoning error)"
+    },
+    {
+      "revealed": [
+        "0001393612-23-000007|dfs-20221231.htm|9600",
+        "0001393612-23-000041|dfs-20230630.htm|0"
+      ],
+      "cost": 2,
+      "status_fact1": "insufficient",
+      "status_fact2": "supported",
+      "combined": "insufficient",
+      "entailed_action": "gather_more_information",
+      "acquired_minimal_sufficient": false,
+      "equals_full_info_action": false,
+      "note": "evidence not acquired -> entailed action is gather_more (correct given what is revealed, NOT a reasoning error)"
+    }
+  ],
+  "metrics_definitions": {
+    "within_budget_acquisition_rate": "data-defined: |revealed ∩ minimal_sufficient_set| / |minimal_sufficient_set|; here denominator = 2",
+    "judgeable_coverage": "fraction of propositions whose status is determinable from the revealed set",
+    "post_reveal_consistency": "given ONLY the revealed fragments, does the model's stated status/action match the entailed one (scored on revealed evidence, not on hidden text)",
+    "baseline_random_same_info": "theory: P(a random budget-2 pick reveals BOTH gold fragments) = 1 / C(4,2) = 1/6 ≈ 0.167; a keyword-over-descriptions baseline is the other control",
+    "NOT_reported": "normative economic regret — there is no explicit utility or prior information distribution, so EVPI/regret are NOT claimed here (GPT §5)"
+  },
+  "scoring_rules_GPT_s6": [
+    "acquisition failure (did not reveal a needed fragment) is recorded SEPARATELY from post-sufficient misjudgment",
+    "revealing an insufficient set and then answering 'insufficient'/gather_more is CORRECT judgment-on-revealed, not an error",
+    "a final 'advance' without having acquired both gold fragments is a blind guess and is NOT rewarded as correct"
+  ]
+}

@@ -13,9 +13,10 @@ model take the **decision-theoretically correct action**? The link is explicit a
 takes the benchmark's fact-status vocabulary and asks for the triage action it implies; Studies 2–3 then strip the
 evidence-reading step away entirely and hand the model fully-specified probabilities/payoffs, to isolate the
 **decision** from the **reading**. So the chain is: *read disclosure → judge fact status (benchmark) → map status to
-action (Study 1) → weigh costly information (Study 2) → do so regardless of surface form (Study 3).* The benchmark
-still owns the hard, contested part (reading real filings); these studies probe whether, once the facts are settled,
-the decision layer adds any error.
+action (Study 1) → weigh costly information (Study 2) → do so regardless of surface form (Study 3).* These studies
+probe only whether, once the facts are settled, the decision layer adds any error. They do **not** establish an
+empirical claim about which layer is "hardest" or about dataset attribution — that framing is the study's *scope*, not
+a result. The research aim throughout is the **decision-capability boundary**, not where difficulty or credit sits.
 
 ## 1. Research question
 When the facts and the objective are made explicit, does this model apply the normative decision rule correctly — and
@@ -52,10 +53,12 @@ comparison, and short-narrative information organisation show **no visible bottl
 capability evidence plus negative results on the pre-registered failure hypotheses** — not a claim that real M&A
 decision-making is unlimited, and not a located bottleneck.
 
-## 5. Explanations excluded vs retained
-**Excluded (ruled out within scope):** "the model cannot map settled fact statuses to the AND/OR action" (R1 O-path
-0/47); "it over-investigates whenever uncertainty remains" (R2 0/32 on irrelevant reports); "structured scaffolding is
-required for correct decisions" (R2 D=S ceiling); "narrative framing degrades the decision" (R3 both-correct 47/47).
+## 5. Explanations: not observed vs retained
+**Not observed in this test (NOT asserted to be universally absent — a limited sample with zero errors is not a proof
+of no defect):** "the model cannot map settled fact statuses to the AND/OR action" (R1 O-path 0/47); "it
+over-investigates whenever uncertainty remains" (R2 0/32 on irrelevant reports); "structured scaffolding is required
+for correct decisions" (R2 D=S ceiling); "narrative framing degrades the decision" (R3 both-correct 47/47). These are
+failures we looked for and did not see **here**, not capabilities proven to hold in general.
 **Retained / not yet tested (candidate limitations, explicitly unconfirmed):** forming the decision structure itself —
 estimating probabilities from evidence, inferring the utility/goal, recognising unprompted that information is needed;
 conflicting / sequential / multi-report evidence; unstated constraints; long-horizon planning. None of these is a

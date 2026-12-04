@@ -62,6 +62,7 @@
     },
     "note": "reserves (91,728 historical; 8,500 this-session unknown) are PLANNING reserves, not confirmed cost ceilings; USD unit price unknown."
   },
+  "method_note": "B is a RE-AGGREGATION from frozen scoring logs, not a fresh solve of every oracle: R1 action-vs-oracle is recomputed here from provisional adjudicated statuses; R2/R3 reuse the oracle_optimal_action already stored in the logs. Each combined_attempts row carries the full 64-hex full_request_sha256 from the frozen request file (ukey holds only a 16-hex prefix).",
   "sample_dependence": "R2 and R3 share 8 counterfactual families; R1 uses 3 development deals; the three oracles differ in meaning and trust. 285 action-parsable matches are NOT 285 independent correct cases.",
   "reconciliation_note": "285 action-parsable = R1 94 + R2 96 (incl. 2 schema-invalid that still named an action) + R3 95; 283 complete-schema-valid = 94+94+95; 3 unknown = 2+0+1."
 }

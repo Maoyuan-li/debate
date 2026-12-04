@@ -3,11 +3,11 @@
 Design artifact per GPT d7259db §3.D. **One** proposed next experiment, not a menu. It does **not** authorize spend.
 
 ## 1. The question
-The three converged rounds all **gave** the model the decision structure (facts, probabilities, payoffs) and found no
-bottleneck. The one retained, untested candidate limitation is the inverse: **can the model itself decide which
-evidence is worth looking at — actively select the investigation items that actually change the decision — rather than
-apply a structure handed to it?** That is the capability a real analyst uses and the one our given-decision tasks
-deliberately bypassed.
+The three converged rounds all **gave** the model the decision structure (facts, probabilities, payoffs) and did not
+observe a bottleneck. A central untested candidate limitation — one of several, not "the only one left" — is the
+inverse: **can the model itself decide which evidence is worth looking at — actively select the investigation items
+that actually change the decision — rather than apply a structure handed to it?** That is a capability a real analyst
+uses and one our given-decision tasks deliberately bypassed.
 
 ## 2. Why this can be a *controlled* experiment without a fabricated M&A oracle
 We do **not** claim to know the true optimal M&A decision for any real deal — that is an **unknown consequence** and we
@@ -58,15 +58,19 @@ multi-step real deals. A positive result would be "the model seeks the right evi
 not "the model does real M&A."
 
 ## 7. Cross-model replication vs. real-case — benefit, cost, one recommendation
-- **Cross-model replication** (the fixed_replication_manifest): benefit = external validity / drift detection on tasks
-  already shown solved; cost = ≥96 calls/model, and it re-tests a capability that is **already not** the open question.
-  It confirms, it does not discover.
-- **Real-case active evidence selection** (this doc): benefit = it directly probes the **one retained candidate
-  limitation** (self-directed evidence selection) using real filings and a **controlled, already-available** oracle;
-  cost = comparable per-deal call volume but far fewer cells, and it can genuinely **find a failure** if one exists.
+Both are scientifically valuable; the choice is by **testability, cost, and the user's goal**, not by any assumption
+that a line of work only pays off if it uncovers a failure.
+- **Cross-model replication** (the fixed_replication_manifest): benefit = tests whether the current **positive**
+  capability evidence **generalizes** beyond one model, and **may itself reveal model-specific errors** on the same
+  frozen tasks (so it can discover, not only confirm); cost = ≥96 calls/model at a frozen matrix. It does not need new
+  deal materials.
+- **Real-case active evidence selection** (this doc): benefit = directly probes a **candidate limitation not yet
+  tested** (self-directed evidence selection) using real filings and a **controlled, already-available** oracle, and
+  reconnects the decision work to the benchmark's real reading task; cost = comparable per-deal call volume but far
+  fewer cells.
 
-**Main recommendation:** do the **real-case active evidence-selection** experiment next. It is the only one of the two
-that can surface a *new* limitation rather than re-confirm a solved task, it needs no fabricated M&A oracle, and it
-reconnects the decision work to the benchmark's real reading task. Cross-model replication should wait until there is a
-*finding* worth externally validating. Either way, both are gated on a new explicit model+budget authorization — the
-live 12,532-token balance runs neither.
+**Main recommendation (a preference, not a ranking of worth):** do the **real-case active evidence-selection**
+experiment next, because it tests a capability the three converged rounds did **not** probe and needs no new model
+authorization to *design* (the demo here is already built from real material). Cross-model replication remains a
+genuinely valuable parallel track — run it when generalization across models is the priority. Either real **run** is
+gated on a new explicit model+budget authorization — the live 12,532-token balance runs neither.

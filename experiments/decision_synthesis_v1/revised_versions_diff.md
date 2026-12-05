@@ -28,11 +28,25 @@ Only the **N-mode** user text changes (the 48 N cells); the 48 T cells are byte-
   genuinely bad it comes back unfavourable"` → `"if the situation is genuinely good it returns 'favourable' 100% of
   the time, and if it is genuinely bad it returns 'unfavourable' 100% of the time (it is never wrong)"`.
 - **Irrelevant report** `"it comes back favourable about half the time and unfavourable about half the time"` →
-  `"it returns 'favourable' exactly 50% of the time and 'unfavourable' exactly 50% of the time, so its result is
-  statistically independent of the truth and carries no information"`.
-- **Why:** makes T and N strictly value-equal rather than nominal approximations, so the representation claim can be
-  logical equivalence. **The irrelevant report is kept irrelevant (50/50), explicitly NOT turned into "100% correct"**
-  (per GPT §3); each condition's conditional-probability structure is preserved exactly.
+  `"if the situation is genuinely good it returns 'favourable' 50% of the time and 'unfavourable' 50% of the time; if
+  it is genuinely bad it also returns 'favourable' 50% of the time and 'unfavourable' 50% of the time"`.
+- **Symmetry with T (GPT comment 7428700295 §4).** The earlier N draft appended interpretive glosses ("it is never
+  wrong"; "statistically independent of the truth and carries no information"). Those are **removed**: the T arm states
+  only the exact conditional probabilities with no such gloss, so leaving them in N would give N extra help and
+  confound the representation comparison. The frozen-run N now mirrors T exactly — two conditionals, exact numbers, no
+  interpretation. **Irrelevant stays 50/50, NOT turned into "100% correct"**; each condition's conditional-probability
+  structure is preserved. (If a future study wants the gloss, it must be given to BOTH arms equally.)
+- **Why:** makes T and N strictly value-equal AND equally un-interpreted, so the representation claim can be logical
+  equivalence without a hint asymmetry.
+
+## R2_v2 scoring (GPT comment 7428700295 §4)
+The new fields are scored by their OWN explicit formulas in [`R2_v2_scoring.py`](R2_v2_scoring.py) →
+`R2_v2_scoring_reference.json`, **not** by reusing v1's ambiguous `report_value_before_cost`. Formulas: `V_without =
+max(EU_act,0)`; `expected_value_after_this_report_gross` = Σ P(signal)·max(EU(act|posterior),0) (perfect →
+p·max(v_good,0)+(1−p)·max(v_bad,0); irrelevant → V_without); `evsi_this_report = gross_after − V_without`;
+`evpi_perfect_information = [p·max(v_good,0)+(1−p)·max(v_bad,0)] − V_without`; `EU_buy = gross_after − cost`. Overlap
+fields (EU_act, V_without, EVPI) cross-check against the stored v1 oracle with **0 mismatches**; the irrelevant
+condition correctly gives `evsi=0, evpi=15` (distinct fields, distinct semantics).
 
 ## Coverage of the layered minimal matrix (honest, not a proof)
 The 96-call/model minimal matrix (R1 24 O-path · R2 24 D-mode · R3 48 T+N, all rep0) is a **budget-tier option**, not a

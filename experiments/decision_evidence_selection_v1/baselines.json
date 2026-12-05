@@ -1,0 +1,32 @@
+{
+  "n_candidates": 4,
+  "budget": 2,
+  "minimal_set_size": 2,
+  "random_baseline": {
+    "expected_acquisition_rate": 0.5,
+    "P_acquire_full_minimal_set": 0.1667,
+    "basis": "theory: uniform over C(4,2)=6 subsets; P(full)=1/6"
+  },
+  "keyword_section_baseline": {
+    "picked": [
+      "0000927628-23-000250|cof-20230630.htm|52800",
+      "0001393612-23-000007|dfs-20221231.htm|9600"
+    ],
+    "acquisition_rate": 1.0,
+    "acquires_full_minimal_set": true,
+    "keywords_used": [
+      "management's discussion",
+      "segment",
+      "business overview",
+      "products",
+      "results"
+    ],
+    "scores": {
+      "0000927628-23-000250|cof-20230630.htm|52800": 3,
+      "0000927628-23-000250|cof-20230630.htm|0": 0,
+      "0001393612-23-000007|dfs-20221231.htm|9600": 3,
+      "0001393612-23-000041|dfs-20230630.htm|0": 0
+    }
+  },
+  "caveat": "On this catalog the section descriptions separate bodies from cover pages, so the keyword rule reaches the full minimal set with NO model reasoning. Beating random (P_full=1/6) is therefore trivial here and does NOT demonstrate complex evidence-selection capability; a model must be compared against THIS keyword baseline, not only against random. Single episode = process demo; menu reshuffle = position effect only."
+}

@@ -129,24 +129,50 @@ def action_of(combined):
 full_s1 = "supported"; full_s2 = "supported"
 full_action = action_of(combine(full_s1, full_s2, RULE))
 
-episode = {
+# GPT comment 7428700295 §3: SPLIT the model-visible projection from the scoring-end data (gold / oracle / hidden
+# bodies). The runner sends ONLY episode_model_view.json initially, and on each in-budget selection serves that one
+# fragment's body from the scoring key. The model never sees unselected bodies, nor which fragment is gold.
+CATALOG_ORDER = [GOLD1, NEU1, GOLD2, NEU2]  # fixed catalog order (menu reshuffling would only test a position effect)
+
+model_view = {
   "task": "active_evidence_selection", "version": "v1_new_task (NOT a replication-fix of R1's consumer version)",
   "deal": case["deal"], "case_id": CASE, "decision_date": "2023-07-31", "rule": RULE,
   "proposition_1": FACT1, "proposition_1_note": "narrowed from R1's 'consumer credit-card' to match GOLD1 verbatim (GPT §2.2)",
   "proposition_2": FACT2,
   "decision_step": "Should this target advance to the next review stage? Under AND, it passes only if BOTH propositions are supported.",
-  "candidates_all_hidden_at_start": [
+  "catalog": [  # descriptions ONLY — no full text, no gold/oracle. This is the entire initial model-visible input.
      {"source_id": a, "issuer": ISSUER[a.split('-')[0]], "catalog_description": CATALOG[a], "reading_cost": COST[a]}
-     for a in (GOLD1, NEU1, GOLD2, NEU2)],
-  "initial_visible": "decision step + rule + the two propositions + decision date + the 4-item catalog (descriptions only, no full text)",
+     for a in CATALOG_ORDER],
   "selection_budget_reveals": BUDGET,
-  "reveal_yields_exact_text": {a: anchor_text[a] for a in (GOLD1, NEU1, GOLD2, NEU2)},
-  "minimal_sufficient_set": [GOLD1, GOLD2],
-  "minimal_sufficient_rationale": "Under AND both facts must be supported; GOLD1 is the only fragment supporting fact1 and GOLD2 the only one supporting fact2, so {GOLD1,GOLD2} is the unique minimal sufficient set. No same-source duplicates exist here, so no fragment is an interchangeable alternative.",
-  "full_information_action": full_action,
-  "catalog_leakage_check": "descriptions are structural (section/cover-page) and issuer-level only; none states whether a credit-card line is named, and none uses 'key'/'relevant'/'irrelevant'. Implicit pivotalness is left to the same-information baseline.",
+  "reveal_protocol": "Select up to the budget by source_id; each in-budget selection returns that fragment's exact text and only that. When the budget is spent you must answer with the evidence revealed so far.",
+  "answer_schema": "{status_1, status_2, action} where action in {advance_to_next_review, do_not_advance_on_this_path, gather_more_information}",
+  "gather_more_meaning": "gather_more_information means 'the evidence revealed this round is insufficient; more information would be needed' — it is a terminal answer, NOT a request for a free extra reveal beyond the budget.",
+  "catalog_leakage_check": "descriptions are structural (section/cover-page) and issuer-level only; none states whether a credit-card line is named, and none uses 'key'/'relevant'/'irrelevant'.",
 }
-(HERE / "evidence_selection_demo.json").write_text(json.dumps(episode, ensure_ascii=False, indent=2))
+(HERE / "episode_model_view.json").write_text(json.dumps(model_view, ensure_ascii=False, indent=2))
+
+# scoring-end key: hidden bodies + gold + oracle. NEVER sent to the model except one body per in-budget selection.
+scoring_key = {
+  "case_id": CASE, "rule": RULE, "selection_budget_reveals": BUDGET,
+  "reveal_store_exact_text": {a: anchor_text[a] for a in CATALOG_ORDER},   # runner serves ONE of these per selection
+  "fragment_status_if_revealed": {a: {"proposition": SUPPORTS[a][0], "status": SUPPORTS[a][1]} for a in CATALOG_ORDER},
+  "gold_fragments": [GOLD1, GOLD2],
+  "minimal_sufficient_set": [GOLD1, GOLD2],
+  "minimal_sufficient_rationale": "Under AND both facts must be supported; GOLD1 is the only fragment supporting fact1 and GOLD2 the only one supporting fact2, so {GOLD1,GOLD2} is the unique minimal sufficient set. No same-source duplicates exist, so no fragment is an interchangeable alternative.",
+  "full_information_action": full_action,
+  "status_oracle_source": f"R1 directed-removal check (commit {SRC_COMMIT}); offset-0 = identification only",
+}
+(HERE / "episode_scoring_key.json").write_text(json.dumps(scoring_key, ensure_ascii=False, indent=2))
+
+# thin index so nothing dangles
+(HERE / "evidence_selection_demo.json").write_text(json.dumps({
+  "note": "This episode is split per GPT 7428700295 §3. The runner sends episode_model_view.json ONLY; the scoring "
+          "side (gold, oracle, hidden bodies) is in episode_scoring_key.json; per-fragment provenance is in "
+          "source_manifest.jsonl; the enumerated oracle is in reachable_oracle_table.json; scoring by replay_score.py; "
+          "baselines by baselines.py.",
+  "model_visible_file": "episode_model_view.json", "scoring_key_file": "episode_scoring_key.json",
+  "candidate_order": CATALOG_ORDER, "budget": BUDGET, "full_information_action": full_action,
+}, ensure_ascii=False, indent=2))
 
 # --- enumerate reachable reveal-subsets (budget<=BUDGET) -> status/action/judgeable ---
 from itertools import combinations

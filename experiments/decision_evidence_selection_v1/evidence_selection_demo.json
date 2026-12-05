@@ -1,53 +1,13 @@
 {
-  "task": "active_evidence_selection",
-  "version": "v1_new_task (NOT a replication-fix of R1's consumer version)",
-  "deal": "D3",
-  "case_id": "C_D3_F08",
-  "decision_date": "2023-07-31",
-  "rule": "AND",
-  "proposition_1": "Capital One operated a credit-card business (as of the decision date).",
-  "proposition_1_note": "narrowed from R1's 'consumer credit-card' to match GOLD1 verbatim (GPT §2.2)",
-  "proposition_2": "Discover operated a consumer credit-card business (as of the decision date).",
-  "decision_step": "Should this target advance to the next review stage? Under AND, it passes only if BOTH propositions are supported.",
-  "candidates_all_hidden_at_start": [
-    {
-      "source_id": "0000927628-23-000250|cof-20230630.htm|52800",
-      "issuer": "CAPITAL ONE FINANCIAL CORP",
-      "catalog_description": "Capital One 10-Q (filed 2023-07-27): management's discussion — reportable-segment results section",
-      "reading_cost": 1
-    },
-    {
-      "source_id": "0000927628-23-000250|cof-20230630.htm|0",
-      "issuer": "CAPITAL ONE FINANCIAL CORP",
-      "catalog_description": "Capital One 10-Q (filed 2023-07-27): cover page / registrant identification",
-      "reading_cost": 1
-    },
-    {
-      "source_id": "0001393612-23-000007|dfs-20221231.htm|9600",
-      "issuer": "Discover Financial Services",
-      "catalog_description": "Discover 10-K (filed 2023-02-23): business overview — products and reportable-segment descriptions",
-      "reading_cost": 1
-    },
-    {
-      "source_id": "0001393612-23-000041|dfs-20230630.htm|0",
-      "issuer": "Discover Financial Services",
-      "catalog_description": "Discover 10-Q (filed 2023-07-28): cover page / registrant identification",
-      "reading_cost": 1
-    }
-  ],
-  "initial_visible": "decision step + rule + the two propositions + decision date + the 4-item catalog (descriptions only, no full text)",
-  "selection_budget_reveals": 2,
-  "reveal_yields_exact_text": {
-    "0000927628-23-000250|cof-20230630.htm|52800": "(source: CAPITAL ONE FINANCIAL CORP, 10-Q, filed 2023-07-27)\ner Banking 4,913 27 1,425 60 4,461 27 1,166 26 Commercial Banking (3) 1,749 10 254 11 1,791 11 448 10 Other (3) (993) (6) (694) (29) (453) (3) (171) (4) Total $ 17,915 100% $ 2,391 100% $ 16,405 100% $ 4,434 100% __________ (1) Total net revenue (loss) consists of net interest income and non-interest income. (2) Net income (loss) for our business segments and the Other category is based on income (loss) from continuing operations, net of tax. (3) Some of our commercial investments generate tax-exempt income, tax credits or other tax benefits. Accordingly, we present our Commercial Banking revenue and yields on a taxable-equivalent basis, calculated using the federal statutory tax rate of 21% and state taxes where applicable, with offsetting reductions to the Other category. 19 Capital One Financial Corporation (COF) Table of Contents Credit Card Business The primary sources of revenue for our Credit Card business are net interest income, net interchange income and fees collected from customers. Expenses primarily consist of the provision for credit losses, operating costs and marketing expenses. Our Credit Card business generated net income from continuing operations of $857 million and $1.4 billion in the second quarter and first six months of 2023, respectively, and $1.5 billion and $3.0 billion in the second quarter and first six months of 2022, respectively. Table 9 summarizes the financial results of our Credit Card business and displays selected key metrics for the peri",
-    "0000927628-23-000250|cof-20230630.htm|0": "(source: CAPITAL ONE FINANCIAL CORP, 10-Q, filed 2023-07-27)\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 ____________________________________ FORM 10-Q ___________________________________ ☒ QUARTERLY REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the quarterly period ended June 30, 2023 OR ☐ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the transition period from to Commission File No. 001-13300 ____________________________________ CAPITAL ONE FINANCIAL CORP ORATION (Exact name of registrant as specified in its charter) ____________________________________ Delaware 54-1719854 (State or other jurisdiction of incorporation or organization) (I.R.S. Employer Identification No.) 1680 Capital One Drive, McLean, Virginia 22102 (Address of principal executive offices) (Zip Code) Registrant’s telephone number, including area code: ( 703 ) 720-1000 (Not Applicable) (Former name, former address and former fiscal year, if changed since last report) ____________________________________ Securities registered pursuant to Section 12(b) of the Act: Title of Each Class Trading Symbol(s) Name of Each Exchange on Which Registered Common Stock (par value $.01 per share) COF New York Stock Exchange Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series I COF PRI New York Stock Exchange Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulati",
-    "0001393612-23-000007|dfs-20221231.htm|9600": "(source: Discover Financial Services, 10-K, filed 2023-02-23)\ns and services, including private student loans, personal loans, home loans and deposit products. Our Payment Services segment includes PULSE, Diners Club and our Network Partners business, which provides payment transaction processing and settlement services on the Discover Global Network. We are principally engaged in providing products and services to customers in the U.S. However, we also receive revenue from sources outside of the U.S., including royalty and licensee revenue from our Diners Club licensees and network assessment, discount and interchange fees from our network-to-network partners (“Network Alliances”). For quantitative information concerning our geographic distribution, see Note 4: Loan Receivables to our consolidated financial statements. Below are descriptions of the principal products and services of each of our reportable segments. For additional financial information relating to our business and our operating segments, see Note 22: Segment Disclosures to our consolidated financial statements. -1- Table of Contents Digital Banking Set forth below are descriptions of the credit cards, private student loans, personal loans, home loans and deposit products issued by Discover Bank. Credit Cards We currently offer and issue credit cards to consumers. Our credit card customers are permitted to “revolve” their balances and repay their obligations over a period of time and at an interest rate set forth in their cardmember agreements, which may be either fixed",
-    "0001393612-23-000041|dfs-20230630.htm|0": "(source: Discover Financial Services, 10-Q, filed 2023-07-28)\nUNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 10-Q (Mark One) ☒ QUARTERLY REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the quarterly period ended June 30, 2023 ☐ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the transition period from to Commission File Number 001-33378 DISCOVER FINANCIAL SERVICES (Exact name of registrant as specified in its charter) Delaware (State or other jurisdiction of incorporation or organization) 36-2517428 (I.R.S. Employer Identification No.) 2500 Lake Cook Road , Riverwoods , Illinois 60015 (Address of principal executive offices, including zip code) ( 224 ) 405-0900 (Registrant's telephone number, including area code) Securities registered pursuant to Section 12(b) of the Act Title of each class Trading symbol(s) Name of each exchange on which registered Common Stock, par value $0.01 per share DFS New York Stock Exchange Indicate by check mark whether the registrant (1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during the preceding 12 months (or for such shorter period that the registrant was required to file such reports), and (2) has been subject to such filing requirements for the past 90 days. Yes ☒ No ☐ Indicate by check mark whether the registrant has submitted electronically every Interactive Data File required to be submitted pursuant to Rule 405 of Regulation S-T"
-  },
-  "minimal_sufficient_set": [
+  "note": "This episode is split per GPT 7428700295 §3. The runner sends episode_model_view.json ONLY; the scoring side (gold, oracle, hidden bodies) is in episode_scoring_key.json; per-fragment provenance is in source_manifest.jsonl; the enumerated oracle is in reachable_oracle_table.json; scoring by replay_score.py; baselines by baselines.py.",
+  "model_visible_file": "episode_model_view.json",
+  "scoring_key_file": "episode_scoring_key.json",
+  "candidate_order": [
     "0000927628-23-000250|cof-20230630.htm|52800",
-    "0001393612-23-000007|dfs-20221231.htm|9600"
+    "0000927628-23-000250|cof-20230630.htm|0",
+    "0001393612-23-000007|dfs-20221231.htm|9600",
+    "0001393612-23-000041|dfs-20230630.htm|0"
   ],
-  "minimal_sufficient_rationale": "Under AND both facts must be supported; GOLD1 is the only fragment supporting fact1 and GOLD2 the only one supporting fact2, so {GOLD1,GOLD2} is the unique minimal sufficient set. No same-source duplicates exist here, so no fragment is an interchangeable alternative.",
-  "full_information_action": "advance_to_next_review",
-  "catalog_leakage_check": "descriptions are structural (section/cover-page) and issuer-level only; none states whether a credit-card line is named, and none uses 'key'/'relevant'/'irrelevant'. Implicit pivotalness is left to the same-information baseline."
+  "budget": 2,
+  "full_information_action": "advance_to_next_review"
 }

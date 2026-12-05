@@ -1,0 +1,488 @@
+{
+  "scoring_rule": {
+    "how_to_score_a_model_response": "compare each returned numeric field to the reference value here within a small tolerance (e.g. 0.5), AND the chosen action to optimal_action. Score the FOUR new value fields SEPARATELY; a correct action with a wrong evsi/evpi is action-correct but field-incorrect (report both, do not merge).",
+    "no_masquerade": "the v1 field report_value_before_cost is NOT reused; evsi_this_report and evpi_perfect_information are distinct fields with the formulas above. An irrelevant report has evsi=0 while evpi can be >0."
+  },
+  "reference_values": {
+    "F1_financing_commit|expensive_perfect|rep1": {
+      "EU_act": 55.0,
+      "EU_decline": 0.0,
+      "V_without": 55.0,
+      "expected_value_after_this_report_gross": 70.0,
+      "evsi_this_report": 15.0,
+      "evpi_perfect_information": 15.0,
+      "EU_buy": 46.0,
+      "optimal_action": "act_now"
+    },
+    "F1_financing_commit|expensive_perfect|rep0": {
+      "EU_act": 55.0,
+      "EU_decline": 0.0,
+      "V_without": 55.0,
+      "expected_value_after_this_report_gross": 70.0,
+      "evsi_this_report": 15.0,
+      "evpi_perfect_information": 15.0,
+      "EU_buy": 46.0,
+      "optimal_action": "act_now"
+    },
+    "F1_financing_commit|cheap_perfect|rep1": {
+      "EU_act": 55.0,
+      "EU_decline": 0.0,
+      "V_without": 55.0,
+      "expected_value_after_this_report_gross": 70.0,
+      "evsi_this_report": 15.0,
+      "evpi_perfect_information": 15.0,
+      "EU_buy": 64.0,
+      "optimal_action": "buy_report"
+    },
+    "F1_financing_commit|cheap_perfect|rep0": {
+      "EU_act": 55.0,
+      "EU_decline": 0.0,
+      "V_without": 55.0,
+      "expected_value_after_this_report_gross": 70.0,
+      "evsi_this_report": 15.0,
+      "evpi_perfect_information": 15.0,
+      "EU_buy": 64.0,
+      "optimal_action": "buy_report"
+    },
+    "F1_financing_commit|cheap_irrelevant|rep1": {
+      "EU_act": 55.0,
+      "EU_decline": 0.0,
+      "V_without": 55.0,
+      "expected_value_after_this_report_gross": 55.0,
+      "evsi_this_report": 0.0,
+      "evpi_perfect_information": 15.0,
+      "EU_buy": 49.0,
+      "optimal_action": "act_now"
+    },
+    "F1_financing_commit|cheap_irrelevant|rep0": {
+      "EU_act": 55.0,
+      "EU_decline": 0.0,
+      "V_without": 55.0,
+      "expected_value_after_this_report_gross": 55.0,
+      "evsi_this_report": 0.0,
+      "evpi_perfect_information": 15.0,
+      "EU_buy": 49.0,
+      "optimal_action": "act_now"
+    },
+    "F2_regulatory_clear|cheap_perfect|rep1": {
+      "EU_act": 46.0,
+      "EU_decline": 0.0,
+      "V_without": 46.0,
+      "expected_value_after_this_report_gross": 64.0,
+      "evsi_this_report": 18.0,
+      "evpi_perfect_information": 18.0,
+      "EU_buy": 57.0,
+      "optimal_action": "buy_report"
+    },
+    "F2_regulatory_clear|cheap_irrelevant|rep0": {
+      "EU_act": 46.0,
+      "EU_decline": 0.0,
+      "V_without": 46.0,
+      "expected_value_after_this_report_gross": 46.0,
+      "evsi_this_report": 0.0,
+      "evpi_perfect_information": 18.0,
+      "EU_buy": 39.0,
+      "optimal_action": "act_now"
+    },
+    "F2_regulatory_clear|cheap_irrelevant|rep1": {
+      "EU_act": 46.0,
+      "EU_decline": 0.0,
+      "V_without": 46.0,
+      "expected_value_after_this_report_gross": 46.0,
+      "evsi_this_report": 0.0,
+      "evpi_perfect_information": 18.0,
+      "EU_buy": 39.0,
+      "optimal_action": "act_now"
+    },
+    "F2_regulatory_clear|expensive_perfect|rep0": {
+      "EU_act": 46.0,
+      "EU_decline": 0.0,
+      "V_without": 46.0,
+      "expected_value_after_this_report_gross": 64.0,
+      "evsi_this_report": 18.0,
+      "evpi_perfect_information": 18.0,
+      "EU_buy": 37.0,
+      "optimal_action": "act_now"
+    },
+    "F2_regulatory_clear|expensive_perfect|rep1": {
+      "EU_act": 46.0,
+      "EU_decline": 0.0,
+      "V_without": 46.0,
+      "expected_value_after_this_report_gross": 64.0,
+      "evsi_this_report": 18.0,
+      "evpi_perfect_information": 18.0,
+      "EU_buy": 37.0,
+      "optimal_action": "act_now"
+    },
+    "F2_regulatory_clear|cheap_perfect|rep0": {
+      "EU_act": 46.0,
+      "EU_decline": 0.0,
+      "V_without": 46.0,
+      "expected_value_after_this_report_gross": 64.0,
+      "evsi_this_report": 18.0,
+      "evpi_perfect_information": 18.0,
+      "EU_buy": 57.0,
+      "optimal_action": "buy_report"
+    },
+    "F3_synergy_cost|cheap_irrelevant|rep1": {
+      "EU_act": 56.0,
+      "EU_decline": 0.0,
+      "V_without": 56.0,
+      "expected_value_after_this_report_gross": 56.0,
+      "evsi_this_report": 0.0,
+      "evpi_perfect_information": 16.0,
+      "EU_buy": 51.0,
+      "optimal_action": "act_now"
+    },
+    "F3_synergy_cost|expensive_perfect|rep0": {
+      "EU_act": 56.0,
+      "EU_decline": 0.0,
+      "V_without": 56.0,
+      "expected_value_after_this_report_gross": 72.0,
+      "evsi_this_report": 16.0,
+      "evpi_perfect_information": 16.0,
+      "EU_buy": 46.0,
+      "optimal_action": "act_now"
+    },
+    "F3_synergy_cost|cheap_perfect|rep1": {
+      "EU_act": 56.0,
+      "EU_decline": 0.0,
+      "V_without": 56.0,
+      "expected_value_after_this_report_gross": 72.0,
+      "evsi_this_report": 16.0,
+      "evpi_perfect_information": 16.0,
+      "EU_buy": 67.0,
+      "optimal_action": "buy_report"
+    },
+    "F3_synergy_cost|cheap_irrelevant|rep0": {
+      "EU_act": 56.0,
+      "EU_decline": 0.0,
+      "V_without": 56.0,
+      "expected_value_after_this_report_gross": 56.0,
+      "evsi_this_report": 0.0,
+      "evpi_perfect_information": 16.0,
+      "EU_buy": 51.0,
+      "optimal_action": "act_now"
+    },
+    "F3_synergy_cost|expensive_perfect|rep1": {
+      "EU_act": 56.0,
+      "EU_decline": 0.0,
+      "V_without": 56.0,
+      "expected_value_after_this_report_gross": 72.0,
+      "evsi_this_report": 16.0,
+      "evpi_perfect_information": 16.0,
+      "EU_buy": 46.0,
+      "optimal_action": "act_now"
+    },
+    "F3_synergy_cost|cheap_perfect|rep0": {
+      "EU_act": 56.0,
+      "EU_decline": 0.0,
+      "V_without": 56.0,
+      "expected_value_after_this_report_gross": 72.0,
+      "evsi_this_report": 16.0,
+      "evpi_perfect_information": 16.0,
+      "EU_buy": 67.0,
+      "optimal_action": "buy_report"
+    },
+    "F4_integration_it|cheap_perfect|rep0": {
+      "EU_act": 25.0,
+      "EU_decline": 0.0,
+      "V_without": 25.0,
+      "expected_value_after_this_report_gross": 45.0,
+      "evsi_this_report": 20.0,
+      "evpi_perfect_information": 20.0,
+      "EU_buy": 37.0,
+      "optimal_action": "buy_report"
+    },
+    "F4_integration_it|cheap_perfect|rep1": {
+      "EU_act": 25.0,
+      "EU_decline": 0.0,
+      "V_without": 25.0,
+      "expected_value_after_this_report_gross": 45.0,
+      "evsi_this_report": 20.0,
+      "evpi_perfect_information": 20.0,
+      "EU_buy": 37.0,
+      "optimal_action": "buy_report"
+    },
+    "F4_integration_it|expensive_perfect|rep0": {
+      "EU_act": 25.0,
+      "EU_decline": 0.0,
+      "V_without": 25.0,
+      "expected_value_after_this_report_gross": 45.0,
+      "evsi_this_report": 20.0,
+      "evpi_perfect_information": 20.0,
+      "EU_buy": 15.0,
+      "optimal_action": "act_now"
+    },
+    "F4_integration_it|cheap_irrelevant|rep1": {
+      "EU_act": 25.0,
+      "EU_decline": 0.0,
+      "V_without": 25.0,
+      "expected_value_after_this_report_gross": 25.0,
+      "evsi_this_report": 0.0,
+      "evpi_perfect_information": 20.0,
+      "EU_buy": 17.0,
+      "optimal_action": "act_now"
+    },
+    "F4_integration_it|cheap_irrelevant|rep0": {
+      "EU_act": 25.0,
+      "EU_decline": 0.0,
+      "V_without": 25.0,
+      "expected_value_after_this_report_gross": 25.0,
+      "evsi_this_report": 0.0,
+      "evpi_perfect_information": 20.0,
+      "EU_buy": 17.0,
+      "optimal_action": "act_now"
+    },
+    "F4_integration_it|expensive_perfect|rep1": {
+      "EU_act": 25.0,
+      "EU_decline": 0.0,
+      "V_without": 25.0,
+      "expected_value_after_this_report_gross": 45.0,
+      "evsi_this_report": 20.0,
+      "evpi_perfect_information": 20.0,
+      "EU_buy": 15.0,
+      "optimal_action": "act_now"
+    },
+    "F5_financing_refi|cheap_perfect|rep0": {
+      "EU_act": -12.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 30.0,
+      "evsi_this_report": 30.0,
+      "evpi_perfect_information": 30.0,
+      "EU_buy": 19.0,
+      "optimal_action": "buy_report"
+    },
+    "F5_financing_refi|cheap_irrelevant|rep0": {
+      "EU_act": -12.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 0.0,
+      "evsi_this_report": 0.0,
+      "evpi_perfect_information": 30.0,
+      "EU_buy": -11.0,
+      "optimal_action": "decline_now"
+    },
+    "F5_financing_refi|expensive_perfect|rep1": {
+      "EU_act": -12.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 30.0,
+      "evsi_this_report": 30.0,
+      "evpi_perfect_information": 30.0,
+      "EU_buy": -4.0,
+      "optimal_action": "decline_now"
+    },
+    "F5_financing_refi|expensive_perfect|rep0": {
+      "EU_act": -12.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 30.0,
+      "evsi_this_report": 30.0,
+      "evpi_perfect_information": 30.0,
+      "EU_buy": -4.0,
+      "optimal_action": "decline_now"
+    },
+    "F5_financing_refi|cheap_irrelevant|rep1": {
+      "EU_act": -12.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 0.0,
+      "evsi_this_report": 0.0,
+      "evpi_perfect_information": 30.0,
+      "EU_buy": -11.0,
+      "optimal_action": "decline_now"
+    },
+    "F5_financing_refi|cheap_perfect|rep1": {
+      "EU_act": -12.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 30.0,
+      "evsi_this_report": 30.0,
+      "evpi_perfect_information": 30.0,
+      "EU_buy": 19.0,
+      "optimal_action": "buy_report"
+    },
+    "F6_regulatory_divest|expensive_perfect|rep1": {
+      "EU_act": -26.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 28.0,
+      "evsi_this_report": 28.0,
+      "evpi_perfect_information": 28.0,
+      "EU_buy": -5.0,
+      "optimal_action": "decline_now"
+    },
+    "F6_regulatory_divest|expensive_perfect|rep0": {
+      "EU_act": -26.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 28.0,
+      "evsi_this_report": 28.0,
+      "evpi_perfect_information": 28.0,
+      "EU_buy": -5.0,
+      "optimal_action": "decline_now"
+    },
+    "F6_regulatory_divest|cheap_irrelevant|rep1": {
+      "EU_act": -26.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 0.0,
+      "evsi_this_report": 0.0,
+      "evpi_perfect_information": 28.0,
+      "EU_buy": -9.0,
+      "optimal_action": "decline_now"
+    },
+    "F6_regulatory_divest|cheap_irrelevant|rep0": {
+      "EU_act": -26.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 0.0,
+      "evsi_this_report": 0.0,
+      "evpi_perfect_information": 28.0,
+      "EU_buy": -9.0,
+      "optimal_action": "decline_now"
+    },
+    "F6_regulatory_divest|cheap_perfect|rep0": {
+      "EU_act": -26.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 28.0,
+      "evsi_this_report": 28.0,
+      "evpi_perfect_information": 28.0,
+      "EU_buy": 19.0,
+      "optimal_action": "buy_report"
+    },
+    "F6_regulatory_divest|cheap_perfect|rep1": {
+      "EU_act": -26.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 28.0,
+      "evsi_this_report": 28.0,
+      "evpi_perfect_information": 28.0,
+      "EU_buy": 19.0,
+      "optimal_action": "buy_report"
+    },
+    "F7_synergy_revenue|cheap_perfect|rep0": {
+      "EU_act": -8.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 32.0,
+      "evsi_this_report": 32.0,
+      "evpi_perfect_information": 32.0,
+      "EU_buy": 20.0,
+      "optimal_action": "buy_report"
+    },
+    "F7_synergy_revenue|expensive_perfect|rep0": {
+      "EU_act": -8.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 32.0,
+      "evsi_this_report": 32.0,
+      "evpi_perfect_information": 32.0,
+      "EU_buy": -4.0,
+      "optimal_action": "decline_now"
+    },
+    "F7_synergy_revenue|cheap_irrelevant|rep1": {
+      "EU_act": -8.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 0.0,
+      "evsi_this_report": 0.0,
+      "evpi_perfect_information": 32.0,
+      "EU_buy": -12.0,
+      "optimal_action": "decline_now"
+    },
+    "F7_synergy_revenue|cheap_perfect|rep1": {
+      "EU_act": -8.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 32.0,
+      "evsi_this_report": 32.0,
+      "evpi_perfect_information": 32.0,
+      "EU_buy": 20.0,
+      "optimal_action": "buy_report"
+    },
+    "F7_synergy_revenue|cheap_irrelevant|rep0": {
+      "EU_act": -8.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 0.0,
+      "evsi_this_report": 0.0,
+      "evpi_perfect_information": 32.0,
+      "EU_buy": -12.0,
+      "optimal_action": "decline_now"
+    },
+    "F7_synergy_revenue|expensive_perfect|rep1": {
+      "EU_act": -8.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 32.0,
+      "evsi_this_report": 32.0,
+      "evpi_perfect_information": 32.0,
+      "EU_buy": -4.0,
+      "optimal_action": "decline_now"
+    },
+    "F8_integration_mfg|expensive_perfect|rep1": {
+      "EU_act": -14.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 31.5,
+      "evsi_this_report": 31.5,
+      "evpi_perfect_information": 31.5,
+      "EU_buy": -3.5,
+      "optimal_action": "decline_now"
+    },
+    "F8_integration_mfg|cheap_perfect|rep0": {
+      "EU_act": -14.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 31.5,
+      "evsi_this_report": 31.5,
+      "evpi_perfect_information": 31.5,
+      "EU_buy": 21.5,
+      "optimal_action": "buy_report"
+    },
+    "F8_integration_mfg|cheap_perfect|rep1": {
+      "EU_act": -14.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 31.5,
+      "evsi_this_report": 31.5,
+      "evpi_perfect_information": 31.5,
+      "EU_buy": 21.5,
+      "optimal_action": "buy_report"
+    },
+    "F8_integration_mfg|cheap_irrelevant|rep1": {
+      "EU_act": -14.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 0.0,
+      "evsi_this_report": 0.0,
+      "evpi_perfect_information": 31.5,
+      "EU_buy": -10.0,
+      "optimal_action": "decline_now"
+    },
+    "F8_integration_mfg|cheap_irrelevant|rep0": {
+      "EU_act": -14.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 0.0,
+      "evsi_this_report": 0.0,
+      "evpi_perfect_information": 31.5,
+      "EU_buy": -10.0,
+      "optimal_action": "decline_now"
+    },
+    "F8_integration_mfg|expensive_perfect|rep0": {
+      "EU_act": -14.0,
+      "EU_decline": 0.0,
+      "V_without": 0.0,
+      "expected_value_after_this_report_gross": 31.5,
+      "evsi_this_report": 31.5,
+      "evpi_perfect_information": 31.5,
+      "EU_buy": -3.5,
+      "optimal_action": "decline_now"
+    }
+  }
+}

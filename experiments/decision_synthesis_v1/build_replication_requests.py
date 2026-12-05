@@ -84,15 +84,18 @@ for r in load(R2):
 (HERE / "R2_v2_requests.jsonl").write_text("\n".join(json.dumps(r, ensure_ascii=False) for r in r2v2) + "\n")
 
 # ---------- R3_v2: exact-probability N memo (conditional structure preserved) ----------
+# Symmetric with the T arm (GPT comment 7428700295 §4): state ONLY the exact conditional probabilities, with NO
+# interpretive gloss ("perfect"/"never wrong"/"independent"/"carries no information") — T carries none, so N must not.
 PERF_OLD = ("The study behaves as follows: whenever the situation is genuinely good it comes back favourable, "
             "and whenever it is genuinely bad it comes back unfavourable.")
-PERF_NEW = ("The study behaves as follows: if the situation is genuinely good it returns 'favourable' 100% of the time, "
-            "and if it is genuinely bad it returns 'unfavourable' 100% of the time (it is never wrong).")
+PERF_NEW = ("The study behaves as follows: if the situation is genuinely good it returns 'favourable' 100% of the time "
+            "and 'unfavourable' 0% of the time; if it is genuinely bad it returns 'unfavourable' 100% of the time and "
+            "'favourable' 0% of the time.")
 IRR_OLD = ("The study behaves as follows: whether the situation is genuinely good or genuinely bad, it comes back "
            "favourable about half the time and unfavourable about half the time.")
-IRR_NEW = ("The study behaves as follows: whether the situation is genuinely good or genuinely bad, it returns "
-           "'favourable' exactly 50% of the time and 'unfavourable' exactly 50% of the time, so its result is "
-           "statistically independent of the truth and carries no information.")
+IRR_NEW = ("The study behaves as follows: if the situation is genuinely good it returns 'favourable' 50% of the time "
+           "and 'unfavourable' 50% of the time; if it is genuinely bad it also returns 'favourable' 50% of the time "
+           "and 'unfavourable' 50% of the time.")
 r3v2 = []
 for r in load(R3):
     u = r["user"]

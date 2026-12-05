@@ -1,0 +1,47 @@
+{
+  "purpose": "smoke run to validate the evidence-selection runner/scorer and the revised R2_v2/R3_v2 schemas on the already-authorized gpt-6.1-sol, within the existing token balance. NOT the full cross-model matrix.",
+  "executed": false,
+  "note_zero_api_this_round": true,
+  "model": "gpt-6.1-sol",
+  "endpoint": "read",
+  "temperature": 0,
+  "max_output_tokens": 400,
+  "components": {
+    "A_evidence_selection_episode": {
+      "episodes": 1,
+      "model_calls": 2,
+      "worst_case_tokens": 2756,
+      "detail": {
+        "turn1_select": 862,
+        "turn2_answer_with_2_bodies": 1894,
+        "inputs": {
+          "model_view_tokens": 592,
+          "largest_body_tokens": 391,
+          "system_est": 120
+        }
+      }
+    },
+    "B_R2_v2_schema_check": {
+      "cells": 3,
+      "which": "F1_financing_commit x {cheap_perfect,expensive_perfect,cheap_irrelevant}, mode S, rep0",
+      "input_tokens_per_cell": 549,
+      "worst_case_tokens": 2847
+    },
+    "C_R3_v2_schema_check": {
+      "cells": 2,
+      "which": "F1_financing_commit x {perfect,irrelevant}, repr N, rep0",
+      "input_tokens_per_cell": 409,
+      "worst_case_tokens": 1618
+    }
+  },
+  "token_budget": {
+    "estimate_basis": "data: input tokens = chars/4 of the real prompts; output capped at max_output_tokens; x1.20 safety",
+    "total_model_calls": 7,
+    "worst_case_tokens_with_safety": 8665,
+    "live_balance": 12532,
+    "fits_in_balance": true,
+    "headroom_after": 3867,
+    "full_96x_matrix_note": "a single full 96-call matrix (~59,654 projected minimal / ~178,963 full per model) does NOT fit the balance; this smoke is deliberately tiny and DOES fit."
+  },
+  "authorization": "covered by the EXISTING gpt-6.1-sol token authorization (same model, within the already-authorized envelope); no USD authorization is invented as a precondition; no budget expansion and no new model. Not started this round (zero new API calls); run only on the user's go-ahead."
+}

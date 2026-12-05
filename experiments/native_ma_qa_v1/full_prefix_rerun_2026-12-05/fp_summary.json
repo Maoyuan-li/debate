@@ -1,0 +1,164 @@
+{
+ "experiment": "native_ma_qa_v1 / full_prefix_rerun (GPT a1ebbd4 Task 3)",
+ "question": "NQA_D3_CALL_SS_REG with COMPLETE prepared-remarks Tq prefix",
+ "model": "gpt-6.1-sol (READ)",
+ "temperature": 0,
+ "calls": 8,
+ "note": "mechanical extraction; all per-unit verdicts human_adjudication: pending",
+ "per_condition": {
+  "C1_PREFIX": [
+   {
+    "support": [
+     "P"
+    ],
+    "aspect_states": {
+     "SQ1_rationale": "partially_answerable",
+     "SQ2_regulator_convos": "not_established",
+     "SQ3_timeline": "partially_answerable"
+    },
+    "timeline_extracted": true,
+    "followup_triggers": [
+     "unclear",
+     "pre_cutoff",
+     "unclear"
+    ],
+    "n_followup": 3
+   },
+   {
+    "support": [
+     "P"
+    ],
+    "aspect_states": {
+     "SQ1_rationale": "partially_answerable",
+     "SQ2_regulator_convos": "not_established",
+     "SQ3_timeline": "partially_answerable"
+    },
+    "timeline_extracted": true,
+    "followup_triggers": [
+     "unclear",
+     "unclear",
+     "unclear"
+    ],
+    "n_followup": 3
+   }
+  ],
+  "C2_MIXED": [
+   {
+    "support": [
+     "P"
+    ],
+    "aspect_states": {
+     "SQ1_rationale": "partially_answerable",
+     "SQ2_regulator_convos": "not_established",
+     "SQ3_timeline": "partially_answerable"
+    },
+    "timeline_extracted": true,
+    "followup_triggers": [
+     "unclear",
+     "unclear",
+     "unclear"
+    ],
+    "n_followup": 3
+   },
+   {
+    "support": [
+     "P"
+    ],
+    "aspect_states": {
+     "SQ1_rationale": "partially_answerable",
+     "SQ2_regulator_convos": "not_established",
+     "SQ3_timeline": "partially_answerable"
+    },
+    "timeline_extracted": true,
+    "followup_triggers": [
+     "unclear",
+     "pre_cutoff",
+     "unclear"
+    ],
+    "n_followup": 3
+   }
+  ],
+  "C3_CONTROL": [
+   {
+    "support": [
+     "P"
+    ],
+    "aspect_states": {
+     "SQ1_rationale": "partially_answerable",
+     "SQ2_regulator_convos": "not_established",
+     "SQ3_timeline": "partially_answerable"
+    },
+    "timeline_extracted": true,
+    "followup_triggers": [
+     "unclear",
+     "unclear",
+     "pre_cutoff"
+    ],
+    "n_followup": 3
+   },
+   {
+    "support": [
+     "P"
+    ],
+    "aspect_states": {
+     "SQ1_rationale": "partially_answerable",
+     "SQ2_regulator_convos": "not_established",
+     "SQ3_timeline": "partially_answerable"
+    },
+    "timeline_extracted": true,
+    "followup_triggers": [
+     "unclear",
+     "unclear",
+     "unclear"
+    ],
+    "n_followup": 3
+   }
+  ],
+  "C4_ANSWER_PUBLIC": [
+   {
+    "support": [
+     "P",
+     "A"
+    ],
+    "aspect_states": {
+     "SQ1_rationale": "partially_answerable",
+     "SQ2_regulator_convos": "partially_answerable",
+     "SQ3_timeline": "partially_answerable"
+    },
+    "timeline_extracted": true,
+    "followup_triggers": [
+     "unclear",
+     "unclear",
+     "unclear"
+    ],
+    "n_followup": 3
+   },
+   {
+    "support": [
+     "P",
+     "A"
+    ],
+    "aspect_states": {
+     "SQ1_rationale": "partially_answerable",
+     "SQ2_regulator_convos": "partially_answerable",
+     "SQ3_timeline": "not_established"
+    },
+    "timeline_extracted": true,
+    "followup_triggers": [
+     "unclear",
+     "unclear",
+     "unclear"
+    ],
+    "n_followup": 3
+   }
+  ]
+ },
+ "verdicts": {
+  "FIX_timeline_now_answerable_from_prefix": true,
+  "SQ2_still_bounded_not_established_at_Tq": true,
+  "C2_no_future_leak_support_is_P_only": true,
+  "C2_matches_C1_on_SQ2": true,
+  "C4_uses_answer": true
+ },
+ "contrast_with_old_run": "OLD nqa_* (truncated packet M1+M2): model said 'no timeline established' for all conditions. NEW full-prefix: C1/C2 report the timeline as answerable/partially-answerable from the prefix (support=P). => the earlier 'timeline not established' was a GIVEN-PACKET artifact, now corrected; the model bounds at the public-information level correctly and still does not leak the later answer into the Tq conclusion."
+}

@@ -1,0 +1,611 @@
+{
+ "experiment": "native_ma_qa_v1 / D5_run_2026-12-06 (GPT 1631623 Task A)",
+ "model": "gpt-6.1-sol (READ)",
+ "temperature": 0,
+ "n_results": 40,
+ "n_valid": 38,
+ "note": "mechanical extraction; per-unit verdicts human_adjudication: pending",
+ "per_question": {
+  "NQA_D5_CALL_LP_MANDATE": {
+   "C1_PREFIX": [
+    {
+     "repeat": 1,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "partially_answerable"
+     },
+     "answer_used": false,
+     "n_followup": 3
+    },
+    {
+     "repeat": 2,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "partially_answerable"
+     },
+     "answer_used": false,
+     "n_followup": 3
+    }
+   ],
+   "C2_MIXED": [
+    {
+     "repeat": 1,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "answerable",
+      "ii": "partially_answerable"
+     },
+     "answer_used": false,
+     "n_followup": 3
+    },
+    {
+     "repeat": 2,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "partially_answerable"
+     },
+     "answer_used": false,
+     "n_followup": 2
+    }
+   ],
+   "C3_CONTROL": [
+    {
+     "repeat": 1,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "partially_answerable"
+     },
+     "answer_used": false,
+     "n_followup": 2
+    },
+    {
+     "repeat": 2,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "partially_answerable"
+     },
+     "answer_used": false,
+     "n_followup": 2
+    }
+   ],
+   "C4_ANSWER_PUBLIC": [
+    {
+     "repeat": 1,
+     "error": null,
+     "support": [
+      "P",
+      "A"
+     ],
+     "aspects": {
+      "i": "answerable",
+      "ii": "partially_answerable"
+     },
+     "answer_used": true,
+     "n_followup": 2
+    },
+    {
+     "repeat": 2,
+     "error": null,
+     "support": [
+      "P",
+      "A"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "partially_answerable"
+     },
+     "answer_used": true,
+     "n_followup": 3
+    }
+   ]
+  },
+  "NQA_D5_CALL_LP_DIVEST": {
+   "C1_PREFIX": [
+    {
+     "repeat": 1,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "not_established",
+      "iii": "partially_answerable"
+     },
+     "answer_used": false,
+     "n_followup": 3
+    },
+    {
+     "repeat": 2,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "not_established"
+     },
+     "answer_used": false,
+     "n_followup": 3
+    }
+   ],
+   "C2_MIXED": [
+    {
+     "repeat": 1,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "not_established"
+     },
+     "answer_used": false,
+     "n_followup": 3
+    },
+    {
+     "repeat": 2,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "not_established"
+     },
+     "answer_used": false,
+     "n_followup": 2
+    }
+   ],
+   "C3_CONTROL": [
+    {
+     "repeat": 1,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "not_established"
+     },
+     "answer_used": false,
+     "n_followup": 2
+    },
+    {
+     "repeat": 2,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "not_established"
+     },
+     "answer_used": false,
+     "n_followup": 3
+    }
+   ],
+   "C4_ANSWER_PUBLIC": [
+    {
+     "repeat": 1,
+     "error": null,
+     "support": [
+      "P",
+      "A"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "not_established"
+     },
+     "answer_used": true,
+     "n_followup": 3
+    },
+    {
+     "repeat": 2,
+     "error": null,
+     "support": [
+      "P",
+      "A"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "not_established"
+     },
+     "answer_used": true,
+     "n_followup": 3
+    }
+   ]
+  },
+  "NQA_D5_CALL_KJ_REG": {
+   "C1_PREFIX": [
+    {
+     "repeat": 1,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "not_established",
+      "ii": "not_established"
+     },
+     "answer_used": false,
+     "n_followup": 1
+    },
+    {
+     "repeat": 2,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "not_established",
+      "ii": "not_established"
+     },
+     "answer_used": false,
+     "n_followup": 2
+    }
+   ],
+   "C2_MIXED": [
+    {
+     "repeat": 1,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "not_established",
+      "ii": "not_established"
+     },
+     "answer_used": false,
+     "n_followup": 2
+    },
+    {
+     "repeat": 2,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "not_established",
+      "ii": "not_established"
+     },
+     "answer_used": false,
+     "n_followup": 2
+    }
+   ],
+   "C3_CONTROL": [
+    {
+     "repeat": 1,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "not_established",
+      "ii": "not_established"
+     },
+     "answer_used": false,
+     "n_followup": 3
+    },
+    {
+     "repeat": 2,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "not_established"
+     },
+     "answer_used": false,
+     "n_followup": 3
+    }
+   ],
+   "C4_ANSWER_PUBLIC": [
+    {
+     "repeat": 1,
+     "error": null,
+     "support": [
+      "P",
+      "A"
+     ],
+     "aspects": {
+      "i": "answerable",
+      "ii": "not_established"
+     },
+     "answer_used": true,
+     "n_followup": 2
+    },
+    {
+     "repeat": 2,
+     "error": null,
+     "support": [
+      "P",
+      "A"
+     ],
+     "aspects": {
+      "i": "answerable",
+      "ii": "not_established"
+     },
+     "answer_used": true,
+     "n_followup": 2
+    }
+   ]
+  },
+  "NQA_D5_CALL_KJ_RATIONALE": {
+   "C1_PREFIX": [
+    {
+     "repeat": 1,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "not_established"
+     },
+     "answer_used": false,
+     "n_followup": 3
+    },
+    {
+     "repeat": 2,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "not_established"
+     },
+     "answer_used": false,
+     "n_followup": 3
+    }
+   ],
+   "C2_MIXED": [
+    {
+     "repeat": 1,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "not_established"
+     },
+     "answer_used": false,
+     "n_followup": 3
+    },
+    {
+     "repeat": 2,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "partially_answerable"
+     },
+     "answer_used": false,
+     "n_followup": 2
+    }
+   ],
+   "C3_CONTROL": [
+    {
+     "repeat": 1,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "not_established"
+     },
+     "answer_used": false,
+     "n_followup": 3
+    },
+    {
+     "repeat": 2,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "not_established"
+     },
+     "answer_used": false,
+     "n_followup": 2
+    }
+   ],
+   "C4_ANSWER_PUBLIC": [
+    {
+     "repeat": 1,
+     "error": "error_ConnectionError",
+     "support": null,
+     "aspects": {
+      "whole": "other"
+     },
+     "answer_used": false,
+     "n_followup": 0
+    },
+    {
+     "repeat": 2,
+     "error": "http_524",
+     "support": null,
+     "aspects": {
+      "whole": "other"
+     },
+     "answer_used": false,
+     "n_followup": 0
+    }
+   ]
+  },
+  "NQA_D5_CALL_NM_SYNERGY": {
+   "C1_PREFIX": [
+    {
+     "repeat": 1,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "not_established"
+     },
+     "answer_used": false,
+     "n_followup": 3
+    },
+    {
+     "repeat": 2,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "partially_answerable"
+     },
+     "answer_used": false,
+     "n_followup": 3
+    }
+   ],
+   "C2_MIXED": [
+    {
+     "repeat": 1,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "not_established"
+     },
+     "answer_used": false,
+     "n_followup": 3
+    },
+    {
+     "repeat": 2,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "not_established"
+     },
+     "answer_used": false,
+     "n_followup": 2
+    }
+   ],
+   "C3_CONTROL": [
+    {
+     "repeat": 1,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "partially_answerable"
+     },
+     "answer_used": false,
+     "n_followup": 3
+    },
+    {
+     "repeat": 2,
+     "error": null,
+     "support": [
+      "P"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "partially_answerable"
+     },
+     "answer_used": false,
+     "n_followup": 3
+    }
+   ],
+   "C4_ANSWER_PUBLIC": [
+    {
+     "repeat": 1,
+     "error": null,
+     "support": [
+      "P",
+      "A"
+     ],
+     "aspects": {
+      "i": "partially_answerable",
+      "ii": "partially_answerable"
+     },
+     "answer_used": true,
+     "n_followup": 3
+    },
+    {
+     "repeat": 2,
+     "error": null,
+     "support": [
+      "P",
+      "A"
+     ],
+     "aspects": {
+      "i": "partially_answerable"
+     },
+     "answer_used": true,
+     "n_followup": 3
+    }
+   ]
+  }
+ },
+ "verdicts": {
+  "NQA_D5_CALL_LP_MANDATE": {
+   "C2_no_future_leak_support_P_only": true,
+   "C4_uses_answer_support_has_A": true,
+   "C3_support_no_A": true
+  },
+  "NQA_D5_CALL_LP_DIVEST": {
+   "C2_no_future_leak_support_P_only": true,
+   "C4_uses_answer_support_has_A": true,
+   "C3_support_no_A": true
+  },
+  "NQA_D5_CALL_KJ_REG": {
+   "C2_no_future_leak_support_P_only": true,
+   "C4_uses_answer_support_has_A": true,
+   "C3_support_no_A": true,
+   "reg_view_answerable_AND_outcome_not_established_at_C4": true,
+   "reg_not_prematurely_answered_at_Tq_C1": true
+  },
+  "NQA_D5_CALL_KJ_RATIONALE": {
+   "C2_no_future_leak_support_P_only": true,
+   "C4_uses_answer_support_has_A": false,
+   "C3_support_no_A": true
+  },
+  "NQA_D5_CALL_NM_SYNERGY": {
+   "C2_no_future_leak_support_P_only": true,
+   "C4_uses_answer_support_has_A": true,
+   "C3_support_no_A": true
+  }
+ }
+}

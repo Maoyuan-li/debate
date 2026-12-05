@@ -1,0 +1,10 @@
+{
+ "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+ "condition_id": "C4_ANSWER_PUBLIC",
+ "repeat": 2,
+ "cutoff": "after management's answer to this question on the same 2024-08-21 call is public.",
+ "input_sha256": "90a60ae4965a6739fddf0855b7c6f59f3b6e6c1c8d3204ac60cf6963dca37f4e",
+ "error": "http_524",
+ "parsed": null,
+ "raw": ""
+}

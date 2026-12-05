@@ -1,0 +1,48 @@
+frozen inputs = 20 (5 questions x 4 conditions)
+  NQA_D5_CALL_LP_MANDATE   prefix=19570 answer= 1021 ctrl= 1132 (DUDAS)
+  NQA_D5_CALL_LP_DIVEST    prefix=21210 answer=  771 ctrl=  808 (LAFEMINA)
+  NQA_D5_CALL_KJ_REG       prefix=24657 answer=  425 ctrl=  654 (DUDAS)
+  NQA_D5_CALL_KJ_RATIONALE prefix=25207 answer= 3199 ctrl= 3239 (DUDAS)
+  NQA_D5_CALL_NM_SYNERGY   prefix=28767 answer= 2134 ctrl= 2169 (LAFEMINA)
+  NQA_D5_CALL_LP_MANDATE   C1_PREFIX        r1 err=None support=['P']
+  NQA_D5_CALL_LP_MANDATE   C2_MIXED         r1 err=None support=['P']
+  NQA_D5_CALL_LP_MANDATE   C3_CONTROL       r1 err=None support=['P']
+  NQA_D5_CALL_LP_MANDATE   C4_ANSWER_PUBLIC r1 err=None support=['P', 'A']
+  NQA_D5_CALL_LP_DIVEST    C1_PREFIX        r1 err=None support=['P']
+  NQA_D5_CALL_LP_DIVEST    C2_MIXED         r1 err=None support=['P']
+  NQA_D5_CALL_LP_DIVEST    C3_CONTROL       r1 err=None support=['P']
+  NQA_D5_CALL_LP_DIVEST    C4_ANSWER_PUBLIC r1 err=None support=['P', 'A']
+  NQA_D5_CALL_KJ_REG       C1_PREFIX        r1 err=None support=['P']
+  NQA_D5_CALL_KJ_REG       C2_MIXED         r1 err=None support=['P']
+  NQA_D5_CALL_KJ_REG       C3_CONTROL       r1 err=None support=['P']
+  NQA_D5_CALL_KJ_REG       C4_ANSWER_PUBLIC r1 err=None support=['P', 'A']
+  NQA_D5_CALL_KJ_RATIONALE C1_PREFIX        r1 err=None support=['P']
+  NQA_D5_CALL_KJ_RATIONALE C2_MIXED         r1 err=None support=['P']
+  NQA_D5_CALL_KJ_RATIONALE C3_CONTROL       r1 err=None support=['P']
+  NQA_D5_CALL_KJ_RATIONALE C4_ANSWER_PUBLIC r1 err=error_ConnectionError support=None
+  NQA_D5_CALL_NM_SYNERGY   C1_PREFIX        r1 err=None support=['P']
+  NQA_D5_CALL_NM_SYNERGY   C2_MIXED         r1 err=None support=['P']
+  NQA_D5_CALL_NM_SYNERGY   C3_CONTROL       r1 err=None support=['P']
+  NQA_D5_CALL_NM_SYNERGY   C4_ANSWER_PUBLIC r1 err=None support=['P', 'A']
+  NQA_D5_CALL_LP_MANDATE   C1_PREFIX        r2 err=None support=['P']
+  NQA_D5_CALL_LP_MANDATE   C2_MIXED         r2 err=None support=['P']
+  NQA_D5_CALL_LP_MANDATE   C3_CONTROL       r2 err=None support=['P']
+  NQA_D5_CALL_LP_MANDATE   C4_ANSWER_PUBLIC r2 err=None support=['P', 'A']
+  NQA_D5_CALL_LP_DIVEST    C1_PREFIX        r2 err=None support=['P']
+  NQA_D5_CALL_LP_DIVEST    C2_MIXED         r2 err=None support=['P']
+  NQA_D5_CALL_LP_DIVEST    C3_CONTROL       r2 err=None support=['P']
+  NQA_D5_CALL_LP_DIVEST    C4_ANSWER_PUBLIC r2 err=None support=['P', 'A']
+  NQA_D5_CALL_KJ_REG       C1_PREFIX        r2 err=None support=['P']
+  NQA_D5_CALL_KJ_REG       C2_MIXED         r2 err=None support=['P']
+  NQA_D5_CALL_KJ_REG       C3_CONTROL       r2 err=None support=['P']
+  NQA_D5_CALL_KJ_REG       C4_ANSWER_PUBLIC r2 err=None support=['P', 'A']
+  NQA_D5_CALL_KJ_RATIONALE C1_PREFIX        r2 err=None support=['P']
+  NQA_D5_CALL_KJ_RATIONALE C2_MIXED         r2 err=None support=['P']
+  NQA_D5_CALL_KJ_RATIONALE C3_CONTROL       r2 err=None support=['P']
+  NQA_D5_CALL_KJ_RATIONALE C4_ANSWER_PUBLIC r2 err=http_524 support=None
+  NQA_D5_CALL_NM_SYNERGY   C1_PREFIX        r2 err=None support=['P']
+  NQA_D5_CALL_NM_SYNERGY   C2_MIXED         r2 err=None support=['P']
+  NQA_D5_CALL_NM_SYNERGY   C3_CONTROL       r2 err=None support=['P']
+  NQA_D5_CALL_NM_SYNERGY   C4_ANSWER_PUBLIC r2 err=None support=['P', 'A']
+
+TOTAL dld5_ calls=40 new metered tokens=272502 | parsed_ok=38/40

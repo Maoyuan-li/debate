@@ -1,0 +1,34 @@
+{
+ "experiment": "native_ma_qa_v1 / D5_task_matched_guidance_v2_2026-12-06 (GPT 4acac66)",
+ "baseline_ref": "a999ae47972d66d484de0fcc593ffbf189b7c6f5",
+ "protocol": "../D5_minimal_guidance_2026-12-06/task_parity.md",
+ "design": "task-matched guidance comparison; ONLY difference = H method hints; two groups do the identical common task (answer/support/limits/investigation_work/stop_reason)",
+ "questions": [
+  "NQA_D5_CALL_LP_MANDATE",
+  "NQA_D5_CALL_LP_DIVEST",
+  "NQA_D5_CALL_KJ_REG",
+  "NQA_D5_CALL_KJ_RATIONALE",
+  "NQA_D5_CALL_NM_SYNERGY"
+ ],
+ "conditions": [
+  "C1_PREFIX",
+  "C2_MIXED",
+  "C3_CONTROL",
+  "C4_ANSWER_PUBLIC"
+ ],
+ "repeats": 2,
+ "groups": [
+  "H",
+  "L"
+ ],
+ "n_frozen_inputs": 40,
+ "n_target_valid": 80,
+ "model": "gpt-6.1-sol",
+ "endpoint": "read",
+ "temperature": 0,
+ "max_tokens": "OMITTED (service limit; finish_reason recorded)",
+ "call_order_seed": 1337,
+ "same_cell_HL_adjacent": true,
+ "purpose_prefix": "dl5v2_",
+ "old_HL_status": "background only; different task; NOT reused as new H/L; not counted in the 80"
+}

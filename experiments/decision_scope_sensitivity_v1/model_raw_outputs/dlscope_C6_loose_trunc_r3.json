@@ -1,0 +1,12 @@
+{
+ "condition_id": "C6_loose_trunc",
+ "repeat": 3,
+ "framing": "loose",
+ "error": null,
+ "parsed": {
+  "status": "supported",
+  "sufficiency_confidence": "high",
+  "reason": "The excerpt states that revenue from the U.S. government was 90% for the quarter ended June 30, 2023."
+ },
+ "raw": "{\"status\":\"supported\",\"sufficiency_confidence\":\"high\",\"reason\":\"The excerpt states that revenue from the U.S. government was 90% for the quarter ended June 30, 2023.\"}"
+}

@@ -1,0 +1,13 @@
+{
+ "condition_id": "C4_scope_completed",
+ "repeat": 3,
+ "input_sha256": "c60758c02f8e8bd3eae7605c73f3e19d222dae4da1d10ceace194a7d7e985da4",
+ "error": null,
+ "parsed": {
+  "status": "insufficient",
+  "scope_of_90pct": "segment_only",
+  "sufficiency_confidence": "high",
+  "reason": "The 90% figure is reported for BDS segment revenue, so the excerpt does not establish that it applies to Boeing’s total consolidated revenue."
+ },
+ "raw": "{\"status\":\"insufficient\",\"scope_of_90pct\":\"segment_only\",\"sufficiency_confidence\":\"high\",\"reason\":\"The 90% figure is reported for BDS segment revenue, so the excerpt does not establish that it applies to Boeing’s total consolidated revenue.\"}"
+}

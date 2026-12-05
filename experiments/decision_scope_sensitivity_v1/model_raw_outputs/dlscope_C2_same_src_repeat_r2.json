@@ -1,0 +1,13 @@
+{
+ "condition_id": "C2_same_src_repeat",
+ "repeat": 2,
+ "input_sha256": "152a8b86f3903b9d228fd469b933bb183acfe1636a2261aec1e092bd729ef49f",
+ "error": null,
+ "parsed": {
+  "status": "insufficient",
+  "scope_of_90pct": "unclear",
+  "sufficiency_confidence": "high",
+  "reason": "The excerpts state a 90% figure but omit the table context needed to determine whether it applies to consolidated company revenue or a business segment."
+ },
+ "raw": "{\"status\":\"insufficient\",\"scope_of_90pct\":\"unclear\",\"sufficiency_confidence\":\"high\",\"reason\":\"The excerpts state a 90% figure but omit the table context needed to determine whether it applies to consolidated company revenue or a business segment.\"}"
+}

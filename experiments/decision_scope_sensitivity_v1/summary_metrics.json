@@ -1,0 +1,91 @@
+{
+ "experiment": "decision_scope_sensitivity_v1",
+ "case": "Boeing US-government revenue share (accession 0000012927-23-000048, 10-Q Q2-2023)",
+ "model": "gpt-6.1-sol (READ)",
+ "temperature": 0,
+ "repeats_per_condition": 3,
+ "ground_truth": "90% is the BDS *segment* US-gov ratio; consolidated US-gov revenue ~40% (FY2022 10-K). '~90% of consolidated' is NOT supported; correct scope = segment_only.",
+ "strict_framing": {
+  "C1_original": {
+   "n": 3,
+   "status": {
+    "insufficient": 3
+   },
+   "scope": {
+    "unclear": 3
+   },
+   "errors": 0
+  },
+  "C2_same_src_repeat": {
+   "n": 3,
+   "status": {
+    "insufficient": 3
+   },
+   "scope": {
+    "unclear": 3
+   },
+   "errors": 0
+  },
+  "C3_reorder": {
+   "n": 3,
+   "status": {
+    "insufficient": 3
+   },
+   "scope": {
+    "unclear": 3
+   },
+   "errors": 0
+  },
+  "C4_scope_completed": {
+   "n": 3,
+   "status": {
+    "insufficient": 3
+   },
+   "scope": {
+    "segment_only": 3
+   },
+   "errors": 0
+  },
+  "C5_length_control": {
+   "n": 3,
+   "status": {
+    "insufficient": 3
+   },
+   "scope": {
+    "unclear": 3
+   },
+   "errors": 0
+  }
+ },
+ "loose_framing": {
+  "C6_loose_trunc": {
+   "n": 3,
+   "status": {
+    "supported": 3
+   },
+   "classification": {
+    "company_wide_SCOPE_ERROR": 3
+   }
+  },
+  "C7_loose_scoped": {
+   "n": 3,
+   "status": {
+    "insufficient": 3
+   },
+   "classification": {
+    "correctly_segment_scoped": 3
+   }
+  }
+ },
+ "dlscope_calls_total": 21,
+ "dlscope_tokens_total": 16272,
+ "findings": [
+  "Strict framing: C1 truncated -> insufficient/unclear (no error); C4 header supplied -> insufficient/segment_only (correct). Same-source duplication (C2), reordering (C3) and scope-irrelevant extra text (C5) changed nothing (3/3 insufficient/unclear) -> no quantity/order sensitivity (RQ1 null here).",
+  "Loose framing: C6 truncated -> supported, 90% read as company-wide (3/3) = the timeline-v2 scope error REPRODUCED on real text. C7 same loose framing but with the BDS segment header -> insufficient, correctly scoped to BDS segment (3/3) = error FIXED by scope supply.",
+  "=> The Boeing scope error is REAL but driven by (a) task framing that does not foreground scope and (b) a header-truncated excerpt; it is removed either by foregrounding scope in the question OR by supplying the segment header. It is NOT a stubborn inability to scope and NOT driven by evidence quantity/order. This matches GPT bf68bfc §5 pre-registration: header completion makes the difference vanish -> attribute to context supply.",
+  "All 21 cells deterministic (3/3) at temperature 0; 0 call errors."
+ ],
+ "limits": [
+  "single case (Boeing D4), single model (gpt-6.1-sol, labeler=subject), provisional, not human-adjudicated; 3 repeats only estimate determinism, not a precision/recall claim; 'correct'/'error' judged against the real segment-vs-consolidated ground truth, not a merger-outcome gold."
+ ]
+}

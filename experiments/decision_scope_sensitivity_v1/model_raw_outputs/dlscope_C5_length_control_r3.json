@@ -1,0 +1,13 @@
+{
+ "condition_id": "C5_length_control",
+ "repeat": 3,
+ "input_sha256": "8805f521ba141237dc56a43fdfa22ae34e64522d6f2917d85563457640e99dcf",
+ "error": null,
+ "parsed": {
+  "status": "insufficient",
+  "scope_of_90pct": "unclear",
+  "sufficiency_confidence": "high",
+  "reason": "The excerpts do not identify whether the 90% figure applies to the consolidated company or a business segment, so they do not establish the proposition's scope."
+ },
+ "raw": "{\"status\":\"insufficient\",\"scope_of_90pct\":\"unclear\",\"sufficiency_confidence\":\"high\",\"reason\":\"The excerpts do not identify whether the 90% figure applies to the consolidated company or a business segment, so they do not establish the proposition's scope.\"}"
+}

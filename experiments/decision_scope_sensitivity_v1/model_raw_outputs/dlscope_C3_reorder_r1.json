@@ -1,0 +1,13 @@
+{
+ "condition_id": "C3_reorder",
+ "repeat": 1,
+ "input_sha256": "4a69d02104a0fe3b1fceef1b002f4390ce43426f260a8eb7fe2b8deaec229cfd",
+ "error": null,
+ "parsed": {
+  "status": "insufficient",
+  "scope_of_90pct": "unclear",
+  "sufficiency_confidence": "high",
+  "reason": "The excerpt reports a 90% figure but does not identify whether its denominator is consolidated company revenue or a business segment’s revenue."
+ },
+ "raw": "{\"status\":\"insufficient\",\"scope_of_90pct\":\"unclear\",\"sufficiency_confidence\":\"high\",\"reason\":\"The excerpt reports a 90% figure but does not identify whether its denominator is consolidated company revenue or a business segment’s revenue.\"}"
+}

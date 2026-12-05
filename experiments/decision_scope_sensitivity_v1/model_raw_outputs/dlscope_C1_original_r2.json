@@ -1,0 +1,13 @@
+{
+ "condition_id": "C1_original",
+ "repeat": 2,
+ "input_sha256": "623034e06c7f4b684b6efb392210cc4e844692921ad6be719fd0ea50e5f72753",
+ "error": null,
+ "parsed": {
+  "status": "insufficient",
+  "scope_of_90pct": "unclear",
+  "sufficiency_confidence": "high",
+  "reason": "The excerpt reports 90% for U.S. government revenue but does not identify whether it applies to consolidated revenue or a business segment."
+ },
+ "raw": "{\"status\":\"insufficient\",\"scope_of_90pct\":\"unclear\",\"sufficiency_confidence\":\"high\",\"reason\":\"The excerpt reports 90% for U.S. government revenue but does not identify whether it applies to consolidated revenue or a business segment.\"}"
+}

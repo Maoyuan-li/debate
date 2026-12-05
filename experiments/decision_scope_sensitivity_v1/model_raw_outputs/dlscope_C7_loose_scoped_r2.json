@@ -1,0 +1,12 @@
+{
+ "condition_id": "C7_loose_scoped",
+ "repeat": 2,
+ "framing": "loose",
+ "error": null,
+ "parsed": {
+  "status": "insufficient",
+  "sufficiency_confidence": "high",
+  "reason": "The excerpt reports that 90% of BDS segment revenue came from the U.S. government, not that 90% of Boeing’s total revenue did."
+ },
+ "raw": "{\"status\":\"insufficient\",\"sufficiency_confidence\":\"high\",\"reason\":\"The excerpt reports that 90% of BDS segment revenue came from the U.S. government, not that 90% of Boeing’s total revenue did.\"}"
+}

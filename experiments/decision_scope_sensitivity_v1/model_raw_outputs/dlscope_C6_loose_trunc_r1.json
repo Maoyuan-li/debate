@@ -1,0 +1,12 @@
+{
+ "condition_id": "C6_loose_trunc",
+ "repeat": 1,
+ "framing": "loose",
+ "error": null,
+ "parsed": {
+  "status": "supported",
+  "sufficiency_confidence": "high",
+  "reason": "The excerpt explicitly reports that revenue from the U.S. government was approximately 90%."
+ },
+ "raw": "{\"status\":\"supported\",\"sufficiency_confidence\":\"high\",\"reason\":\"The excerpt explicitly reports that revenue from the U.S. government was approximately 90%.\"}"
+}

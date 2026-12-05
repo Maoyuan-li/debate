@@ -1,0 +1,9 @@
+{
+  "purpose": "dltl2_D3_DFS_T2_auto_answer",
+  "frozen_version": "frozen_v2",
+  "request_sha256": "52df55d54a0a2ada57dba58dfee5934d874c2e25094897cf9b3585b19c4ea7ff",
+  "reserve_estimate": 3789,
+  "actual_tokens": 672,
+  "err": null,
+  "raw": "{\"status\":\"supported\",\"sufficiency_confidence\":\"high\",\"action\":\"advance_to_next_review\",\"reason\":\"The 10-Q filed on 2023-07-28 states that Discover offers customers credit card loans, establishing that it operated a consumer credit-card business immediately before the 2023-07-31 decision date.\"}"
+}

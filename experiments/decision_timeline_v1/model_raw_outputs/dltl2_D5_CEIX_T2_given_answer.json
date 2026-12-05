@@ -1,0 +1,9 @@
+{
+  "purpose": "dltl2_D5_CEIX_T2_given_answer",
+  "frozen_version": "frozen_v2",
+  "request_sha256": "8599a174e9569cd9ba6b9189907249472295dacd92c5959a6fd992c74e71cba9",
+  "reserve_estimate": 4583,
+  "actual_tokens": 5693,
+  "err": null,
+  "raw": "{\"status\":\"supported\",\"sufficiency_confidence\":\"high\",\"action\":\"advance_to_next_review\",\"reason\":\"CONSOL described itself as a leading, low-cost producer of high-quality bituminous coal in filings dated 2023-02-10 and 2023-05-02, both before the 2023-07-31 decision date.\"}"
+}

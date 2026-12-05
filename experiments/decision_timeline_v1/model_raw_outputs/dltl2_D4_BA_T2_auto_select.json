@@ -1,0 +1,9 @@
+{
+  "purpose": "dltl2_D4_BA_T2_auto_select",
+  "frozen_version": "frozen_v2",
+  "request_sha256": "cca1990107c64234852abb73c742fd6b173fa79b910a2d6d701bad4ccfb2257c",
+  "reserve_estimate": 2695,
+  "actual_tokens": 668,
+  "err": null,
+  "raw": "{\"select\":[\"Q2_2023_10Q:overview\"]}"
+}

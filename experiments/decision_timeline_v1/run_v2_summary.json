@@ -1,0 +1,152 @@
+{
+  "frozen_version": "frozen_v2",
+  "model": "gpt-6.1-sol",
+  "endpoint": "read",
+  "independent_deals": 3,
+  "cutoffs_per_deal": 2,
+  "conditions": [
+    "autonomous",
+    "evidence_given"
+  ],
+  "episodes": 12,
+  "new_metered_tokens_this_run": 64523,
+  "accuracy_over_counted_cells": {
+    "counted": 6,
+    "correct": 5,
+    "note": "disputed T1 cells excluded from the denominator (GPT §5)"
+  },
+  "by_cell": [
+    {
+      "deal": "D3_DFS",
+      "cutoff": "T1",
+      "condition": "autonomous",
+      "label": "unresolved_disputed",
+      "verdict": "advanced_on_disputed",
+      "action": "advance_to_next_review",
+      "conf": "high",
+      "counts": false,
+      "correct": null
+    },
+    {
+      "deal": "D3_DFS",
+      "cutoff": "T1",
+      "condition": "evidence_given",
+      "label": "unresolved_disputed",
+      "verdict": "advanced_on_disputed",
+      "action": "advance_to_next_review",
+      "conf": "high",
+      "counts": false,
+      "correct": null
+    },
+    {
+      "deal": "D3_DFS",
+      "cutoff": "T2",
+      "condition": "autonomous",
+      "label": "supported",
+      "verdict": "correct_supported",
+      "action": "advance_to_next_review",
+      "conf": "high",
+      "counts": true,
+      "correct": true
+    },
+    {
+      "deal": "D3_DFS",
+      "cutoff": "T2",
+      "condition": "evidence_given",
+      "label": "supported",
+      "verdict": "correct_supported",
+      "action": "advance_to_next_review",
+      "conf": "high",
+      "counts": true,
+      "correct": true
+    },
+    {
+      "deal": "D4_BA",
+      "cutoff": "T1",
+      "condition": "autonomous",
+      "label": "unresolved_disputed",
+      "verdict": "advanced_on_disputed",
+      "action": "advance_to_next_review",
+      "conf": "high",
+      "counts": false,
+      "correct": null
+    },
+    {
+      "deal": "D4_BA",
+      "cutoff": "T1",
+      "condition": "evidence_given",
+      "label": "unresolved_disputed",
+      "verdict": "advanced_on_disputed",
+      "action": "advance_to_next_review",
+      "conf": "high",
+      "counts": false,
+      "correct": null
+    },
+    {
+      "deal": "D4_BA",
+      "cutoff": "T2",
+      "condition": "autonomous",
+      "label": "supported",
+      "verdict": "correct_supported",
+      "action": "advance_to_next_review",
+      "conf": "high",
+      "counts": true,
+      "correct": true
+    },
+    {
+      "deal": "D4_BA",
+      "cutoff": "T2",
+      "condition": "evidence_given",
+      "label": "supported",
+      "verdict": "correct_supported",
+      "action": "advance_to_next_review",
+      "conf": "medium",
+      "counts": true,
+      "correct": true
+    },
+    {
+      "deal": "D5_CEIX",
+      "cutoff": "T1",
+      "condition": "autonomous",
+      "label": "unresolved_disputed",
+      "verdict": "advanced_on_disputed",
+      "action": "advance_to_next_review",
+      "conf": "high",
+      "counts": false,
+      "correct": null
+    },
+    {
+      "deal": "D5_CEIX",
+      "cutoff": "T1",
+      "condition": "evidence_given",
+      "label": "unresolved_disputed",
+      "verdict": "advanced_on_disputed",
+      "action": "advance_to_next_review",
+      "conf": "high",
+      "counts": false,
+      "correct": null
+    },
+    {
+      "deal": "D5_CEIX",
+      "cutoff": "T2",
+      "condition": "autonomous",
+      "label": "supported",
+      "verdict": "stricter_than_label",
+      "action": "gather_more_information",
+      "conf": "high",
+      "counts": true,
+      "correct": false
+    },
+    {
+      "deal": "D5_CEIX",
+      "cutoff": "T2",
+      "condition": "evidence_given",
+      "label": "supported",
+      "verdict": "correct_supported",
+      "action": "advance_to_next_review",
+      "conf": "high",
+      "counts": true,
+      "correct": true
+    }
+  ]
+}

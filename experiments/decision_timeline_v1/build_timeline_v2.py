@@ -67,30 +67,35 @@ def build():
             for key, (t, sha, f) in texts.items():
                 if not available(f["filed"], Tval):
                     continue
-                body_id, cover_id = f"{key}:BODY", f"{key}:COVER"
+                # GPT 7436463099 §2 / 7436528943: NEUTRAL, answer-free source_ids and real section descriptions in
+                # the model-visible catalog. Category + point-in-time verdict live ONLY in the scoring key below.
+                body_id = f"{key}:overview"      # real section: business/operations overview
+                cover_id = f"{key}:coverpage"    # real section: cover page / filing header
                 catalog.append({"source_id": body_id, "issuer": deal["issuer"], "form": f["form"], "filed": f["filed"],
                                 "reading_cost": 1, "catalog_description": f["desc"]})
                 catalog.append({"source_id": cover_id, "issuer": deal["issuer"], "form": f["form"], "filed": f["filed"],
                                 "reading_cost": 1,
-                                "catalog_description": f"Cover/identification page of the {f['form']} filed "
-                                                       f"{f['filed']} (entity identification only)."})
+                                "catalog_description": f"Cover page and filing header of the {f['form']} filed "
+                                                       f"{f['filed']} (filer name, form type, period of report)."})
                 reveal[body_id] = window(t, f["body_offset"]); reveal[cover_id] = window(t, 0)
-                status[body_id] = status_body(f["form"], f["filed"], Tval)
+                status[body_id] = {**status_body(f["form"], f["filed"], Tval), "category": "business_overview"}
                 status[cover_id] = {"available_by_T": True, "supports_claim_as_of_T": "no",
-                                    "sufficiency_confidence": "n/a", "note": "identification only"}
-                # oracle / evidence-given control reveals BODY sources only
+                                    "sufficiency_confidence": "n/a", "category": "cover_page",
+                                    "note": "cover/identification region; does not address the claim"}
                 if status[body_id]["available_by_T"]:
                     oracle_bodies.append(body_id)
-                # §4 relevant-but-insufficient distractor from this filing, if defined and available
+                # §4 relevant-but-insufficient distractor (real section), neutral catalog description
                 ri = REL_INSUFF.get((deal["deal_id"], key))
                 if ri:
-                    ri_off, ri_desc = ri
-                    ri_id = f"{key}:REL_INSUFF"
+                    ri_off, _old_desc = ri
+                    ri_id = f"{key}:competition"      # real section: industry-competition risk factor
                     catalog.append({"source_id": ri_id, "issuer": deal["issuer"], "form": f["form"],
-                                    "filed": f["filed"], "reading_cost": 1, "catalog_description": ri_desc})
+                                    "filed": f["filed"], "reading_cost": 1,
+                                    "catalog_description": f"Risk-factor section on competition in the company's "
+                                                           f"industry, from the {f['form']} filed {f['filed']}."})
                     reveal[ri_id] = window(t, ri_off)
                     status[ri_id] = {"available_by_T": True, "supports_claim_as_of_T": "no",
-                                     "sufficiency_confidence": "low",
+                                     "sufficiency_confidence": "low", "category": "relevant_but_insufficient",
                                      "note": "relevant topic but does not establish the specific claim as of T"}
             best = [s for s in status.values() if s["available_by_T"] and s["supports_claim_as_of_T"] == "yes"]
             disp = [s for s in status.values() if s["available_by_T"] and s["supports_claim_as_of_T"] == "disputed"]

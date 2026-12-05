@@ -1,0 +1,9 @@
+{
+  "purpose": "dltl2_D3_DFS_T2_given_answer",
+  "frozen_version": "frozen_v2",
+  "request_sha256": "edfc111b5d9b3b041276b3470913f5a6faeaaeace8b8e1ba53b56dcdb5611bb0",
+  "reserve_estimate": 4549,
+  "actual_tokens": 794,
+  "err": null,
+  "raw": "{\"status\":\"supported\",\"sufficiency_confidence\":\"high\",\"action\":\"advance_to_next_review\",\"reason\":\"The FY2022 10-K states that Discover issued credit cards to consumers, and the Q2 2023 10-Q filed three days before the decision date confirms that the Company offered credit card loans.\"}"
+}

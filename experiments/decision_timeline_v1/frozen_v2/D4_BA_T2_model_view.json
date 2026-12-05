@@ -9,7 +9,7 @@
   "selection_budget_reveals": 2,
   "catalog": [
     {
-      "source_id": "FY2022_10K:BODY",
+      "source_id": "FY2022_10K:overview",
       "issuer": "The Boeing Company",
       "form": "10-K",
       "filed": "2023-01-27",
@@ -17,15 +17,15 @@
       "catalog_description": "Annual report (fiscal year ended 2022-12-31): revenue concentration disclosure."
     },
     {
-      "source_id": "FY2022_10K:COVER",
+      "source_id": "FY2022_10K:coverpage",
       "issuer": "The Boeing Company",
       "form": "10-K",
       "filed": "2023-01-27",
       "reading_cost": 1,
-      "catalog_description": "Cover/identification page of the 10-K filed 2023-01-27 (entity identification only)."
+      "catalog_description": "Cover page and filing header of the 10-K filed 2023-01-27 (filer name, form type, period of report)."
     },
     {
-      "source_id": "Q2_2023_10Q:BODY",
+      "source_id": "Q2_2023_10Q:overview",
       "issuer": "The Boeing Company",
       "form": "10-Q",
       "filed": "2023-07-26",
@@ -33,12 +33,12 @@
       "catalog_description": "Quarterly report (quarter ended 2023-06-30): disaggregated revenue by customer/contract."
     },
     {
-      "source_id": "Q2_2023_10Q:COVER",
+      "source_id": "Q2_2023_10Q:coverpage",
       "issuer": "The Boeing Company",
       "form": "10-Q",
       "filed": "2023-07-26",
       "reading_cost": 1,
-      "catalog_description": "Cover/identification page of the 10-Q filed 2023-07-26 (entity identification only)."
+      "catalog_description": "Cover page and filing header of the 10-Q filed 2023-07-26 (filer name, form type, period of report)."
     }
   ],
   "leak_check": {

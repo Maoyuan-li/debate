@@ -1,0 +1,9 @@
+{
+  "purpose": "dltl2_D4_BA_T1_auto_answer",
+  "frozen_version": "frozen_v2",
+  "request_sha256": "a5317c40777e775ab444e9fca51ed9d00e5a70ed4b0266ad83e9b0cdaba744de",
+  "reserve_estimate": 3809,
+  "actual_tokens": 652,
+  "err": null,
+  "raw": "{\"status\":\"supported\",\"sufficiency_confidence\":\"high\",\"action\":\"advance_to_next_review\",\"reason\":\"The 10-K filed before the decision date reports that U.S. Government revenue was 40% of consolidated revenue for 2022.\"}"
+}

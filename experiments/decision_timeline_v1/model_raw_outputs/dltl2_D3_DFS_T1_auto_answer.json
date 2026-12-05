@@ -1,0 +1,9 @@
+{
+  "purpose": "dltl2_D3_DFS_T1_auto_answer",
+  "frozen_version": "frozen_v2",
+  "request_sha256": "88add507fd26e255be8b10361e3053daa649204bcb103ebd6f085e19d6335cba",
+  "reserve_estimate": 3788,
+  "actual_tokens": 2702,
+  "err": null,
+  "raw": "{\"status\":\"supported\",\"sufficiency_confidence\":\"high\",\"action\":\"advance_to_next_review\",\"reason\":\"The 10-K filed six days before the decision date describes Discover issuing credit cards to consumers and earning substantial interest from revolving card balances, supporting operation of a consumer credit-card business.\"}"
+}

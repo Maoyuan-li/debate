@@ -9,7 +9,7 @@
   "selection_budget_reveals": 2,
   "catalog": [
     {
-      "source_id": "FY2022_10K:BODY",
+      "source_id": "FY2022_10K:overview",
       "issuer": "Discover Financial Services",
       "form": "10-K",
       "filed": "2023-02-23",
@@ -17,20 +17,20 @@
       "catalog_description": "Annual report (fiscal year ended 2022-12-31): business overview and lending segments."
     },
     {
-      "source_id": "FY2022_10K:COVER",
+      "source_id": "FY2022_10K:coverpage",
       "issuer": "Discover Financial Services",
       "form": "10-K",
       "filed": "2023-02-23",
       "reading_cost": 1,
-      "catalog_description": "Cover/identification page of the 10-K filed 2023-02-23 (entity identification only)."
+      "catalog_description": "Cover page and filing header of the 10-K filed 2023-02-23 (filer name, form type, period of report)."
     },
     {
-      "source_id": "FY2022_10K:REL_INSUFF",
+      "source_id": "FY2022_10K:competition",
       "issuer": "Discover Financial Services",
       "form": "10-K",
       "filed": "2023-02-23",
       "reading_cost": 1,
-      "catalog_description": "Risk-factor discussion of competition in the payments industry (topical but does not establish ongoing operation)."
+      "catalog_description": "Risk-factor section on competition in the company's industry, from the 10-K filed 2023-02-23."
     }
   ],
   "leak_check": {

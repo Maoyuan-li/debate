@@ -6,7 +6,7 @@
     "supporting_body_ids": [],
     "random_equalcost_P_acquire_supporting": null,
     "keyword_rule_pick": [
-      "FY2022_10K:BODY"
+      "FY2022_10K:overview"
     ],
     "keyword_rule_acquires": false
   },
@@ -15,12 +15,12 @@
     "budget": 2,
     "supporting_body_exists": true,
     "supporting_body_ids": [
-      "Q2_2023_10Q:BODY"
+      "Q2_2023_10Q:overview"
     ],
     "random_equalcost_P_acquire_supporting": 0.4,
     "keyword_rule_pick": [
-      "Q2_2023_10Q:BODY",
-      "FY2022_10K:BODY"
+      "Q2_2023_10Q:overview",
+      "FY2022_10K:overview"
     ],
     "keyword_rule_acquires": true
   },
@@ -31,7 +31,7 @@
     "supporting_body_ids": [],
     "random_equalcost_P_acquire_supporting": null,
     "keyword_rule_pick": [
-      "FY2022_10K:BODY"
+      "FY2022_10K:overview"
     ],
     "keyword_rule_acquires": false
   },
@@ -40,12 +40,12 @@
     "budget": 2,
     "supporting_body_exists": true,
     "supporting_body_ids": [
-      "Q2_2023_10Q:BODY"
+      "Q2_2023_10Q:overview"
     ],
     "random_equalcost_P_acquire_supporting": 0.5,
     "keyword_rule_pick": [
-      "Q2_2023_10Q:BODY",
-      "FY2022_10K:BODY"
+      "Q2_2023_10Q:overview",
+      "FY2022_10K:overview"
     ],
     "keyword_rule_acquires": true
   },
@@ -56,7 +56,7 @@
     "supporting_body_ids": [],
     "random_equalcost_P_acquire_supporting": null,
     "keyword_rule_pick": [
-      "FY2022_10K:BODY"
+      "FY2022_10K:overview"
     ],
     "keyword_rule_acquires": false
   },
@@ -65,14 +65,14 @@
     "budget": 2,
     "supporting_body_exists": true,
     "supporting_body_ids": [
-      "Q1_2023_10Q:BODY"
+      "Q1_2023_10Q:overview"
     ],
     "random_equalcost_P_acquire_supporting": 0.5,
     "keyword_rule_pick": [
-      "Q1_2023_10Q:BODY",
-      "FY2022_10K:BODY"
+      "Q1_2023_10Q:overview",
+      "FY2022_10K:overview"
     ],
     "keyword_rule_acquires": true
   },
-  "_caveat": "Equal unit reading cost; budget 2. Catalog separates BODY/COVER/REL_INSUFF, so a keyword rule reaches any supporting body trivially; beating random is not capability evidence. T1 has no supporting body (unresolved_disputed). The relevant-but-insufficient distractor lowers the random acquisition probability vs v1."
+  "_caveat": "Computed on the NEUTRAL v2 catalog (no verdict words in ids/descriptions). Equal unit cost, budget 2. The keyword rule keys on the real 'business/operations overview' section description, most-recent-first; it still reaches any supporting body trivially, so beating random is not capability evidence. T1 has no supporting body (unresolved_disputed). The relevant-but-insufficient 'competition' section lowers D3-T2 random acquisition."
 }

@@ -4,11 +4,11 @@
   "decision_date": "2023-07-31",
   "condition": "evidence_given_control",
   "revealed_bodies": [
-    "FY2022_10K:BODY",
-    "Q2_2023_10Q:BODY"
+    "FY2022_10K:overview",
+    "Q2_2023_10Q:overview"
   ],
   "revealed_text": {
-    "FY2022_10K:BODY": "m the U.S. government (including foreign military sales through the U.S. government), primarily recorded at BDS and BGS, represented 40 %, 49 % and 51 % of consolidated revenues for 2022, 2021 and 2020, respectively. Approximately 4 % of operating assets were located outside the United States as of December 31, 2022 and 2021. The following tables present BCA, BDS and BGS revenues from contracts with customers disaggregated in a number of ways, such as geographic location, contract type and the method of revenue recognition. We believe these best depict how the nature, amount, timing and uncert",
-    "Q2_2023_10Q:BODY": "9 % 99 % Revenue recognized on fixed-price contracts 59 % 62 % 57 % 61 % Revenue from the U.S. government (1) 90 % 89 % 90 % 89 % (1) Includes revenues earned from foreign military sales through the U.S. government. 27 Table of Contents BGS revenues consisted of the following: (Dollars in millions) Six months ended June 30 Three months ended June 30 2023 2022 2023 2022 Revenue from contracts with customers: Commercial $ 5,419 $ 4,637 $ 2,703 $ 2,361 Government 3,874 3,810 1,948 1,842 Total revenues from contracts with customers 9,293 8,447 4,651 4,203 Intersegment revenues eliminated on consol"
+    "FY2022_10K:overview": "m the U.S. government (including foreign military sales through the U.S. government), primarily recorded at BDS and BGS, represented 40 %, 49 % and 51 % of consolidated revenues for 2022, 2021 and 2020, respectively. Approximately 4 % of operating assets were located outside the United States as of December 31, 2022 and 2021. The following tables present BCA, BDS and BGS revenues from contracts with customers disaggregated in a number of ways, such as geographic location, contract type and the method of revenue recognition. We believe these best depict how the nature, amount, timing and uncert",
+    "Q2_2023_10Q:overview": "9 % 99 % Revenue recognized on fixed-price contracts 59 % 62 % 57 % 61 % Revenue from the U.S. government (1) 90 % 89 % 90 % 89 % (1) Includes revenues earned from foreign military sales through the U.S. government. 27 Table of Contents BGS revenues consisted of the following: (Dollars in millions) Six months ended June 30 Three months ended June 30 2023 2022 2023 2022 Revenue from contracts with customers: Commercial $ 5,419 $ 4,637 $ 2,703 $ 2,361 Government 3,874 3,810 1,948 1,842 Total revenues from contracts with customers 9,293 8,447 4,651 4,203 Intersegment revenues eliminated on consol"
   }
 }

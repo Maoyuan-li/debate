@@ -1,0 +1,9 @@
+{
+  "purpose": "dltl2_D5_CEIX_T1_auto_select",
+  "frozen_version": "frozen_v2",
+  "request_sha256": "b25a1bb743ed16069cdda3d541eeb36e78a55be6396a5c9b696bae36fd8b534b",
+  "reserve_estimate": 2298,
+  "actual_tokens": 427,
+  "err": null,
+  "raw": "{\"select\":[\"FY2022_10K:overview\"]}"
+}

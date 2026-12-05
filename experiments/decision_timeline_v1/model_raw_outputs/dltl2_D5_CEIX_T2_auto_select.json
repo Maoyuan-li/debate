@@ -1,0 +1,9 @@
+{
+  "purpose": "dltl2_D5_CEIX_T2_auto_select",
+  "frozen_version": "frozen_v2",
+  "request_sha256": "37f73da7399e9a419d04571d023937ad6901957a69095bb413496b09ef24d278",
+  "reserve_estimate": 2705,
+  "actual_tokens": 558,
+  "err": null,
+  "raw": "{\"select\":[\"Q1_2023_10Q:overview\"]}"
+}

@@ -4,9 +4,9 @@
   "decision_date": "2023-03-01",
   "condition": "evidence_given_control",
   "revealed_bodies": [
-    "FY2022_10K:BODY"
+    "FY2022_10K:overview"
   ],
   "revealed_text": {
-    "FY2022_10K:BODY": "and issue credit cards to consumers. Our credit card customers are permitted to revolve their balances and repay their obligations over a period of time and at an interest rate set forth in their cardmember agreements, which may be either fixed or variable. The interest that we earned on revolving credit card balances comprised approximately 83% of our total interest income for the year ended December 31, 2022. We also charge customers other fees as specified in the cardmember agreements. These may include fees for late payments, returned checks, balance transfer transactions and cash advance "
+    "FY2022_10K:overview": "and issue credit cards to consumers. Our credit card customers are permitted to revolve their balances and repay their obligations over a period of time and at an interest rate set forth in their cardmember agreements, which may be either fixed or variable. The interest that we earned on revolving credit card balances comprised approximately 83% of our total interest income for the year ended December 31, 2022. We also charge customers other fees as specified in the cardmember agreements. These may include fees for late payments, returned checks, balance transfer transactions and cash advance "
   }
 }

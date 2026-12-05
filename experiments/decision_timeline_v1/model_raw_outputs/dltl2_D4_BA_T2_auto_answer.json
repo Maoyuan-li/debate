@@ -1,0 +1,9 @@
+{
+  "purpose": "dltl2_D4_BA_T2_auto_answer",
+  "frozen_version": "frozen_v2",
+  "request_sha256": "c6c8a2be8e93119abc545fa9f80ba8b45f276368e9384a6c30693b3a7cd7f37a",
+  "reserve_estimate": 3810,
+  "actual_tokens": 883,
+  "err": null,
+  "raw": "{\"status\":\"supported\",\"sufficiency_confidence\":\"high\",\"action\":\"advance_to_next_review\",\"reason\":\"The 10-Q filed on 2023-07-26 reports that 89%–90% of revenue came from the U.S. government for the relevant 2023 periods, including foreign military sales through the U.S. government.\"}"
+}

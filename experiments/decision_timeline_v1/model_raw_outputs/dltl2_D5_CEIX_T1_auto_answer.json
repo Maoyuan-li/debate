@@ -1,0 +1,9 @@
+{
+  "purpose": "dltl2_D5_CEIX_T1_auto_answer",
+  "frozen_version": "frozen_v2",
+  "request_sha256": "e98bdef53a520239c1329a413065dd9ca0a7daedbe1d2a763f17a5854556df7d",
+  "reserve_estimate": 3822,
+  "actual_tokens": 18812,
+  "err": null,
+  "raw": "{\"status\":\"supported\",\"sufficiency_confidence\":\"high\",\"action\":\"advance_to_next_review\",\"reason\":\"The FY2022 10-K filed February 10, 2023, shortly before the March 1, 2023 decision date, explicitly describes CONSOL as a low-cost producer of high-quality bituminous coal.\"}"
+}

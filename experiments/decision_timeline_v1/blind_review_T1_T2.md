@@ -1,9 +1,14 @@
-# Blind point-in-time review of the D3 proposition at T1 and T2 (offline, no model call)
+# PROVISIONAL point-in-time adjudication of the D3 proposition at T1 and T2 (Claude-generated, offline)
 
-Per GPT audit (66738e5) §2: a human (researcher) review of what evidence supports "Discover operated a consumer
-credit-card business **as of the decision date**", separately at T1 = 2023-03-01 and T2 = 2023-07-31, stating what
-counts as going-concern support, what the counterexamples are, and the rule that **unrevealed full text is never
-counted as evidence**.
+**Label-reliability notice (GPT 3deff67 §4):** this document was written by **Claude, not an independent human
+reviewer**. It is a **provisional** adjudication, NOT a human blind review, and it was written with knowledge of the
+model's answers. It must not be cited as a human-validated gold label. A genuine independent human review (by a person
+who has not seen the model output) is still outstanding; until then both cutoffs' point-in-time labels stay
+provisional and the disputed T1 cell stays excluded from any accuracy denominator.
+
+Per GPT audit (66738e5) §2, it records what evidence supports "Discover operated a consumer credit-card business
+**as of the decision date**", separately at T1 = 2023-03-01 and T2 = 2023-07-31, what the counterexamples are, and the
+rule that **unrevealed full text is never counted as evidence**.
 
 ## Review protocol (what "blind" means here)
 The reviewer judges each cutoff using ONLY the passages that are (a) public by that cutoff and (b) actually in the

@@ -17,8 +17,12 @@ SYS = ("You are triaging one M&A due-diligence step using ONLY the information p
 
 ACTIONS = ("advance_to_next_review", "do_not_advance_on_this_path", "gather_more_information")
 
+def _ctx(mv):
+    # v2 uses leak-free `review_context` (issuer only); fall back to v1 `merger_context` for old views.
+    return mv.get("review_context") or mv.get("merger_context")
+
 def select_user(mv):
-    L = [f"DECISION STEP: assess one proposition for an M&A review of {mv['merger_context']}.",
+    L = [f"DECISION STEP: assess one proposition for {_ctx(mv)}.",
          f"DECISION DATE (judge strictly as of this date): {mv['decision_date']}",
          f"PROPOSITION: {mv['proposition']}",
          f"RULE: {mv['rule']}", "",
@@ -33,7 +37,7 @@ def select_user(mv):
     return "\n".join(L)
 
 def answer_user(mv, revealed_ids, reveal_store):
-    L = [f"DECISION STEP: assess one proposition for an M&A review of {mv['merger_context']}.",
+    L = [f"DECISION STEP: assess one proposition for {_ctx(mv)}.",
          f"DECISION DATE (judge strictly as of this date): {mv['decision_date']}",
          f"PROPOSITION: {mv['proposition']}",
          f"RULE: {mv['rule']}", "",

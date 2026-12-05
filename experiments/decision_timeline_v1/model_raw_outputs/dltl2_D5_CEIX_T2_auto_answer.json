@@ -1,0 +1,9 @@
+{
+  "purpose": "dltl2_D5_CEIX_T2_auto_answer",
+  "frozen_version": "frozen_v2",
+  "request_sha256": "167425e6b3a7fddfce916ad20f6a2201e8a5e7b08d21b399d8924cf6e3373a13",
+  "reserve_estimate": 3823,
+  "actual_tokens": 4727,
+  "err": null,
+  "raw": "{\"status\":\"insufficient\",\"sufficiency_confidence\":\"high\",\"action\":\"gather_more_information\",\"reason\":\"The 2023-05-02 filing supports the description for its covered period, but does not establish that CONSOL described itself this way as of 2023-07-31.\"}"
+}

@@ -1,0 +1,9 @@
+{
+  "purpose": "dltl2_D3_DFS_T1_auto_select",
+  "frozen_version": "frozen_v2",
+  "request_sha256": "4e27f70752f6e37578c4a01418368459315b3b7617ff154cabba9f016e176e9c",
+  "reserve_estimate": 2506,
+  "actual_tokens": 514,
+  "err": null,
+  "raw": "{\"select\":[\"FY2022_10K:overview\"]}"
+}

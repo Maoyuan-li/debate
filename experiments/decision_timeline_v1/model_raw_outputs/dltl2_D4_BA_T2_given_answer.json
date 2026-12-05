@@ -1,0 +1,9 @@
+{
+  "purpose": "dltl2_D4_BA_T2_given_answer",
+  "frozen_version": "frozen_v2",
+  "request_sha256": "c105ab5235143ed222660c40c4cbb551e4c95bd8ec2b6d825e88f774901bf602",
+  "reserve_estimate": 4570,
+  "actual_tokens": 3324,
+  "err": null,
+  "raw": "{\"status\":\"supported\",\"sufficiency_confidence\":\"medium\",\"action\":\"advance_to_next_review\",\"reason\":\"The 2022 10-K reports U.S. government revenue at 40% of consolidated revenue, and the Q2 2023 10-Q reports 90% of BDS revenue from the U.S. government for periods through June 30, 2023.\"}"
+}

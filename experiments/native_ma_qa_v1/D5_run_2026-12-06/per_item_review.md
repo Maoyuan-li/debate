@@ -54,10 +54,10 @@
 | C2_MIXED | 2 | ['P'] | i:partially_answerable; ii:partially_answerable | N | As of the moment the question was asked, management had described the combination’s general rationale: CONSOL’s long-term industrial seaborne contracts would complement Arch’s high |
 | C3_CONTROL | 1 | ['P'] | i:partially_answerable; ii:not_established | N | Before this question, management had described the combination as bringing together complementary portfolios: CONSOL’s long-term industrial seaborne contracts with Arch’s higher-va |
 | C3_CONTROL | 2 | ['P'] | i:partially_answerable; ii:not_established | N | At the cutoff, Arch’s stated rationale was that the companies’ businesses and offerings complement one another: CONSOL’s long-term industrial seaborne contracts would be combined w |
-| C4_ANSWER_PUBLIC | 1 | ERR:error_ConnectionError | — | — | — |
-| C4_ANSWER_PUBLIC | 2 | ERR:http_524 | — | — | — |
+| C4_ANSWER_PUBLIC | 1 | ['P', 'A'] | i:answerable; ii:partially_answerable | Y | Established facts disclosed on the call were that Arch had reduced its Powder River Basin footprint, reclaimed approximately 85% of Coal Creek, funded the discounted Black Thunder  |
+| C4_ANSWER_PUBLIC | 2 | ['P', 'A'] | i:partially_answerable; ii:partially_answerable | Y | Arch management said the combination was a continuation of Arch's strategy, pursued since 2011, to reduce exposure to U.S. domestic thermal coal while maintaining and expanding its |
 
-**判定(机械,人工待裁决):** C2无泄漏(support仅P)=True; C4用答案=False; C3未用A=True.
+**判定(机械,人工待裁决):** C2无泄漏(support仅P)=True; C4用答案=True; C3未用A=True.
 
 ## NQA_D5_CALL_NM_SYNERGY
 | 条件 | rep | support | 分项状态 | 用A? | answer摘录 |

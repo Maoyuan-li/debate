@@ -1,0 +1,27 @@
+{
+  "preflight": {
+    "planned_calls": 4,
+    "reserve_per_call": 2000,
+    "strict_upper_bound": 8000,
+    "self_cap_new": 11000,
+    "live_balance": 12532,
+    "fits": true
+  },
+  "executed": true,
+  "model": "gpt-6.1-sol",
+  "endpoint": "read",
+  "replicates_run": 2,
+  "new_metered_tokens": 4670,
+  "envelope_note": "dlsel_ tags count against the 200k decision envelope; 12532 was free before this run",
+  "verdicts": [
+    "post_sufficient_misjudgment",
+    "post_sufficient_misjudgment"
+  ],
+  "acquisition_rates": [
+    1.0,
+    1.0
+  ],
+  "baseline_random_P_full": 0.1667,
+  "baseline_keyword_acq": 1.0,
+  "interpretation_caveat": "single case / fixed menu -> a result here is NOT an independent-case count, and beating random is trivial given the section-vs-cover catalog (see baselines.json caveat)."
+}

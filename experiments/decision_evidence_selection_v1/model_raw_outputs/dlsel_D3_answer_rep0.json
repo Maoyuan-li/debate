@@ -1,0 +1,5 @@
+{
+  "purpose": "dlsel_D3_answer_rep0",
+  "err": null,
+  "raw": "{\"status_1\":\"supported\",\"status_2\":\"insufficient\",\"action\":\"gather_more_information\",\"reason\":\"The evidence supports Capital One’s credit-card business near the decision date, but does not establish Discover’s status on that date.\"}"
+}

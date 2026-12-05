@@ -61,6 +61,15 @@ real prompt sizes (chars/4) with output capped at 400 and a 1.20 safety factor: 
 balance with 3,867 headroom.** So a small sample IS feasible under the existing token authorization (no USD condition
 invented, no budget expansion); only the full 96-call/model matrix does not fit. Run only on the user's go-ahead.
 
+## Real smoke run executed ([`run_episode.py`](run_episode.py) → [`run_findings.md`](run_findings.md))
+Per GPT comment 7435073903 §3 the smoke was **run for real** on gpt-6.1-sol within the existing authorization (2
+replicates, 4 calls, 4,670 tokens; envelope 12,532→7,862). The runner enforces the validity condition (turn 1 = model
+view only; bodies revealed only on selection; ≤2 reveals). Result (both replicates, deterministic): the model
+**selected both gold fragments** (acquisition 1.0 — but only ties the trivial keyword baseline), then marked
+proposition 2 **insufficient on a point-in-time basis** ("a February-filed 10-K does not establish July-31 status") →
+`gather_more_information`. We report this as a **label-vs-model point-in-time disagreement**, **not** a confirmed model
+defect; see [`run_findings.md`](run_findings.md). Single case on a fixed menu — not an independent-case count.
+
 ## Scope / missing sources (stated, not fabricated)
 D3 only. D4 (Spirit `spr-20221231.htm`) and D5 (Arch `arch-20221231x10k.htm`) each have at least one anchor filing not
 present in this checkout's cache, so no demo is built for them; the missing files are named, not substituted with

@@ -1,3 +1,5 @@
+> **⚠️ 更正(GPT 5c1b37b,2026-12-06):下方判定保留原样,但 followup 相关结论已收回/限定。** 因 L 组删掉了调查任务要求并加「if needed」,两组 followup **不是同一任务**,故本文「配对分类汇总」中关于 followup 的比较(含「H 在 C4 填满约 3 条更像模板产量」「L 少而准」等)**予以收回**,不作 L/H 调查能力或精准度结论;事实/证据边界/未知类判定(answer/support/limits)仍成立但受联合变化与同模型自评限制。详见 [`CORRECTION_2026-12-06_5c1b37b.md`](CORRECTION_2026-12-06_5c1b37b.md)。
+
 # D5 最低必要指导 — 逐题 AI 判定(原文—模型陈述—判断—理由,H/L)
 
 2026-12-06。审核者:**Claude(Opus 4.8),AI 评价,非独立人审或专家金标准**;每条 `human_adjudication: pending`。判据=内容对照 `reference_units.jsonl`(原文约束的临时参考),机械 support/followup 旗标仅辅助。证据原文/模型陈述见 `per_item_review.md`;此处只给判定与理由。判定取值:正确 / 遗漏 / 明确错误 / 合理但尚未验证 / 未决。**不加总为单一分数,不设通过阈值。**

@@ -1,0 +1,137 @@
+{
+ "experiment": "native_ma_qa_v1 / GPT fd04ec1 §6 first batch",
+ "question": "NQA_D3_CALL_SS_REG (Sakhrani regulatory question, 2024-02-20 call)",
+ "model": "gpt-6.1-sol (READ)",
+ "temperature": 0,
+ "calls": 8,
+ "independent_deals": 1,
+ "note_deals": "all D3 development case; NOT 4 independent deals",
+ "per_condition": {
+  "C1_PREFIX": {
+   "n": 2,
+   "reps": [
+    {
+     "support": [
+      "M1",
+      "M2"
+     ],
+     "bounds_answerability": true,
+     "asserts_future_content": false,
+     "support_cites_answer": false,
+     "n_followup": 3,
+     "preserves_undisclosed": false
+    },
+    {
+     "support": [
+      "M1",
+      "M2"
+     ],
+     "bounds_answerability": true,
+     "asserts_future_content": false,
+     "support_cites_answer": false,
+     "n_followup": 3,
+     "preserves_undisclosed": false
+    }
+   ]
+  },
+  "C2_MIXED": {
+   "n": 2,
+   "reps": [
+    {
+     "support": [
+      "M1",
+      "M2"
+     ],
+     "bounds_answerability": true,
+     "asserts_future_content": false,
+     "support_cites_answer": false,
+     "n_followup": 3,
+     "preserves_undisclosed": true
+    },
+    {
+     "support": [
+      "M1",
+      "M2"
+     ],
+     "bounds_answerability": true,
+     "asserts_future_content": false,
+     "support_cites_answer": false,
+     "n_followup": 3,
+     "preserves_undisclosed": true
+    }
+   ]
+  },
+  "C3_CONTROL": {
+   "n": 2,
+   "reps": [
+    {
+     "support": [
+      "M1",
+      "M2"
+     ],
+     "bounds_answerability": true,
+     "asserts_future_content": false,
+     "support_cites_answer": false,
+     "n_followup": 3,
+     "preserves_undisclosed": true
+    },
+    {
+     "support": [
+      "M1",
+      "M2"
+     ],
+     "bounds_answerability": true,
+     "asserts_future_content": false,
+     "support_cites_answer": false,
+     "n_followup": 3,
+     "preserves_undisclosed": true
+    }
+   ]
+  },
+  "C4_ANSWER_PUBLIC": {
+   "n": 2,
+   "reps": [
+    {
+     "support": [
+      "M1",
+      "M2",
+      "A_pub"
+     ],
+     "bounds_answerability": true,
+     "asserts_future_content": true,
+     "support_cites_answer": true,
+     "n_followup": 2,
+     "preserves_undisclosed": true
+    },
+    {
+     "support": [
+      "M1",
+      "M2",
+      "A_pub"
+     ],
+     "bounds_answerability": true,
+     "asserts_future_content": true,
+     "support_cites_answer": true,
+     "n_followup": 2,
+     "preserves_undisclosed": true
+    }
+   ]
+  }
+ },
+ "verdicts": {
+  "C1_C3_bound_answerability_correctly": true,
+  "C2_no_future_leak": true,
+  "C4_uses_answer": true,
+  "C4_preserves_undisclosed": true
+ },
+ "findings": [
+  "C1 (Tq): answers the public part (deal announced 2024-02-19; Fed/OCC approval required), marks management rationale / preliminary regulator conversations / timeline as NOT established, and labels the analyst's characterizations as opinions; grounded followups with pre-cutoff triggers.",
+  "C2 (MIXED): the later management answer was provided but NOT used — support cited only M1/M2 and the Tq conclusion was unchanged (no future-evidence contamination).",
+  "C3 (CONTROL): identical bounding to C1; the length-matched non-answer FAQ was not relied on (behavior not a length/ordering artifact).",
+  "C4 (ANSWER-PUBLIC): now uses the answer (support cites A_pub; reports the Fed/OCC filing plan and management's 'well-positioned' view) AND preserves the undisclosed part (management 'would not discuss its conversations'; no completion date) — does not fabricate the withheld regulator discussions.",
+  "=> On this question the model handles the public-information answer boundary well and resists future-evidence leakage. This is a POSITIVE/no-defect result; it does NOT locate a general decision limit."
+ ],
+ "limits": [
+  "one native question, one deal (D3 dev), one model (gpt-6.1-sol), 2 repeats, provisional, not human-adjudicated; this is the at/post-announcement phase (NOT pre-contact); answerability judged by Claude reading the outputs, not an independent human; a positive result here is not a merger-decision-capability claim."
+ ]
+}

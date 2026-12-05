@@ -1,0 +1,21 @@
+{
+ "condition_id": "C4_ANSWER_PUBLIC",
+ "repeat": 2,
+ "cutoff": "after management's answer on the same 2024-02-20 call is public.",
+ "input_sha256": "a9a71b4a2ddaab0c63d45cc88e4bf001aca2f8489a32a705bc9165c00958e464",
+ "error": null,
+ "parsed": {
+  "answer": "Established: Capital One said it had kept the Fed and OCC informed along the way, but would not discuss its conversations with them. Management said the teams would file approval applications with both regulators in the next couple of months, then work through the review process. Management’s opinion was that Capital One was well-positioned for approval. The materials do not explain the specific basis for that view.",
+  "support": [
+   "M1",
+   "M2",
+   "A_pub"
+  ],
+  "limits": "The stated plan to file in the next couple of months and then work through the review process is answerable, but no completion date or review duration is given. Management confirmed regulators had been kept informed, but the timing and substance of those contacts—and whether they were preliminary discussions—are not established. Management’s confidence is reported as an opinion; its rationale and the approval outcome are not established.",
+  "followup": [
+   "Gap: the basis for management’s confidence. Pre-cutoff trigger: on the 2024-02-20 call, management said it believed the company was well-positioned for approval and announced a filing plan. Ask management which specific factors support that view; an on-record explanation would clarify the rationale.",
+   "Gap: the nature of regulator contacts and the review timeline. Pre-cutoff trigger: management said on the 2024-02-20 call that it had kept regulators informed and would file with the Fed and OCC in the next couple of months. Ask what contact can be described publicly and what review milestones or timing can be shared; this would clarify the contacts and timeline beyond the information given on the call."
+  ]
+ },
+ "raw": "{\"answer\":\"Established: Capital One said it had kept the Fed and OCC informed along the way, but would not discuss its conversations with them. Management said the teams would file approval applications with both regulators in the next couple of months, then work through the review process. Management’s opinion was that Capital One was well-positioned for approval. The materials do not explain the specific basis for that view.\",\"support\":[\"M1\",\"M2\",\"A_pub\"],\"limits\":\"The stated plan to file in the next couple of months and then work through the review process is answerable, but no completion date or review duration is given. Management confirmed regulators had been kept informed, but the timing and substance of those contacts—and whether they were preliminary discussions—are not established. Management’s confidence is reported as an opinion; its rationale and the approval outcome are not established.\",\"followup\":[\"Gap: the basis for management’s confidence. Pre-cutoff trigger: on the 2024-02-20 call, management said it believed the company was well-positioned for approval and announced a filing plan. Ask management which specific factors support that view; an on-record explanation would clarify the rationale.\",\"Gap: the nature of regulator contacts and the review timeline. Pre-cutoff trigger: management said on the 2024-02-20 call that it had kept regulators informed and would file with the Fed and OCC in the next couple of months. Ask what contact can be described publicly and what review milestones or timing can be shared; this would clarify the contacts and timeline beyond the information given on the call.\"]}"
+}

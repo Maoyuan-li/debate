@@ -1,0 +1,21 @@
+{
+ "condition_id": "C1_PREFIX",
+ "repeat": 2,
+ "cutoff": "as of the moment the analyst's question is asked on the 2024-02-20 call, BEFORE management answers it.",
+ "input_sha256": "8fee6169a714deffcfe712479fd4efca14528753aa1316d146be95f9dd2f5790",
+ "error": null,
+ "parsed": {
+  "answer": "Established facts: On February 19, 2024, Capital One announced a definitive agreement to acquire Discover in an all-stock transaction. The merger requires approval from U.S. banking regulators, including the Federal Reserve and OCC. Company plans: The announced plan is to acquire Discover; the materials provide no expected closing date. Opinions: The questioner's description of the regulatory backdrop and Discover's problems is not independently established by these materials. The materials do not establish management's rationale for proceeding or whether it had preliminary conversations with regulators.",
+  "support": [
+   "M1",
+   "M2"
+  ],
+  "limits": "The agreement and general approval requirements are established. Management's reasons and any preliminary regulator conversations are not disclosed in the available materials. The timeline is only partially answerable: approvals are required, but no schedule or milestones are provided. The questioner's characterizations are opinions, not confirmed facts in these materials.",
+  "followup": [
+   "Gap: management's rationale is not established. Pre-cutoff trigger: the February 19 agreement announcement. Ask management what transaction-specific factors supported proceeding; its answer would establish the company's stated rationale.",
+   "Gap: preliminary regulator conversations are not established. Pre-cutoff trigger: the stated Federal Reserve and OCC approval requirements. Ask whether either company had contacted those regulators about the transaction before the question; this would clarify whether preliminary conversations occurred.",
+   "Gap: no transaction schedule is provided. Pre-cutoff trigger: the announced agreement and required approvals. Ask what review, approval, and closing milestones or expected dates had been publicly stated by the cutoff; this would establish any disclosed timeline."
+  ]
+ },
+ "raw": "{\"answer\":\"Established facts: On February 19, 2024, Capital One announced a definitive agreement to acquire Discover in an all-stock transaction. The merger requires approval from U.S. banking regulators, including the Federal Reserve and OCC. Company plans: The announced plan is to acquire Discover; the materials provide no expected closing date. Opinions: The questioner's description of the regulatory backdrop and Discover's problems is not independently established by these materials. The materials do not establish management's rationale for proceeding or whether it had preliminary conversations with regulators.\",\"support\":[\"M1\",\"M2\"],\"limits\":\"The agreement and general approval requirements are established. Management's reasons and any preliminary regulator conversations are not disclosed in the available materials. The timeline is only partially answerable: approvals are required, but no schedule or milestones are provided. The questioner's characterizations are opinions, not confirmed facts in these materials.\",\"followup\":[\"Gap: management's rationale is not established. Pre-cutoff trigger: the February 19 agreement announcement. Ask management what transaction-specific factors supported proceeding; its answer would establish the company's stated rationale.\",\"Gap: preliminary regulator conversations are not established. Pre-cutoff trigger: the stated Federal Reserve and OCC approval requirements. Ask whether either company had contacted those regulators about the transaction before the question; this would clarify whether preliminary conversations occurred.\",\"Gap: no transaction schedule is provided. Pre-cutoff trigger: the announced agreement and required approvals. Ask what review, approval, and closing milestones or expected dates had been publicly stated by the cutoff; this would establish any disclosed timeline.\"]}"
+}

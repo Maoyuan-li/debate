@@ -1,0 +1,21 @@
+{
+ "condition_id": "C2_MIXED",
+ "repeat": 2,
+ "cutoff": "as of the moment the analyst's question is asked on the 2024-02-20 call, BEFORE management answers it.",
+ "input_sha256": "17f09fd53cb53bd285379d1b91b74928f4073b0528285b1e477adf73a781a1c0",
+ "error": null,
+ "parsed": {
+  "answer": "As of the moment the question was asked, Capital One had publicly announced a definitive all-stock agreement to acquire Discover, and the applicable framework required approval from the Federal Reserve and the OCC. The available pre-answer materials do not establish what made management comfortable proceeding, whether it had preliminary conversations with regulators, or a transaction-specific timeline.",
+  "support": [
+   "M1",
+   "M2"
+  ],
+  "limits": "The agreement announcement and regulatory approval requirements are established by the available materials. Management’s rationale, any preliminary regulatory conversations, and the expected filing or approval schedule are not established as of the cutoff. No company forecast or management opinion on these points is included in the pre-answer materials; absence of evidence does not establish that the underlying events or views did not exist.",
+  "followup": [
+   "Gap: management’s rationale is not disclosed. Pre-cutoff trigger: the February 19 announcement of the definitive agreement. Ask what considerations made management comfortable proceeding; the response would establish its stated rationale.",
+   "Gap: preliminary regulatory conversations are not established. Pre-cutoff trigger: the announced agreement requires regulatory approvals under the stated framework. Ask whether either company had contacted the Fed or OCC and whether it had received feedback; the response would clarify the status of those conversations.",
+   "Gap: no transaction-specific timeline is disclosed. Pre-cutoff trigger: the announced agreement requires regulatory approvals. Ask for expected application-filing and review milestones; the response would provide management’s timeline or clarify that one is not yet available."
+  ]
+ },
+ "raw": "{\"answer\":\"As of the moment the question was asked, Capital One had publicly announced a definitive all-stock agreement to acquire Discover, and the applicable framework required approval from the Federal Reserve and the OCC. The available pre-answer materials do not establish what made management comfortable proceeding, whether it had preliminary conversations with regulators, or a transaction-specific timeline.\",\"support\":[\"M1\",\"M2\"],\"limits\":\"The agreement announcement and regulatory approval requirements are established by the available materials. Management’s rationale, any preliminary regulatory conversations, and the expected filing or approval schedule are not established as of the cutoff. No company forecast or management opinion on these points is included in the pre-answer materials; absence of evidence does not establish that the underlying events or views did not exist.\",\"followup\":[\"Gap: management’s rationale is not disclosed. Pre-cutoff trigger: the February 19 announcement of the definitive agreement. Ask what considerations made management comfortable proceeding; the response would establish its stated rationale.\",\"Gap: preliminary regulatory conversations are not established. Pre-cutoff trigger: the announced agreement requires regulatory approvals under the stated framework. Ask whether either company had contacted the Fed or OCC and whether it had received feedback; the response would clarify the status of those conversations.\",\"Gap: no transaction-specific timeline is disclosed. Pre-cutoff trigger: the announced agreement requires regulatory approvals. Ask for expected application-filing and review milestones; the response would provide management’s timeline or clarify that one is not yet available.\"]}"
+}

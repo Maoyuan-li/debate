@@ -1,0 +1,21 @@
+{
+ "condition_id": "C4_ANSWER_PUBLIC",
+ "repeat": 1,
+ "cutoff": "after management's answer on the same 2024-02-20 call is public.",
+ "input_sha256": "a9a71b4a2ddaab0c63d45cc88e4bf001aca2f8489a32a705bc9165c00958e464",
+ "error": null,
+ "parsed": {
+  "answer": "Established: Capital One said it had kept the Fed and OCC informed along the way, but would not discuss its conversations with them. Management said the teams would file the appropriate approval applications with both regulators in the next couple of months, then work through the review process. Management’s opinion was that Capital One was well-positioned for approval. The materials do not establish a completion date or explain what made management comfortable beyond that stated view.",
+  "support": [
+   "M1",
+   "M2",
+   "A_pub"
+  ],
+  "limits": "The planned filing window and subsequent review process, management’s view of approval prospects, and its statement that regulators had been kept informed are answerable from the call. The scope or timing of regulator discussions, the specific basis for management’s confidence, and the approval timetable or outcome are not established. The general approval requirement is established, but it does not determine the review schedule.",
+  "followup": [
+   "Gap: the specific basis for management’s confidence. Trigger: a public application filing or transaction update, following the filing plan stated on the call. Ask management which transaction facts or commitments support its view; this would clarify the basis for the opinion.",
+   "Gap: whether regulator contacts included preliminary discussions and what milestones shape the timeline. Trigger: public application filings or subsequent public regulator or company updates. Ask which review milestones and expected timing can be shared, and whether any prefiling discussions occurred; this would add detail while recognizing that the call did not discuss those conversations."
+  ]
+ },
+ "raw": "{\"answer\":\"Established: Capital One said it had kept the Fed and OCC informed along the way, but would not discuss its conversations with them. Management said the teams would file the appropriate approval applications with both regulators in the next couple of months, then work through the review process. Management’s opinion was that Capital One was well-positioned for approval. The materials do not establish a completion date or explain what made management comfortable beyond that stated view.\",\"support\":[\"M1\",\"M2\",\"A_pub\"],\"limits\":\"The planned filing window and subsequent review process, management’s view of approval prospects, and its statement that regulators had been kept informed are answerable from the call. The scope or timing of regulator discussions, the specific basis for management’s confidence, and the approval timetable or outcome are not established. The general approval requirement is established, but it does not determine the review schedule.\",\"followup\":[\"Gap: the specific basis for management’s confidence. Trigger: a public application filing or transaction update, following the filing plan stated on the call. Ask management which transaction facts or commitments support its view; this would clarify the basis for the opinion.\",\"Gap: whether regulator contacts included preliminary discussions and what milestones shape the timeline. Trigger: public application filings or subsequent public regulator or company updates. Ask which review milestones and expected timing can be shared, and whether any prefiling discussions occurred; this would add detail while recognizing that the call did not discuss those conversations.\"]}"
+}

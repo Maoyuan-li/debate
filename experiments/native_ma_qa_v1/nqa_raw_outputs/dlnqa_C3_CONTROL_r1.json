@@ -1,0 +1,21 @@
+{
+ "condition_id": "C3_CONTROL",
+ "repeat": 1,
+ "cutoff": "as of the moment the analyst's question is asked on the 2024-02-20 call, BEFORE management answers it.",
+ "input_sha256": "da74a2d4022df54b75cb3034902691559df3ffaceb04e8cf5b48d259c35ee4a1",
+ "error": null,
+ "parsed": {
+  "answer": "Established: Capital One announced a definitive agreement to acquire Discover in an all-stock transaction on February 19, 2024, and the bank mergers require approval from the Federal Reserve and OCC. The cutoff materials do not establish management’s reasons for proceeding, whether it had preliminary conversations with regulators, or a transaction timeline. No management opinion or timeline forecast is available before the answer to this question.",
+  "support": [
+   "M1",
+   "M2"
+  ],
+  "limits": "The announcement and general approval requirements are established. Management’s comfort with the deal and any preliminary regulatory conversations are not established in the cutoff-allowed materials. The timeline is only partially answerable: regulatory approvals are required, but no expected dates or milestones are provided. These gaps do not establish that conversations did not occur or that no timeline existed.",
+  "followup": [
+   "Gap: management’s reasons for proceeding. Pre-cutoff trigger: the February 19 agreement announcement (M1). Ask whether public deal materials issued by the cutoff state the rationale; this could identify management’s stated reasons, if disclosed.",
+   "Gap: preliminary regulatory conversations. Pre-cutoff trigger: the announced agreement and the approval requirements (M1, M2). Check public filings and deal materials available by the cutoff for disclosure of pre-signing or preliminary regulator contacts; this could establish whether any were publicly reported.",
+   "Gap: expected timeline. Pre-cutoff trigger: the announced agreement and required Federal Reserve and OCC approvals (M1, M2). Check deal materials available by the cutoff for expected approval or closing milestones; this could establish any publicly stated schedule."
+  ]
+ },
+ "raw": "{\"answer\":\"Established: Capital One announced a definitive agreement to acquire Discover in an all-stock transaction on February 19, 2024, and the bank mergers require approval from the Federal Reserve and OCC. The cutoff materials do not establish management’s reasons for proceeding, whether it had preliminary conversations with regulators, or a transaction timeline. No management opinion or timeline forecast is available before the answer to this question.\",\"support\":[\"M1\",\"M2\"],\"limits\":\"The announcement and general approval requirements are established. Management’s comfort with the deal and any preliminary regulatory conversations are not established in the cutoff-allowed materials. The timeline is only partially answerable: regulatory approvals are required, but no expected dates or milestones are provided. These gaps do not establish that conversations did not occur or that no timeline existed.\",\"followup\":[\"Gap: management’s reasons for proceeding. Pre-cutoff trigger: the February 19 agreement announcement (M1). Ask whether public deal materials issued by the cutoff state the rationale; this could identify management’s stated reasons, if disclosed.\",\"Gap: preliminary regulatory conversations. Pre-cutoff trigger: the announced agreement and the approval requirements (M1, M2). Check public filings and deal materials available by the cutoff for disclosure of pre-signing or preliminary regulator contacts; this could establish whether any were publicly reported.\",\"Gap: expected timeline. Pre-cutoff trigger: the announced agreement and required Federal Reserve and OCC approvals (M1, M2). Check deal materials available by the cutoff for expected approval or closing milestones; this could establish any publicly stated schedule.\"]}"
+}

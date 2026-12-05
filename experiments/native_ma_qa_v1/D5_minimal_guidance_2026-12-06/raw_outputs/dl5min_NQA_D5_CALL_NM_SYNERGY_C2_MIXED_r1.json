@@ -1,0 +1,31 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_NM_SYNERGY",
+ "condition_id": "C2_MIXED",
+ "repeat": 1,
+ "cutoff": "the moment this analyst's question is asked on the 2024-08-21 call, BEFORE management answers it.",
+ "input_sha256": "08b09c514e8a149a79c50fb777c9e49547bc0566afb6c1eace3674c00cb131de",
+ "parent_input_sha256": "5dac5c9ad451cf44ebb93a0fb7aaee7f8e9743700c12da547a6266f8ab512973",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6557,
+  "completion_tokens": 797,
+  "total_tokens": 7354,
+  "completion_tokens_details": {
+   "reasoning_tokens": 575
+  }
+ },
+ "parsed": {
+  "answer": "As of the cutoff, management had forecast $110–$140 million in annual synergies within 6–18 months after closing, with approximately one-third expected from better use of port capacity, product blending, and related opportunities. It had also described the combined company as having about 25 million tonnes per annum of export capacity, including interests in two Eastern Seaboard marine terminals, and said its export and logistics capabilities could provide greater flexibility. These were company forecasts and views, not realized results. No terminal-specific plan for how CONSOL Marine Terminal and DTA would be used or evolve had yet been disclosed in the materials available by this cutoff.",
+  "support": [
+   "P"
+  ],
+  "limits": "This answer excludes the management response delivered after the question. The cutoff-allowed materials do not establish specific routing, terminal utilization, blending arrangements, or operational changes for CONSOL Marine Terminal or DTA.",
+  "followup": [
+   "What shipment-routing and terminal-utilization changes are planned for each facility?",
+   "Which products or blends are expected to use each terminal, and on what timeline?"
+  ]
+ },
+ "raw": "{\"answer\":\"As of the cutoff, management had forecast $110–$140 million in annual synergies within 6–18 months after closing, with approximately one-third expected from better use of port capacity, product blending, and related opportunities. It had also described the combined company as having about 25 million tonnes per annum of export capacity, including interests in two Eastern Seaboard marine terminals, and said its export and logistics capabilities could provide greater flexibility. These were company forecasts and views, not realized results. No terminal-specific plan for how CONSOL Marine Terminal and DTA would be used or evolve had yet been disclosed in the materials available by this cutoff.\",\"support\":[\"P\"],\"limits\":\"This answer excludes the management response delivered after the question. The cutoff-allowed materials do not establish specific routing, terminal utilization, blending arrangements, or operational changes for CONSOL Marine Terminal or DTA.\",\"followup\":[\"What shipment-routing and terminal-utilization changes are planned for each facility?\",\"Which products or blends are expected to use each terminal, and on what timeline?\"]}"
+}

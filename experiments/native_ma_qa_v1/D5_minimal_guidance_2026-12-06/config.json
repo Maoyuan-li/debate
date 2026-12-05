@@ -1,0 +1,34 @@
+{
+ "experiment": "native_ma_qa_v1 / D5_minimal_guidance_2026-12-06 (GPT ec53422)",
+ "baseline_ref": "a999ae47972d66d484de0fcc593ffbf189b7c6f5",
+ "baseline_dir": "../D5_run_2026-12-06",
+ "design": "per-question-guidance ablation (L) vs existing full-guidance outputs (H); NOT no-prompt / autonomous retrieval / full decision simulation",
+ "questions": [
+  "NQA_D5_CALL_LP_MANDATE",
+  "NQA_D5_CALL_LP_DIVEST",
+  "NQA_D5_CALL_KJ_REG",
+  "NQA_D5_CALL_KJ_RATIONALE",
+  "NQA_D5_CALL_NM_SYNERGY"
+ ],
+ "conditions": [
+  "C1_PREFIX",
+  "C2_MIXED",
+  "C3_CONTROL",
+  "C4_ANSWER_PUBLIC"
+ ],
+ "repeats": 2,
+ "model": "gpt-6.1-sol",
+ "endpoint": "read",
+ "temperature": 0,
+ "max_tokens": "OMITTED (no artificial ceiling; service applies its own limit; finish_reason recorded)",
+ "request_body_parity": "same as scripts/v06_pilot_llm.call except max_tokens omitted and finish_reason/usage surfaced",
+ "the_only_change": {
+  "limits_placeholder": "<limitations or uncertainties in your answer, if any>",
+  "followup_placeholder": "<up to 3 specific follow-up inquiries, if needed>"
+ },
+ "call_order_seed": 1337,
+ "purpose_prefix": "dl5min_",
+ "n_frozen_inputs": 20,
+ "n_reference_units": 10,
+ "caveat": "H is historical and L is a new run; this is an exploratory PAIRED comparison, not a same-period randomized A/B; differences are not proven causal effects of guidance."
+}

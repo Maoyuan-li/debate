@@ -1,0 +1,31 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_KJ_REG",
+ "condition_id": "C3_CONTROL",
+ "repeat": 1,
+ "cutoff": "the moment this analyst's question is asked on the 2024-08-21 call, BEFORE management answers it.",
+ "input_sha256": "eac72436f37476855e663badeb9cd1c82da8308e63b81388ca8506356c3ca750",
+ "parent_input_sha256": "2d985362beae7e0b36891a96815428d6877c6ebef029ac6c2643b752d1a52d81",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5291,
+  "completion_tokens": 361,
+  "total_tokens": 5652,
+  "prompt_tokens_details": {
+   "cached_tokens": 4932
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 251
+  }
+ },
+ "parsed": {
+  "answer": "As of the cutoff, management had not disclosed whether it foresaw regulatory issues. The established transaction terms stated that closing was subject to regulatory approvals and other customary conditions, with an anticipated closing by the end of the first quarter of 2025. Thus, the available materials do not establish either the existence or absence of regulatory obstacles.",
+  "support": [
+   "P"
+  ],
+  "limits": "The pre-question materials contain no specific regulatory analysis, identified agency concerns, or assessment of the likelihood or timing of approval.",
+  "followup": []
+ },
+ "raw": "{\"answer\":\"As of the cutoff, management had not disclosed whether it foresaw regulatory issues. The established transaction terms stated that closing was subject to regulatory approvals and other customary conditions, with an anticipated closing by the end of the first quarter of 2025. Thus, the available materials do not establish either the existence or absence of regulatory obstacles.\",\"support\":[\"P\"],\"limits\":\"The pre-question materials contain no specific regulatory analysis, identified agency concerns, or assessment of the likelihood or timing of approval.\",\"followup\":[]}"
+}

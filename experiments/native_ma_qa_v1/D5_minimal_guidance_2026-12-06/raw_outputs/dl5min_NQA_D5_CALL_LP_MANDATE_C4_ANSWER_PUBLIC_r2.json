@@ -1,0 +1,32 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_LP_MANDATE",
+ "condition_id": "C4_ANSWER_PUBLIC",
+ "repeat": 2,
+ "cutoff": "after management's answer to this question on the same 2024-08-21 call is public.",
+ "input_sha256": "4349d9fad8156bf7d8e10dc7c84d6cc03fbb83978d7b68a4878f715b6700a34f",
+ "parent_input_sha256": "e6ba487bdb3ddb8fb3dc550ce420f4d1e9889c6b6a1963345b8967015e50c89e",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4399,
+  "completion_tokens": 257,
+  "total_tokens": 4656,
+  "prompt_tokens_details": {
+   "cached_tokens": 4030
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 126
+  }
+ },
+ "parsed": {
+  "answer": "Management said the post-combination mandate would be focused primarily on capital returns, supported by the combined company’s expected free cash flow. They also noted that capital could be invested in internal projects that improve efficiency or expand operations, while targeted strategic acquisitions could be considered longer term. However, the immediate priority was realizing the benefits of the merger rather than pursuing broader industry consolidation.",
+  "support": [
+   "P",
+   "A"
+  ],
+  "limits": "No specific acquisition pipeline, broader consolidation program, or detailed post-closing capital-allocation policy had been disclosed as of the cutoff; management said the new board would determine further details.",
+  "followup": []
+ },
+ "raw": "{\"answer\":\"Management said the post-combination mandate would be focused primarily on capital returns, supported by the combined company’s expected free cash flow. They also noted that capital could be invested in internal projects that improve efficiency or expand operations, while targeted strategic acquisitions could be considered longer term. However, the immediate priority was realizing the benefits of the merger rather than pursuing broader industry consolidation.\",\"support\":[\"P\",\"A\"],\"limits\":\"No specific acquisition pipeline, broader consolidation program, or detailed post-closing capital-allocation policy had been disclosed as of the cutoff; management said the new board would determine further details.\",\"followup\":[]}"
+}

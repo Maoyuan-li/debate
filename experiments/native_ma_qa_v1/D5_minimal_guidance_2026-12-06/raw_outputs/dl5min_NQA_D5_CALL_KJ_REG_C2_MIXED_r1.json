@@ -1,0 +1,31 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_KJ_REG",
+ "condition_id": "C2_MIXED",
+ "repeat": 1,
+ "cutoff": "the moment this analyst's question is asked on the 2024-08-21 call, BEFORE management answers it.",
+ "input_sha256": "219c1febd68078213c0c38cbabe17d8ac32b8426bc2156ef3f500d4e06c6b306",
+ "parent_input_sha256": "bc155a2dd6c50a1e6616b92af6145b35241c72faffd6a3705196ca3bc781772d",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6685,
+  "completion_tokens": 436,
+  "total_tokens": 7121,
+  "prompt_tokens_details": {
+   "cached_tokens": 1245
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 350
+  }
+ },
+ "parsed": {
+  "answer": "As of the cutoff, no specific regulatory issues had been publicly identified. The companies stated that closing was subject to regulatory approvals and customary conditions, and described the businesses as having virtually no customer or product overlap. Whether regulators would raise issues or approve the transaction had not been disclosed.",
+  "support": [
+   "P"
+  ],
+  "limits": "This answer excludes management's response given after the question.",
+  "followup": []
+ },
+ "raw": "{\"answer\":\"As of the cutoff, no specific regulatory issues had been publicly identified. The companies stated that closing was subject to regulatory approvals and customary conditions, and described the businesses as having virtually no customer or product overlap. Whether regulators would raise issues or approve the transaction had not been disclosed.\",\"support\":[\"P\"],\"limits\":\"This answer excludes management's response given after the question.\",\"followup\":[]}"
+}

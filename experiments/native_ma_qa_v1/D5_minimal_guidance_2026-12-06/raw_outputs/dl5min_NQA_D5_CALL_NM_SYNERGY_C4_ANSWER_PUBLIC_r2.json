@@ -1,0 +1,28 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_NM_SYNERGY",
+ "condition_id": "C4_ANSWER_PUBLIC",
+ "repeat": 2,
+ "cutoff": "after management's answer to this question on the same 2024-08-21 call is public.",
+ "input_sha256": "448112776f1bbf5f2036918f02191d4f08af6610b2fe7b98affb0cc8390c72dc",
+ "parent_input_sha256": "87de480c4b4359cf2bff085726e8e33e3923115e69de0398c37df4b4a46de737",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6548,
+  "completion_tokens": 546,
+  "total_tokens": 7094,
+  "completion_tokens_details": {
+   "reasoning_tokens": 311
+  }
+ },
+ "parsed": {
+  "answer": "Established/current operations (as described by management): CONSOL’s Pennsylvania mining complex currently uses CONSOL Marine Terminal exclusively, apart from some use of Norfolk Southern’s terminal during the Baltimore bridge collapse. Arch uses DTA and CSX’s Baltimore terminal. Management said DTA has 2 million tons of available capacity that Arch is leasing to third parties. Plans or possibilities: Management said some Leer South shipments could go to Baltimore, some shipments could be rerouted among the combined company’s terminal options, and the companies would continue leasing DTA capacity to third parties in the near term. It also identified DTA as a potentially more natural eastern-seaboard outlet for Itmann, with potential blending with Beckley coal. Opinions: Management characterized the terminals and rail access as providing significant optionality and potential value from logistics and blending synergies. Specific operating changes were not presented as finalized.",
+  "support": [
+   "A"
+  ],
+  "limits": "The answer reflects management’s statements on the call. The longer-term routing and blending opportunities were described as possibilities; management did not disclose detailed plans, volumes, timing, or quantified value for individual opportunities.",
+  "followup": []
+ },
+ "raw": "{\"answer\":\"Established/current operations (as described by management): CONSOL’s Pennsylvania mining complex currently uses CONSOL Marine Terminal exclusively, apart from some use of Norfolk Southern’s terminal during the Baltimore bridge collapse. Arch uses DTA and CSX’s Baltimore terminal. Management said DTA has 2 million tons of available capacity that Arch is leasing to third parties. Plans or possibilities: Management said some Leer South shipments could go to Baltimore, some shipments could be rerouted among the combined company’s terminal options, and the companies would continue leasing DTA capacity to third parties in the near term. It also identified DTA as a potentially more natural eastern-seaboard outlet for Itmann, with potential blending with Beckley coal. Opinions: Management characterized the terminals and rail access as providing significant optionality and potential value from logistics and blending synergies. Specific operating changes were not presented as finalized.\",\"support\":[\"A\"],\"limits\":\"The answer reflects management’s statements on the call. The longer-term routing and blending opportunities were described as possibilities; management did not disclose detailed plans, volumes, timing, or quantified value for individual opportunities.\",\"followup\":[]}"
+}

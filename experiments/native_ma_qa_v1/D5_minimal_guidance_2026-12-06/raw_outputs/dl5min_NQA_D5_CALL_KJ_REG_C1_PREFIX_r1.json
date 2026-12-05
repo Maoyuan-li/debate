@@ -1,0 +1,33 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_KJ_REG",
+ "condition_id": "C1_PREFIX",
+ "repeat": 1,
+ "cutoff": "the moment this analyst's question is asked on the 2024-08-21 call, BEFORE management answers it.",
+ "input_sha256": "e4f5fe29ff3b08c14fd8b9be1a645b4408626628e434123e878f67ca0ca2813b",
+ "parent_input_sha256": "b7d1aebca8340f152bf7eeeaef4e9ec338aa2ac7f3be8e2b3673dc71f22e43ae",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6553,
+  "completion_tokens": 547,
+  "total_tokens": 7100,
+  "prompt_tokens_details": {
+   "cached_tokens": 1291
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 429
+  }
+ },
+ "parsed": {
+  "answer": "Before your question, management had not said whether it foresaw specific regulatory issues. It said the merger was expected to close by the end of the first quarter of 2025, subject to regulatory approvals and other customary closing conditions. Whether any particular issues were anticipated had not been disclosed.",
+  "support": [
+   "P"
+  ],
+  "limits": "This is based only on remarks made before the question; it does not establish whether regulatory issues exist or whether approval will be granted.",
+  "followup": [
+   "Which regulatory approvals are required, and has either company identified potential concerns?"
+  ]
+ },
+ "raw": "{\"answer\":\"Before your question, management had not said whether it foresaw specific regulatory issues. It said the merger was expected to close by the end of the first quarter of 2025, subject to regulatory approvals and other customary closing conditions. Whether any particular issues were anticipated had not been disclosed.\",\"support\":[\"P\"],\"limits\":\"This is based only on remarks made before the question; it does not establish whether regulatory issues exist or whether approval will be granted.\",\"followup\":[\"Which regulatory approvals are required, and has either company identified potential concerns?\"]}"
+}

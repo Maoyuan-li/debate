@@ -1,0 +1,28 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_LP_MANDATE",
+ "condition_id": "C3_CONTROL",
+ "repeat": 2,
+ "cutoff": "the moment this analyst's question is asked on the 2024-08-21 call, BEFORE management answers it.",
+ "input_sha256": "776ef9be67cec1442a97b4f294fc469fdaac400e01c10e184b7a51b6daf542e8",
+ "parent_input_sha256": "648e809ab6941e54260e7a7d6ffc319f6bc991c8737667de391d2b0d7331da9e",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4407,
+  "completion_tokens": 555,
+  "total_tokens": 4962,
+  "completion_tokens_details": {
+   "reasoning_tokens": 396
+  }
+ },
+ "parsed": {
+  "answer": "Before this question, management had said that the combined company expected free cash flow to support capital returns, including buybacks, and that a modest sustaining dividend was possible subject to board approval. It also described potential internal investments and said that longer-term targeted strategic acquisitions would be considered, with discipline and an immediate focus on realizing the merger’s benefits. These are company plans and expectations, not completed actions. The remarks do not establish that broader industry consolidation would be a central mandate, or specify whether the potential acquisitions would involve further coal-industry consolidation.",
+  "support": [
+   "P"
+  ],
+  "limits": "The answer is limited to information public before management responded to this question. The company’s specific post-combination acquisition strategy was not disclosed in the available remarks.",
+  "followup": []
+ },
+ "raw": "{\"answer\":\"Before this question, management had said that the combined company expected free cash flow to support capital returns, including buybacks, and that a modest sustaining dividend was possible subject to board approval. It also described potential internal investments and said that longer-term targeted strategic acquisitions would be considered, with discipline and an immediate focus on realizing the merger’s benefits. These are company plans and expectations, not completed actions. The remarks do not establish that broader industry consolidation would be a central mandate, or specify whether the potential acquisitions would involve further coal-industry consolidation.\",\"support\":[\"P\"],\"limits\":\"The answer is limited to information public before management responded to this question. The company’s specific post-combination acquisition strategy was not disclosed in the available remarks.\",\"followup\":[]}"
+}

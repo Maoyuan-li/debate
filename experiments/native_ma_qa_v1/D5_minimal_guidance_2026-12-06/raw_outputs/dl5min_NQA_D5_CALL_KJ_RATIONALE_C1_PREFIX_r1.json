@@ -1,0 +1,31 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+ "condition_id": "C1_PREFIX",
+ "repeat": 1,
+ "cutoff": "the moment this analyst's question is asked on the 2024-08-21 call, BEFORE management answers it.",
+ "input_sha256": "1b48fcba8c1d32bc67ff1cb89063211df940674ece0122cfb79a215957020219",
+ "parent_input_sha256": "b4c922640b536bc699a1ad18ef1439895caf4517fd451bded2b8b42767644beb",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6725,
+  "completion_tokens": 1232,
+  "total_tokens": 7957,
+  "prompt_tokens_details": {
+   "cached_tokens": 1261
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1034
+  }
+ },
+ "parsed": {
+  "answer": "Established disclosures: management said Arch’s higher-value metallurgical coal products would complement CONSOL’s long-term industrial seaborne contracts, creating a broader portfolio with limited customer/product overlap and a mix of visible contracted revenue and upside exposure. Forecasts/plans included $110–140 million of annual synergies within 6–18 months, expected free-cash-flow accretion, greater export capacity, and stronger capital-return capacity. Opinions: management believed the combined scale, logistics, product breadth, and access to met and thermal growth markets would create more value together than separately. Not disclosed before this question: no quantitative explanation of Arch’s existing met-coal EBITDA share, the expected post-merger mix, or why any reduction in met concentration would specifically benefit Arch shareholders.",
+  "support": [
+   "P"
+  ],
+  "limits": "This answer uses only the prepared remarks and earlier Q&A; Paul’s response to this question had not yet been given.",
+  "followup": []
+ },
+ "raw": "{\"answer\":\"Established disclosures: management said Arch’s higher-value metallurgical coal products would complement CONSOL’s long-term industrial seaborne contracts, creating a broader portfolio with limited customer/product overlap and a mix of visible contracted revenue and upside exposure. Forecasts/plans included $110–140 million of annual synergies within 6–18 months, expected free-cash-flow accretion, greater export capacity, and stronger capital-return capacity. Opinions: management believed the combined scale, logistics, product breadth, and access to met and thermal growth markets would create more value together than separately. Not disclosed before this question: no quantitative explanation of Arch’s existing met-coal EBITDA share, the expected post-merger mix, or why any reduction in met concentration would specifically benefit Arch shareholders.\",\"support\":[\"P\"],\"limits\":\"This answer uses only the prepared remarks and earlier Q&A; Paul’s response to this question had not yet been given.\",\"followup\":[]}"
+}

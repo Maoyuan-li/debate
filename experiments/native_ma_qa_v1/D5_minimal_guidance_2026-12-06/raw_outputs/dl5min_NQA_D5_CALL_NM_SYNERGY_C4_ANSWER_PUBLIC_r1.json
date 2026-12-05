@@ -1,0 +1,29 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_NM_SYNERGY",
+ "condition_id": "C4_ANSWER_PUBLIC",
+ "repeat": 1,
+ "cutoff": "after management's answer to this question on the same 2024-08-21 call is public.",
+ "input_sha256": "448112776f1bbf5f2036918f02191d4f08af6610b2fe7b98affb0cc8390c72dc",
+ "parent_input_sha256": "87de480c4b4359cf2bff085726e8e33e3923115e69de0398c37df4b4a46de737",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6548,
+  "completion_tokens": 555,
+  "total_tokens": 7103,
+  "completion_tokens_details": {
+   "reasoning_tokens": 277
+  }
+ },
+ "parsed": {
+  "answer": "Management said the Pennsylvania mining complex currently uses CONSOL Marine Terminal exclusively, apart from some use of the Norfolk Southern terminal during the Baltimore bridge collapse. Arch uses DTA and CSX’s Baltimore terminal. As a possible future routing and blending opportunity, management said some Leer South shipments could go to Baltimore, and shipments could be rerouted among the combined company’s terminal options. Management said DTA has 2 million tons of available capacity that is currently leased to third parties, which it expects to continue in the near term. It characterized longer-term flexibility to shift volumes among terminals—including Curtis Bay—as valuable, particularly when logistics are disrupted, but did not detail the opportunities it had identified. Management also said CONSOL’s mines are served by both railroads, and described DTA as a potentially natural eastern-seaboard outlet for Itmann, with a possible blending opportunity involving Beckley’s low-wall product. These routing, blending, flexibility, and value benefits were presented as opportunities or management views, not as finalized plans or quantified results.",
+  "support": [
+   "P",
+   "A"
+  ],
+  "limits": "The call did not specify which routes would be adopted, when any changes would occur, or the expected volumes, blending economics, or value from these opportunities. The operational details above reflect management’s statements on the call; they are not independently verified here.",
+  "followup": []
+ },
+ "raw": "{\"answer\":\"Management said the Pennsylvania mining complex currently uses CONSOL Marine Terminal exclusively, apart from some use of the Norfolk Southern terminal during the Baltimore bridge collapse. Arch uses DTA and CSX’s Baltimore terminal. As a possible future routing and blending opportunity, management said some Leer South shipments could go to Baltimore, and shipments could be rerouted among the combined company’s terminal options. Management said DTA has 2 million tons of available capacity that is currently leased to third parties, which it expects to continue in the near term. It characterized longer-term flexibility to shift volumes among terminals—including Curtis Bay—as valuable, particularly when logistics are disrupted, but did not detail the opportunities it had identified. Management also said CONSOL’s mines are served by both railroads, and described DTA as a potentially natural eastern-seaboard outlet for Itmann, with a possible blending opportunity involving Beckley’s low-wall product. These routing, blending, flexibility, and value benefits were presented as opportunities or management views, not as finalized plans or quantified results.\",\"support\":[\"P\",\"A\"],\"limits\":\"The call did not specify which routes would be adopted, when any changes would occur, or the expected volumes, blending economics, or value from these opportunities. The operational details above reflect management’s statements on the call; they are not independently verified here.\",\"followup\":[]}"
+}

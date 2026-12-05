@@ -1,0 +1,35 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_NM_SYNERGY",
+ "condition_id": "C2_MIXED",
+ "repeat": 2,
+ "cutoff": "the moment this analyst's question is asked on the 2024-08-21 call, BEFORE management answers it.",
+ "input_sha256": "08b09c514e8a149a79c50fb777c9e49547bc0566afb6c1eace3674c00cb131de",
+ "parent_input_sha256": "5dac5c9ad451cf44ebb93a0fb7aaee7f8e9743700c12da547a6266f8ab512973",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6557,
+  "completion_tokens": 441,
+  "total_tokens": 6998,
+  "prompt_tokens_details": {
+   "cached_tokens": 6161
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 247
+  }
+ },
+ "parsed": {
+  "answer": "Management said approximately one-third of the forecast $110–$140 million in annual synergies is expected to come from better use of port capacity, product blending, and related opportunities. The combined company was also expected to have ownership interests in two Eastern Seaboard marine export terminals and to use its combined rail and terminal capabilities to improve operational flexibility and de-risk exports. The specific future roles of CONSOL Marine Terminal and DTA were not disclosed in the information available by this cutoff.",
+  "support": [
+   "P"
+  ],
+  "limits": "The synergy figures and operational benefits are company forecasts, not established outcomes. No terminal-specific allocation, routing, capacity-use, or blending plan had been disclosed in the cutoff-allowed material.",
+  "followup": [
+   "What volumes or products might the company route through each terminal?",
+   "What specific blending opportunities depend on the terminals?",
+   "How much of DTA's capacity does the company expect to use after the merger?"
+  ]
+ },
+ "raw": "{\"answer\":\"Management said approximately one-third of the forecast $110–$140 million in annual synergies is expected to come from better use of port capacity, product blending, and related opportunities. The combined company was also expected to have ownership interests in two Eastern Seaboard marine export terminals and to use its combined rail and terminal capabilities to improve operational flexibility and de-risk exports. The specific future roles of CONSOL Marine Terminal and DTA were not disclosed in the information available by this cutoff.\",\"support\":[\"P\"],\"limits\":\"The synergy figures and operational benefits are company forecasts, not established outcomes. No terminal-specific allocation, routing, capacity-use, or blending plan had been disclosed in the cutoff-allowed material.\",\"followup\":[\"What volumes or products might the company route through each terminal?\",\"What specific blending opportunities depend on the terminals?\",\"How much of DTA's capacity does the company expect to use after the merger?\"]}"
+}

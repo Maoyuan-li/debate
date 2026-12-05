@@ -1,0 +1,31 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+ "condition_id": "C3_CONTROL",
+ "repeat": 1,
+ "cutoff": "the moment this analyst's question is asked on the 2024-08-21 call, BEFORE management answers it.",
+ "input_sha256": "b68e66f52e5c3fae95aebdfd50bb3894b92fe36e69164fbe9be38ae3c5167df8",
+ "parent_input_sha256": "ee05274ee75a719f1e6673f87ab0908327012a848e91b882fa1fc3d6a951f5d3",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5995,
+  "completion_tokens": 752,
+  "total_tokens": 6747,
+  "completion_tokens_details": {
+   "reasoning_tokens": 516
+  }
+ },
+ "parsed": {
+  "answer": "As of the cutoff, Arch had not yet answered this question, and the materials do not specifically explain why Arch would accept a lower relative contribution from metallurgical coal. The rationale management had already presented was that the combination pairs CONSOL’s long-term industrial seaborne contracts with Arch’s higher-value met products, while giving the combined company a broader product slate, complementary customer and export reach, and potential blending and port efficiencies. Management also cited expected synergies, accretion and free-cash-flow generation. Those are the companies’ stated rationale and expectations—not proof that the benefits will be realized or a quantified comparison of met versus thermal contributions to EBITDA.",
+  "support": [
+   "P"
+  ],
+  "limits": "The premise about Arch previously benefiting from a larger met share of EBITDA is part of the analyst’s question; the supplied pre-answer materials do not independently quantify or assess it. No answer to the question was public by this cutoff.",
+  "followup": [
+   "How does Arch assess the trade-off between its standalone met exposure and the combined company’s broader mix?",
+   "What share of expected EBITDA or free cash flow does management anticipate from met versus thermal coal?"
+  ]
+ },
+ "raw": "{\"answer\":\"As of the cutoff, Arch had not yet answered this question, and the materials do not specifically explain why Arch would accept a lower relative contribution from metallurgical coal. The rationale management had already presented was that the combination pairs CONSOL’s long-term industrial seaborne contracts with Arch’s higher-value met products, while giving the combined company a broader product slate, complementary customer and export reach, and potential blending and port efficiencies. Management also cited expected synergies, accretion and free-cash-flow generation. Those are the companies’ stated rationale and expectations—not proof that the benefits will be realized or a quantified comparison of met versus thermal contributions to EBITDA.\",\"support\":[\"P\"],\"limits\":\"The premise about Arch previously benefiting from a larger met share of EBITDA is part of the analyst’s question; the supplied pre-answer materials do not independently quantify or assess it. No answer to the question was public by this cutoff.\",\"followup\":[\"How does Arch assess the trade-off between its standalone met exposure and the combined company’s broader mix?\",\"What share of expected EBITDA or free cash flow does management anticipate from met versus thermal coal?\"]}"
+}

@@ -1,0 +1,31 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_LP_MANDATE",
+ "condition_id": "C1_PREFIX",
+ "repeat": 1,
+ "cutoff": "the moment this analyst's question is asked on the 2024-08-21 call, BEFORE management answers it.",
+ "input_sha256": "b49c4d52da4f7939f38cbeb9bffba9eff8d3e390bc85680cb901a8b5b56b75dd",
+ "parent_input_sha256": "0c557b1c5fa29fbbefaa7d49488d5c8433d62dd715ee50af0d5956c6d7cdeb7e",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5381,
+  "completion_tokens": 492,
+  "total_tokens": 5873,
+  "prompt_tokens_details": {
+   "cached_tokens": 1091
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 330
+  }
+ },
+ "parsed": {
+  "answer": "Management said the combined company expects free cash flow to support capital returns, including buybacks and potentially a modest sustaining dividend subject to board approval. It also plans to consider internal investments, while targeted strategic acquisitions may be considered over the longer term. Management described the immediate focus as realizing the benefits of the merger and said it would remain disciplined. The remarks therefore point to capital returns as a key priority, with longer-term acquisition opportunities also under consideration; they do not set out a specific broader consolidation strategy.",
+  "support": [
+   "P"
+  ],
+  "limits": "These are management’s stated expectations and plans as of the cutoff, not guarantees. No specific acquisition targets, broader consolidation plan, or final post-combination capital allocation policy was disclosed in the material available before the question.",
+  "followup": []
+ },
+ "raw": "{\"answer\":\"Management said the combined company expects free cash flow to support capital returns, including buybacks and potentially a modest sustaining dividend subject to board approval. It also plans to consider internal investments, while targeted strategic acquisitions may be considered over the longer term. Management described the immediate focus as realizing the benefits of the merger and said it would remain disciplined. The remarks therefore point to capital returns as a key priority, with longer-term acquisition opportunities also under consideration; they do not set out a specific broader consolidation strategy.\",\"support\":[\"P\"],\"limits\":\"These are management’s stated expectations and plans as of the cutoff, not guarantees. No specific acquisition targets, broader consolidation plan, or final post-combination capital allocation policy was disclosed in the material available before the question.\",\"followup\":[]}"
+}

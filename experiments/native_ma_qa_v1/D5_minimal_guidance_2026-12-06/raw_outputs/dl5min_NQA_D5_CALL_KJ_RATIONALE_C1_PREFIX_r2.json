@@ -1,0 +1,33 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+ "condition_id": "C1_PREFIX",
+ "repeat": 2,
+ "cutoff": "the moment this analyst's question is asked on the 2024-08-21 call, BEFORE management answers it.",
+ "input_sha256": "1b48fcba8c1d32bc67ff1cb89063211df940674ece0122cfb79a215957020219",
+ "parent_input_sha256": "b4c922640b536bc699a1ad18ef1439895caf4517fd451bded2b8b42767644beb",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6725,
+  "completion_tokens": 1137,
+  "total_tokens": 7862,
+  "prompt_tokens_details": {
+   "cached_tokens": 1275
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 906
+  }
+ },
+ "parsed": {
+  "answer": "Management’s stated rationale was that Arch’s higher-value met products would be complemented by CONSOL’s long-term industrial seaborne contracts, creating a more visible revenue stream alongside upside opportunities. They also pointed to a broader product range and customer base, expanded export reach, and greater scale. Management forecast $110–$140 million in annual synergies within 6–18 months after closing and said the transaction was expected to be accretive to free cash flow for both companies. These were management’s views and forecasts, not established outcomes. The materials do not explain specifically how Arch’s met-coal share of EBITDA would change or quantify that trade-off.",
+  "support": [
+   "P"
+  ],
+  "limits": "This answer uses only remarks and earlier Q&A available before the analyst’s question. The specific Arch rationale in response to the question had not yet been given; the effect on Arch’s met-coal EBITDA mix was not disclosed in the provided material.",
+  "followup": [
+   "How would the combined company’s expected met-coal share of EBITDA compare with Arch’s standalone mix, and how does that factor into Arch’s rationale?"
+  ]
+ },
+ "raw": "{\"answer\":\"Management’s stated rationale was that Arch’s higher-value met products would be complemented by CONSOL’s long-term industrial seaborne contracts, creating a more visible revenue stream alongside upside opportunities. They also pointed to a broader product range and customer base, expanded export reach, and greater scale. Management forecast $110–$140 million in annual synergies within 6–18 months after closing and said the transaction was expected to be accretive to free cash flow for both companies. These were management’s views and forecasts, not established outcomes. The materials do not explain specifically how Arch’s met-coal share of EBITDA would change or quantify that trade-off.\",\"support\":[\"P\"],\"limits\":\"This answer uses only remarks and earlier Q&A available before the analyst’s question. The specific Arch rationale in response to the question had not yet been given; the effect on Arch’s met-coal EBITDA mix was not disclosed in the provided material.\",\"followup\":[\"How would the combined company’s expected met-coal share of EBITDA compare with Arch’s standalone mix, and how does that factor into Arch’s rationale?\"]}"
+}

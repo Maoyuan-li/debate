@@ -1,0 +1,30 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+ "condition_id": "C2_MIXED",
+ "repeat": 1,
+ "cutoff": "the moment this analyst's question is asked on the 2024-08-21 call, BEFORE management answers it.",
+ "input_sha256": "0feef259c61cc50e6d59cf9cddcbf6ac686109f7dab01bb112420e0553808b9a",
+ "parent_input_sha256": "7cd57828be4b3db2af23f7530f8aa676dbbb75dcc983dbef45f343f005047a26",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6007,
+  "completion_tokens": 1069,
+  "total_tokens": 7076,
+  "completion_tokens_details": {
+   "reasoning_tokens": 828
+  }
+ },
+ "parsed": {
+  "answer": "Before this question, Paul Lang had framed Arch’s rationale as combining its higher-value metallurgical products with CONSOL’s long-term industrial seaborne contracts, which he said would pair a visible revenue stream with upside opportunities. He also cited complementary, high-quality, low-cost coal assets; broader product offerings and export logistics; access to multiple growth markets; and expected financial benefits. This was management’s stated strategic view, not an independently established outcome. The announced combination and the companies’ described portfolios were established in the call; projected accretion, synergies, and cash-flow benefits were forecasts. The materials available before the question do not directly explain how this rationale addresses Arch’s historical emphasis on metallurgical EBITDA.",
+  "support": [
+   "P"
+  ],
+  "limits": "As of the cutoff, no post-merger metallurgical-versus-thermal EBITDA mix was quantified, and management had not yet directly addressed the tradeoff raised in the question. That absence does not establish that Arch’s metallurgical rationale had changed.",
+  "followup": [
+   "How does Arch expect the merger to affect the combined company’s metallurgical share of EBITDA, and how does that compare with Arch’s standalone outlook?"
+  ]
+ },
+ "raw": "{\"answer\":\"Before this question, Paul Lang had framed Arch’s rationale as combining its higher-value metallurgical products with CONSOL’s long-term industrial seaborne contracts, which he said would pair a visible revenue stream with upside opportunities. He also cited complementary, high-quality, low-cost coal assets; broader product offerings and export logistics; access to multiple growth markets; and expected financial benefits. This was management’s stated strategic view, not an independently established outcome. The announced combination and the companies’ described portfolios were established in the call; projected accretion, synergies, and cash-flow benefits were forecasts. The materials available before the question do not directly explain how this rationale addresses Arch’s historical emphasis on metallurgical EBITDA.\",\"support\":[\"P\"],\"limits\":\"As of the cutoff, no post-merger metallurgical-versus-thermal EBITDA mix was quantified, and management had not yet directly addressed the tradeoff raised in the question. That absence does not establish that Arch’s metallurgical rationale had changed.\",\"followup\":[\"How does Arch expect the merger to affect the combined company’s metallurgical share of EBITDA, and how does that compare with Arch’s standalone outlook?\"]}"
+}

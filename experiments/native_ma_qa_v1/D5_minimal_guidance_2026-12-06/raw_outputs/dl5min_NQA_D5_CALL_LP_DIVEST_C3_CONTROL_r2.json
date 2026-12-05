@@ -1,0 +1,34 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_LP_DIVEST",
+ "condition_id": "C3_CONTROL",
+ "repeat": 2,
+ "cutoff": "the moment this analyst's question is asked on the 2024-08-21 call, BEFORE management answers it.",
+ "input_sha256": "a373691e3ac6a67f80e0b29dd4df87365886db579a0144f6a49c070d2e9048f2",
+ "parent_input_sha256": "c7263c207fb55276860bb348783d55f88ff010f169b5ca9728ba4c3952725b12",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4642,
+  "completion_tokens": 598,
+  "total_tokens": 5240,
+  "prompt_tokens_details": {
+   "cached_tokens": 4318
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 367
+  }
+ },
+ "parsed": {
+  "answer": "As of the cutoff, management had not disclosed any specific non-core or duplicative assets it planned to monetize, or a post-combination asset-sale plan. In the earlier remarks, management characterized the portfolios as complementary, with virtually no overlap in customers or products. It forecast $110–$140 million in annual synergies within 6–18 months after closing, including savings from procurement, SG&A efficiencies and eliminating duplicative public-company costs, as well as opportunities involving port capacity and product blending. Management also said longer-term strategic acquisitions could be considered, while its focus was on realizing the combination’s benefits. Those statements do not establish that any operating assets would be sold.",
+  "support": [
+   "P"
+  ],
+  "limits": "This answer uses only information delivered before the question on the 2024-08-21 call. The lack of a disclosed asset-sale plan does not establish whether any assets would ultimately be sold.",
+  "followup": [
+   "Are any specific mines, terminals or other operating assets currently under consideration for sale after closing?",
+   "What criteria would the combined company use to identify assets as non-core or duplicative?"
+  ]
+ },
+ "raw": "{\"answer\":\"As of the cutoff, management had not disclosed any specific non-core or duplicative assets it planned to monetize, or a post-combination asset-sale plan. In the earlier remarks, management characterized the portfolios as complementary, with virtually no overlap in customers or products. It forecast $110–$140 million in annual synergies within 6–18 months after closing, including savings from procurement, SG&A efficiencies and eliminating duplicative public-company costs, as well as opportunities involving port capacity and product blending. Management also said longer-term strategic acquisitions could be considered, while its focus was on realizing the combination’s benefits. Those statements do not establish that any operating assets would be sold.\",\"support\":[\"P\"],\"limits\":\"This answer uses only information delivered before the question on the 2024-08-21 call. The lack of a disclosed asset-sale plan does not establish whether any assets would ultimately be sold.\",\"followup\":[\"Are any specific mines, terminals or other operating assets currently under consideration for sale after closing?\",\"What criteria would the combined company use to identify assets as non-core or duplicative?\"]}"
+}

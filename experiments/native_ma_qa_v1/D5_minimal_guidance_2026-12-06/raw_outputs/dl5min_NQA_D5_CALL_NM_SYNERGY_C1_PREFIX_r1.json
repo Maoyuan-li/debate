@@ -1,0 +1,31 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_NM_SYNERGY",
+ "condition_id": "C1_PREFIX",
+ "repeat": 1,
+ "cutoff": "the moment this analyst's question is asked on the 2024-08-21 call, BEFORE management answers it.",
+ "input_sha256": "73c5759b3774bd0a5bea224f5b360ab1d1102ecd4f32edfbe70f257e821e8489",
+ "parent_input_sha256": "c73769425e67780409d3c8db008313a27b5c88ac2eb22c1819cfc253f216ed50",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6075,
+  "completion_tokens": 1335,
+  "total_tokens": 7410,
+  "completion_tokens_details": {
+   "reasoning_tokens": 1016
+  }
+ },
+ "parsed": {
+  "answer": "Established disclosures: Management said approximately one-third of the estimated synergies would come from better use of port capacity, product blending, and related opportunities. It also described the combined company as having about 25 million tonnes per annum of export capacity across interests in two Eastern Seaboard marine terminals, with additional connectivity to West Coast and Gulf of Mexico ports. Earlier in the call, management said the companies’ coal products could offer blending opportunities and that terminal space could help, but gave no specific plan for CONSOL Marine Terminal or DTA. Forecasts and plans: The total annual synergy estimate was $110–$140 million, expected within 6–18 months after closing; the port, blending, and related portion was described as approximately one-third. Opinions: Management characterized the opportunities as meaningful and said combined rail and terminal capabilities could improve operational flexibility and reduce export-business risk. Not disclosed by this cutoff: how either named terminal might be used or changed, any terminal-specific volumes or blending program, required investment, or an implementation timeline beyond the overall synergy estimate.",
+  "support": [
+   "P"
+  ],
+  "limits": "This answer uses only information available before management answered this question. The materials do not establish a terminal-specific plan; that absence of disclosure does not mean no plan exists or that either terminal will remain unchanged.",
+  "followup": [
+   "What specific operational or commercial changes, if any, are being considered at CONSOL Marine Terminal and DTA?",
+   "How much of the estimated port and blending synergies is attributable to each terminal, and what investments would be required?"
+  ]
+ },
+ "raw": "{\"answer\":\"Established disclosures: Management said approximately one-third of the estimated synergies would come from better use of port capacity, product blending, and related opportunities. It also described the combined company as having about 25 million tonnes per annum of export capacity across interests in two Eastern Seaboard marine terminals, with additional connectivity to West Coast and Gulf of Mexico ports. Earlier in the call, management said the companies’ coal products could offer blending opportunities and that terminal space could help, but gave no specific plan for CONSOL Marine Terminal or DTA. Forecasts and plans: The total annual synergy estimate was $110–$140 million, expected within 6–18 months after closing; the port, blending, and related portion was described as approximately one-third. Opinions: Management characterized the opportunities as meaningful and said combined rail and terminal capabilities could improve operational flexibility and reduce export-business risk. Not disclosed by this cutoff: how either named terminal might be used or changed, any terminal-specific volumes or blending program, required investment, or an implementation timeline beyond the overall synergy estimate.\",\"support\":[\"P\"],\"limits\":\"This answer uses only information available before management answered this question. The materials do not establish a terminal-specific plan; that absence of disclosure does not mean no plan exists or that either terminal will remain unchanged.\",\"followup\":[\"What specific operational or commercial changes, if any, are being considered at CONSOL Marine Terminal and DTA?\",\"How much of the estimated port and blending synergies is attributable to each terminal, and what investments would be required?\"]}"
+}

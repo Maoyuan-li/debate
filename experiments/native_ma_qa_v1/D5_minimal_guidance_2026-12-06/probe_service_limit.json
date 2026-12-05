@@ -1,0 +1,13 @@
+{
+ "accepted_omitted_max_tokens": true,
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 27,
+  "completion_tokens": 29,
+  "total_tokens": 56,
+  "completion_tokens_details": {
+   "reasoning_tokens": 18
+  }
+ }
+}

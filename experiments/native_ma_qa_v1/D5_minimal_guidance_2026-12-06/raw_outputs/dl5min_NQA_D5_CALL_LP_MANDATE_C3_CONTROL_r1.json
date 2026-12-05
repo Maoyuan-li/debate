@@ -1,0 +1,28 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_LP_MANDATE",
+ "condition_id": "C3_CONTROL",
+ "repeat": 1,
+ "cutoff": "the moment this analyst's question is asked on the 2024-08-21 call, BEFORE management answers it.",
+ "input_sha256": "776ef9be67cec1442a97b4f294fc469fdaac400e01c10e184b7a51b6daf542e8",
+ "parent_input_sha256": "648e809ab6941e54260e7a7d6ffc319f6bc991c8737667de391d2b0d7331da9e",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4407,
+  "completion_tokens": 549,
+  "total_tokens": 4956,
+  "completion_tokens_details": {
+   "reasoning_tokens": 381
+  }
+ },
+ "parsed": {
+  "answer": "Management said the combined company expected free cash flow to fuel industry-leading capital returns, with discretionary cash flow expected to be returned through buybacks and a modest sustaining dividend possible subject to board consideration and approval. It also said free cash flow could fund internal investments. For broader growth, management said targeted strategic acquisitions would be considered over the longer term, with discipline, while the near-term focus was realizing the benefits of the merger. Thus, the remarks described both capital returns and potential strategic acquisitions, but did not set out a broader industry-consolidation mandate or a specific acquisition program.",
+  "support": [
+   "P"
+  ],
+  "limits": "These were management’s plans and expectations, not guarantees. The scale, timing, or targets for any future acquisitions were not disclosed in the materials available at the cutoff.",
+  "followup": []
+ },
+ "raw": "{\"answer\":\"Management said the combined company expected free cash flow to fuel industry-leading capital returns, with discretionary cash flow expected to be returned through buybacks and a modest sustaining dividend possible subject to board consideration and approval. It also said free cash flow could fund internal investments. For broader growth, management said targeted strategic acquisitions would be considered over the longer term, with discipline, while the near-term focus was realizing the benefits of the merger. Thus, the remarks described both capital returns and potential strategic acquisitions, but did not set out a broader industry-consolidation mandate or a specific acquisition program.\",\"support\":[\"P\"],\"limits\":\"These were management’s plans and expectations, not guarantees. The scale, timing, or targets for any future acquisitions were not disclosed in the materials available at the cutoff.\",\"followup\":[]}"
+}

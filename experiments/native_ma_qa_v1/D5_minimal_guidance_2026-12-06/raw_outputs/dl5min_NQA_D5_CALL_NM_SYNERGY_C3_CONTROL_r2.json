@@ -1,0 +1,35 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_NM_SYNERGY",
+ "condition_id": "C3_CONTROL",
+ "repeat": 2,
+ "cutoff": "the moment this analyst's question is asked on the 2024-08-21 call, BEFORE management answers it.",
+ "input_sha256": "dfd0a4c209255e2cc5125d34511376fa5c51c3203fe187b7d2aac2597dc6ff6d",
+ "parent_input_sha256": "93c3779d7ff683c75a29842246946a5c9189171650476234b48d8ff3cdc4515e",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6556,
+  "completion_tokens": 1769,
+  "total_tokens": 8325,
+  "prompt_tokens_details": {
+   "cached_tokens": 6354
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1509
+  }
+ },
+ "parsed": {
+  "answer": "Established disclosures before the question: the combined company was expected to have approximately 25 million tonnes per year of export capacity through interests in two East Coast marine terminals, plus connectivity to West Coast and Gulf of Mexico ports. In earlier Q&A, management described potential blending opportunities across the combined coal portfolio, including crossover products and thermal byproduct, and said terminal space could help. Forecast: management expected $110–$140 million in annual synergies within 6–18 months after closing, with about one-third expected from better use of port capacity, blending, and related opportunities. Management characterized these opportunities as significant, but had not provided a facility-specific plan for CONSOL Marine Terminal or DTA.",
+  "support": [
+   "P"
+  ],
+  "limits": "Before this question, the materials did not specify how CONSOL Marine Terminal or DTA would evolve, or disclose terminal-specific volume plans, operational changes, investment, or a breakdown of expected synergies between the facilities.",
+  "followup": [
+   "What specific roles does management envision for CONSOL Marine Terminal and DTA in the combined logistics network?",
+   "Are there planned changes to terminal operations, volumes, or investment, and on what timeline?",
+   "How much of the port-capacity and blending synergy estimate is attributable to each terminal?"
+  ]
+ },
+ "raw": "{\"answer\":\"Established disclosures before the question: the combined company was expected to have approximately 25 million tonnes per year of export capacity through interests in two East Coast marine terminals, plus connectivity to West Coast and Gulf of Mexico ports. In earlier Q&A, management described potential blending opportunities across the combined coal portfolio, including crossover products and thermal byproduct, and said terminal space could help. Forecast: management expected $110–$140 million in annual synergies within 6–18 months after closing, with about one-third expected from better use of port capacity, blending, and related opportunities. Management characterized these opportunities as significant, but had not provided a facility-specific plan for CONSOL Marine Terminal or DTA.\",\"support\":[\"P\"],\"limits\":\"Before this question, the materials did not specify how CONSOL Marine Terminal or DTA would evolve, or disclose terminal-specific volume plans, operational changes, investment, or a breakdown of expected synergies between the facilities.\",\"followup\":[\"What specific roles does management envision for CONSOL Marine Terminal and DTA in the combined logistics network?\",\"Are there planned changes to terminal operations, volumes, or investment, and on what timeline?\",\"How much of the port-capacity and blending synergy estimate is attributable to each terminal?\"]}"
+}

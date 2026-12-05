@@ -1,0 +1,29 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_LP_MANDATE",
+ "condition_id": "C4_ANSWER_PUBLIC",
+ "repeat": 1,
+ "cutoff": "after management's answer to this question on the same 2024-08-21 call is public.",
+ "input_sha256": "4349d9fad8156bf7d8e10dc7c84d6cc03fbb83978d7b68a4878f715b6700a34f",
+ "parent_input_sha256": "e6ba487bdb3ddb8fb3dc550ce420f4d1e9889c6b6a1963345b8967015e50c89e",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4399,
+  "completion_tokens": 444,
+  "total_tokens": 4843,
+  "completion_tokens_details": {
+   "reasoning_tokens": 223
+  }
+ },
+ "parsed": {
+  "answer": "Management said the post-combination emphasis would be capital returns, rather than a stated mandate for further industry consolidation. Jimmy Brock said free cash flow would be used to return value to shareholders, while leaving room for internal opportunities that enhance efficiency. In the prepared remarks, the companies said they expected buybacks, with a possible modest sustaining dividend subject to board approval; they also said internal investments could be considered and that targeted strategic acquisitions would be considered longer term, while their immediate focus was realizing the merger’s benefits. Paul Lang said the combined companies had returned about $1.5 billion of capital over the prior couple of years and expected “quite a bit of the same,” while noting the new board would determine details. His characterization of the combination as fitting both companies’ value propositions is management’s view.",
+  "support": [
+   "P",
+   "A"
+  ],
+  "limits": "The call did not disclose a specific post-close capital-return amount or detailed policy, nor identify or commit to any future acquisition. Management’s expectation about future returns remained subject to the new board’s decisions.",
+  "followup": []
+ },
+ "raw": "{\"answer\":\"Management said the post-combination emphasis would be capital returns, rather than a stated mandate for further industry consolidation. Jimmy Brock said free cash flow would be used to return value to shareholders, while leaving room for internal opportunities that enhance efficiency. In the prepared remarks, the companies said they expected buybacks, with a possible modest sustaining dividend subject to board approval; they also said internal investments could be considered and that targeted strategic acquisitions would be considered longer term, while their immediate focus was realizing the merger’s benefits. Paul Lang said the combined companies had returned about $1.5 billion of capital over the prior couple of years and expected “quite a bit of the same,” while noting the new board would determine details. His characterization of the combination as fitting both companies’ value propositions is management’s view.\",\"support\":[\"P\",\"A\"],\"limits\":\"The call did not disclose a specific post-close capital-return amount or detailed policy, nor identify or commit to any future acquisition. Management’s expectation about future returns remained subject to the new board’s decisions.\",\"followup\":[]}"
+}

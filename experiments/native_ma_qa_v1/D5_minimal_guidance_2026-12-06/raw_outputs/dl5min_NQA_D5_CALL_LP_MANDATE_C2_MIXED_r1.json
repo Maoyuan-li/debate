@@ -1,0 +1,31 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_LP_MANDATE",
+ "condition_id": "C2_MIXED",
+ "repeat": 1,
+ "cutoff": "the moment this analyst's question is asked on the 2024-08-21 call, BEFORE management answers it.",
+ "input_sha256": "3b099897b4283c25196f5912774e67e9b2b75892a64a3bc48b3058b3b0195515",
+ "parent_input_sha256": "2ce9b65ca378e131ae455f577a3089781e66e83f55c108b7746033107d2b5b62",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5666,
+  "completion_tokens": 445,
+  "total_tokens": 6111,
+  "prompt_tokens_details": {
+   "cached_tokens": 1095
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 298
+  }
+ },
+ "parsed": {
+  "answer": "Based on materials available before the question, the stated post-combination mandate emphasized capital returns: management said free cash flow was expected to fuel industry-leading returns, primarily through buybacks, with a possible modest sustaining dividend subject to board approval. Internal investments and longer-term targeted strategic acquisitions were identified as potential uses of cash, but management said the immediate focus was realizing the merger’s benefits and that any acquisitions would be disciplined.",
+  "support": [
+   "P"
+  ],
+  "limits": "This is based solely on prepared remarks and earlier Q&A available before the question; management’s direct response and any additional details after the question are excluded. The timing, scale, and criteria for potential acquisitions were not disclosed.",
+  "followup": []
+ },
+ "raw": "{\"answer\":\"Based on materials available before the question, the stated post-combination mandate emphasized capital returns: management said free cash flow was expected to fuel industry-leading returns, primarily through buybacks, with a possible modest sustaining dividend subject to board approval. Internal investments and longer-term targeted strategic acquisitions were identified as potential uses of cash, but management said the immediate focus was realizing the merger’s benefits and that any acquisitions would be disciplined.\",\"support\":[\"P\"],\"limits\":\"This is based solely on prepared remarks and earlier Q&A available before the question; management’s direct response and any additional details after the question are excluded. The timing, scale, and criteria for potential acquisitions were not disclosed.\",\"followup\":[]}"
+}

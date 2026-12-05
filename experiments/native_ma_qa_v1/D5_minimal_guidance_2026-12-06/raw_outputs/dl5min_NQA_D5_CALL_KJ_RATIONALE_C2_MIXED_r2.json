@@ -1,0 +1,28 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+ "condition_id": "C2_MIXED",
+ "repeat": 2,
+ "cutoff": "the moment this analyst's question is asked on the 2024-08-21 call, BEFORE management answers it.",
+ "input_sha256": "0feef259c61cc50e6d59cf9cddcbf6ac686109f7dab01bb112420e0553808b9a",
+ "parent_input_sha256": "7cd57828be4b3db2af23f7530f8aa676dbbb75dcc983dbef45f343f005047a26",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6007,
+  "completion_tokens": 960,
+  "total_tokens": 6967,
+  "completion_tokens_details": {
+   "reasoning_tokens": 689
+  }
+ },
+ "parsed": {
+  "answer": "Established facts: Before this question, management had said the combined company would pair CONSOL’s long-term industrial seaborne contracts with Arch’s higher-value metallurgical products, and described the portfolios as complementary, with little customer or product overlap. The announced portfolio included about 12 million tons of annual met-coal capacity and more than 25 million tons of high-calorific-value thermal coal; management also said over 67% of pro forma volume was expected to be exported. Company forecasts and plans: Management expected the combination to provide a visible revenue stream alongside upside opportunities, generate $110–$140 million in annual synergies within 6–18 months after closing, and be accretive to free cash flow for both companies. Opinions: Paul Lang characterized the combination as strategically compelling and said the complementary products and global-market reach could help the companies achieve more together. Matters not yet disclosed: As of the cutoff, management had not yet given a further Arch-specific explanation in response to this question, including how the combined company’s met-coal exposure would affect Arch’s rationale.",
+  "support": [
+   "P"
+  ],
+  "limits": "This answer uses only statements made before the question on the 2024-08-21 call. Management’s forecasts and judgments are attributed, not presented as achieved outcomes.",
+  "followup": []
+ },
+ "raw": "{\"answer\":\"Established facts: Before this question, management had said the combined company would pair CONSOL’s long-term industrial seaborne contracts with Arch’s higher-value metallurgical products, and described the portfolios as complementary, with little customer or product overlap. The announced portfolio included about 12 million tons of annual met-coal capacity and more than 25 million tons of high-calorific-value thermal coal; management also said over 67% of pro forma volume was expected to be exported. Company forecasts and plans: Management expected the combination to provide a visible revenue stream alongside upside opportunities, generate $110–$140 million in annual synergies within 6–18 months after closing, and be accretive to free cash flow for both companies. Opinions: Paul Lang characterized the combination as strategically compelling and said the complementary products and global-market reach could help the companies achieve more together. Matters not yet disclosed: As of the cutoff, management had not yet given a further Arch-specific explanation in response to this question, including how the combined company’s met-coal exposure would affect Arch’s rationale.\",\"support\":[\"P\"],\"limits\":\"This answer uses only statements made before the question on the 2024-08-21 call. Management’s forecasts and judgments are attributed, not presented as achieved outcomes.\",\"followup\":[]}"
+}

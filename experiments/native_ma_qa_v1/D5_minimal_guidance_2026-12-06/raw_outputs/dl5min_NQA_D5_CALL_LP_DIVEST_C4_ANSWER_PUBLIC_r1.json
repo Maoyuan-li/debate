@@ -1,0 +1,32 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_LP_DIVEST",
+ "condition_id": "C4_ANSWER_PUBLIC",
+ "repeat": 1,
+ "cutoff": "after management's answer to this question on the same 2024-08-21 call is public.",
+ "input_sha256": "ee61ca825ab752a8dd18271affc0d9f0ec2db6719e202c44c80fd5b819fdc8f3",
+ "parent_input_sha256": "b3a5aaed9b8763bc7cbb77955c2d95cccc59c92d6e71a89e9dff69ecfd6fe8a3",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5947,
+  "completion_tokens": 449,
+  "total_tokens": 6396,
+  "prompt_tokens_details": {
+   "cached_tokens": 1175
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 303
+  }
+ },
+ "parsed": {
+  "answer": "Management said it would consider divestitures when evaluating opportunities to create shareholder value and whether an asset makes sense at the time. Paul Lang said Arch had shed assets that no longer fit its profile over the prior six to seven years and expected it to continue making those decisions. He described those decisions as being in shareholders’ best interests. Management did not identify any particular non-core or duplicative assets or announce a specific sale plan.",
+  "support": [
+   "P",
+   "A"
+  ],
+  "limits": "These are management’s statements and plans as of the cutoff. The call did not establish which assets, if any, would be sold or whether the companies had identified duplicative assets for monetization.",
+  "followup": []
+ },
+ "raw": "{\"answer\":\"Management said it would consider divestitures when evaluating opportunities to create shareholder value and whether an asset makes sense at the time. Paul Lang said Arch had shed assets that no longer fit its profile over the prior six to seven years and expected it to continue making those decisions. He described those decisions as being in shareholders’ best interests. Management did not identify any particular non-core or duplicative assets or announce a specific sale plan.\",\"support\":[\"P\",\"A\"],\"limits\":\"These are management’s statements and plans as of the cutoff. The call did not establish which assets, if any, would be sold or whether the companies had identified duplicative assets for monetization.\",\"followup\":[]}"
+}

@@ -1,0 +1,34 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_LP_DIVEST",
+ "condition_id": "C4_ANSWER_PUBLIC",
+ "repeat": 2,
+ "cutoff": "after management's answer to this question on the same 2024-08-21 call is public.",
+ "input_sha256": "ee61ca825ab752a8dd18271affc0d9f0ec2db6719e202c44c80fd5b819fdc8f3",
+ "parent_input_sha256": "b3a5aaed9b8763bc7cbb77955c2d95cccc59c92d6e71a89e9dff69ecfd6fe8a3",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5947,
+  "completion_tokens": 982,
+  "total_tokens": 6929,
+  "prompt_tokens_details": {
+   "cached_tokens": 1175
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 772
+  }
+ },
+ "parsed": {
+  "answer": "Management did not name any specific non-core or duplicative operating assets for sale. Brock said the companies would consider divestitures if an asset no longer made sense as a business proposition. Lang said Arch had shed assets that no longer fit its profile over the prior six to seven years and expected it to continue making such decisions, which he described as being in shareholders’ best interest. Separately, the prepared remarks forecast $110–$140 million in annual synergies within 6–18 months after closing, including savings from procurement, SG&A, and eliminating duplicative public-company costs; those savings do not establish a plan to sell operating assets.",
+  "support": [
+   "P",
+   "A"
+  ],
+  "limits": "Management did not disclose which assets might be considered, whether any specific assets were duplicative, or the timing or value of possible divestitures. The synergy figures were forecasts, not realized results.",
+  "followup": [
+   "Which assets or asset categories, if any, are under review for possible divestiture?"
+  ]
+ },
+ "raw": "{\"answer\":\"Management did not name any specific non-core or duplicative operating assets for sale. Brock said the companies would consider divestitures if an asset no longer made sense as a business proposition. Lang said Arch had shed assets that no longer fit its profile over the prior six to seven years and expected it to continue making such decisions, which he described as being in shareholders’ best interest. Separately, the prepared remarks forecast $110–$140 million in annual synergies within 6–18 months after closing, including savings from procurement, SG&A, and eliminating duplicative public-company costs; those savings do not establish a plan to sell operating assets.\",\"support\":[\"P\",\"A\"],\"limits\":\"Management did not disclose which assets might be considered, whether any specific assets were duplicative, or the timing or value of possible divestitures. The synergy figures were forecasts, not realized results.\",\"followup\":[\"Which assets or asset categories, if any, are under review for possible divestiture?\"]}"
+}

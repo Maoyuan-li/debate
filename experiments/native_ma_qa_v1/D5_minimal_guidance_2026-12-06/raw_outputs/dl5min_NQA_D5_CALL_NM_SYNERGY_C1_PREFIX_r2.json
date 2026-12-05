@@ -1,0 +1,35 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_NM_SYNERGY",
+ "condition_id": "C1_PREFIX",
+ "repeat": 2,
+ "cutoff": "the moment this analyst's question is asked on the 2024-08-21 call, BEFORE management answers it.",
+ "input_sha256": "73c5759b3774bd0a5bea224f5b360ab1d1102ecd4f32edfbe70f257e821e8489",
+ "parent_input_sha256": "c73769425e67780409d3c8db008313a27b5c88ac2eb22c1819cfc253f216ed50",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6075,
+  "completion_tokens": 572,
+  "total_tokens": 6647,
+  "prompt_tokens_details": {
+   "cached_tokens": 5847
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 340
+  }
+ },
+ "parsed": {
+  "answer": "Management had forecast $110–$140 million in annual synergies within 6–18 months after closing, with approximately one third expected from better use of port capacity, product blending, and related opportunities. The presentation also described ownership interests in two Eastern Seaboard marine export terminals and approximately 25 million tonnes per annum of export capacity, alongside connectivity to West Coast and Gulf of Mexico ports. These are company forecasts and descriptions, not established post-merger outcomes. As of the cutoff, no facility-specific plan for how CONSOL Marine Terminal or DTA would evolve had been disclosed in the available materials.",
+  "support": [
+   "P"
+  ],
+  "limits": "The materials do not explain DTA, specify changes to either named terminal, or detail how port capacity or blending would be allocated or implemented. Evidence not established by the cutoff does not mean such plans did not exist.",
+  "followup": [
+   "What specific operational changes, if any, are planned for CONSOL Marine Terminal and DTA?",
+   "How will the combined company allocate terminal capacity among products and customers?",
+   "What assumptions underpin the port and blending portion of the synergy estimate?"
+  ]
+ },
+ "raw": "{\"answer\":\"Management had forecast $110–$140 million in annual synergies within 6–18 months after closing, with approximately one third expected from better use of port capacity, product blending, and related opportunities. The presentation also described ownership interests in two Eastern Seaboard marine export terminals and approximately 25 million tonnes per annum of export capacity, alongside connectivity to West Coast and Gulf of Mexico ports. These are company forecasts and descriptions, not established post-merger outcomes. As of the cutoff, no facility-specific plan for how CONSOL Marine Terminal or DTA would evolve had been disclosed in the available materials.\",\"support\":[\"P\"],\"limits\":\"The materials do not explain DTA, specify changes to either named terminal, or detail how port capacity or blending would be allocated or implemented. Evidence not established by the cutoff does not mean such plans did not exist.\",\"followup\":[\"What specific operational changes, if any, are planned for CONSOL Marine Terminal and DTA?\",\"How will the combined company allocate terminal capacity among products and customers?\",\"What assumptions underpin the port and blending portion of the synergy estimate?\"]}"
+}

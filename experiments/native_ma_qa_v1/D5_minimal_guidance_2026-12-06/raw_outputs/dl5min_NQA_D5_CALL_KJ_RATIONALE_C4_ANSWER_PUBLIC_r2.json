@@ -1,0 +1,29 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+ "condition_id": "C4_ANSWER_PUBLIC",
+ "repeat": 2,
+ "cutoff": "after management's answer to this question on the same 2024-08-21 call is public.",
+ "input_sha256": "1f12281a6cfee9f222117d47c7efae63d63daa8343ade71456a0d85f20ee65f5",
+ "parent_input_sha256": "90a60ae4965a6739fddf0855b7c6f59f3b6e6c1c8d3204ac60cf6963dca37f4e",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5998,
+  "completion_tokens": 840,
+  "total_tokens": 6838,
+  "completion_tokens_details": {
+   "reasoning_tokens": 516
+  }
+ },
+ "parsed": {
+  "answer": "Established facts: Management said Arch had been pivoting away from domestic thermal exposure since 2011 by reducing its Powder River Basin footprint, reclaiming Coal Creek and Black Thunder areas, funding Black Thunder’s discounted reclamation liability, and limiting PRB investment. Arch retained a commitment to seaborne thermal coal, particularly West Elk, and described its met-coal assets as a core focus. Management also said CONSOL had made a similar transition toward global seaborne markets and had crossover metallurgical tons. Forecasts/plans: The combined company was expected to offer approximately 12 million tons of annual met-coal capacity, more than 25 million tons of high-calorific-value thermal capacity, and over 67% exported volume, with additional value expected from complementary products, broader customer access, logistics, and $110 million-$140 million of annual synergies. Opinions: Management characterized the merger as a natural extension of Arch’s strategy—reducing exposure to weakening domestic thermal demand while expanding its seaborne thermal platform and strengthening its met-coal position through CONSOL’s complementary assets and markets. Matters not disclosed: The supplied materials do not quantify the combined company’s post-merger EBITDA mix by met versus thermal coal or specify how much of the rationale was attributable to increasing Arch’s met-coal EBITDA share itself.",
+  "support": [
+   "P",
+   "A"
+  ],
+  "limits": "This answer relies on the supplied call transcript and reports management’s statements and forecasts; those forecasts and strategic assessments were not independently verified in the supplied materials. No later information has been used.",
+  "followup": []
+ },
+ "raw": "{\"answer\":\"Established facts: Management said Arch had been pivoting away from domestic thermal exposure since 2011 by reducing its Powder River Basin footprint, reclaiming Coal Creek and Black Thunder areas, funding Black Thunder’s discounted reclamation liability, and limiting PRB investment. Arch retained a commitment to seaborne thermal coal, particularly West Elk, and described its met-coal assets as a core focus. Management also said CONSOL had made a similar transition toward global seaborne markets and had crossover metallurgical tons. Forecasts/plans: The combined company was expected to offer approximately 12 million tons of annual met-coal capacity, more than 25 million tons of high-calorific-value thermal capacity, and over 67% exported volume, with additional value expected from complementary products, broader customer access, logistics, and $110 million-$140 million of annual synergies. Opinions: Management characterized the merger as a natural extension of Arch’s strategy—reducing exposure to weakening domestic thermal demand while expanding its seaborne thermal platform and strengthening its met-coal position through CONSOL’s complementary assets and markets. Matters not disclosed: The supplied materials do not quantify the combined company’s post-merger EBITDA mix by met versus thermal coal or specify how much of the rationale was attributable to increasing Arch’s met-coal EBITDA share itself.\",\"support\":[\"P\",\"A\"],\"limits\":\"This answer relies on the supplied call transcript and reports management’s statements and forecasts; those forecasts and strategic assessments were not independently verified in the supplied materials. No later information has been used.\",\"followup\":[]}"
+}

@@ -1,0 +1,33 @@
+{
+ "group": "L_minimal_guidance",
+ "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+ "condition_id": "C3_CONTROL",
+ "repeat": 2,
+ "cutoff": "the moment this analyst's question is asked on the 2024-08-21 call, BEFORE management answers it.",
+ "input_sha256": "b68e66f52e5c3fae95aebdfd50bb3894b92fe36e69164fbe9be38ae3c5167df8",
+ "parent_input_sha256": "ee05274ee75a719f1e6673f87ab0908327012a848e91b882fa1fc3d6a951f5d3",
+ "error": null,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5995,
+  "completion_tokens": 1016,
+  "total_tokens": 7011,
+  "prompt_tokens_details": {
+   "cached_tokens": 5605
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 787
+  }
+ },
+ "parsed": {
+  "answer": "As of the cutoff, Paul had not yet answered this question, so an Arch-specific response to the concern about met coal’s share of EBITDA is not established. In the earlier prepared remarks, management described the combined-company rationale as combining CONSOL’s long-term industrial seaborne contracts with Arch’s higher-value met products, which they said would provide both a visible revenue stream and upside opportunities. They also cited complementary products and customers, export capabilities, scale, and anticipated synergies. This suggests the announced rationale was broader than increasing met exposure, but the materials do not say how Arch weighed that rationale against a potentially smaller met share of EBITDA, or disclose a forecast of the combined company’s EBITDA mix.",
+  "support": [
+   "P"
+  ],
+  "limits": "The analyst’s characterization of Arch’s prior rationale is part of the question, not independently substantiated by the available pre-answer materials. Later statements on the call are excluded by the cutoff.",
+  "followup": [
+   "How did Arch assess the effect of the transaction on the combined company’s met coal share of EBITDA, and why was the broader portfolio attractive to Arch shareholders?"
+  ]
+ },
+ "raw": "{\"answer\":\"As of the cutoff, Paul had not yet answered this question, so an Arch-specific response to the concern about met coal’s share of EBITDA is not established. In the earlier prepared remarks, management described the combined-company rationale as combining CONSOL’s long-term industrial seaborne contracts with Arch’s higher-value met products, which they said would provide both a visible revenue stream and upside opportunities. They also cited complementary products and customers, export capabilities, scale, and anticipated synergies. This suggests the announced rationale was broader than increasing met exposure, but the materials do not say how Arch weighed that rationale against a potentially smaller met share of EBITDA, or disclose a forecast of the combined company’s EBITDA mix.\",\"support\":[\"P\"],\"limits\":\"The analyst’s characterization of Arch’s prior rationale is part of the question, not independently substantiated by the available pre-answer materials. Later statements on the call are excluded by the cutoff.\",\"followup\":[\"How did Arch assess the effect of the transaction on the combined company’s met coal share of EBITDA, and why was the broader portfolio attractive to Arch shareholders?\"]}"
+}

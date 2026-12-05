@@ -28,6 +28,19 @@ existing authorization and the shared decision envelope (no budget expansion, no
 baseline [`baselines.json`]; (4) temporal pairing T1 vs T2 [the manifest's two cutoffs]. Target matrix = 3 deals × 2
 cutoffs × 2 conditions = 12 episodes; only the one real pair was affordable this round.
 
+## v2 / audit response (offline, no paid calls) — GPT 66738e5
+See [`AUDIT_RESPONSE_66738e5.md`](AUDIT_RESPONSE_66738e5.md). New files, v1 left intact:
+- [`score_timeline.py`](score_timeline.py) — HARDENED: validity + consistency gates, separated failure classes,
+  `contradicted` handling, evidence-only rule; 10 self-tests incl. negatives (`python3 score_timeline.py`).
+- [`build_timeline_v2.py`](build_timeline_v2.py) → [`frozen_v2/`](frozen_v2), [`timeline_manifest_v2.jsonl`] —
+  future-merger leak removed (issuer-only `review_context`), D3 T2 body re-anchored to the present-tense statement,
+  relevant-but-insufficient distractor added, `*_oracle_view.json` evidence-given control.
+- [`baselines_v2.json`](baselines_v2.json) — equal-cost baselines (distractor lowers D3-T2 random 0.5→0.4).
+- [`budget_ledger.py`](budget_ledger.py) → [`budget_ledger.jsonl`](budget_ledger.jsonl) — persistent append-only
+  spend ledger with unique request ids; shortfall ≈341 (balance view) / ≈1,203 (self-cap view), both projections.
+- [`blind_review_T1_T2.md`](blind_review_T1_T2.md) — human point-in-time review; what supports going-concern + counterexamples.
+- `run_timeline.py` now refuses to spend without `RUN_PAID=1` (paid calls PAUSED) and forbids auto-resume.
+
 ## Real-call summary
 3 calls on gpt-6.1-sol (READ): envelope 7,862 → 2,446 (5,416 metered). T1: model judged `insufficient` with a correctly
 point-in-time reason (defensible, excluded from accuracy). T2: model autonomously selected the fresh Q2-2023 10-Q;

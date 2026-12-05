@@ -1,0 +1,12 @@
+{
+  "deal_id": "D5_CEIX",
+  "cutoff_name": "T1",
+  "decision_date": "2023-03-01",
+  "condition": "evidence_given_control",
+  "revealed_bodies": [
+    "FY2022_10K:BODY"
+  ],
+  "revealed_text": {
+    "FY2022_10K:BODY": " leading, low-cost producer of high-quality bituminous coal, focused on the extraction and preparation of coal in the Appalachian Basin due to our ability to efficiently produce and deliver large volumes of high-quality coal at competitive prices, the strategic location of our mines and the industry experience of our management team. Our most significant tangible assets are the PAMC and CONSOL Marine Terminal. Coal from the PAMC is valued because of its high energy content (as measured in Btu per pound), relatively low levels of sulfur and other impurities, and strong thermoplastic properties "
+  }
+}

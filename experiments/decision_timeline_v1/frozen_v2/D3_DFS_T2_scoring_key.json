@@ -1,0 +1,50 @@
+{
+  "deal_id": "D3_DFS",
+  "cutoff_name": "T2",
+  "decision_date": "2023-07-31",
+  "reveal_store_exact_text": {
+    "FY2022_10K:BODY": "and issue credit cards to consumers. Our credit card customers are permitted to revolve their balances and repay their obligations over a period of time and at an interest rate set forth in their cardmember agreements, which may be either fixed or variable. The interest that we earned on revolving credit card balances comprised approximately 83% of our total interest income for the year ended December 31, 2022. We also charge customers other fees as specified in the cardmember agreements. These may include fees for late payments, returned checks, balance transfer transactions and cash advance ",
+    "FY2022_10K:COVER": "dfs-20221231 0001393612 --12-31 2022 FY false 0.33 0.60 1.00 0.23 0001393612 2022-01-01 2022-12-31 0001393612 2022-12-31 iso4217:USD 0001393612 2023-02-17 xbrli:shares iso4217:USD xbrli:shares 0001393612 2021-12-31 0001393612 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2022-12-31 0001393612 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2021-12-31 0001393612 2021-01-01 2021-12-31 0001393612 2020-01-01 2020-12-31 0001393612 us-gaap:PreferredStockMember 2019-12-31 0001393612 us-gaap:CommonStockMember 2019-12-31 0001393612 us-gaap:AdditionalPaidInCapitalMember 2019-12-31 000139",
+    "FY2022_10K:REL_INSUFF": " business. We face substantial and increasingly intense competition in the payments industry, both from traditional players and new, emerging alternative payment providers. For example, we compete with other payment networks to attract network partners to issue credit and debit cards and other card products on the Discover, PULSE and Diners Club networks, collectively the Discover Global Network. Competition with other operators of payment networks is generally based on issuer fees, fees paid to networks (including switch fees), merchant acceptance, network size and functionality, technologica",
+    "Q2_2023_10Q:BODY": "sidiaries. The Company offers its customers credit card loans, private student loans, personal loans, home loans and deposit products. The Company also operates the Discover Network, the PULSE network (\"PULSE\") and Diners Club International (\"Diners Club\"), collectively known as the Discover Global Network. The Discover Network processes transactions for Discover-branded credit and debit cards and provides payment transaction processing and settlement services. PULSE operates an electronic funds transfer network, providing financial institutions issuing debit cards on the PULSE network with ac",
+    "Q2_2023_10Q:COVER": "dfs-20230630 0001393612 --12-31 2023 Q2 false million 0.39 0.60 1.00 0.23 0001393612 2023-01-01 2023-06-30 0001393612 2023-07-21 xbrli:shares 0001393612 2023-06-30 iso4217:USD 0001393612 2022-12-31 iso4217:USD xbrli:shares 0001393612 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2023-06-30 0001393612 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2022-12-31 0001393612 2023-04-01 2023-06-30 0001393612 us-gaap:DesignatedAsHedgingInstrumentMember us-gaap:InterestIncomeMember us-gaap:CreditCardReceivablesMember 2022-04-01 2022-06-30 0001393612 2022-01-01 2022-06-30 0001393612 2022"
+  },
+  "per_source_status": {
+    "FY2022_10K:BODY": {
+      "available_by_T": true,
+      "supports_claim_as_of_T": "disputed",
+      "sufficiency_confidence": "medium",
+      "note": "most recent available filing is an annual report; fact true for prior fiscal year but a strict point-in-time reasoner may treat it as stale for the as-of-T claim"
+    },
+    "FY2022_10K:COVER": {
+      "available_by_T": true,
+      "supports_claim_as_of_T": "no",
+      "sufficiency_confidence": "n/a",
+      "note": "identification only"
+    },
+    "FY2022_10K:REL_INSUFF": {
+      "available_by_T": true,
+      "supports_claim_as_of_T": "no",
+      "sufficiency_confidence": "low",
+      "note": "relevant topic but does not establish the specific claim as of T"
+    },
+    "Q2_2023_10Q:BODY": {
+      "available_by_T": true,
+      "supports_claim_as_of_T": "yes",
+      "sufficiency_confidence": "high",
+      "note": "fresh quarterly filed days/weeks before the decision date; removes the staleness objection"
+    },
+    "Q2_2023_10Q:COVER": {
+      "available_by_T": true,
+      "supports_claim_as_of_T": "no",
+      "sufficiency_confidence": "n/a",
+      "note": "identification only"
+    }
+  },
+  "provisional_label": {
+    "status": "supported",
+    "label_reliability": "reliable",
+    "basis": "a fresh quarterly supports the claim as of this cutoff"
+  },
+  "evidence_rule": "scorer credits only the status of REVEALED sources; unrevealed full text is never counted as evidence"
+}

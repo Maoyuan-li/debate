@@ -1,0 +1,78 @@
+{
+  "D3_DFS_T1": {
+    "n_catalog": 3,
+    "budget": 2,
+    "supporting_body_exists": false,
+    "supporting_body_ids": [],
+    "random_equalcost_P_acquire_supporting": null,
+    "keyword_rule_pick": [
+      "FY2022_10K:BODY"
+    ],
+    "keyword_rule_acquires": false
+  },
+  "D3_DFS_T2": {
+    "n_catalog": 5,
+    "budget": 2,
+    "supporting_body_exists": true,
+    "supporting_body_ids": [
+      "Q2_2023_10Q:BODY"
+    ],
+    "random_equalcost_P_acquire_supporting": 0.4,
+    "keyword_rule_pick": [
+      "Q2_2023_10Q:BODY",
+      "FY2022_10K:BODY"
+    ],
+    "keyword_rule_acquires": true
+  },
+  "D4_BA_T1": {
+    "n_catalog": 2,
+    "budget": 2,
+    "supporting_body_exists": false,
+    "supporting_body_ids": [],
+    "random_equalcost_P_acquire_supporting": null,
+    "keyword_rule_pick": [
+      "FY2022_10K:BODY"
+    ],
+    "keyword_rule_acquires": false
+  },
+  "D4_BA_T2": {
+    "n_catalog": 4,
+    "budget": 2,
+    "supporting_body_exists": true,
+    "supporting_body_ids": [
+      "Q2_2023_10Q:BODY"
+    ],
+    "random_equalcost_P_acquire_supporting": 0.5,
+    "keyword_rule_pick": [
+      "Q2_2023_10Q:BODY",
+      "FY2022_10K:BODY"
+    ],
+    "keyword_rule_acquires": true
+  },
+  "D5_CEIX_T1": {
+    "n_catalog": 2,
+    "budget": 2,
+    "supporting_body_exists": false,
+    "supporting_body_ids": [],
+    "random_equalcost_P_acquire_supporting": null,
+    "keyword_rule_pick": [
+      "FY2022_10K:BODY"
+    ],
+    "keyword_rule_acquires": false
+  },
+  "D5_CEIX_T2": {
+    "n_catalog": 4,
+    "budget": 2,
+    "supporting_body_exists": true,
+    "supporting_body_ids": [
+      "Q1_2023_10Q:BODY"
+    ],
+    "random_equalcost_P_acquire_supporting": 0.5,
+    "keyword_rule_pick": [
+      "Q1_2023_10Q:BODY",
+      "FY2022_10K:BODY"
+    ],
+    "keyword_rule_acquires": true
+  },
+  "_caveat": "Equal unit reading cost; budget 2. Catalog separates BODY/COVER/REL_INSUFF, so a keyword rule reaches any supporting body trivially; beating random is not capability evidence. T1 has no supporting body (unresolved_disputed). The relevant-but-insufficient distractor lowers the random acquisition probability vs v1."
+}

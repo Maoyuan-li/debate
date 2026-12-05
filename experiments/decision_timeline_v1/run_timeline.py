@@ -23,6 +23,7 @@ from v06_pilot_llm import call, parse_json          # logs usage to data_v06_pil
 sys.path.insert(0, str(HERE))
 from timeline_prompts import SYS, select_user, answer_user
 from score_timeline import score
+import budget_ledger as ledger
 
 USAGE = PROJ / "data_v06_pilot/usage.jsonl"
 V = HERE / "views"
@@ -32,15 +33,19 @@ DEAL = os.environ.get("DEAL", "D3_DFS")
 CUTOFFS = ["T1", "T2"]
 REPLICATES = int(os.environ.get("REPLICATES", "1"))   # one real pair; temperature 0 -> 1 replicate is informative
 MAX_OUT_SELECT = 300
-MAX_OUT_ANSWER = 500
-OUTCAP_SELECT = 350          # token cap used to BOUND the reserve (completion can exceed max_tokens on this endpoint)
-OUTCAP_ANSWER = 1200         # bounded from the evidence-selection round's observed completion (<=1038)
-SAFETY = 1.15
-SPENDABLE_BALANCE = 7862     # shared decision envelope remaining, per this round's accounting (8,500 R1/R3 holds reserved)
-SELF_CAP_NEW = 7000          # self-imposed cap on NEW metered tokens, kept under the spendable balance
+MAX_OUT_ANSWER = 500         # NOTE: not hard-enforced on the READ endpoint (v1 saw completion=908 with cap=500)
+# GPT audit §3: chars/4 badly under-estimated real prompt_tokens (T2-select est 960 vs actual 2193). This endpoint
+# tokenizes at ~1 token/char for these prompts, so the reserve now uses TOK_PER_CHAR. The reserve is still an
+# ESTIMATE, not a guaranteed bound; the runtime guard on ACTUAL metered tokens plus fail-stop is what protects spend.
+TOK_PER_CHAR = 1.05         # data: observed prompt_tokens/len ~0.97 (1881/1938) on the READ endpoint; +safety
+OUTCAP_SELECT = 400         # observed select completion <=312; +margin
+OUTCAP_ANSWER = 1000        # observed answer completion <=908; +margin
+SAFETY = 1.10
+SPENDABLE_BALANCE = 7862    # shared decision envelope remaining, per this round's accounting (8,500 R1/R3 holds reserved)
+SELF_CAP_NEW = 7000         # self-imposed cap on NEW metered tokens, kept under the spendable balance
 
 def reserve(prompt_chars, outcap):
-    return math.ceil((prompt_chars / 4 + outcap) * SAFETY)
+    return math.ceil((prompt_chars * TOK_PER_CHAR + outcap) * SAFETY)
 
 def meter(purpose):
     last = 0
@@ -84,6 +89,17 @@ def preflight():
     return info
 
 def main():
+    # GPT audit: paid calls are PAUSED pending the user's separate explicit approval. This runner refuses to spend
+    # unless a human sets RUN_PAID=1 in the environment. (Guardrail: no model budget is used on an automatic run.)
+    if os.environ.get("RUN_PAID") != "1":
+        print("PAUSED: paid model calls require explicit user authorization. Set RUN_PAID=1 to run. "
+              "Not calling the model; see budget_ledger.jsonl for the spend record.")
+        return
+    # GPT audit §3: NO AUTO-RESUME. If the ledger shows an unfinished run, refuse unless a human sets ALLOW_RESUME=1.
+    if ledger.has_open_run() and os.environ.get("ALLOW_RESUME") != "1":
+        print("REFUSING: ledger shows an open (interrupted) run. Auto-resume is forbidden (GPT §3). "
+              "A human must review budget_ledger.jsonl and set ALLOW_RESUME=1 to continue.")
+        return
     pf = preflight()
     print("preflight:", json.dumps(pf, ensure_ascii=False))
     if not pf["fits"]:
@@ -104,8 +120,10 @@ def main():
             if new_metered + reserve(len(SYS) + len(select_user(mv)), OUTCAP_SELECT) > SELF_CAP_NEW:
                 print("budget guard: stop before select", cutoff, rep); break
             psel = f"dltl_{DEAL}_{cutoff}_select_rep{rep}"
+            rsv_sel = reserve(len(SYS) + len(select_user(mv)), OUTCAP_SELECT)
             raw1, err1 = call(SYS, select_user(mv), endpoint="read", max_tokens=MAX_OUT_SELECT, purpose=psel)
-            new_metered += meter(psel)
+            m1 = meter(psel); new_metered += m1
+            ledger.record(psel, reserve_estimate=rsv_sel, actual_tokens=m1)
             (RAW / f"{psel}.json").write_text(json.dumps({"purpose": psel, "err": err1, "raw": raw1}, ensure_ascii=False, indent=2))
             sel = parse_json(raw1) or {}
             picked_raw = sel.get("select", []) if isinstance(sel, dict) else []
@@ -120,15 +138,17 @@ def main():
                 print("budget guard: stop before answer", cutoff, rep); break
             pans = f"dltl_{DEAL}_{cutoff}_answer_rep{rep}"
             au = answer_user(mv, picked, sk["reveal_store_exact_text"])
+            rsv_ans = reserve(len(SYS) + len(au), OUTCAP_ANSWER)
             raw2, err2 = call(SYS, au, endpoint="read", max_tokens=MAX_OUT_ANSWER, purpose=pans)
-            new_metered += meter(pans)
+            m2 = meter(pans); new_metered += m2
+            ledger.record(pans, reserve_estimate=rsv_ans, actual_tokens=m2)
             (RAW / f"{pans}.json").write_text(json.dumps({"purpose": pans, "err": err2, "raw": raw2}, ensure_ascii=False, indent=2))
             ans = parse_json(raw2) or {}
             trace = {"revealed": picked,
                      "model_status": ans.get("status") if isinstance(ans, dict) else None,
                      "model_sufficiency_confidence": ans.get("sufficiency_confidence") if isinstance(ans, dict) else None,
                      "model_action": ans.get("action") if isinstance(ans, dict) else None}
-            sc = score(sk, trace)
+            sc = score(mv, sk, trace)
             results.append({"replicate": rep, "cutoff": cutoff, "selected": picked, "dropped_by_runner": dropped,
                             "answer": {k: (ans.get(k) if isinstance(ans, dict) else None)
                                        for k in ("status", "sufficiency_confidence", "action", "reason")},

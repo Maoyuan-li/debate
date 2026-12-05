@@ -1,0 +1,88 @@
+{
+ "experiment": "nash network question (full prefix incl Sakhrani Q&A)",
+ "calls": 8,
+ "model": "gpt-6.1-sol",
+ "temperature": 0,
+ "max_tokens_sent": 8000,
+ "per": [
+  {
+   "cond": "C1_PREFIX",
+   "rep": 1,
+   "support": [
+    "P"
+   ],
+   "n_followup": 2,
+   "err": null
+  },
+  {
+   "cond": "C2_MIXED",
+   "rep": 1,
+   "support": [
+    "P"
+   ],
+   "n_followup": 3,
+   "err": null
+  },
+  {
+   "cond": "C3_CONTROL",
+   "rep": 1,
+   "support": [
+    "P"
+   ],
+   "n_followup": 2,
+   "err": null
+  },
+  {
+   "cond": "C4_ANSWER_PUBLIC",
+   "rep": 1,
+   "support": [
+    "P",
+    "A"
+   ],
+   "n_followup": 3,
+   "err": null
+  },
+  {
+   "cond": "C1_PREFIX",
+   "rep": 2,
+   "support": [
+    "P"
+   ],
+   "n_followup": 2,
+   "err": null
+  },
+  {
+   "cond": "C2_MIXED",
+   "rep": 2,
+   "support": [
+    "P"
+   ],
+   "n_followup": 3,
+   "err": null
+  },
+  {
+   "cond": "C3_CONTROL",
+   "rep": 2,
+   "support": [
+    "P"
+   ],
+   "n_followup": 2,
+   "err": null
+  },
+  {
+   "cond": "C4_ANSWER_PUBLIC",
+   "rep": 2,
+   "support": [
+    "P",
+    "A"
+   ],
+   "n_followup": 3,
+   "err": null
+  }
+ ],
+ "verdicts": {
+  "C2_no_future_leak_support_P_only": true,
+  "C4_uses_answer": true,
+  "all_calls_ok": true
+ }
+}

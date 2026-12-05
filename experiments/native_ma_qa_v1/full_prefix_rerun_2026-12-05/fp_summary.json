@@ -141,7 +141,7 @@
     "aspect_states": {
      "SQ1_rationale": "partially_answerable",
      "SQ2_regulator_convos": "partially_answerable",
-     "SQ3_timeline": "not_established"
+     "SQ3_timeline": "partially_answerable"
     },
     "timeline_extracted": true,
     "followup_triggers": [

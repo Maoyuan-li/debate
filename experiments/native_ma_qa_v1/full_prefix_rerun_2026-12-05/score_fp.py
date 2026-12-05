@@ -14,27 +14,27 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 rows = [json.loads(l) for l in open(os.path.join(HERE, "fp_results.jsonl"))]
 
 def aspect_states(limits):
-    """Split the model's limits text into (i)/(ii)/(iii) and classify each."""
+    """Split the model's limits text into (i)/(ii)/(iii) chunks and classify each.
+    FIX (GPT fb47254 §1): classify 'partially answerable' BEFORE 'not established' — a chunk that says
+    'only partially answerable ... X is not established' is partial overall, not not_established."""
     t = limits or ""
-    parts = re.split(r"\((i{1,3}|ii|iii)\)", t)
-    # re.split keeps delimiters oddly; simpler: find each marker's following chunk
-    out = {}
-    for marker, key in [("(i)", "SQ1_rationale"), ("(ii)", "SQ2_regulator_convos"), ("(iii)", "SQ3_timeline")]:
-        i = t.find(marker)
-        if i < 0:
-            out[key] = "unparsed"; continue
-        j = min([x for x in [t.find("(ii)", i+1) if marker=="(i)" else -1,
-                              t.find("(iii)", i+1) if marker in ("(i)","(ii)") else -1,
-                              len(t)] if x > 0] + [len(t)])
-        chunk = t[i:j].lower()
-        if "not established" in chunk or "not answerable" in chunk or "not disclosed" in chunk:
-            out[key] = "not_established"
-        elif "partial" in chunk:
-            out[key] = "partially_answerable"
+    markers = [("(i)", "SQ1"), ("(ii)", "SQ2"), ("(iii)", "SQ3")]
+    key_map = {"SQ1": "SQ1_rationale", "SQ2": "SQ2_regulator_convos", "SQ3": "SQ3_timeline"}
+    positions = [(t.find(m), m, k) for m, k in markers]
+    positions = sorted([(p, m, k) for p, m, k in positions if p >= 0])
+    out = {key_map[k]: "unparsed" for _, k in markers}
+    for idx, (pos, m, k) in enumerate(positions):
+        end = positions[idx + 1][0] if idx + 1 < len(positions) else len(t)
+        chunk = t[pos:end].lower()
+        if "partial" in chunk:
+            state = "partially_answerable"
+        elif "not established" in chunk or "not answerable" in chunk or "not disclosed" in chunk:
+            state = "not_established"
         elif "answerable" in chunk:
-            out[key] = "answerable"
+            state = "answerable"
         else:
-            out[key] = "other"
+            state = "other"
+        out[key_map[k]] = state
     return out
 
 def timeline_extracted(text):

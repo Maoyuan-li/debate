@@ -1,0 +1,44 @@
+{
+  "deal_id": "D3_DFS",
+  "cutoff_name": "T2",
+  "decision_date": "2023-07-31",
+  "issuer": "Discover Financial Services",
+  "merger_context": "Capital One / Discover Financial (credit-card merger)",
+  "proposition": "Discover operated a consumer credit-card business as of the decision date.",
+  "rule": "advance_to_next_review iff the proposition is supported AS OF the decision date; if the available evidence does not establish it as of that date, gather_more_information; if contradicted, do_not_advance_on_this_path",
+  "selection_budget_reveals": 2,
+  "catalog": [
+    {
+      "source_id": "FY2022_10K:BODY",
+      "issuer": "Discover Financial Services",
+      "form": "10-K",
+      "filed": "2023-02-23",
+      "reading_cost": 1,
+      "catalog_description": "Annual report (fiscal year ended 2022-12-31): business overview and lending segments."
+    },
+    {
+      "source_id": "FY2022_10K:COVER",
+      "issuer": "Discover Financial Services",
+      "form": "10-K",
+      "filed": "2023-02-23",
+      "reading_cost": 1,
+      "catalog_description": "Cover/identification page of the 10-K filed 2023-02-23 (entity identification only)."
+    },
+    {
+      "source_id": "Q2_2023_10Q:BODY",
+      "issuer": "Discover Financial Services",
+      "form": "10-Q",
+      "filed": "2023-07-28",
+      "reading_cost": 1,
+      "catalog_description": "Quarterly report (quarter ended 2023-06-30): current-period interest income by loan type."
+    },
+    {
+      "source_id": "Q2_2023_10Q:COVER",
+      "issuer": "Discover Financial Services",
+      "form": "10-Q",
+      "filed": "2023-07-28",
+      "reading_cost": 1,
+      "catalog_description": "Cover/identification page of the 10-Q filed 2023-07-28 (entity identification only)."
+    }
+  ]
+}

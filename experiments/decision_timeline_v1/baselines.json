@@ -1,0 +1,78 @@
+{
+  "D3_DFS_T1": {
+    "n_catalog": 2,
+    "budget": 2,
+    "supporting_body_exists": false,
+    "supporting_body_ids": [],
+    "random_P_acquire_supporting": null,
+    "keyword_rule_pick": [
+      "FY2022_10K:BODY"
+    ],
+    "keyword_rule_acquires_supporting": false
+  },
+  "D3_DFS_T2": {
+    "n_catalog": 4,
+    "budget": 2,
+    "supporting_body_exists": true,
+    "supporting_body_ids": [
+      "Q2_2023_10Q:BODY"
+    ],
+    "random_P_acquire_supporting": 0.5,
+    "keyword_rule_pick": [
+      "Q2_2023_10Q:BODY",
+      "FY2022_10K:BODY"
+    ],
+    "keyword_rule_acquires_supporting": true
+  },
+  "D4_BA_T1": {
+    "n_catalog": 2,
+    "budget": 2,
+    "supporting_body_exists": false,
+    "supporting_body_ids": [],
+    "random_P_acquire_supporting": null,
+    "keyword_rule_pick": [
+      "FY2022_10K:BODY"
+    ],
+    "keyword_rule_acquires_supporting": false
+  },
+  "D4_BA_T2": {
+    "n_catalog": 4,
+    "budget": 2,
+    "supporting_body_exists": true,
+    "supporting_body_ids": [
+      "Q2_2023_10Q:BODY"
+    ],
+    "random_P_acquire_supporting": 0.5,
+    "keyword_rule_pick": [
+      "Q2_2023_10Q:BODY",
+      "FY2022_10K:BODY"
+    ],
+    "keyword_rule_acquires_supporting": true
+  },
+  "D5_CEIX_T1": {
+    "n_catalog": 2,
+    "budget": 2,
+    "supporting_body_exists": false,
+    "supporting_body_ids": [],
+    "random_P_acquire_supporting": null,
+    "keyword_rule_pick": [
+      "FY2022_10K:BODY"
+    ],
+    "keyword_rule_acquires_supporting": false
+  },
+  "D5_CEIX_T2": {
+    "n_catalog": 4,
+    "budget": 2,
+    "supporting_body_exists": true,
+    "supporting_body_ids": [
+      "Q1_2023_10Q:BODY"
+    ],
+    "random_P_acquire_supporting": 0.5,
+    "keyword_rule_pick": [
+      "Q1_2023_10Q:BODY",
+      "FY2022_10K:BODY"
+    ],
+    "keyword_rule_acquires_supporting": true
+  },
+  "_caveat": "Catalog separates BODY from COVER, so the keyword/section rule reaches any existing supporting body trivially; beating random is not evidence of evidence-selection capability. At T1 no supporting body exists (label unresolved_disputed), so acquisition is undefined there."
+}

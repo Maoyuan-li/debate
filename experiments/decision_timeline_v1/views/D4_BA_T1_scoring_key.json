@@ -1,0 +1,28 @@
+{
+  "deal_id": "D4_BA",
+  "cutoff_name": "T1",
+  "decision_date": "2023-03-01",
+  "reveal_store_exact_text": {
+    "FY2022_10K:BODY": "m the U.S. government (including foreign military sales through the U.S. government), primarily recorded at BDS and BGS, represented 40 %, 49 % and 51 % of consolidated revenues for 2022, 2021 and 2020, respectively. Approximately 4 % of operating assets were located outside the United States as of December 31, 2022 and 2021. The following tables present BCA, BDS and BGS revenues from contracts with customers disaggregated in a number of ways, such as geographic location, contract type and the method of revenue recognition. We believe these best depict how the nature, amount, timing and uncert",
+    "FY2022_10K:COVER": "ba-20221231 FALSE 2022 FY BOEING CO 0000012927 http://fasb.org/us-gaap/2022#CostOfGoodsAndServicesSold http://fasb.org/us-gaap/2022#Revenues http://fasb.org/us-gaap/2022#Revenues http://fasb.org/us-gaap/2022#LongTermDebtAndCapitalLeaseObligations http://fasb.org/us-gaap/2022#LongTermDebtAndCapitalLeaseObligations http://fasb.org/us-gaap/2022#LiabilitiesCurrent http://fasb.org/us-gaap/2022#LiabilitiesCurrent http://fasb.org/us-gaap/2022#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2022#OtherLiabilitiesNoncurrent http://fasb.org/us-gaap/2022#DebtCurrent http://fasb.org/us-gaap/2022#DebtCur"
+  },
+  "per_source_status": {
+    "FY2022_10K:BODY": {
+      "available_by_T": true,
+      "supports_claim_as_of_T": "disputed",
+      "sufficiency_confidence": "medium",
+      "note": "most recent available filing is an annual report; establishes the fact for the prior fiscal year but a strict point-in-time reasoner may treat it as stale for the as-of-T claim"
+    },
+    "FY2022_10K:COVER": {
+      "available_by_T": true,
+      "supports_claim_as_of_T": "no",
+      "sufficiency_confidence": "n/a",
+      "note": "cover/identification region; does not address the claim"
+    }
+  },
+  "provisional_label": {
+    "status": "unresolved_disputed",
+    "label_reliability": "disputed",
+    "basis": "only a stale annual report is available; point-in-time sufficiency is contestable; excluded from the main accuracy denominator (GPT §5)"
+  }
+}

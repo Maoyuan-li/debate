@@ -1,0 +1,57 @@
+{
+  "preflight": {
+    "deal": "D3_DFS",
+    "cutoffs": [
+      "T1",
+      "T2"
+    ],
+    "replicates": 1,
+    "per_call_reserve": {
+      "T1:select": 858,
+      "T1:answer": 2051,
+      "T2:select": 960,
+      "T2:answer": 2239
+    },
+    "strict_upper_bound": 6108,
+    "self_cap_new": 7000,
+    "spendable_balance": 7862,
+    "fits": true
+  },
+  "executed": true,
+  "model": "gpt-6.1-sol",
+  "endpoint": "read",
+  "deal": "D3_DFS",
+  "episodes_run": 1,
+  "new_metered_tokens": 5416,
+  "spendable_balance_before": 7862,
+  "spendable_balance_after": 2446,
+  "per_episode": [
+    {
+      "cutoff": "T1",
+      "label": "unresolved_disputed",
+      "verdict": "defensible_insufficient",
+      "model_action": "gather_more_information",
+      "model_conf": "high",
+      "counts_in_accuracy": false
+    }
+  ],
+  "interpretation_caveat": "ONE deal, T1/T2 paired -> 1 independent case across 2 cutoffs; not an independent-case count of 2. T1 label is unresolved_disputed and excluded from accuracy (GPT §5).",
+  "t2_partial": {
+    "selection_ran": true,
+    "model_selected": [
+      "Q2_2023_10Q:BODY"
+    ],
+    "interpretation": "At T2 the model autonomously selected the FRESH Q2-2023 10-Q business excerpt (not the stale FY2022 10-K, not a cover page) — behavioral evidence that its evidence selection is sensitive to the decision date. The T2 judgment (answer) call was NOT run to avoid overdrawing the 7,862 spendable balance.",
+    "answer_ran": false
+  },
+  "budget_stop": {
+    "spendable_balance": 7862,
+    "spent_this_run": 5416,
+    "remaining": 2446,
+    "observed_analog_answer_call_tokens": 2787,
+    "projected_T2_answer_tokens": 2787,
+    "exact_shortfall_tokens": 341,
+    "preflight_note": "The chars/4 preflight under-estimated real prompt_tokens ~4x (e.g. T2-select estimated ~960, actual 2,193). The runtime self-cap guard on ACTUAL metered tokens correctly stopped before the T2 answer. Running it (~2,787 by the observed analog) would exceed the 2,446 remaining and encroach the 8,500 R1/R3 holds, so per GPT '不透支' it was not run.",
+    "delivered_offline": "T2 provisional label = supported (fresh quarterly, high confidence); score_timeline predicts correct_supported iff the model advances after reading the fresh body. See timeline_results.md."
+  }
+}

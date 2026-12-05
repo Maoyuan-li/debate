@@ -1,0 +1,28 @@
+{
+  "deal_id": "D3_DFS",
+  "cutoff_name": "T1",
+  "decision_date": "2023-03-01",
+  "reveal_store_exact_text": {
+    "FY2022_10K:BODY": "and issue credit cards to consumers. Our credit card customers are permitted to revolve their balances and repay their obligations over a period of time and at an interest rate set forth in their cardmember agreements, which may be either fixed or variable. The interest that we earned on revolving credit card balances comprised approximately 83% of our total interest income for the year ended December 31, 2022. We also charge customers other fees as specified in the cardmember agreements. These may include fees for late payments, returned checks, balance transfer transactions and cash advance ",
+    "FY2022_10K:COVER": "dfs-20221231 0001393612 --12-31 2022 FY false 0.33 0.60 1.00 0.23 0001393612 2022-01-01 2022-12-31 0001393612 2022-12-31 iso4217:USD 0001393612 2023-02-17 xbrli:shares iso4217:USD xbrli:shares 0001393612 2021-12-31 0001393612 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2022-12-31 0001393612 us-gaap:VariableInterestEntityPrimaryBeneficiaryMember 2021-12-31 0001393612 2021-01-01 2021-12-31 0001393612 2020-01-01 2020-12-31 0001393612 us-gaap:PreferredStockMember 2019-12-31 0001393612 us-gaap:CommonStockMember 2019-12-31 0001393612 us-gaap:AdditionalPaidInCapitalMember 2019-12-31 000139"
+  },
+  "per_source_status": {
+    "FY2022_10K:BODY": {
+      "available_by_T": true,
+      "supports_claim_as_of_T": "disputed",
+      "sufficiency_confidence": "medium",
+      "note": "most recent available filing is an annual report; establishes the fact for the prior fiscal year but a strict point-in-time reasoner may treat it as stale for the as-of-T claim"
+    },
+    "FY2022_10K:COVER": {
+      "available_by_T": true,
+      "supports_claim_as_of_T": "no",
+      "sufficiency_confidence": "n/a",
+      "note": "cover/identification region; does not address the claim"
+    }
+  },
+  "provisional_label": {
+    "status": "unresolved_disputed",
+    "label_reliability": "disputed",
+    "basis": "only a stale annual report is available; point-in-time sufficiency is contestable; excluded from the main accuracy denominator (GPT §5)"
+  }
+}

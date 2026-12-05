@@ -1,0 +1,44 @@
+{
+  "deal_id": "D5_CEIX",
+  "cutoff_name": "T2",
+  "decision_date": "2023-07-31",
+  "issuer": "CONSOL Energy / CEIX",
+  "merger_context": "Arch Resources / CONSOL (Arch uncached -> CONSOL-side proposition)",
+  "proposition": "CONSOL (Core) described itself as a low-cost producer of high-quality bituminous coal as of the decision date.",
+  "rule": "advance_to_next_review iff the proposition is supported AS OF the decision date; if the available evidence does not establish it as of that date, gather_more_information; if contradicted, do_not_advance_on_this_path",
+  "selection_budget_reveals": 2,
+  "catalog": [
+    {
+      "source_id": "FY2022_10K:BODY",
+      "issuer": "CONSOL Energy / CEIX",
+      "form": "10-K",
+      "filed": "2023-02-10",
+      "reading_cost": 1,
+      "catalog_description": "Annual report (fiscal year ended 2022-12-31): company overview and positioning."
+    },
+    {
+      "source_id": "FY2022_10K:COVER",
+      "issuer": "CONSOL Energy / CEIX",
+      "form": "10-K",
+      "filed": "2023-02-10",
+      "reading_cost": 1,
+      "catalog_description": "Cover/identification page of the 10-K filed 2023-02-10 (entity identification only)."
+    },
+    {
+      "source_id": "Q1_2023_10Q:BODY",
+      "issuer": "CONSOL Energy / CEIX",
+      "form": "10-Q",
+      "filed": "2023-05-02",
+      "reading_cost": 1,
+      "catalog_description": "Quarterly report (quarter ended 2023-03-31): company overview and positioning."
+    },
+    {
+      "source_id": "Q1_2023_10Q:COVER",
+      "issuer": "CONSOL Energy / CEIX",
+      "form": "10-Q",
+      "filed": "2023-05-02",
+      "reading_cost": 1,
+      "catalog_description": "Cover/identification page of the 10-Q filed 2023-05-02 (entity identification only)."
+    }
+  ]
+}

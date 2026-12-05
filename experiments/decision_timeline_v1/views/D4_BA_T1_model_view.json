@@ -1,0 +1,28 @@
+{
+  "deal_id": "D4_BA",
+  "cutoff_name": "T1",
+  "decision_date": "2023-03-01",
+  "issuer": "The Boeing Company",
+  "merger_context": "Boeing / Spirit AeroSystems (Spirit uncached -> Boeing-side proposition)",
+  "proposition": "Boeing derives a substantial portion of its revenue from the U.S. Government as of the decision date.",
+  "rule": "advance_to_next_review iff the proposition is supported AS OF the decision date; if the available evidence does not establish it as of that date, gather_more_information; if contradicted, do_not_advance_on_this_path",
+  "selection_budget_reveals": 2,
+  "catalog": [
+    {
+      "source_id": "FY2022_10K:BODY",
+      "issuer": "The Boeing Company",
+      "form": "10-K",
+      "filed": "2023-01-27",
+      "reading_cost": 1,
+      "catalog_description": "Annual report (fiscal year ended 2022-12-31): revenue concentration disclosure."
+    },
+    {
+      "source_id": "FY2022_10K:COVER",
+      "issuer": "The Boeing Company",
+      "form": "10-K",
+      "filed": "2023-01-27",
+      "reading_cost": 1,
+      "catalog_description": "Cover/identification page of the 10-K filed 2023-01-27 (entity identification only)."
+    }
+  ]
+}

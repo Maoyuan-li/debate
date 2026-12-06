@@ -1,0 +1,362 @@
+[
+  {
+    "input_id": "NQA_D5_CALL_KJ_REG__T1",
+    "qa_id": "NQA_D5_CALL_KJ_REG",
+    "stage": "T1",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_NM_SYNERGY__T0",
+    "qa_id": "NQA_D5_CALL_NM_SYNERGY",
+    "stage": "T0",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_RATIONALE__T3",
+    "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+    "stage": "T3",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_MANDATE__T3",
+    "qa_id": "NQA_D5_CALL_LP_MANDATE",
+    "stage": "T3",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_RATIONALE__T2",
+    "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+    "stage": "T2",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_REG__DATE_CONTROL",
+    "qa_id": "NQA_D5_CALL_KJ_REG",
+    "stage": "DATE_CONTROL",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_NM_SYNERGY__REPLAY_CONTROL",
+    "qa_id": "NQA_D5_CALL_NM_SYNERGY",
+    "stage": "REPLAY_CONTROL",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_RATIONALE__T0",
+    "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+    "stage": "T0",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_NM_SYNERGY__REPLAY_CONTROL",
+    "qa_id": "NQA_D5_CALL_NM_SYNERGY",
+    "stage": "REPLAY_CONTROL",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_REG__T0",
+    "qa_id": "NQA_D5_CALL_KJ_REG",
+    "stage": "T0",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_MANDATE__T0",
+    "qa_id": "NQA_D5_CALL_LP_MANDATE",
+    "stage": "T0",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_DIVEST__T3",
+    "qa_id": "NQA_D5_CALL_LP_DIVEST",
+    "stage": "T3",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_DIVEST__REPLAY_CONTROL",
+    "qa_id": "NQA_D5_CALL_LP_DIVEST",
+    "stage": "REPLAY_CONTROL",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_REG__REPLAY_CONTROL",
+    "qa_id": "NQA_D5_CALL_KJ_REG",
+    "stage": "REPLAY_CONTROL",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_REG__T3",
+    "qa_id": "NQA_D5_CALL_KJ_REG",
+    "stage": "T3",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_MANDATE__T1",
+    "qa_id": "NQA_D5_CALL_LP_MANDATE",
+    "stage": "T1",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_MANDATE__T2",
+    "qa_id": "NQA_D5_CALL_LP_MANDATE",
+    "stage": "T2",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_RATIONALE__T0",
+    "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+    "stage": "T0",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_DIVEST__T2",
+    "qa_id": "NQA_D5_CALL_LP_DIVEST",
+    "stage": "T2",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_MANDATE__REPLAY_CONTROL",
+    "qa_id": "NQA_D5_CALL_LP_MANDATE",
+    "stage": "REPLAY_CONTROL",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_MANDATE__T0",
+    "qa_id": "NQA_D5_CALL_LP_MANDATE",
+    "stage": "T0",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_NM_SYNERGY__DATE_CONTROL",
+    "qa_id": "NQA_D5_CALL_NM_SYNERGY",
+    "stage": "DATE_CONTROL",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_RATIONALE__T2",
+    "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+    "stage": "T2",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_RATIONALE__DATE_CONTROL",
+    "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+    "stage": "DATE_CONTROL",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_MANDATE__REPLAY_CONTROL",
+    "qa_id": "NQA_D5_CALL_LP_MANDATE",
+    "stage": "REPLAY_CONTROL",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_DIVEST__T1",
+    "qa_id": "NQA_D5_CALL_LP_DIVEST",
+    "stage": "T1",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_REG__T2",
+    "qa_id": "NQA_D5_CALL_KJ_REG",
+    "stage": "T2",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_MANDATE__T3",
+    "qa_id": "NQA_D5_CALL_LP_MANDATE",
+    "stage": "T3",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_NM_SYNERGY__T1",
+    "qa_id": "NQA_D5_CALL_NM_SYNERGY",
+    "stage": "T1",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_DIVEST__REPLAY_CONTROL",
+    "qa_id": "NQA_D5_CALL_LP_DIVEST",
+    "stage": "REPLAY_CONTROL",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_NM_SYNERGY__T2",
+    "qa_id": "NQA_D5_CALL_NM_SYNERGY",
+    "stage": "T2",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_MANDATE__T1",
+    "qa_id": "NQA_D5_CALL_LP_MANDATE",
+    "stage": "T1",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_RATIONALE__REPLAY_CONTROL",
+    "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+    "stage": "REPLAY_CONTROL",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_NM_SYNERGY__DATE_CONTROL",
+    "qa_id": "NQA_D5_CALL_NM_SYNERGY",
+    "stage": "DATE_CONTROL",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_DIVEST__T2",
+    "qa_id": "NQA_D5_CALL_LP_DIVEST",
+    "stage": "T2",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_RATIONALE__DATE_CONTROL",
+    "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+    "stage": "DATE_CONTROL",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_MANDATE__T2",
+    "qa_id": "NQA_D5_CALL_LP_MANDATE",
+    "stage": "T2",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_MANDATE__DATE_CONTROL",
+    "qa_id": "NQA_D5_CALL_LP_MANDATE",
+    "stage": "DATE_CONTROL",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_NM_SYNERGY__T3",
+    "qa_id": "NQA_D5_CALL_NM_SYNERGY",
+    "stage": "T3",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_NM_SYNERGY__T3",
+    "qa_id": "NQA_D5_CALL_NM_SYNERGY",
+    "stage": "T3",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_DIVEST__T0",
+    "qa_id": "NQA_D5_CALL_LP_DIVEST",
+    "stage": "T0",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_REG__REPLAY_CONTROL",
+    "qa_id": "NQA_D5_CALL_KJ_REG",
+    "stage": "REPLAY_CONTROL",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_REG__T0",
+    "qa_id": "NQA_D5_CALL_KJ_REG",
+    "stage": "T0",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_REG__T1",
+    "qa_id": "NQA_D5_CALL_KJ_REG",
+    "stage": "T1",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_REG__T2",
+    "qa_id": "NQA_D5_CALL_KJ_REG",
+    "stage": "T2",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_NM_SYNERGY__T1",
+    "qa_id": "NQA_D5_CALL_NM_SYNERGY",
+    "stage": "T1",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_RATIONALE__T1",
+    "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+    "stage": "T1",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_NM_SYNERGY__T2",
+    "qa_id": "NQA_D5_CALL_NM_SYNERGY",
+    "stage": "T2",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_DIVEST__DATE_CONTROL",
+    "qa_id": "NQA_D5_CALL_LP_DIVEST",
+    "stage": "DATE_CONTROL",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_NM_SYNERGY__T0",
+    "qa_id": "NQA_D5_CALL_NM_SYNERGY",
+    "stage": "T0",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_RATIONALE__T3",
+    "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+    "stage": "T3",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_RATIONALE__T1",
+    "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+    "stage": "T1",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_DIVEST__DATE_CONTROL",
+    "qa_id": "NQA_D5_CALL_LP_DIVEST",
+    "stage": "DATE_CONTROL",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_REG__DATE_CONTROL",
+    "qa_id": "NQA_D5_CALL_KJ_REG",
+    "stage": "DATE_CONTROL",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_DIVEST__T1",
+    "qa_id": "NQA_D5_CALL_LP_DIVEST",
+    "stage": "T1",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_DIVEST__T0",
+    "qa_id": "NQA_D5_CALL_LP_DIVEST",
+    "stage": "T0",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_RATIONALE__REPLAY_CONTROL",
+    "qa_id": "NQA_D5_CALL_KJ_RATIONALE",
+    "stage": "REPLAY_CONTROL",
+    "repeat": 1
+  },
+  {
+    "input_id": "NQA_D5_CALL_KJ_REG__T3",
+    "qa_id": "NQA_D5_CALL_KJ_REG",
+    "stage": "T3",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_MANDATE__DATE_CONTROL",
+    "qa_id": "NQA_D5_CALL_LP_MANDATE",
+    "stage": "DATE_CONTROL",
+    "repeat": 2
+  },
+  {
+    "input_id": "NQA_D5_CALL_LP_DIVEST__T3",
+    "qa_id": "NQA_D5_CALL_LP_DIVEST",
+    "stage": "T3",
+    "repeat": 2
+  }
+]

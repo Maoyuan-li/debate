@@ -1,0 +1,32 @@
+{
+  "client_date": "2026-12-06",
+  "upstream_commit": "c70405110906d957a5da09789b3169d614c5d3b8",
+  "call": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1710366/000119312524204544/d868984d425.htm",
+    "accession": "0001193125-24-204544",
+    "event_date": "2024-08-21",
+    "file": "source_call.html.gz",
+    "sha256_uncompressed": "524254210eecb6c0ecb364e41dcbf85e2912c37ac58319ef30e90c51ec5e9f4a",
+    "note": "Fresh retrieved bytes differ from earlier registry byte hash; all five supplied P/A texts verified against this source after whitespace normalization. No claim of byte identity with the earlier raw cache."
+  },
+  "s4": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1710366/000119312524230281/d897754ds4.htm",
+    "accession": "0001193125-24-230281",
+    "accepted_as_displayed": "2024-10-01 16:59:40",
+    "file": "source_s4.html.gz",
+    "sha256_uncompressed": "efca0e9cd12f7bfba98380d33bc8caefcd3531a7e6ebd2971e331b151d44717a",
+    "section_start": "CONSOL Unaudited Prospective Financial Information",
+    "section_end_exclusive": "Interests of Arch Directors and Executive Officers in the Merger",
+    "local_paragraph_bounds": [
+      "S4_P01685",
+      "S4_P01814 exclusive"
+    ],
+    "extraction": "all text nodes plus 14 numeric tables rendered with row/cell delimiters; no summarization"
+  },
+  "s4_index": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1710366/000119312524230281/0001193125-24-230281-index.html",
+    "file": "source_s4_index.html.gz"
+  },
+  "reference_goals_origin": "Single-assistant source-grounded VFT re-evaluation, exploratory, not independent expert gold",
+  "model_calls_for_this_protocol": 0
+}

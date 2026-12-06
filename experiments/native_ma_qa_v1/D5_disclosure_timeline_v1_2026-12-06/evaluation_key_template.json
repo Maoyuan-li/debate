@@ -1,0 +1,16 @@
+{
+  "not_a_scoring_key": true,
+  "must_fill_before_new_output_review": true,
+  "fields": [
+    "qa_id",
+    "stage",
+    "goal_id",
+    "relevance",
+    "cue",
+    "remaining",
+    "evidence",
+    "judgment"
+  ],
+  "planned_rows": 270,
+  "reference_U1_not_expanded": true
+}

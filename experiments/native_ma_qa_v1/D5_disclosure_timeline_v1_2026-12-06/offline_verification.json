@@ -1,0 +1,13 @@
+{
+  "network_calls": 0,
+  "model_calls": 0,
+  "fake_slots_checked": 120,
+  "retry_checked": true,
+  "smoke_resume_and_no_duplicate_run_checked": true,
+  "format_failure_not_resampled": true,
+  "length_termination_retained": true,
+  "input_and_key_integrity_checked": true,
+  "wrong_material_attribution_rejected": true,
+  "request_output_caps_omitted": true,
+  "synthetic_results_kept_outside_deliverables": true
+}

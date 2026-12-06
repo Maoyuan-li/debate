@@ -1,0 +1,22 @@
+{
+  "experiment": "D5_disclosure_timeline_v1_2026-12-06",
+  "upstream_commit": "c70405110906d957a5da09789b3169d614c5d3b8",
+  "guidance": "identical common task, no per-question method hints",
+  "main_stages": ["T0", "T1", "T2", "T3"],
+  "controls": ["DATE_CONTROL", "REPLAY_CONTROL"],
+  "questions": 5,
+  "repeats": 2,
+  "planned_per_model": 60,
+  "planned_total": 120,
+  "temperature": 0,
+  "seed_for_call_order": 1337,
+  "read_model": "gpt-6.1-sol",
+  "ollama_model": "qwen3.8:27b",
+  "ollama_num_ctx": 65536,
+  "output_token_cap": "omit all explicit output-cap parameters",
+  "max_attempts_per_slot": 3,
+  "retry": "transport, rate limit, and transient server errors only",
+  "content_or_format_retry": false,
+  "independent_conversations": true,
+  "evaluation_key_must_be_frozen_before_run": true
+}

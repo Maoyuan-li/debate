@@ -1,0 +1,21 @@
+{
+  "QWEN_REPORT_zh.md": "29e072447085f75b17d60dfabd74bf46e6ebbe6fd7206413004b245ad977966f",
+  "qwen_h100_run_2026-12-06/README.md": "565135476d065ae57db49b3f6a932b31104f35e4a2cbe93f8e7ef0cc224b892d",
+  "qwen_h100_run_2026-12-06/execution_verification.json": "9da6557f9170fa3a84e4b86eb8d796635eab71ef52517e7475e4d53feace6172",
+  "qwen_h100_run_2026-12-06/qwen_run_artifacts.tar.gz": "436591ea52d183f0985957501a42335ab2dc4fc4a6bd43cd9e2ed1e92a63a16f",
+  "qwen_review/REVIEW_DETAILS_zh.md": "8e86449daacc3404187398f6465dc569a44e0bc558c4c7c11df3016984b91dae",
+  "qwen_review/item_assessments.jsonl.gz": "f9b56f18fdf3e2f0430dc3dd43132a6be7e4900061b0456f6eda12054c5f414e",
+  "qwen_review/manual_annotations.tsv": "c50bd3018be87a278c71d38ac2152d9a3a6baf4236845b2a7e9df1009576d0ce",
+  "qwen_review/output_assessments.jsonl": "8b6a99790aa975edca185b9fe50614282211abb0386969f4f18120bc259740d4",
+  "qwen_review/paired_stage_changes.jsonl": "038aebaa5356ed45d029fe22f2c7fd0a907a3ab5fd385a2e9314b9bfcf3e6c20",
+  "qwen_review/summary.json": "51f1ff29bc905f3214dc043309a5fd7b12d0d3398c9553ac8c78f36fd70b367f",
+  "qwen_review/verified_cases.jsonl": "6907c1bf0c615132fc6fc004aa24333a527f185075b47406129ccbe35e33a449",
+  "qwen_review/verified_case_summary.json": "58d9bef36efe28f93fdead85666e5ab77239c547fbb585eab50c25fcab59e572",
+  "qwen_review/annotation_notes.json": "265bc18830c544431c44638dbb665c067531529d6b3f42e78f55f6832faaf4c6",
+  "qwen_review/review_integrity.json": "b5ab368621ffda86ec02c41e2d7f8b602413473bbec7d2771a56329765f518ca",
+  "qwen_review/assessment_bundle.zip": "0edcec5efb3b9813ebcbc55612c9cfbbc5307700b14eb6810e97e42874b2e93c",
+  "prepare_live_review.py": "a91da1f8c1dd41cf04fd0b5522a9503ae947a35905e15831c74a5b00ed1e33b1",
+  "aggregate_goal_review.py": "cc21cd9b678c1a18bf8b4dc4ecb10e18a0b42e6749aff71c9f875c1d21717a17",
+  "audit_known_cases.py": "173c760b7ef95d064c7268942861480f0aab7c37d720e1afeedc01c4d794e4c2",
+  "render_qwen_report.py": "48e92dc62f635d7292d002b5c190fa9b83e5c710b95b57b05b7160a2f3dfc862"
+}

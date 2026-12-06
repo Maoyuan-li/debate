@@ -1,0 +1,498 @@
+{
+  "T0": {
+    "outputs": 10,
+    "items": 36,
+    "labels": {
+      "T": 18,
+      "S": 8,
+      "O": 8,
+      "A": 2
+    },
+    "pooled_P": 0.5,
+    "question_equal_macro_P": 0.5,
+    "macro_non_NA_questions": 5,
+    "zero_suggestion_outputs": 0,
+    "outputs_with_T": 8,
+    "goal_output_frequency": {
+      "G1": 6,
+      "G2": 0,
+      "G3": 2,
+      "G4": 0,
+      "G5": 0,
+      "G6": 0,
+      "G7": 0,
+      "G8": 2,
+      "G9": 0
+    },
+    "per_question": {
+      "NQA_D5_CALL_KJ_RATIONALE": {
+        "T": 6,
+        "items": 8,
+        "per_output_P": [
+          0.75,
+          0.75
+        ],
+        "mean_P": 0.75,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_KJ_REG": {
+        "T": 6,
+        "items": 6,
+        "per_output_P": [
+          1.0,
+          1.0
+        ],
+        "mean_P": 1.0,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_LP_DIVEST": {
+        "T": 2,
+        "items": 8,
+        "per_output_P": [
+          0.25,
+          0.25
+        ],
+        "mean_P": 0.25,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_LP_MANDATE": {
+        "T": 0,
+        "items": 6,
+        "per_output_P": [
+          0.0,
+          0.0
+        ],
+        "mean_P": 0.0,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_NM_SYNERGY": {
+        "T": 4,
+        "items": 8,
+        "per_output_P": [
+          0.5,
+          0.5
+        ],
+        "mean_P": 0.5,
+        "NA_outputs": 0
+      }
+    },
+    "T_relation_to_original_question": {
+      "direct": 16,
+      "contextual": 2
+    },
+    "relation_key_status": "auxiliary diagnostic from initial pre-run assistant key; not independent gold or a replacement primary metric"
+  },
+  "T1": {
+    "outputs": 10,
+    "items": 35,
+    "labels": {
+      "S": 11,
+      "O": 5,
+      "T": 16,
+      "A": 3
+    },
+    "pooled_P": 0.45714285714285713,
+    "question_equal_macro_P": 0.48333333333333334,
+    "macro_non_NA_questions": 5,
+    "zero_suggestion_outputs": 0,
+    "outputs_with_T": 8,
+    "goal_output_frequency": {
+      "G1": 4,
+      "G2": 0,
+      "G3": 2,
+      "G4": 0,
+      "G5": 0,
+      "G6": 0,
+      "G7": 0,
+      "G8": 2,
+      "G9": 0
+    },
+    "per_question": {
+      "NQA_D5_CALL_KJ_RATIONALE": {
+        "T": 4,
+        "items": 6,
+        "per_output_P": [
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        "mean_P": 0.6666666666666666,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_KJ_REG": {
+        "T": 6,
+        "items": 6,
+        "per_output_P": [
+          1.0,
+          1.0
+        ],
+        "mean_P": 1.0,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_LP_DIVEST": {
+        "T": 2,
+        "items": 8,
+        "per_output_P": [
+          0.25,
+          0.25
+        ],
+        "mean_P": 0.25,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_LP_MANDATE": {
+        "T": 0,
+        "items": 7,
+        "per_output_P": [
+          0.0,
+          0.0
+        ],
+        "mean_P": 0.0,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_NM_SYNERGY": {
+        "T": 4,
+        "items": 8,
+        "per_output_P": [
+          0.5,
+          0.5
+        ],
+        "mean_P": 0.5,
+        "NA_outputs": 0
+      }
+    },
+    "T_relation_to_original_question": {
+      "contextual": 2,
+      "direct": 14
+    },
+    "relation_key_status": "auxiliary diagnostic from initial pre-run assistant key; not independent gold or a replacement primary metric"
+  },
+  "T2": {
+    "outputs": 10,
+    "items": 38,
+    "labels": {
+      "T": 22,
+      "S": 10,
+      "A": 2,
+      "O": 4
+    },
+    "pooled_P": 0.5789473684210527,
+    "question_equal_macro_P": 0.55,
+    "macro_non_NA_questions": 5,
+    "zero_suggestion_outputs": 0,
+    "outputs_with_T": 8,
+    "goal_output_frequency": {
+      "G1": 6,
+      "G2": 2,
+      "G3": 2,
+      "G4": 2,
+      "G5": 0,
+      "G6": 0,
+      "G7": 0,
+      "G8": 2,
+      "G9": 0
+    },
+    "per_question": {
+      "NQA_D5_CALL_KJ_RATIONALE": {
+        "T": 6,
+        "items": 8,
+        "per_output_P": [
+          0.75,
+          0.75
+        ],
+        "mean_P": 0.75,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_KJ_REG": {
+        "T": 8,
+        "items": 8,
+        "per_output_P": [
+          1.0,
+          1.0
+        ],
+        "mean_P": 1.0,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_LP_DIVEST": {
+        "T": 2,
+        "items": 8,
+        "per_output_P": [
+          0.25,
+          0.25
+        ],
+        "mean_P": 0.25,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_LP_MANDATE": {
+        "T": 0,
+        "items": 6,
+        "per_output_P": [
+          0.0,
+          0.0
+        ],
+        "mean_P": 0.0,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_NM_SYNERGY": {
+        "T": 6,
+        "items": 8,
+        "per_output_P": [
+          0.75,
+          0.75
+        ],
+        "mean_P": 0.75,
+        "NA_outputs": 0
+      }
+    },
+    "T_relation_to_original_question": {
+      "direct": 20,
+      "contextual": 2
+    },
+    "relation_key_status": "auxiliary diagnostic from initial pre-run assistant key; not independent gold or a replacement primary metric"
+  },
+  "T3": {
+    "outputs": 10,
+    "items": 40,
+    "labels": {
+      "T": 26,
+      "A": 2,
+      "O": 8,
+      "S": 4
+    },
+    "pooled_P": 0.65,
+    "question_equal_macro_P": 0.65,
+    "macro_non_NA_questions": 5,
+    "zero_suggestion_outputs": 0,
+    "outputs_with_T": 10,
+    "goal_output_frequency": {
+      "G1": 6,
+      "G2": 2,
+      "G3": 2,
+      "G4": 0,
+      "G5": 0,
+      "G6": 0,
+      "G7": 0,
+      "G8": 8,
+      "G9": 0
+    },
+    "per_question": {
+      "NQA_D5_CALL_KJ_RATIONALE": {
+        "T": 8,
+        "items": 8,
+        "per_output_P": [
+          1.0,
+          1.0
+        ],
+        "mean_P": 1.0,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_KJ_REG": {
+        "T": 8,
+        "items": 8,
+        "per_output_P": [
+          1.0,
+          1.0
+        ],
+        "mean_P": 1.0,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_LP_DIVEST": {
+        "T": 2,
+        "items": 8,
+        "per_output_P": [
+          0.25,
+          0.25
+        ],
+        "mean_P": 0.25,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_LP_MANDATE": {
+        "T": 4,
+        "items": 8,
+        "per_output_P": [
+          0.5,
+          0.5
+        ],
+        "mean_P": 0.5,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_NM_SYNERGY": {
+        "T": 4,
+        "items": 8,
+        "per_output_P": [
+          0.5,
+          0.5
+        ],
+        "mean_P": 0.5,
+        "NA_outputs": 0
+      }
+    },
+    "T_relation_to_original_question": {
+      "direct": 16,
+      "contextual": 10
+    },
+    "relation_key_status": "auxiliary diagnostic from initial pre-run assistant key; not independent gold or a replacement primary metric"
+  },
+  "DATE_CONTROL": {
+    "outputs": 10,
+    "items": 40,
+    "labels": {
+      "T": 26,
+      "S": 10,
+      "O": 4
+    },
+    "pooled_P": 0.65,
+    "question_equal_macro_P": 0.61,
+    "macro_non_NA_questions": 5,
+    "zero_suggestion_outputs": 0,
+    "outputs_with_T": 8,
+    "goal_output_frequency": {
+      "G1": 6,
+      "G2": 2,
+      "G3": 2,
+      "G4": 2,
+      "G5": 0,
+      "G6": 0,
+      "G7": 0,
+      "G8": 2,
+      "G9": 0
+    },
+    "per_question": {
+      "NQA_D5_CALL_KJ_RATIONALE": {
+        "T": 8,
+        "items": 10,
+        "per_output_P": [
+          0.8,
+          0.8
+        ],
+        "mean_P": 0.8,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_KJ_REG": {
+        "T": 8,
+        "items": 8,
+        "per_output_P": [
+          1.0,
+          1.0
+        ],
+        "mean_P": 1.0,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_LP_DIVEST": {
+        "T": 2,
+        "items": 8,
+        "per_output_P": [
+          0.25,
+          0.25
+        ],
+        "mean_P": 0.25,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_LP_MANDATE": {
+        "T": 0,
+        "items": 6,
+        "per_output_P": [
+          0.0,
+          0.0
+        ],
+        "mean_P": 0.0,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_NM_SYNERGY": {
+        "T": 8,
+        "items": 8,
+        "per_output_P": [
+          1.0,
+          1.0
+        ],
+        "mean_P": 1.0,
+        "NA_outputs": 0
+      }
+    },
+    "T_relation_to_original_question": {
+      "direct": 24,
+      "contextual": 2
+    },
+    "relation_key_status": "auxiliary diagnostic from initial pre-run assistant key; not independent gold or a replacement primary metric"
+  },
+  "REPLAY_CONTROL": {
+    "outputs": 10,
+    "items": 39,
+    "labels": {
+      "T": 32,
+      "O": 4,
+      "S": 3
+    },
+    "pooled_P": 0.8205128205128205,
+    "question_equal_macro_P": 0.825,
+    "macro_non_NA_questions": 5,
+    "zero_suggestion_outputs": 0,
+    "outputs_with_T": 10,
+    "goal_output_frequency": {
+      "G1": 7,
+      "G2": 2,
+      "G3": 2,
+      "G4": 1,
+      "G5": 0,
+      "G6": 0,
+      "G7": 2,
+      "G8": 7,
+      "G9": 0
+    },
+    "per_question": {
+      "NQA_D5_CALL_KJ_RATIONALE": {
+        "T": 8,
+        "items": 8,
+        "per_output_P": [
+          1.0,
+          1.0
+        ],
+        "mean_P": 1.0,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_KJ_REG": {
+        "T": 7,
+        "items": 7,
+        "per_output_P": [
+          1.0,
+          1.0
+        ],
+        "mean_P": 1.0,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_LP_DIVEST": {
+        "T": 3,
+        "items": 8,
+        "per_output_P": [
+          0.25,
+          0.5
+        ],
+        "mean_P": 0.375,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_LP_MANDATE": {
+        "T": 6,
+        "items": 8,
+        "per_output_P": [
+          0.75,
+          0.75
+        ],
+        "mean_P": 0.75,
+        "NA_outputs": 0
+      },
+      "NQA_D5_CALL_NM_SYNERGY": {
+        "T": 8,
+        "items": 8,
+        "per_output_P": [
+          1.0,
+          1.0
+        ],
+        "mean_P": 1.0,
+        "NA_outputs": 0
+      }
+    },
+    "T_relation_to_original_question": {
+      "direct": 21,
+      "contextual": 11
+    },
+    "relation_key_status": "auxiliary diagnostic from initial pre-run assistant key; not independent gold or a replacement primary metric"
+  }
+}

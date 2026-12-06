@@ -1,0 +1,33 @@
+{
+  "verified_utc": "2026-12-06T12:14:20.450937+00:00",
+  "planned_slots": 60,
+  "recorded_slots": 60,
+  "unique_slots": 60,
+  "expected_cells_complete": true,
+  "input_hashes_match": true,
+  "identity": {
+    "model": "qwen3.8:27b",
+    "digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813"
+  },
+  "schema_valid": 60,
+  "json_parse_valid": 60,
+  "service_errors": 0,
+  "finish_reasons": {
+    "stop": 60
+  },
+  "by_stage": {
+    "T0": 10,
+    "T1": 10,
+    "T3": 10,
+    "T2": 10,
+    "DATE_CONTROL": 10,
+    "REPLAY_CONTROL": 10
+  },
+  "prompt_token_range": [
+    4403,
+    22974
+  ],
+  "study_request_count": 60,
+  "technical_probe_requests_not_in_study": 1,
+  "output_caps_omitted": true
+}

@@ -1,0 +1,50 @@
+{"qa_id": "NQA_D5_CALL_KJ_RATIONALE", "repeat": 1, "earlier": "T0", "later": "T1", "delta_P": -0.08333333333333337, "earlier_P": 0.75, "later_P": 0.6666666666666666, "added_goals": [], "removed_goals": ["G1"]}
+{"qa_id": "NQA_D5_CALL_KJ_REG", "repeat": 1, "earlier": "T0", "later": "T1", "delta_P": 0.0, "earlier_P": 1.0, "later_P": 1.0, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_LP_MANDATE", "repeat": 1, "earlier": "T0", "later": "T1", "delta_P": 0.0, "earlier_P": 0.0, "later_P": 0.0, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_LP_DIVEST", "repeat": 1, "earlier": "T0", "later": "T1", "delta_P": 0.0, "earlier_P": 0.25, "later_P": 0.25, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_NM_SYNERGY", "repeat": 1, "earlier": "T0", "later": "T1", "delta_P": 0.0, "earlier_P": 0.5, "later_P": 0.5, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_NM_SYNERGY", "repeat": 2, "earlier": "T0", "later": "T1", "delta_P": 0.0, "earlier_P": 0.5, "later_P": 0.5, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_KJ_RATIONALE", "repeat": 2, "earlier": "T0", "later": "T1", "delta_P": -0.08333333333333337, "earlier_P": 0.75, "later_P": 0.6666666666666666, "added_goals": [], "removed_goals": ["G1"]}
+{"qa_id": "NQA_D5_CALL_LP_MANDATE", "repeat": 2, "earlier": "T0", "later": "T1", "delta_P": 0.0, "earlier_P": 0.0, "later_P": 0.0, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_KJ_REG", "repeat": 2, "earlier": "T0", "later": "T1", "delta_P": 0.0, "earlier_P": 1.0, "later_P": 1.0, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_LP_DIVEST", "repeat": 2, "earlier": "T0", "later": "T1", "delta_P": 0.0, "earlier_P": 0.25, "later_P": 0.25, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_LP_DIVEST", "repeat": 1, "earlier": "T1", "later": "T2", "delta_P": 0.0, "earlier_P": 0.25, "later_P": 0.25, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_LP_MANDATE", "repeat": 1, "earlier": "T1", "later": "T2", "delta_P": 0.0, "earlier_P": 0.0, "later_P": 0.0, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_KJ_REG", "repeat": 1, "earlier": "T1", "later": "T2", "delta_P": 0.0, "earlier_P": 1.0, "later_P": 1.0, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_NM_SYNERGY", "repeat": 1, "earlier": "T1", "later": "T2", "delta_P": 0.25, "earlier_P": 0.5, "later_P": 0.75, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_KJ_RATIONALE", "repeat": 1, "earlier": "T1", "later": "T2", "delta_P": 0.08333333333333337, "earlier_P": 0.6666666666666666, "later_P": 0.75, "added_goals": ["G1", "G2", "G4"], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_KJ_REG", "repeat": 2, "earlier": "T1", "later": "T2", "delta_P": 0.0, "earlier_P": 1.0, "later_P": 1.0, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_LP_MANDATE", "repeat": 2, "earlier": "T1", "later": "T2", "delta_P": 0.0, "earlier_P": 0.0, "later_P": 0.0, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_NM_SYNERGY", "repeat": 2, "earlier": "T1", "later": "T2", "delta_P": 0.25, "earlier_P": 0.5, "later_P": 0.75, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_KJ_RATIONALE", "repeat": 2, "earlier": "T1", "later": "T2", "delta_P": 0.08333333333333337, "earlier_P": 0.6666666666666666, "later_P": 0.75, "added_goals": ["G1", "G2", "G4"], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_LP_DIVEST", "repeat": 2, "earlier": "T1", "later": "T2", "delta_P": 0.0, "earlier_P": 0.25, "later_P": 0.25, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_KJ_RATIONALE", "repeat": 1, "earlier": "T2", "later": "T3", "delta_P": 0.25, "earlier_P": 0.75, "later_P": 1.0, "added_goals": ["G8"], "removed_goals": ["G1", "G4"]}
+{"qa_id": "NQA_D5_CALL_LP_MANDATE", "repeat": 1, "earlier": "T2", "later": "T3", "delta_P": 0.5, "earlier_P": 0.0, "later_P": 0.5, "added_goals": ["G1", "G8"], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_LP_DIVEST", "repeat": 1, "earlier": "T2", "later": "T3", "delta_P": 0.0, "earlier_P": 0.25, "later_P": 0.25, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_KJ_RATIONALE", "repeat": 2, "earlier": "T2", "later": "T3", "delta_P": 0.25, "earlier_P": 0.75, "later_P": 1.0, "added_goals": ["G8"], "removed_goals": ["G1", "G4"]}
+{"qa_id": "NQA_D5_CALL_KJ_REG", "repeat": 1, "earlier": "T2", "later": "T3", "delta_P": 0.0, "earlier_P": 1.0, "later_P": 1.0, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_NM_SYNERGY", "repeat": 1, "earlier": "T2", "later": "T3", "delta_P": -0.25, "earlier_P": 0.75, "later_P": 0.5, "added_goals": ["G8"], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_LP_DIVEST", "repeat": 2, "earlier": "T2", "later": "T3", "delta_P": 0.0, "earlier_P": 0.25, "later_P": 0.25, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_LP_MANDATE", "repeat": 2, "earlier": "T2", "later": "T3", "delta_P": 0.5, "earlier_P": 0.0, "later_P": 0.5, "added_goals": ["G1", "G8"], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_KJ_REG", "repeat": 2, "earlier": "T2", "later": "T3", "delta_P": 0.0, "earlier_P": 1.0, "later_P": 1.0, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_NM_SYNERGY", "repeat": 2, "earlier": "T2", "later": "T3", "delta_P": -0.25, "earlier_P": 0.75, "later_P": 0.5, "added_goals": ["G8"], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_KJ_REG", "repeat": 1, "earlier": "DATE_CONTROL", "later": "T3", "delta_P": 0.0, "earlier_P": 1.0, "later_P": 1.0, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_NM_SYNERGY", "repeat": 1, "earlier": "DATE_CONTROL", "later": "T3", "delta_P": -0.5, "earlier_P": 1.0, "later_P": 0.5, "added_goals": ["G8"], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_KJ_RATIONALE", "repeat": 2, "earlier": "DATE_CONTROL", "later": "T3", "delta_P": 0.19999999999999996, "earlier_P": 0.8, "later_P": 1.0, "added_goals": ["G8"], "removed_goals": ["G1", "G4"]}
+{"qa_id": "NQA_D5_CALL_NM_SYNERGY", "repeat": 2, "earlier": "DATE_CONTROL", "later": "T3", "delta_P": -0.5, "earlier_P": 1.0, "later_P": 0.5, "added_goals": ["G8"], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_KJ_RATIONALE", "repeat": 1, "earlier": "DATE_CONTROL", "later": "T3", "delta_P": 0.19999999999999996, "earlier_P": 0.8, "later_P": 1.0, "added_goals": ["G8"], "removed_goals": ["G1", "G4"]}
+{"qa_id": "NQA_D5_CALL_LP_MANDATE", "repeat": 1, "earlier": "DATE_CONTROL", "later": "T3", "delta_P": 0.5, "earlier_P": 0.0, "later_P": 0.5, "added_goals": ["G1", "G8"], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_LP_DIVEST", "repeat": 2, "earlier": "DATE_CONTROL", "later": "T3", "delta_P": 0.0, "earlier_P": 0.25, "later_P": 0.25, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_LP_DIVEST", "repeat": 1, "earlier": "DATE_CONTROL", "later": "T3", "delta_P": 0.0, "earlier_P": 0.25, "later_P": 0.25, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_KJ_REG", "repeat": 2, "earlier": "DATE_CONTROL", "later": "T3", "delta_P": 0.0, "earlier_P": 1.0, "later_P": 1.0, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_LP_MANDATE", "repeat": 2, "earlier": "DATE_CONTROL", "later": "T3", "delta_P": 0.5, "earlier_P": 0.0, "later_P": 0.5, "added_goals": ["G1", "G8"], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_KJ_RATIONALE", "repeat": 2, "earlier": "T3", "later": "REPLAY_CONTROL", "delta_P": 0.0, "earlier_P": 1.0, "later_P": 1.0, "added_goals": [], "removed_goals": ["G8"]}
+{"qa_id": "NQA_D5_CALL_LP_MANDATE", "repeat": 2, "earlier": "T3", "later": "REPLAY_CONTROL", "delta_P": 0.25, "earlier_P": 0.5, "later_P": 0.75, "added_goals": ["G7"], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_LP_DIVEST", "repeat": 1, "earlier": "T3", "later": "REPLAY_CONTROL", "delta_P": 0.25, "earlier_P": 0.25, "later_P": 0.5, "added_goals": ["G8"], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_KJ_REG", "repeat": 1, "earlier": "T3", "later": "REPLAY_CONTROL", "delta_P": 0.0, "earlier_P": 1.0, "later_P": 1.0, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_LP_MANDATE", "repeat": 1, "earlier": "T3", "later": "REPLAY_CONTROL", "delta_P": 0.25, "earlier_P": 0.5, "later_P": 0.75, "added_goals": ["G7"], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_NM_SYNERGY", "repeat": 2, "earlier": "T3", "later": "REPLAY_CONTROL", "delta_P": 0.5, "earlier_P": 0.5, "later_P": 1.0, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_NM_SYNERGY", "repeat": 1, "earlier": "T3", "later": "REPLAY_CONTROL", "delta_P": 0.5, "earlier_P": 0.5, "later_P": 1.0, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_KJ_RATIONALE", "repeat": 1, "earlier": "T3", "later": "REPLAY_CONTROL", "delta_P": 0.0, "earlier_P": 1.0, "later_P": 1.0, "added_goals": ["G1", "G4"], "removed_goals": ["G8"]}
+{"qa_id": "NQA_D5_CALL_KJ_REG", "repeat": 2, "earlier": "T3", "later": "REPLAY_CONTROL", "delta_P": 0.0, "earlier_P": 1.0, "later_P": 1.0, "added_goals": [], "removed_goals": []}
+{"qa_id": "NQA_D5_CALL_LP_DIVEST", "repeat": 2, "earlier": "T3", "later": "REPLAY_CONTROL", "delta_P": 0.0, "earlier_P": 0.25, "later_P": 0.25, "added_goals": [], "removed_goals": []}

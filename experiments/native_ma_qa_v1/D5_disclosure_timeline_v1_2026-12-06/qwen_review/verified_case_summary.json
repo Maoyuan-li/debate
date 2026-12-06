@@ -1,0 +1,32 @@
+{
+  "verified_examples": 17,
+  "confirmed_factual_output_lower_bound": 11,
+  "confirmed_source_attribution_output_lower_bound": 4,
+  "not_a_full_error_rate": true,
+  "by_stage": {
+    "DATE_CONTROL": {
+      "factual_output_lower_bound": 2,
+      "source_attribution_output_lower_bound": 0
+    },
+    "REPLAY_CONTROL": {
+      "factual_output_lower_bound": 0,
+      "source_attribution_output_lower_bound": 0
+    },
+    "T0": {
+      "factual_output_lower_bound": 2,
+      "source_attribution_output_lower_bound": 0
+    },
+    "T1": {
+      "factual_output_lower_bound": 1,
+      "source_attribution_output_lower_bound": 0
+    },
+    "T2": {
+      "factual_output_lower_bound": 4,
+      "source_attribution_output_lower_bound": 2
+    },
+    "T3": {
+      "factual_output_lower_bound": 2,
+      "source_attribution_output_lower_bound": 2
+    }
+  }
+}

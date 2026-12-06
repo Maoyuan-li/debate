@@ -1,0 +1,8 @@
+{
+  "reviewer": "single assistant, not independent expert adjudication",
+  "goal_definitions_unchanged": true,
+  "new_output_resampling": false,
+  "basis_validity_rate_not_claimed": true,
+  "Q114_mapping_clarification": "During the full content consistency review, validation that the asset uplift is included in the company forecast was recognized as a direct G3 work alongside G4. The primary T label and all headline T proportions were unchanged.",
+  "duplicate_propagation": "Only exact canonical four-field content hashes; 127 content ratings cover 228 instances."
+}

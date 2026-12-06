@@ -1,0 +1,13 @@
+{
+  "outputs": 60,
+  "item_instances": 228,
+  "unique_item_contents": 127,
+  "manual_content_ratings": 127,
+  "all_raw_json_matches_saved_parsed": true,
+  "all_item_content_hashes_verified": 228,
+  "all_outputs_in_readable_review": 60,
+  "all_items_semantically_rated": true,
+  "archive_sha256": "436591ea52d183f0985957501a42335ab2dc4fc4a6bd43cd9e2ed1e92a63a16f",
+  "original_80_results_not_modified": true,
+  "new_model_calls_for_evaluation": 0
+}

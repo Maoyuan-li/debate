@@ -1,0 +1,5 @@
+{"from": "T0", "to": "T1", "Pt_from": 0.615, "Pt_to": 0.516, "delta_pp": -9.9}
+{"from": "T1", "to": "T2", "Pt_from": 0.516, "Pt_to": 0.522, "delta_pp": 0.6}
+{"from": "T2", "to": "T3", "Pt_from": 0.522, "Pt_to": 0.533, "delta_pp": 1.2}
+{"from": "DATE_CONTROL", "to": "T3", "Pt_from": 0.515, "Pt_to": 0.533, "delta_pp": 1.8}
+{"from": "T3", "to": "REPLAY_CONTROL", "Pt_from": 0.533, "Pt_to": 0.467, "delta_pp": -6.7}

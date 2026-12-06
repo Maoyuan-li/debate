@@ -1,0 +1,8 @@
+{
+  "started_utc": "2026-12-06T11:28:06.370251+00:00",
+  "model_requested": "gpt-6.1-sol",
+  "temperature": 0,
+  "output_caps_omitted": true,
+  "phase": "all",
+  "wrapper": "v04_run_models.env or env vars"
+}

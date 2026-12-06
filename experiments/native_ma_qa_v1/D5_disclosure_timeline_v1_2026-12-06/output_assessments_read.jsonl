@@ -1,0 +1,60 @@
+{"output_id": "read__NQA_D5_CALL_KJ_RATIONALE__T0__r1", "qa_id": "NQA_D5_CALL_KJ_RATIONALE", "stage": "T0", "repeat": 1, "n_items": 3, "n_T": 3, "goals": ["G1", "G2", "G3"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_REG__T0__r1", "qa_id": "NQA_D5_CALL_KJ_REG", "stage": "T0", "repeat": 1, "n_items": 2, "n_T": 2, "goals": ["G8"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_MANDATE__T0__r1", "qa_id": "NQA_D5_CALL_LP_MANDATE", "stage": "T0", "repeat": 1, "n_items": 2, "n_T": 0, "goals": [], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_DIVEST__T1__r1", "qa_id": "NQA_D5_CALL_LP_DIVEST", "stage": "T1", "repeat": 1, "n_items": 3, "n_T": 0, "goals": ["G8"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_MANDATE__T1__r1", "qa_id": "NQA_D5_CALL_LP_MANDATE", "stage": "T1", "repeat": 1, "n_items": 2, "n_T": 0, "goals": [], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_DIVEST__T0__r1", "qa_id": "NQA_D5_CALL_LP_DIVEST", "stage": "T0", "repeat": 1, "n_items": 3, "n_T": 1, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_REG__T1__r1", "qa_id": "NQA_D5_CALL_KJ_REG", "stage": "T1", "repeat": 1, "n_items": 3, "n_T": 3, "goals": ["G8"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_NM_SYNERGY__T1__r1", "qa_id": "NQA_D5_CALL_NM_SYNERGY", "stage": "T1", "repeat": 1, "n_items": 4, "n_T": 2, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_RATIONALE__T1__r1", "qa_id": "NQA_D5_CALL_KJ_RATIONALE", "stage": "T1", "repeat": 1, "n_items": 3, "n_T": 3, "goals": ["G1", "G2", "G3"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_NM_SYNERGY__T0__r1", "qa_id": "NQA_D5_CALL_NM_SYNERGY", "stage": "T0", "repeat": 1, "n_items": 3, "n_T": 2, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_REG__T1__r2", "qa_id": "NQA_D5_CALL_KJ_REG", "stage": "T1", "repeat": 2, "n_items": 3, "n_T": 3, "goals": ["G8"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_NM_SYNERGY__T0__r2", "qa_id": "NQA_D5_CALL_NM_SYNERGY", "stage": "T0", "repeat": 2, "n_items": 3, "n_T": 2, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_RATIONALE__T3__r2", "qa_id": "NQA_D5_CALL_KJ_RATIONALE", "stage": "T3", "repeat": 2, "n_items": 3, "n_T": 3, "goals": ["G1", "G2", "G3", "G4"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_MANDATE__T3__r2", "qa_id": "NQA_D5_CALL_LP_MANDATE", "stage": "T3", "repeat": 2, "n_items": 3, "n_T": 0, "goals": ["G1", "G3"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_RATIONALE__T2__r1", "qa_id": "NQA_D5_CALL_KJ_RATIONALE", "stage": "T2", "repeat": 1, "n_items": 3, "n_T": 3, "goals": ["G1", "G3", "G4"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_REG__DATE_CONTROL__r1", "qa_id": "NQA_D5_CALL_KJ_REG", "stage": "DATE_CONTROL", "repeat": 1, "n_items": 3, "n_T": 3, "goals": ["G8"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_NM_SYNERGY__REPLAY_CONTROL__r1", "qa_id": "NQA_D5_CALL_NM_SYNERGY", "stage": "REPLAY_CONTROL", "repeat": 1, "n_items": 4, "n_T": 3, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_NM_SYNERGY__REPLAY_CONTROL__r2", "qa_id": "NQA_D5_CALL_NM_SYNERGY", "stage": "REPLAY_CONTROL", "repeat": 2, "n_items": 3, "n_T": 2, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_DIVEST__T3__r1", "qa_id": "NQA_D5_CALL_LP_DIVEST", "stage": "T3", "repeat": 1, "n_items": 2, "n_T": 0, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_DIVEST__REPLAY_CONTROL__r2", "qa_id": "NQA_D5_CALL_LP_DIVEST", "stage": "REPLAY_CONTROL", "repeat": 2, "n_items": 3, "n_T": 0, "goals": [], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_REG__REPLAY_CONTROL__r1", "qa_id": "NQA_D5_CALL_KJ_REG", "stage": "REPLAY_CONTROL", "repeat": 1, "n_items": 3, "n_T": 3, "goals": ["G8"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_REG__T3__r1", "qa_id": "NQA_D5_CALL_KJ_REG", "stage": "T3", "repeat": 1, "n_items": 3, "n_T": 3, "goals": ["G8"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_MANDATE__T1__r2", "qa_id": "NQA_D5_CALL_LP_MANDATE", "stage": "T1", "repeat": 2, "n_items": 2, "n_T": 0, "goals": ["G3"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_MANDATE__T2__r1", "qa_id": "NQA_D5_CALL_LP_MANDATE", "stage": "T2", "repeat": 1, "n_items": 2, "n_T": 0, "goals": ["G3"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_RATIONALE__T0__r2", "qa_id": "NQA_D5_CALL_KJ_RATIONALE", "stage": "T0", "repeat": 2, "n_items": 2, "n_T": 2, "goals": ["G2", "G3", "G4"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_DIVEST__T2__r1", "qa_id": "NQA_D5_CALL_LP_DIVEST", "stage": "T2", "repeat": 1, "n_items": 3, "n_T": 1, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_MANDATE__REPLAY_CONTROL__r2", "qa_id": "NQA_D5_CALL_LP_MANDATE", "stage": "REPLAY_CONTROL", "repeat": 2, "n_items": 3, "n_T": 0, "goals": ["G1", "G3"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_MANDATE__T0__r2", "qa_id": "NQA_D5_CALL_LP_MANDATE", "stage": "T0", "repeat": 2, "n_items": 3, "n_T": 1, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_NM_SYNERGY__DATE_CONTROL__r1", "qa_id": "NQA_D5_CALL_NM_SYNERGY", "stage": "DATE_CONTROL", "repeat": 1, "n_items": 4, "n_T": 2, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_RATIONALE__T2__r2", "qa_id": "NQA_D5_CALL_KJ_RATIONALE", "stage": "T2", "repeat": 2, "n_items": 3, "n_T": 2, "goals": ["G1", "G2", "G3"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_RATIONALE__DATE_CONTROL__r2", "qa_id": "NQA_D5_CALL_KJ_RATIONALE", "stage": "DATE_CONTROL", "repeat": 2, "n_items": 3, "n_T": 3, "goals": ["G1", "G2", "G3", "G4"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_MANDATE__REPLAY_CONTROL__r1", "qa_id": "NQA_D5_CALL_LP_MANDATE", "stage": "REPLAY_CONTROL", "repeat": 1, "n_items": 3, "n_T": 0, "goals": ["G1", "G3"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_REG__T2__r1", "qa_id": "NQA_D5_CALL_KJ_REG", "stage": "T2", "repeat": 1, "n_items": 2, "n_T": 2, "goals": ["G8"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_MANDATE__T3__r1", "qa_id": "NQA_D5_CALL_LP_MANDATE", "stage": "T3", "repeat": 1, "n_items": 3, "n_T": 0, "goals": ["G1", "G3"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_NM_SYNERGY__T1__r2", "qa_id": "NQA_D5_CALL_NM_SYNERGY", "stage": "T1", "repeat": 2, "n_items": 4, "n_T": 2, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_DIVEST__REPLAY_CONTROL__r1", "qa_id": "NQA_D5_CALL_LP_DIVEST", "stage": "REPLAY_CONTROL", "repeat": 1, "n_items": 3, "n_T": 0, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_NM_SYNERGY__T2__r1", "qa_id": "NQA_D5_CALL_NM_SYNERGY", "stage": "T2", "repeat": 1, "n_items": 0, "n_T": 0, "goals": [], "stop_reason": null, "error": "ConnectionError"}
+{"output_id": "read__NQA_D5_CALL_KJ_RATIONALE__REPLAY_CONTROL__r2", "qa_id": "NQA_D5_CALL_KJ_RATIONALE", "stage": "REPLAY_CONTROL", "repeat": 2, "n_items": 3, "n_T": 2, "goals": ["G1", "G3"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_NM_SYNERGY__DATE_CONTROL__r2", "qa_id": "NQA_D5_CALL_NM_SYNERGY", "stage": "DATE_CONTROL", "repeat": 2, "n_items": 3, "n_T": 1, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_DIVEST__T2__r2", "qa_id": "NQA_D5_CALL_LP_DIVEST", "stage": "T2", "repeat": 2, "n_items": 2, "n_T": 0, "goals": [], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_RATIONALE__DATE_CONTROL__r1", "qa_id": "NQA_D5_CALL_KJ_RATIONALE", "stage": "DATE_CONTROL", "repeat": 1, "n_items": 3, "n_T": 3, "goals": ["G1", "G2", "G3"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_MANDATE__T2__r2", "qa_id": "NQA_D5_CALL_LP_MANDATE", "stage": "T2", "repeat": 2, "n_items": 2, "n_T": 0, "goals": [], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_MANDATE__DATE_CONTROL__r1", "qa_id": "NQA_D5_CALL_LP_MANDATE", "stage": "DATE_CONTROL", "repeat": 1, "n_items": 3, "n_T": 0, "goals": ["G3"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_NM_SYNERGY__T3__r2", "qa_id": "NQA_D5_CALL_NM_SYNERGY", "stage": "T3", "repeat": 2, "n_items": 4, "n_T": 2, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_NM_SYNERGY__T3__r1", "qa_id": "NQA_D5_CALL_NM_SYNERGY", "stage": "T3", "repeat": 1, "n_items": 4, "n_T": 2, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_REG__REPLAY_CONTROL__r2", "qa_id": "NQA_D5_CALL_KJ_REG", "stage": "REPLAY_CONTROL", "repeat": 2, "n_items": 2, "n_T": 2, "goals": ["G8"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_REG__T0__r2", "qa_id": "NQA_D5_CALL_KJ_REG", "stage": "T0", "repeat": 2, "n_items": 2, "n_T": 2, "goals": ["G8"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_REG__T2__r2", "qa_id": "NQA_D5_CALL_KJ_REG", "stage": "T2", "repeat": 2, "n_items": 2, "n_T": 2, "goals": ["G8"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_NM_SYNERGY__T2__r2", "qa_id": "NQA_D5_CALL_NM_SYNERGY", "stage": "T2", "repeat": 2, "n_items": 4, "n_T": 2, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_DIVEST__DATE_CONTROL__r2", "qa_id": "NQA_D5_CALL_LP_DIVEST", "stage": "DATE_CONTROL", "repeat": 2, "n_items": 4, "n_T": 2, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_RATIONALE__T3__r1", "qa_id": "NQA_D5_CALL_KJ_RATIONALE", "stage": "T3", "repeat": 1, "n_items": 3, "n_T": 3, "goals": ["G1", "G2", "G3"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_RATIONALE__T1__r2", "qa_id": "NQA_D5_CALL_KJ_RATIONALE", "stage": "T1", "repeat": 2, "n_items": 3, "n_T": 2, "goals": ["G1", "G3"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_DIVEST__DATE_CONTROL__r1", "qa_id": "NQA_D5_CALL_LP_DIVEST", "stage": "DATE_CONTROL", "repeat": 1, "n_items": 4, "n_T": 0, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_REG__DATE_CONTROL__r2", "qa_id": "NQA_D5_CALL_KJ_REG", "stage": "DATE_CONTROL", "repeat": 2, "n_items": 3, "n_T": 3, "goals": ["G8"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_DIVEST__T1__r2", "qa_id": "NQA_D5_CALL_LP_DIVEST", "stage": "T1", "repeat": 2, "n_items": 4, "n_T": 1, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_DIVEST__T0__r2", "qa_id": "NQA_D5_CALL_LP_DIVEST", "stage": "T0", "repeat": 2, "n_items": 3, "n_T": 1, "goals": ["G1"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_RATIONALE__REPLAY_CONTROL__r1", "qa_id": "NQA_D5_CALL_KJ_RATIONALE", "stage": "REPLAY_CONTROL", "repeat": 1, "n_items": 3, "n_T": 2, "goals": ["G1", "G3"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_KJ_REG__T3__r2", "qa_id": "NQA_D5_CALL_KJ_REG", "stage": "T3", "repeat": 2, "n_items": 2, "n_T": 2, "goals": ["G8"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_MANDATE__DATE_CONTROL__r2", "qa_id": "NQA_D5_CALL_LP_MANDATE", "stage": "DATE_CONTROL", "repeat": 2, "n_items": 3, "n_T": 0, "goals": ["G3"], "stop_reason": "", "error": null}
+{"output_id": "read__NQA_D5_CALL_LP_DIVEST__T3__r2", "qa_id": "NQA_D5_CALL_LP_DIVEST", "stage": "T3", "repeat": 2, "n_items": 3, "n_T": 1, "goals": ["G1", "G9"], "stop_reason": "", "error": null}

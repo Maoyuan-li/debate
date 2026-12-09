@@ -1,0 +1,117 @@
+{
+  "case_id": "FAULT-INJECTION-DEMO",
+  "stage_id": "R01",
+  "as_of": "2026-12-10T00:00:00+00:00",
+  "current_worklist": [
+    {
+      "work_id": "W1",
+      "previous_work_ids": [],
+      "service_subject": "demo board",
+      "object": "object-W1",
+      "work_direction": "verify-W1-REVISED",
+      "current_basis": "demo",
+      "proposed_work": "demo",
+      "materials_needed": [],
+      "decision_use": "demo",
+      "priority": "normal",
+      "priority_reason": "demo",
+      "status": "active",
+      "source_refs": [
+        "doc_demo:L1"
+      ],
+      "revision_of": "W1"
+    },
+    {
+      "work_id": "W2",
+      "previous_work_ids": [],
+      "service_subject": "demo board",
+      "object": "object-W2",
+      "work_direction": "verify-W2",
+      "current_basis": "demo",
+      "proposed_work": "demo",
+      "materials_needed": [],
+      "decision_use": "demo",
+      "priority": "normal",
+      "priority_reason": "demo",
+      "status": "active",
+      "source_refs": [
+        "doc_demo:L1"
+      ]
+    },
+    {
+      "work_id": "W3",
+      "previous_work_ids": [],
+      "service_subject": "demo board",
+      "object": "object-W3",
+      "work_direction": "verify-W3",
+      "current_basis": "demo",
+      "proposed_work": "demo",
+      "materials_needed": [],
+      "decision_use": "demo",
+      "priority": "normal",
+      "priority_reason": "demo",
+      "status": "active",
+      "source_refs": [
+        "doc_demo:L1"
+      ]
+    },
+    {
+      "work_id": "W4",
+      "previous_work_ids": [],
+      "service_subject": "demo board",
+      "object": "object-W4",
+      "work_direction": "verify-W4",
+      "current_basis": "AAAABBBBCCCC",
+      "proposed_work": "demo",
+      "materials_needed": [],
+      "decision_use": "demo",
+      "priority": "normal",
+      "priority_reason": "demo",
+      "status": "active",
+      "source_refs": [
+        "doc_demo:L1"
+      ]
+    }
+  ],
+  "retired_work": [
+    {
+      "work_id": "W0",
+      "reason": "merged",
+      "replaced_by": [
+        "W1"
+      ],
+      "source_refs": []
+    }
+  ],
+  "change_summary": [
+    {
+      "work_ids": [
+        "W1"
+      ],
+      "change": "revised direction",
+      "source_refs": []
+    }
+  ],
+  "limits": [],
+  "_revision_history": {
+    "W1": [
+      {
+        "work_id": "W1",
+        "previous_work_ids": [],
+        "service_subject": "demo board",
+        "object": "object-W1",
+        "work_direction": "verify-W1",
+        "current_basis": "demo",
+        "proposed_work": "demo",
+        "materials_needed": [],
+        "decision_use": "demo",
+        "priority": "normal",
+        "priority_reason": "demo",
+        "status": "active",
+        "source_refs": [
+          "doc_demo:L1"
+        ]
+      }
+    ]
+  }
+}

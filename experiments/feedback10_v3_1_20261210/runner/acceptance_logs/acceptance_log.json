@@ -1,0 +1,100 @@
+{
+  "experiment": "feedback10_two_models_v3_1_20261210",
+  "artifact": "fault_injection_technical_acceptance",
+  "not_a_research_sample": true,
+  "scores_substance": false,
+  "ran_at": "2026-12-10T04:49:46+0800",
+  "all_pass": true,
+  "checks": [
+    {
+      "check": "injected_disconnect_raised",
+      "pass": true,
+      "detail": "injected mid-stream disconnect after seq=1"
+    },
+    {
+      "check": "validated_parts_after_drop==2",
+      "pass": true,
+      "detail": "accepted_part_count=2"
+    },
+    {
+      "check": "stage_interrupted",
+      "pass": true,
+      "detail": "status=INTERRUPTED"
+    },
+    {
+      "check": "resume_sees_validated_parts",
+      "pass": true,
+      "detail": "2 parts"
+    },
+    {
+      "check": "commit_acceptance_passed",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "check": "exactly_four_work_items",
+      "pass": true,
+      "detail": "wids=['W1', 'W2', 'W3', 'W4']"
+    },
+    {
+      "check": "no_duplicate_work_ids",
+      "pass": true,
+      "detail": "wids=['W1', 'W2', 'W3', 'W4']"
+    },
+    {
+      "check": "manifest_ids_present",
+      "pass": true,
+      "detail": "wids=['W1', 'W2', 'W3', 'W4']"
+    },
+    {
+      "check": "revision_applied",
+      "pass": true,
+      "detail": "verify-W1-REVISED"
+    },
+    {
+      "check": "revision_history_kept",
+      "pass": true,
+      "detail": "[{\"work_id\": \"W1\", \"previous_work_ids\": [], \"service_subject\": \"demo board\", \"object\": \"object-W1\", \"work_direction\": \"v"
+    },
+    {
+      "check": "long_field_lossless",
+      "pass": true,
+      "detail": "AAAABBBBCCCC"
+    },
+    {
+      "check": "truncated_part_discarded",
+      "pass": true,
+      "detail": "accepted=['submit_change_summary:0', 'submit_retired_work:0', 'submit_work_items:0', 'submit_work_items:1', 'submit_work_items:2', 'submit_work_items:3']"
+    },
+    {
+      "check": "idempotent_duplicate_ignored",
+      "pass": true,
+      "detail": "W3 count=1"
+    },
+    {
+      "check": "retired_carried",
+      "pass": true,
+      "detail": "[{\"work_id\": \"W0\", \"reason\": \"merged\", \"replaced_by\": [\"W1\"], \"source_refs\": []}]"
+    },
+    {
+      "check": "change_summary_carried",
+      "pass": true,
+      "detail": "[{\"work_ids\": [\"W1\"], \"change\": \"revised direction\", \"source_refs\": []}]"
+    }
+  ],
+  "acceptance_report": {
+    "stage_id": "R01",
+    "passed": true,
+    "problems": [],
+    "accepted_parts": 6,
+    "assembled_work_items": 4,
+    "checked_at": "2026-12-10T04:49:46+0800",
+    "note": "Technical/data-integrity acceptance only; does not check answer correctness."
+  },
+  "assembled_work_ids": [
+    "W1",
+    "W2",
+    "W3",
+    "W4"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "received_at": "2026-12-10T04:49:46+0800",
+  "op": "submit_work_items",
+  "stage_id": "R01",
+  "seq": 3,
+  "idempotency_key": "submit_work_items:3",
+  "is_final_part": true,
+  "finish_reason": "stop",
+  "http_status": null,
+  "raw_text_sha256": null,
+  "op_json": {
+    "op": "submit_work_items",
+    "stage_id": "R01",
+    "seq": 3,
+    "is_final_part": true,
+    "idempotency_key": "submit_work_items:3",
+    "finish_reason": "stop",
+    "payload": {
+      "items": [
+        {
+          "work_id": "W1",
+          "previous_work_ids": [],
+          "service_subject": "demo board",
+          "object": "object-W1",
+          "work_direction": "verify-W1-REVISED",
+          "current_basis": "demo",
+          "proposed_work": "demo",
+          "materials_needed": [],
+          "decision_use": "demo",
+          "priority": "normal",
+          "priority_reason": "demo",
+          "status": "active",
+          "source_refs": [
+            "doc_demo:L1"
+          ],
+          "revision_of": "W1"
+        }
+      ]
+    }
+  }
+}

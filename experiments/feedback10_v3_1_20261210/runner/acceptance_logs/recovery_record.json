@@ -1,0 +1,10 @@
+{
+  "scenario": "mid-stream disconnect after 2/4 work-item parts, then resume",
+  "drop_detail": "injected mid-stream disconnect after seq=1",
+  "parts_validated_before_drop": 2,
+  "resumed_and_committed": true,
+  "final_work_items": 4,
+  "duplicates_after_recovery": 0,
+  "raw_captures_dir": "acceptance_logs/stage_R01/raw",
+  "stage_state_path": "acceptance_logs/stage_R01/stage_state.json"
+}

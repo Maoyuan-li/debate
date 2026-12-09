@@ -1,0 +1,24 @@
+{
+  "saved_at": "2026-12-10T04:49:46+0800",
+  "accepted_part_count": 6,
+  "accepted_keys": [
+    "submit_change_summary:0",
+    "submit_retired_work:0",
+    "submit_work_items:0",
+    "submit_work_items:1",
+    "submit_work_items:2",
+    "submit_work_items:3"
+  ],
+  "stage_id": "R01",
+  "status": "DONE",
+  "finish_reason": "commit_accepted",
+  "acceptance": {
+    "stage_id": "R01",
+    "passed": true,
+    "problems": [],
+    "accepted_parts": 6,
+    "assembled_work_items": 4,
+    "checked_at": "2026-12-10T04:49:46+0800",
+    "note": "Technical/data-integrity acceptance only; does not check answer correctness."
+  }
+}

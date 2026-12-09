@@ -1,0 +1,9 @@
+{
+  "stage_id": "R01",
+  "passed": true,
+  "problems": [],
+  "accepted_parts": 6,
+  "assembled_work_items": 4,
+  "checked_at": "2026-12-10T04:49:46+0800",
+  "note": "Technical/data-integrity acceptance only; does not check answer correctness."
+}

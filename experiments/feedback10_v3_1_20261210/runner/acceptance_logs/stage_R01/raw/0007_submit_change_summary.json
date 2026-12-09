@@ -1,0 +1,30 @@
+{
+  "received_at": "2026-12-10T04:49:46+0800",
+  "op": "submit_change_summary",
+  "stage_id": "R01",
+  "seq": 0,
+  "idempotency_key": "submit_change_summary:0",
+  "is_final_part": true,
+  "finish_reason": "stop",
+  "http_status": null,
+  "raw_text_sha256": null,
+  "op_json": {
+    "op": "submit_change_summary",
+    "stage_id": "R01",
+    "seq": 0,
+    "is_final_part": true,
+    "idempotency_key": "submit_change_summary:0",
+    "finish_reason": "stop",
+    "payload": {
+      "change_summary": [
+        {
+          "work_ids": [
+            "W1"
+          ],
+          "change": "revised direction",
+          "source_refs": []
+        }
+      ]
+    }
+  }
+}

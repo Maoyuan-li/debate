@@ -1,0 +1,33 @@
+{
+  "received_at": "2026-12-10T04:49:46+0800",
+  "op": "commit_stage",
+  "stage_id": "R01",
+  "seq": 0,
+  "idempotency_key": "commit_stage:0",
+  "is_final_part": true,
+  "finish_reason": "stop",
+  "http_status": null,
+  "raw_text_sha256": null,
+  "op_json": {
+    "op": "commit_stage",
+    "stage_id": "R01",
+    "seq": 0,
+    "is_final_part": true,
+    "idempotency_key": "commit_stage:0",
+    "finish_reason": "stop",
+    "payload": {
+      "manifest": {
+        "current_worklist": [
+          "W1",
+          "W2",
+          "W3",
+          "W4"
+        ],
+        "retired_work": [
+          "W0"
+        ]
+      },
+      "termination": true
+    }
+  }
+}

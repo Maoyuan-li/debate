@@ -1,0 +1,39 @@
+{
+  "protocol": "feedback10_two_models_v3_1_20261210",
+  "artifact_type": "execution_specification_not_completed_run",
+  "generation_model_recorded_previous": "qwen3.8:27b",
+  "runtime_reverification_required": true,
+  "previous_runtime_options": {
+    "temperature": 0,
+    "num_ctx": 262144,
+    "num_predict": -1
+  },
+  "human_output_token_cap": null,
+  "maximum_work_directions": null,
+  "maximum_tool_calls": null,
+  "arms": [
+    "FEEDBACK"
+  ],
+  "shared_first_answer": false,
+  "schedule": "case-specific available information triggers; not fixed 12 rounds",
+  "memory": "complete current worklist in prompt; lossless original history and documents retrievable",
+  "feedback": "source-grounded prior-window role-available work records; no answer labels",
+  "evaluation_model": "GPT Luna; exact API model/version must be recorded at evaluation time",
+  "grading": "frozen source-grounded semantic minimum requirements; whole-plan assessment",
+  "primary_update_analysis": "within-feedback trajectories plus matched cross-model new-evidence comparisons; no feedback-vs-no-feedback claim",
+  "new_run_started_by_preparing_this_package": false,
+  "model_assignments": {
+    "luna": {
+      "generation_model": "qwen",
+      "deployment": "existing user H100 service; verify exact model/digest at runtime"
+    },
+    "claude": {
+      "generation_model": "GPT-6.1-Sol",
+      "exact_api_identifier": "verify before calling; do not substitute"
+    }
+  },
+  "evaluation_owner": "Luna; same frozen source-grounded rubric for both models",
+  "shared_frozen_data_package_required": true,
+  "long_output_recovery_status": "REQUIRED_IMPLEMENTATION_AND_VERIFICATION_BEFORE_PRODUCTION",
+  "published_instruction_does_not_confirm_agents_started": true
+}

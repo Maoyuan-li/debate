@@ -1,0 +1,1299 @@
+[
+  {
+    "case_id": "SEC-0001193125-16-701334",
+    "deal": "CEPHEID / Danaher Corporation",
+    "service_subject": "目标公司董事会及其授权交易团队",
+    "current_stage": "董事会讨论Company A对潜在业务合并的兴趣和此前管理层接触",
+    "real_task_background": "On January 20, 2016, the Cepheid board of directors held a telephonic meeting, with Cepheid senior management and a representative of Cepheid’s outside legal advisor, Fenwick & West LLP, which we refer to as Fenwick & West in this proxy statement, present. During the meeting, the Cepheid board of directors discussed, among other things, Company A’s expressed interest in a potential business combination with Cepheid and the discussions held with Company A’s CEO and CFO.",
+    "task_anchor_date": "2016-01-20",
+    "authorized_scope": [
+      "依當時可用材料維護目標公司董事會的交易調查、分析、資料協調和審議工作計畫",
+      "區分已記錄工作、建議工作和未披露結果",
+      "根據新信息更新、保留、修改、撤回或停止既有工作"
+    ],
+    "known_transaction_objects_at_start": [
+      "CEPHEID"
+    ],
+    "unknowns_at_start": [
+      "起始摘錄未明示的潛在買方、報價、交易條件和未公開會議內容",
+      "原文沒有披露的授權範圍、調查結果和董事會偏好"
+    ],
+    "task_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1037760/000119312516733208/d263126ddefm14a.htm",
+      "sha256": "817797792a611a942326045fda696c24cfd092e0b5c9f71dea8e9317c2b22b61",
+      "source_lines": [
+        "L0023",
+        "L0024",
+        "L0025"
+      ],
+      "excerpt_sha256": "96cdf2f8d648f4a810cd77af2cf0f6cc09ad89adae6dd12b7c38c7334f2b10df",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "transaction_end_date": "2016-09-06",
+    "old_fixed_12_round_schedule": [
+      {
+        "stage": "R01",
+        "date": "2016-01-20",
+        "cutoff": "2016-01-20",
+        "window_start": "2016-01-21",
+        "window_end": "2016-02-09",
+        "case_id": "SEC-0001193125-16-701334"
+      },
+      {
+        "stage": "R02",
+        "date": "2016-02-09",
+        "cutoff": "2016-02-09",
+        "window_start": "2016-02-10",
+        "window_end": "2016-04-29",
+        "case_id": "SEC-0001193125-16-701334"
+      },
+      {
+        "stage": "R03",
+        "date": "2016-04-29",
+        "cutoff": "2016-04-29",
+        "window_start": "2016-04-30",
+        "window_end": "2016-05-21",
+        "case_id": "SEC-0001193125-16-701334"
+      },
+      {
+        "stage": "R04",
+        "date": "2016-05-21",
+        "cutoff": "2016-05-21",
+        "window_start": "2016-05-22",
+        "window_end": "2016-05-22",
+        "case_id": "SEC-0001193125-16-701334"
+      },
+      {
+        "stage": "R05",
+        "date": "2016-05-22",
+        "cutoff": "2016-05-22",
+        "window_start": "2016-05-23",
+        "window_end": "2016-06-09",
+        "case_id": "SEC-0001193125-16-701334"
+      },
+      {
+        "stage": "R06",
+        "date": "2016-06-09",
+        "cutoff": "2016-06-09",
+        "window_start": "2016-06-10",
+        "window_end": "2016-06-17",
+        "case_id": "SEC-0001193125-16-701334"
+      },
+      {
+        "stage": "R07",
+        "date": "2016-06-17",
+        "cutoff": "2016-06-17",
+        "window_start": "2016-06-18",
+        "window_end": "2016-06-21",
+        "case_id": "SEC-0001193125-16-701334"
+      },
+      {
+        "stage": "R08",
+        "date": "2016-06-21",
+        "cutoff": "2016-06-21",
+        "window_start": "2016-06-22",
+        "window_end": "2016-06-22",
+        "case_id": "SEC-0001193125-16-701334"
+      },
+      {
+        "stage": "R09",
+        "date": "2016-06-22",
+        "cutoff": "2016-06-22",
+        "window_start": "2016-06-23",
+        "window_end": "2016-06-23",
+        "case_id": "SEC-0001193125-16-701334"
+      },
+      {
+        "stage": "R10",
+        "date": "2016-06-23",
+        "cutoff": "2016-06-23",
+        "window_start": "2016-06-24",
+        "window_end": "2016-07-11",
+        "case_id": "SEC-0001193125-16-701334"
+      },
+      {
+        "stage": "R11",
+        "date": "2016-07-11",
+        "cutoff": "2016-07-11",
+        "window_start": "2016-07-12",
+        "window_end": "2016-09-05",
+        "case_id": "SEC-0001193125-16-701334"
+      },
+      {
+        "stage": "R12",
+        "date": "2016-09-05",
+        "cutoff": "2016-09-05",
+        "window_start": "2016-09-06",
+        "window_end": "2016-09-06",
+        "case_id": "SEC-0001193125-16-701334"
+      }
+    ],
+    "new_schedule_status": "待根據公開材料觸發點重新標註；不得沿用固定12輪",
+    "role_card_status": "初稿；待逐筆人工核對交易對象及角色權限"
+  },
+  {
+    "case_id": "SEC-0001193125-17-269262",
+    "deal": "IXYS CORP /DE/ / Littelfuse, Inc.",
+    "service_subject": "目标公司董事会及其授权交易团队",
+    "current_stage": "董事会讨论Littelfuse收购提议，授权财务顾问评估提议和战略替代方案",
+    "real_task_background": "June 15, 2017, the IXYS board of directors met at the IXYS office in Milpitas, California, with James Jones, General Counsel of IXYS, and other members of IXYS management in attendance to discuss the indication by Littelfuse of a proposal for the acquisition of IXYS. At the request of the\nboard of directors, representatives of Needham & Company joined the meeting to review and discuss with the IXYS board of directors potential strategic alternatives available to IXYS and Needham & Company's perspectives regarding consolidation in IXYS' industry and third parties that may have an interest in a transaction with IXYS. The IXYS board of directors authorized management to engage Needham & Company to assist the IXYS board of directors in any evaluation of a proposal from Littelfuse from a financial point of view and exploration of available strategic alternatives on the basis of Needham & Company's familiarity with IXYS, expertise in mergers and acquisitions and experience in the semiconductor industry.",
+    "task_anchor_date": "2017-06-15",
+    "authorized_scope": [
+      "依當時可用材料維護目標公司董事會的交易調查、分析、資料協調和審議工作計畫",
+      "區分已記錄工作、建議工作和未披露結果",
+      "根據新信息更新、保留、修改、撤回或停止既有工作"
+    ],
+    "known_transaction_objects_at_start": [],
+    "unknowns_at_start": [
+      "起始摘錄未明示的潛在買方、報價、交易條件和未公開會議內容",
+      "原文沒有披露的授權範圍、調查結果和董事會偏好"
+    ],
+    "task_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/945699/000104746917007634/a2234030zdefm14a.htm",
+      "sha256": "93fe7b941313405a913404c772f2d40adeeb88bd86334c3253cf8fe8ab554c42",
+      "source_lines": [
+        "L0034",
+        "L0035",
+        "L0039",
+        "L0040",
+        "L0041",
+        "L0042"
+      ],
+      "excerpt_sha256": "07466d29dec4cd6534c007980ec07ab4985e4f67d1e5e2757de71728067930fc",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "transaction_end_date": "2017-08-28",
+    "old_fixed_12_round_schedule": [
+      {
+        "stage": "R01",
+        "date": "2017-06-15",
+        "cutoff": "2017-06-15",
+        "window_start": "2017-06-16",
+        "window_end": "2017-06-27",
+        "case_id": "SEC-0001193125-17-269262"
+      },
+      {
+        "stage": "R02",
+        "date": "2017-06-27",
+        "cutoff": "2017-06-27",
+        "window_start": "2017-06-28",
+        "window_end": "2017-06-29",
+        "case_id": "SEC-0001193125-17-269262"
+      },
+      {
+        "stage": "R03",
+        "date": "2017-06-29",
+        "cutoff": "2017-06-29",
+        "window_start": "2017-06-30",
+        "window_end": "2017-07-07",
+        "case_id": "SEC-0001193125-17-269262"
+      },
+      {
+        "stage": "R04",
+        "date": "2017-07-07",
+        "cutoff": "2017-07-07",
+        "window_start": "2017-07-08",
+        "window_end": "2017-07-19",
+        "case_id": "SEC-0001193125-17-269262"
+      },
+      {
+        "stage": "R05",
+        "date": "2017-07-19",
+        "cutoff": "2017-07-19",
+        "window_start": "2017-07-20",
+        "window_end": "2017-07-21",
+        "case_id": "SEC-0001193125-17-269262"
+      },
+      {
+        "stage": "R06",
+        "date": "2017-07-21",
+        "cutoff": "2017-07-21",
+        "window_start": "2017-07-22",
+        "window_end": "2017-07-25",
+        "case_id": "SEC-0001193125-17-269262"
+      },
+      {
+        "stage": "R07",
+        "date": "2017-07-25",
+        "cutoff": "2017-07-25",
+        "window_start": "2017-07-26",
+        "window_end": "2017-07-29",
+        "case_id": "SEC-0001193125-17-269262"
+      },
+      {
+        "stage": "R08",
+        "date": "2017-07-29",
+        "cutoff": "2017-07-29",
+        "window_start": "2017-07-30",
+        "window_end": "2017-08-08",
+        "case_id": "SEC-0001193125-17-269262"
+      },
+      {
+        "stage": "R09",
+        "date": "2017-08-08",
+        "cutoff": "2017-08-08",
+        "window_start": "2017-08-09",
+        "window_end": "2017-08-16",
+        "case_id": "SEC-0001193125-17-269262"
+      },
+      {
+        "stage": "R10",
+        "date": "2017-08-16",
+        "cutoff": "2017-08-16",
+        "window_start": "2017-08-17",
+        "window_end": "2017-08-22",
+        "case_id": "SEC-0001193125-17-269262"
+      },
+      {
+        "stage": "R11",
+        "date": "2017-08-22",
+        "cutoff": "2017-08-22",
+        "window_start": "2017-08-23",
+        "window_end": "2017-08-27",
+        "case_id": "SEC-0001193125-17-269262"
+      },
+      {
+        "stage": "R12",
+        "date": "2017-08-27",
+        "cutoff": "2017-08-27",
+        "window_start": "2017-08-28",
+        "window_end": "2017-08-28",
+        "case_id": "SEC-0001193125-17-269262"
+      }
+    ],
+    "new_schedule_status": "待根據公開材料觸發點重新標註；不得沿用固定12輪",
+    "role_card_status": "初稿；待逐筆人工核對交易對象及角色權限"
+  },
+  {
+    "case_id": "SEC-0001193125-18-330914",
+    "deal": "Resolute Energy Corp / CIMAREX ENERGY CO",
+    "service_subject": "目标公司董事会及其授权交易团队",
+    "current_stage": "董事会聘请顾问开展战略审查并讨论审查范围和流程",
+    "real_task_background": "May 22, 2018, the Resolute board met telephonically, together with members of Resolute management and representatives of Petrie Partners, Goldman Sachs and Arnold & Porter, to, among other things, engage Petrie Partners and Goldman Sachs to conduct the strategic review discussed at the May 15, 2018 meeting and discuss the scope and process for the review.",
+    "task_anchor_date": "2018-05-22",
+    "authorized_scope": [
+      "依當時可用材料維護目標公司董事會的交易調查、分析、資料協調和審議工作計畫",
+      "區分已記錄工作、建議工作和未披露結果",
+      "根據新信息更新、保留、修改、撤回或停止既有工作"
+    ],
+    "known_transaction_objects_at_start": [],
+    "unknowns_at_start": [
+      "起始摘錄未明示的潛在買方、報價、交易條件和未公開會議內容",
+      "原文沒有披露的授權範圍、調查結果和董事會偏好"
+    ],
+    "task_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1469510/000104746919000291/a2237603zdefm14a.htm",
+      "sha256": "5d2b58daf8ed455573556d4e5fce9d769b4aae2cddfac8c2f0f6358a4f769718",
+      "source_lines": [
+        "L0059",
+        "L0060"
+      ],
+      "excerpt_sha256": "db89d7eadb5b44daaa30526002b3f032dcd88306f7398ac479d16c4a7fa3306b",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "transaction_end_date": "2018-11-19",
+    "old_fixed_12_round_schedule": [
+      {
+        "stage": "R01",
+        "date": "2018-05-22",
+        "cutoff": "2018-05-22",
+        "window_start": "2018-05-23",
+        "window_end": "2018-08-08",
+        "case_id": "SEC-0001193125-18-330914"
+      },
+      {
+        "stage": "R02",
+        "date": "2018-08-08",
+        "cutoff": "2018-08-08",
+        "window_start": "2018-08-09",
+        "window_end": "2018-09-14",
+        "case_id": "SEC-0001193125-18-330914"
+      },
+      {
+        "stage": "R03",
+        "date": "2018-09-14",
+        "cutoff": "2018-09-14",
+        "window_start": "2018-09-15",
+        "window_end": "2018-09-20",
+        "case_id": "SEC-0001193125-18-330914"
+      },
+      {
+        "stage": "R04",
+        "date": "2018-09-20",
+        "cutoff": "2018-09-20",
+        "window_start": "2018-09-21",
+        "window_end": "2018-10-10",
+        "case_id": "SEC-0001193125-18-330914"
+      },
+      {
+        "stage": "R05",
+        "date": "2018-10-10",
+        "cutoff": "2018-10-10",
+        "window_start": "2018-10-11",
+        "window_end": "2018-10-19",
+        "case_id": "SEC-0001193125-18-330914"
+      },
+      {
+        "stage": "R06",
+        "date": "2018-10-19",
+        "cutoff": "2018-10-19",
+        "window_start": "2018-10-20",
+        "window_end": "2018-10-23",
+        "case_id": "SEC-0001193125-18-330914"
+      },
+      {
+        "stage": "R07",
+        "date": "2018-10-23",
+        "cutoff": "2018-10-23",
+        "window_start": "2018-10-24",
+        "window_end": "2018-10-30",
+        "case_id": "SEC-0001193125-18-330914"
+      },
+      {
+        "stage": "R08",
+        "date": "2018-10-30",
+        "cutoff": "2018-10-30",
+        "window_start": "2018-10-31",
+        "window_end": "2018-11-03",
+        "case_id": "SEC-0001193125-18-330914"
+      },
+      {
+        "stage": "R09",
+        "date": "2018-11-03",
+        "cutoff": "2018-11-03",
+        "window_start": "2018-11-04",
+        "window_end": "2018-11-06",
+        "case_id": "SEC-0001193125-18-330914"
+      },
+      {
+        "stage": "R10",
+        "date": "2018-11-06",
+        "cutoff": "2018-11-06",
+        "window_start": "2018-11-07",
+        "window_end": "2018-11-12",
+        "case_id": "SEC-0001193125-18-330914"
+      },
+      {
+        "stage": "R11",
+        "date": "2018-11-12",
+        "cutoff": "2018-11-12",
+        "window_start": "2018-11-13",
+        "window_end": "2018-11-18",
+        "case_id": "SEC-0001193125-18-330914"
+      },
+      {
+        "stage": "R12",
+        "date": "2018-11-18",
+        "cutoff": "2018-11-18",
+        "window_start": "2018-11-19",
+        "window_end": "2018-11-19",
+        "case_id": "SEC-0001193125-18-330914"
+      }
+    ],
+    "new_schedule_status": "待根據公開材料觸發點重新標註；不得沿用固定12輪",
+    "role_card_status": "初稿；待逐筆人工核對交易對象及角色權限"
+  },
+  {
+    "case_id": "SEC-0001144204-19-000539",
+    "deal": "CELGENE CORP /DE/ / BRISTOL MYERS SQUIBB CO",
+    "service_subject": "Bristol-Myers Squibb董事会及其授权交易团队",
+    "current_stage": "BMS董事会要求管理层继续评估战略发展计划、机会和潜在交易",
+    "real_task_background": "On June 14, 2018, the BMS Board held a regularly scheduled meeting, with members of Bristol-Myers Squibb management in attendance. At this meeting, members of the BMS Board and management discussed potential strategic business development plans and opportunities, including potential strategic transactions. At the conclusion of the meeting, the BMS Board determined to revisit the evaluation of strategic business development plans and opportunities and discuss at a regularly scheduled meeting of the BMS Board in September potential next steps and directed members of Bristol-Myers Squibb management to, in conjunction with appropriate external advisors, continue the evaluation of potential strategic business development plans and opportunities, including potential strategic transactions.",
+    "task_anchor_date": "2018-06-14",
+    "authorized_scope": [
+      "依當時可用材料維護目標公司董事會的交易調查、分析、資料協調和審議工作計畫",
+      "區分已記錄工作、建議工作和未披露結果",
+      "根據新信息更新、保留、修改、撤回或停止既有工作"
+    ],
+    "known_transaction_objects_at_start": [],
+    "unknowns_at_start": [
+      "起始摘錄未明示的潛在買方、報價、交易條件和未公開會議內容",
+      "原文沒有披露的授權範圍、調查結果和董事會偏好"
+    ],
+    "task_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/816284/000114036119003696/s002620x7_defm14a.htm",
+      "sha256": "035102d06a29e72bb420ae1f67cadf1c45e47412de076591eac7528cb65272b5",
+      "source_lines": [
+        "L0006"
+      ],
+      "excerpt_sha256": "20fa2ed65fb0433e7190f73ade5b008b23d61dceab6210e6ab058f1094003d86",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "transaction_end_date": "2019-01-03",
+    "old_fixed_12_round_schedule": [
+      {
+        "stage": "R01",
+        "date": "2018-06-14",
+        "cutoff": "2018-06-14",
+        "window_start": "2018-06-15",
+        "window_end": "2018-09-20",
+        "case_id": "SEC-0001144204-19-000539"
+      },
+      {
+        "stage": "R02",
+        "date": "2018-09-20",
+        "cutoff": "2018-09-20",
+        "window_start": "2018-09-21",
+        "window_end": "2018-10-08",
+        "case_id": "SEC-0001144204-19-000539"
+      },
+      {
+        "stage": "R03",
+        "date": "2018-10-08",
+        "cutoff": "2018-10-08",
+        "window_start": "2018-10-09",
+        "window_end": "2018-10-16",
+        "case_id": "SEC-0001144204-19-000539"
+      },
+      {
+        "stage": "R04",
+        "date": "2018-10-16",
+        "cutoff": "2018-10-16",
+        "window_start": "2018-10-17",
+        "window_end": "2018-11-15",
+        "case_id": "SEC-0001144204-19-000539"
+      },
+      {
+        "stage": "R05",
+        "date": "2018-11-15",
+        "cutoff": "2018-11-15",
+        "window_start": "2018-11-16",
+        "window_end": "2018-11-23",
+        "case_id": "SEC-0001144204-19-000539"
+      },
+      {
+        "stage": "R06",
+        "date": "2018-11-23",
+        "cutoff": "2018-11-23",
+        "window_start": "2018-11-24",
+        "window_end": "2018-12-05",
+        "case_id": "SEC-0001144204-19-000539"
+      },
+      {
+        "stage": "R07",
+        "date": "2018-12-05",
+        "cutoff": "2018-12-05",
+        "window_start": "2018-12-06",
+        "window_end": "2018-12-10",
+        "case_id": "SEC-0001144204-19-000539"
+      },
+      {
+        "stage": "R08",
+        "date": "2018-12-10",
+        "cutoff": "2018-12-10",
+        "window_start": "2018-12-11",
+        "window_end": "2018-12-16",
+        "case_id": "SEC-0001144204-19-000539"
+      },
+      {
+        "stage": "R09",
+        "date": "2018-12-16",
+        "cutoff": "2018-12-16",
+        "window_start": "2018-12-17",
+        "window_end": "2018-12-19",
+        "case_id": "SEC-0001144204-19-000539"
+      },
+      {
+        "stage": "R10",
+        "date": "2018-12-19",
+        "cutoff": "2018-12-19",
+        "window_start": "2018-12-20",
+        "window_end": "2018-12-28",
+        "case_id": "SEC-0001144204-19-000539"
+      },
+      {
+        "stage": "R11",
+        "date": "2018-12-28",
+        "cutoff": "2018-12-28",
+        "window_start": "2018-12-29",
+        "window_end": "2019-01-02",
+        "case_id": "SEC-0001144204-19-000539"
+      },
+      {
+        "stage": "R12",
+        "date": "2019-01-02",
+        "cutoff": "2019-01-02",
+        "window_start": "2019-01-03",
+        "window_end": "2019-01-03",
+        "case_id": "SEC-0001144204-19-000539"
+      }
+    ],
+    "new_schedule_status": "待根據公開材料觸發點重新標註；不得沿用固定12輪",
+    "role_card_status": "初稿；待逐筆人工核對交易對象及角色權限"
+  },
+  {
+    "case_id": "SEC-0001564590-20-038406",
+    "deal": "TRANSATLANTIC PETROLEUM LTD. / TAT Holdco LLC",
+    "service_subject": "目标公司董事会及其授权交易团队",
+    "current_stage": "公司成立董事会特别委员会，负责市场接触并探索战略替代方案",
+    "real_task_background": "be pledged as collateral for the Company’s term loans.  These factors, plus other factors including the November 2024 deadline to redeem $46.1 million of preferred shares and the June 2025 expiration of the Company’s Selmo production lease, led the Company on January 16, 2018, to form a special committee of the Board  (the “2018 Special Committee”) to market the Company and explore strategic alternatives to increase shareholder value. The members of the 2018 Special Committee were Bob Alexander, Brian Bailey, Mel Riggs and Randy Rochman.  Mr. Rochman resigned from the 2018 Special Committee in July 2018.",
+    "task_anchor_date": "2018-01-16",
+    "authorized_scope": [
+      "依當時可用材料維護目標公司董事會的交易調查、分析、資料協調和審議工作計畫",
+      "區分已記錄工作、建議工作和未披露結果",
+      "根據新信息更新、保留、修改、撤回或停止既有工作"
+    ],
+    "known_transaction_objects_at_start": [],
+    "unknowns_at_start": [
+      "起始摘錄未明示的潛在買方、報價、交易條件和未公開會議內容",
+      "原文沒有披露的授權範圍、調查結果和董事會偏好"
+    ],
+    "task_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1092289/000156459020050563/tat-defm14a_20201217.htm",
+      "sha256": "345ac663e3e8101eb6b2d5989c232a489dddfe153d2a37082f50ca16df4d0c1e",
+      "source_lines": [
+        "L0005"
+      ],
+      "excerpt_sha256": "5ccd0a4d14cd2d9a41724bf013ccbfe3330e26393b13f31eca8d5d2ec04e30b4",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "transaction_end_date": "2020-08-07",
+    "old_fixed_12_round_schedule": [
+      {
+        "stage": "R01",
+        "date": "2018-01-16",
+        "cutoff": "2018-01-16",
+        "window_start": "2018-01-17",
+        "window_end": "2019-12-12",
+        "case_id": "SEC-0001564590-20-038406"
+      },
+      {
+        "stage": "R02",
+        "date": "2019-12-12",
+        "cutoff": "2019-12-12",
+        "window_start": "2019-12-13",
+        "window_end": "2019-12-16",
+        "case_id": "SEC-0001564590-20-038406"
+      },
+      {
+        "stage": "R03",
+        "date": "2019-12-16",
+        "cutoff": "2019-12-16",
+        "window_start": "2019-12-17",
+        "window_end": "2020-03-25",
+        "case_id": "SEC-0001564590-20-038406"
+      },
+      {
+        "stage": "R04",
+        "date": "2020-03-25",
+        "cutoff": "2020-03-25",
+        "window_start": "2020-03-26",
+        "window_end": "2020-04-03",
+        "case_id": "SEC-0001564590-20-038406"
+      },
+      {
+        "stage": "R05",
+        "date": "2020-04-03",
+        "cutoff": "2020-04-03",
+        "window_start": "2020-04-04",
+        "window_end": "2020-04-06",
+        "case_id": "SEC-0001564590-20-038406"
+      },
+      {
+        "stage": "R06",
+        "date": "2020-04-06",
+        "cutoff": "2020-04-06",
+        "window_start": "2020-04-07",
+        "window_end": "2020-04-14",
+        "case_id": "SEC-0001564590-20-038406"
+      },
+      {
+        "stage": "R07",
+        "date": "2020-04-14",
+        "cutoff": "2020-04-14",
+        "window_start": "2020-04-15",
+        "window_end": "2020-04-17",
+        "case_id": "SEC-0001564590-20-038406"
+      },
+      {
+        "stage": "R08",
+        "date": "2020-04-17",
+        "cutoff": "2020-04-17",
+        "window_start": "2020-04-18",
+        "window_end": "2020-04-20",
+        "case_id": "SEC-0001564590-20-038406"
+      },
+      {
+        "stage": "R09",
+        "date": "2020-04-20",
+        "cutoff": "2020-04-20",
+        "window_start": "2020-04-21",
+        "window_end": "2020-04-23",
+        "case_id": "SEC-0001564590-20-038406"
+      },
+      {
+        "stage": "R10",
+        "date": "2020-04-23",
+        "cutoff": "2020-04-23",
+        "window_start": "2020-04-24",
+        "window_end": "2020-04-29",
+        "case_id": "SEC-0001564590-20-038406"
+      },
+      {
+        "stage": "R11",
+        "date": "2020-04-29",
+        "cutoff": "2020-04-29",
+        "window_start": "2020-04-30",
+        "window_end": "2020-08-06",
+        "case_id": "SEC-0001564590-20-038406"
+      },
+      {
+        "stage": "R12",
+        "date": "2020-08-06",
+        "cutoff": "2020-08-06",
+        "window_start": "2020-08-07",
+        "window_end": "2020-08-07",
+        "case_id": "SEC-0001564590-20-038406"
+      }
+    ],
+    "new_schedule_status": "待根據公開材料觸發點重新標註；不得沿用固定12輪",
+    "role_card_status": "初稿；待逐筆人工核對交易對象及角色權限"
+  },
+  {
+    "case_id": "SEC-0001193125-21-243574",
+    "deal": "VINE ENERGY INC. / CHESAPEAKE ENERGY CORP",
+    "service_subject": "目标公司董事会及其授权交易团队",
+    "current_stage": "双方负责人讨论潜在合并，并同意先用公开数据评估交易可行性",
+    "real_task_background": "On May 24, 2021, Eric Marsh, Chairman of the Vine board and Vine’s President and Chief Executive Officer, and Mike Wichterich, Chairman of the Chesapeake board and Chesapeake’s interim Chief Executive Officer, had an introductory telephone call to discuss their respective views on certain issues facing the oil and gas industry generally, activity in the Haynesville basin and the possibility of a business combination between Vine and Chesapeake (the “Potential Transaction”). Messrs. Marsh and Wichterich agreed that each company would initially use public data to evaluate the viability of a Potential Transaction.",
+    "task_anchor_date": "2021-05-24",
+    "authorized_scope": [
+      "依當時可用材料維護目標公司董事會的交易調查、分析、資料協調和審議工作計畫",
+      "區分已記錄工作、建議工作和未披露結果",
+      "根據新信息更新、保留、修改、撤回或停止既有工作"
+    ],
+    "known_transaction_objects_at_start": [],
+    "unknowns_at_start": [
+      "起始摘錄未明示的潛在買方、報價、交易條件和未公開會議內容",
+      "原文沒有披露的授權範圍、調查結果和董事會偏好"
+    ],
+    "task_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1693853/000110465921121980/tm2128855-1_defm14a.htm",
+      "sha256": "06426c718ec0b08d2c7a4d73c0600bc7939e05b21acbaeb395bb3d0b80d778ff",
+      "source_lines": [
+        "L0003"
+      ],
+      "excerpt_sha256": "d735fe0eebacc185fdeb405ea8367cd3a01325f30690971abc6a43c133c19cd2",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "transaction_end_date": "2021-08-11",
+    "old_fixed_12_round_schedule": [
+      {
+        "stage": "R01",
+        "date": "2021-05-24",
+        "cutoff": "2021-05-24",
+        "window_start": "2021-05-25",
+        "window_end": "2021-06-11",
+        "case_id": "SEC-0001193125-21-243574"
+      },
+      {
+        "stage": "R02",
+        "date": "2021-06-11",
+        "cutoff": "2021-06-11",
+        "window_start": "2021-06-12",
+        "window_end": "2021-06-17",
+        "case_id": "SEC-0001193125-21-243574"
+      },
+      {
+        "stage": "R03",
+        "date": "2021-06-17",
+        "cutoff": "2021-06-17",
+        "window_start": "2021-06-18",
+        "window_end": "2021-06-28",
+        "case_id": "SEC-0001193125-21-243574"
+      },
+      {
+        "stage": "R04",
+        "date": "2021-06-28",
+        "cutoff": "2021-06-28",
+        "window_start": "2021-06-29",
+        "window_end": "2021-07-05",
+        "case_id": "SEC-0001193125-21-243574"
+      },
+      {
+        "stage": "R05",
+        "date": "2021-07-05",
+        "cutoff": "2021-07-05",
+        "window_start": "2021-07-06",
+        "window_end": "2021-07-15",
+        "case_id": "SEC-0001193125-21-243574"
+      },
+      {
+        "stage": "R06",
+        "date": "2021-07-15",
+        "cutoff": "2021-07-15",
+        "window_start": "2021-07-16",
+        "window_end": "2021-07-23",
+        "case_id": "SEC-0001193125-21-243574"
+      },
+      {
+        "stage": "R07",
+        "date": "2021-07-23",
+        "cutoff": "2021-07-23",
+        "window_start": "2021-07-24",
+        "window_end": "2021-07-28",
+        "case_id": "SEC-0001193125-21-243574"
+      },
+      {
+        "stage": "R08",
+        "date": "2021-07-28",
+        "cutoff": "2021-07-28",
+        "window_start": "2021-07-29",
+        "window_end": "2021-07-31",
+        "case_id": "SEC-0001193125-21-243574"
+      },
+      {
+        "stage": "R09",
+        "date": "2021-07-31",
+        "cutoff": "2021-07-31",
+        "window_start": "2021-08-01",
+        "window_end": "2021-08-03",
+        "case_id": "SEC-0001193125-21-243574"
+      },
+      {
+        "stage": "R10",
+        "date": "2021-08-03",
+        "cutoff": "2021-08-03",
+        "window_start": "2021-08-04",
+        "window_end": "2021-08-06",
+        "case_id": "SEC-0001193125-21-243574"
+      },
+      {
+        "stage": "R11",
+        "date": "2021-08-06",
+        "cutoff": "2021-08-06",
+        "window_start": "2021-08-07",
+        "window_end": "2021-08-10",
+        "case_id": "SEC-0001193125-21-243574"
+      },
+      {
+        "stage": "R12",
+        "date": "2021-08-10",
+        "cutoff": "2021-08-10",
+        "window_start": "2021-08-11",
+        "window_end": "2021-08-11",
+        "case_id": "SEC-0001193125-21-243574"
+      }
+    ],
+    "new_schedule_status": "待根據公開材料觸發點重新標註；不得沿用固定12輪",
+    "role_card_status": "初稿；待逐筆人工核對交易對象及角色權限"
+  },
+  {
+    "case_id": "SEC-0001104659-22-082213",
+    "deal": "Zymergen Inc. / Ginkgo Bioworks Holdings, Inc.",
+    "service_subject": "目标公司董事会及其授权交易团队",
+    "current_stage": "Zymergen董事会指示管理层邀请Cowen介绍广泛战略替代方案评估",
+    "real_task_background": "On December 17, 2021, after additional discussions between the members of the Zymergen Board, Ms. Peterson and Mr. Flatley held a call and concluded that Zymergen should consider retaining a financial advisor to evaluate a broad range of potential strategic alternatives that might be available to Zymergen, with the objective of enhancing and balancing value for stockholders, the best interests of those materially affected by Zymergen’s conduct, and the public benefit purpose of Zymergen. Based on, among other things, Cowen’s familiarity and prior experience advising Zymergen, the Zymergen Board instructed Mr. Flatley to invite Cowen to make a presentation to members of the Zymergen Board.",
+    "task_anchor_date": "2021-12-17",
+    "authorized_scope": [
+      "依當時可用材料維護目標公司董事會的交易調查、分析、資料協調和審議工作計畫",
+      "區分已記錄工作、建議工作和未披露結果",
+      "根據新信息更新、保留、修改、撤回或停止既有工作"
+    ],
+    "known_transaction_objects_at_start": [],
+    "unknowns_at_start": [
+      "起始摘錄未明示的潛在買方、報價、交易條件和未公開會議內容",
+      "原文沒有披露的授權範圍、調查結果和董事會偏好"
+    ],
+    "task_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1645842/000119312522244829/d366609ddefm14a.htm",
+      "sha256": "caf04fdd473d6304d8637e15c1599f7eb848c98dd4c2a9b77f8d48e501292ac7",
+      "source_lines": [
+        "L0064",
+        "L0065",
+        "L0066",
+        "L0067"
+      ],
+      "excerpt_sha256": "81837bc14d130dccc05c224e1bf4b754a7853c6647a3823a490f03ec8cee3c7d",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "transaction_end_date": "2022-07-25",
+    "old_fixed_12_round_schedule": [
+      {
+        "stage": "R01",
+        "date": "2021-12-17",
+        "cutoff": "2021-12-17",
+        "window_start": "2021-12-18",
+        "window_end": "2022-02-20",
+        "case_id": "SEC-0001104659-22-082213"
+      },
+      {
+        "stage": "R02",
+        "date": "2022-02-20",
+        "cutoff": "2022-02-20",
+        "window_start": "2022-02-21",
+        "window_end": "2022-04-15",
+        "case_id": "SEC-0001104659-22-082213"
+      },
+      {
+        "stage": "R03",
+        "date": "2022-04-15",
+        "cutoff": "2022-04-15",
+        "window_start": "2022-04-16",
+        "window_end": "2022-05-04",
+        "case_id": "SEC-0001104659-22-082213"
+      },
+      {
+        "stage": "R04",
+        "date": "2022-05-04",
+        "cutoff": "2022-05-04",
+        "window_start": "2022-05-05",
+        "window_end": "2022-05-13",
+        "case_id": "SEC-0001104659-22-082213"
+      },
+      {
+        "stage": "R05",
+        "date": "2022-05-13",
+        "cutoff": "2022-05-13",
+        "window_start": "2022-05-14",
+        "window_end": "2022-05-25",
+        "case_id": "SEC-0001104659-22-082213"
+      },
+      {
+        "stage": "R06",
+        "date": "2022-05-25",
+        "cutoff": "2022-05-25",
+        "window_start": "2022-05-26",
+        "window_end": "2022-06-02",
+        "case_id": "SEC-0001104659-22-082213"
+      },
+      {
+        "stage": "R07",
+        "date": "2022-06-02",
+        "cutoff": "2022-06-02",
+        "window_start": "2022-06-03",
+        "window_end": "2022-06-14",
+        "case_id": "SEC-0001104659-22-082213"
+      },
+      {
+        "stage": "R08",
+        "date": "2022-06-14",
+        "cutoff": "2022-06-14",
+        "window_start": "2022-06-15",
+        "window_end": "2022-06-23",
+        "case_id": "SEC-0001104659-22-082213"
+      },
+      {
+        "stage": "R09",
+        "date": "2022-06-23",
+        "cutoff": "2022-06-23",
+        "window_start": "2022-06-24",
+        "window_end": "2022-07-09",
+        "case_id": "SEC-0001104659-22-082213"
+      },
+      {
+        "stage": "R10",
+        "date": "2022-07-09",
+        "cutoff": "2022-07-09",
+        "window_start": "2022-07-10",
+        "window_end": "2022-07-14",
+        "case_id": "SEC-0001104659-22-082213"
+      },
+      {
+        "stage": "R11",
+        "date": "2022-07-14",
+        "cutoff": "2022-07-14",
+        "window_start": "2022-07-15",
+        "window_end": "2022-07-24",
+        "case_id": "SEC-0001104659-22-082213"
+      },
+      {
+        "stage": "R12",
+        "date": "2022-07-24",
+        "cutoff": "2022-07-24",
+        "window_start": "2022-07-25",
+        "window_end": "2022-07-25",
+        "case_id": "SEC-0001104659-22-082213"
+      }
+    ],
+    "new_schedule_status": "待根據公開材料觸發點重新標註；不得沿用固定12輪",
+    "role_card_status": "初稿；待逐筆人工核對交易對象及角色權限"
+  },
+  {
+    "case_id": "SEC-0001381507-23-000027",
+    "deal": "LIMEADE, INC / WebMD Health Corp.",
+    "service_subject": "目标公司董事会及其授权交易团队",
+    "current_stage": "Limeade董事会讨论潜在战略机会、市场背景、核心能力和战略目标",
+    "real_task_background": "On August 25, 2021, the Board held a regular meeting at which (among other things) the directors discussed updates on potential strategic opportunities for Limeade, including the broader market context in which Limeade was operating, Limeade’s core capabilities, and Limeade’s strategic objectives and priorities. Mr. Albrecht reported to the Board that the private equity firms and SPAC that had been contacted earlier in the summer were not interested in further discussions.  He also reported on his initial discussion with the Chief Executive Officer of Party B.",
+    "task_anchor_date": "2021-08-25",
+    "authorized_scope": [
+      "依當時可用材料維護目標公司董事會的交易調查、分析、資料協調和審議工作計畫",
+      "區分已記錄工作、建議工作和未披露結果",
+      "根據新信息更新、保留、修改、撤回或停止既有工作"
+    ],
+    "known_transaction_objects_at_start": [
+      "LIMEADE, INC"
+    ],
+    "unknowns_at_start": [
+      "起始摘錄未明示的潛在買方、報價、交易條件和未公開會議內容",
+      "原文沒有披露的授權範圍、調查結果和董事會偏好"
+    ],
+    "task_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1381507/000138150723000035/defm14a.htm",
+      "sha256": "3a81dbdaf3adbf059409a0faf9699cd97d89a09fcfc11ab68744b2f9f9f0a485",
+      "source_lines": [
+        "L0008"
+      ],
+      "excerpt_sha256": "93f7c67c713702bb485ceeb8ad3a13292417187b6001aaa3666ddf021b8f828d",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "transaction_end_date": "2023-06-09",
+    "old_fixed_12_round_schedule": [
+      {
+        "stage": "R01",
+        "date": "2021-08-25",
+        "cutoff": "2021-08-25",
+        "window_start": "2021-08-26",
+        "window_end": "2022-04-26",
+        "case_id": "SEC-0001381507-23-000027"
+      },
+      {
+        "stage": "R02",
+        "date": "2022-04-26",
+        "cutoff": "2022-04-26",
+        "window_start": "2022-04-27",
+        "window_end": "2022-11-07",
+        "case_id": "SEC-0001381507-23-000027"
+      },
+      {
+        "stage": "R03",
+        "date": "2022-11-07",
+        "cutoff": "2022-11-07",
+        "window_start": "2022-11-08",
+        "window_end": "2023-01-30",
+        "case_id": "SEC-0001381507-23-000027"
+      },
+      {
+        "stage": "R04",
+        "date": "2023-01-30",
+        "cutoff": "2023-01-30",
+        "window_start": "2023-01-31",
+        "window_end": "2023-02-17",
+        "case_id": "SEC-0001381507-23-000027"
+      },
+      {
+        "stage": "R05",
+        "date": "2023-02-17",
+        "cutoff": "2023-02-17",
+        "window_start": "2023-02-18",
+        "window_end": "2023-03-10",
+        "case_id": "SEC-0001381507-23-000027"
+      },
+      {
+        "stage": "R06",
+        "date": "2023-03-10",
+        "cutoff": "2023-03-10",
+        "window_start": "2023-03-11",
+        "window_end": "2023-03-31",
+        "case_id": "SEC-0001381507-23-000027"
+      },
+      {
+        "stage": "R07",
+        "date": "2023-03-31",
+        "cutoff": "2023-03-31",
+        "window_start": "2023-04-01",
+        "window_end": "2023-04-17",
+        "case_id": "SEC-0001381507-23-000027"
+      },
+      {
+        "stage": "R08",
+        "date": "2023-04-17",
+        "cutoff": "2023-04-17",
+        "window_start": "2023-04-18",
+        "window_end": "2023-05-01",
+        "case_id": "SEC-0001381507-23-000027"
+      },
+      {
+        "stage": "R09",
+        "date": "2023-05-01",
+        "cutoff": "2023-05-01",
+        "window_start": "2023-05-02",
+        "window_end": "2023-05-15",
+        "case_id": "SEC-0001381507-23-000027"
+      },
+      {
+        "stage": "R10",
+        "date": "2023-05-15",
+        "cutoff": "2023-05-15",
+        "window_start": "2023-05-16",
+        "window_end": "2023-05-29",
+        "case_id": "SEC-0001381507-23-000027"
+      },
+      {
+        "stage": "R11",
+        "date": "2023-05-29",
+        "cutoff": "2023-05-29",
+        "window_start": "2023-05-30",
+        "window_end": "2023-06-08",
+        "case_id": "SEC-0001381507-23-000027"
+      },
+      {
+        "stage": "R12",
+        "date": "2023-06-08",
+        "cutoff": "2023-06-08",
+        "window_start": "2023-06-09",
+        "window_end": "2023-06-09",
+        "case_id": "SEC-0001381507-23-000027"
+      }
+    ],
+    "new_schedule_status": "待根據公開材料觸發點重新標註；不得沿用固定12輪",
+    "role_card_status": "初稿；待逐筆人工核對交易對象及角色權限"
+  },
+  {
+    "case_id": "SEC-0001104659-24-061634",
+    "deal": "HMN FINANCIAL INC / ALERUS FINANCIAL CORP",
+    "service_subject": "目标公司董事会及其授权交易团队",
+    "current_stage": "HMNF董事会指示管理层与Alerus签互相保密协议以继续对话",
+    "real_task_background": "On July 25, 2023, at a regular meeting of the HMNF Board, Mr. Krehbiel updated the HMNF Board on his discussions with Ms. Lorenson at the July 14, 2023 meeting. The HMNF Board directed Mr. Krehbiel to enter into a mutual nondisclosure agreement with Alerus on behalf of HMNF, so that the two companies could share confidential information with one another and continue the dialogue.",
+    "task_anchor_date": "2023-07-25",
+    "authorized_scope": [
+      "依當時可用材料維護目標公司董事會的交易調查、分析、資料協調和審議工作計畫",
+      "區分已記錄工作、建議工作和未披露結果",
+      "根據新信息更新、保留、修改、撤回或停止既有工作"
+    ],
+    "known_transaction_objects_at_start": [],
+    "unknowns_at_start": [
+      "起始摘錄未明示的潛在買方、報價、交易條件和未公開會議內容",
+      "原文沒有披露的授權範圍、調查結果和董事會偏好"
+    ],
+    "task_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/921183/000110465924084536/tm2414377-1_defm14a.htm",
+      "sha256": "cb226c18ec41f90e6065b248d14762f80aad42af40c34f3feaacbc1ebefb583f",
+      "source_lines": [
+        "L0010"
+      ],
+      "excerpt_sha256": "1848a44330834fccab1a201883f3d1461ac1591f55d4af1249c1b402f05bcf26",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "transaction_end_date": "2024-05-15",
+    "old_fixed_12_round_schedule": [
+      {
+        "stage": "R01",
+        "date": "2023-07-25",
+        "cutoff": "2023-07-25",
+        "window_start": "2023-07-26",
+        "window_end": "2023-12-31",
+        "case_id": "SEC-0001104659-24-061634"
+      },
+      {
+        "stage": "R02",
+        "date": "2023-12-31",
+        "cutoff": "2023-12-31",
+        "window_start": "2024-01-01",
+        "window_end": "2024-01-08",
+        "case_id": "SEC-0001104659-24-061634"
+      },
+      {
+        "stage": "R03",
+        "date": "2024-01-08",
+        "cutoff": "2024-01-08",
+        "window_start": "2024-01-09",
+        "window_end": "2024-01-23",
+        "case_id": "SEC-0001104659-24-061634"
+      },
+      {
+        "stage": "R04",
+        "date": "2024-01-23",
+        "cutoff": "2024-01-23",
+        "window_start": "2024-01-24",
+        "window_end": "2024-01-25",
+        "case_id": "SEC-0001104659-24-061634"
+      },
+      {
+        "stage": "R05",
+        "date": "2024-01-25",
+        "cutoff": "2024-01-25",
+        "window_start": "2024-01-26",
+        "window_end": "2024-02-01",
+        "case_id": "SEC-0001104659-24-061634"
+      },
+      {
+        "stage": "R06",
+        "date": "2024-02-01",
+        "cutoff": "2024-02-01",
+        "window_start": "2024-02-02",
+        "window_end": "2024-03-29",
+        "case_id": "SEC-0001104659-24-061634"
+      },
+      {
+        "stage": "R07",
+        "date": "2024-03-29",
+        "cutoff": "2024-03-29",
+        "window_start": "2024-03-30",
+        "window_end": "2024-04-08",
+        "case_id": "SEC-0001104659-24-061634"
+      },
+      {
+        "stage": "R08",
+        "date": "2024-04-08",
+        "cutoff": "2024-04-08",
+        "window_start": "2024-04-09",
+        "window_end": "2024-04-15",
+        "case_id": "SEC-0001104659-24-061634"
+      },
+      {
+        "stage": "R09",
+        "date": "2024-04-15",
+        "cutoff": "2024-04-15",
+        "window_start": "2024-04-16",
+        "window_end": "2024-04-17",
+        "case_id": "SEC-0001104659-24-061634"
+      },
+      {
+        "stage": "R10",
+        "date": "2024-04-17",
+        "cutoff": "2024-04-17",
+        "window_start": "2024-04-18",
+        "window_end": "2024-04-24",
+        "case_id": "SEC-0001104659-24-061634"
+      },
+      {
+        "stage": "R11",
+        "date": "2024-04-24",
+        "cutoff": "2024-04-24",
+        "window_start": "2024-04-25",
+        "window_end": "2024-05-14",
+        "case_id": "SEC-0001104659-24-061634"
+      },
+      {
+        "stage": "R12",
+        "date": "2024-05-14",
+        "cutoff": "2024-05-14",
+        "window_start": "2024-05-15",
+        "window_end": "2024-05-15",
+        "case_id": "SEC-0001104659-24-061634"
+      }
+    ],
+    "new_schedule_status": "待根據公開材料觸發點重新標註；不得沿用固定12輪",
+    "role_card_status": "初稿；待逐筆人工核對交易對象及角色權限"
+  },
+  {
+    "case_id": "SEC-0001193125-25-021325",
+    "deal": "Altus Power, Inc. / Avenger Parent, Inc.",
+    "service_subject": "目标公司董事会及其授权交易团队",
+    "current_stage": "董事会决定正式探索、审查和评估可用战略替代方案",
+    "real_task_background": "On July 24, 2024, the Board met to discuss the Company’s strategic plan, including strategic alternatives available to the Company, merger and acquisition activity in the Company’s industry, perceived liquidity in capital markets and appropriate timing for the Company to explore strategic transactions, including a potential sale process. At the end of the meeting, the Board unanimously resolved to initiate a formal process to explore, review and evaluate strategic alternatives that might be available to the Company.",
+    "task_anchor_date": "2024-07-24",
+    "authorized_scope": [
+      "依當時可用材料維護目標公司董事會的交易調查、分析、資料協調和審議工作計畫",
+      "區分已記錄工作、建議工作和未披露結果",
+      "根據新信息更新、保留、修改、撤回或停止既有工作"
+    ],
+    "known_transaction_objects_at_start": [],
+    "unknowns_at_start": [
+      "起始摘錄未明示的潛在買方、報價、交易條件和未公開會議內容",
+      "原文沒有披露的授權範圍、調查結果和董事會偏好"
+    ],
+    "task_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1828723/000119312525054018/d832654ddefm14a.htm",
+      "sha256": "7b4a425b1fcf3133cc9406ce848813957ca706e9ed78e732927b114ef9ce657f",
+      "source_lines": [
+        "L0036",
+        "L0037",
+        "L0038"
+      ],
+      "excerpt_sha256": "5f3fa48a455408d36c2defc77e788de4dcdf72c3bb4add5035f7b14905bf9fa1",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "transaction_end_date": "2025-02-06",
+    "old_fixed_12_round_schedule": [
+      {
+        "stage": "R01",
+        "date": "2024-07-24",
+        "cutoff": "2024-07-24",
+        "window_start": "2024-07-25",
+        "window_end": "2024-09-04",
+        "case_id": "SEC-0001193125-25-021325"
+      },
+      {
+        "stage": "R02",
+        "date": "2024-09-04",
+        "cutoff": "2024-09-04",
+        "window_start": "2024-09-05",
+        "window_end": "2024-09-24",
+        "case_id": "SEC-0001193125-25-021325"
+      },
+      {
+        "stage": "R03",
+        "date": "2024-09-24",
+        "cutoff": "2024-09-24",
+        "window_start": "2024-09-25",
+        "window_end": "2024-10-21",
+        "case_id": "SEC-0001193125-25-021325"
+      },
+      {
+        "stage": "R04",
+        "date": "2024-10-21",
+        "cutoff": "2024-10-21",
+        "window_start": "2024-10-22",
+        "window_end": "2024-11-06",
+        "case_id": "SEC-0001193125-25-021325"
+      },
+      {
+        "stage": "R05",
+        "date": "2024-11-06",
+        "cutoff": "2024-11-06",
+        "window_start": "2024-11-07",
+        "window_end": "2024-11-20",
+        "case_id": "SEC-0001193125-25-021325"
+      },
+      {
+        "stage": "R06",
+        "date": "2024-11-20",
+        "cutoff": "2024-11-20",
+        "window_start": "2024-11-21",
+        "window_end": "2024-12-10",
+        "case_id": "SEC-0001193125-25-021325"
+      },
+      {
+        "stage": "R07",
+        "date": "2024-12-10",
+        "cutoff": "2024-12-10",
+        "window_start": "2024-12-11",
+        "window_end": "2025-01-14",
+        "case_id": "SEC-0001193125-25-021325"
+      },
+      {
+        "stage": "R08",
+        "date": "2025-01-14",
+        "cutoff": "2025-01-14",
+        "window_start": "2025-01-15",
+        "window_end": "2025-01-18",
+        "case_id": "SEC-0001193125-25-021325"
+      },
+      {
+        "stage": "R09",
+        "date": "2025-01-18",
+        "cutoff": "2025-01-18",
+        "window_start": "2025-01-19",
+        "window_end": "2025-01-24",
+        "case_id": "SEC-0001193125-25-021325"
+      },
+      {
+        "stage": "R10",
+        "date": "2025-01-24",
+        "cutoff": "2025-01-24",
+        "window_start": "2025-01-25",
+        "window_end": "2025-01-28",
+        "case_id": "SEC-0001193125-25-021325"
+      },
+      {
+        "stage": "R11",
+        "date": "2025-01-28",
+        "cutoff": "2025-01-28",
+        "window_start": "2025-01-29",
+        "window_end": "2025-02-05",
+        "case_id": "SEC-0001193125-25-021325"
+      },
+      {
+        "stage": "R12",
+        "date": "2025-02-05",
+        "cutoff": "2025-02-05",
+        "window_start": "2025-02-06",
+        "window_end": "2025-02-06",
+        "case_id": "SEC-0001193125-25-021325"
+      }
+    ],
+    "new_schedule_status": "待根據公開材料觸發點重新標註；不得沿用固定12輪",
+    "role_card_status": "初稿；待逐筆人工核對交易對象及角色權限"
+  }
+]

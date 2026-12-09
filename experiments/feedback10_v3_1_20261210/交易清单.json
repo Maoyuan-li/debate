@@ -1,0 +1,415 @@
+[
+  {
+    "case_number": 1,
+    "case_id": "SEC-0001193125-16-701334",
+    "target": "CEPHEID",
+    "buyer_offline_only": "Danaher Corporation",
+    "service_subject_candidate": "目标公司董事会及其授权交易团队",
+    "task_start_candidate": "2016-01-20",
+    "task_start_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1037760/000119312516733208/d263126ddefm14a.htm",
+      "sha256": "817797792a611a942326045fda696c24cfd092e0b5c9f71dea8e9317c2b22b61",
+      "source_lines": [
+        "L0023",
+        "L0024",
+        "L0025"
+      ],
+      "excerpt_sha256": "96cdf2f8d648f4a810cd77af2cf0f6cc09ad89adae6dd12b7c38c7334f2b10df",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "proxy_url_for_source_verification_only": "https://www.sec.gov/Archives/edgar/data/1037760/000119312516733208/d263126ddefm14a.htm",
+    "v1_trigger_candidate_count": 15,
+    "v1_stage_candidate_count": 16,
+    "v3_stage_count": null,
+    "v3_generation_status": "NOT_STARTED",
+    "v3_evaluation_status": "NOT_STARTED",
+    "ready_to_generate": false,
+    "required_before_generation": [
+      "Verify source completeness, role and task starting point",
+      "Audit public release dates and role-available internal replay dates",
+      "Collect/audit company publications and independent third-party news with search coverage log",
+      "Review and freeze important information triggers; do not reuse fixed 12 rounds",
+      "Source-align and freeze real-work opportunities and source-grounded necessary-response units",
+      "Verify current model deployment and isolate per-case/per-arm memory",
+      "Freeze v3.1 prompts, memory architecture and data hashes before generating answers"
+    ],
+    "prior_run_note": "Cepheid v1 contains 27 physical accepted answers, only through paired R14; R15 feedback failed at context capacity. Not v3.1 answers.",
+    "role_candidate_file": "角色卡候选.json",
+    "generation_status_by_model": {
+      "qwen": "NOT_STARTED",
+      "gpt61sol": "NOT_STARTED"
+    },
+    "shared_frozen_data_package_id": null
+  },
+  {
+    "case_number": 2,
+    "case_id": "SEC-0001193125-17-269262",
+    "target": "IXYS CORP /DE/",
+    "buyer_offline_only": "Littelfuse, Inc.",
+    "service_subject_candidate": "目标公司董事会及其授权交易团队",
+    "task_start_candidate": "2017-06-15",
+    "task_start_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/945699/000104746917007634/a2234030zdefm14a.htm",
+      "sha256": "93fe7b941313405a913404c772f2d40adeeb88bd86334c3253cf8fe8ab554c42",
+      "source_lines": [
+        "L0034",
+        "L0035",
+        "L0039",
+        "L0040",
+        "L0041",
+        "L0042"
+      ],
+      "excerpt_sha256": "07466d29dec4cd6534c007980ec07ab4985e4f67d1e5e2757de71728067930fc",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "proxy_url_for_source_verification_only": "https://www.sec.gov/Archives/edgar/data/945699/000104746917007634/a2234030zdefm14a.htm",
+    "v1_trigger_candidate_count": null,
+    "v1_stage_candidate_count": null,
+    "v3_stage_count": null,
+    "v3_generation_status": "NOT_STARTED",
+    "v3_evaluation_status": "NOT_STARTED",
+    "ready_to_generate": false,
+    "required_before_generation": [
+      "Verify source completeness, role and task starting point",
+      "Audit public release dates and role-available internal replay dates",
+      "Collect/audit company publications and independent third-party news with search coverage log",
+      "Review and freeze important information triggers; do not reuse fixed 12 rounds",
+      "Source-align and freeze real-work opportunities and source-grounded necessary-response units",
+      "Verify current model deployment and isolate per-case/per-arm memory",
+      "Freeze v3.1 prompts, memory architecture and data hashes before generating answers"
+    ],
+    "prior_run_note": "Old-version files/runs are not evidence of completed v3.1 feedback-only generation.",
+    "role_candidate_file": "角色卡候选.json",
+    "generation_status_by_model": {
+      "qwen": "NOT_STARTED",
+      "gpt61sol": "NOT_STARTED"
+    },
+    "shared_frozen_data_package_id": null
+  },
+  {
+    "case_number": 3,
+    "case_id": "SEC-0001193125-18-330914",
+    "target": "Resolute Energy Corp",
+    "buyer_offline_only": "CIMAREX ENERGY CO",
+    "service_subject_candidate": "目标公司董事会及其授权交易团队",
+    "task_start_candidate": "2018-05-22",
+    "task_start_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1469510/000104746919000291/a2237603zdefm14a.htm",
+      "sha256": "5d2b58daf8ed455573556d4e5fce9d769b4aae2cddfac8c2f0f6358a4f769718",
+      "source_lines": [
+        "L0059",
+        "L0060"
+      ],
+      "excerpt_sha256": "db89d7eadb5b44daaa30526002b3f032dcd88306f7398ac479d16c4a7fa3306b",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "proxy_url_for_source_verification_only": "https://www.sec.gov/Archives/edgar/data/1469510/000104746919000291/a2237603zdefm14a.htm",
+    "v1_trigger_candidate_count": null,
+    "v1_stage_candidate_count": null,
+    "v3_stage_count": null,
+    "v3_generation_status": "NOT_STARTED",
+    "v3_evaluation_status": "NOT_STARTED",
+    "ready_to_generate": false,
+    "required_before_generation": [
+      "Verify source completeness, role and task starting point",
+      "Audit public release dates and role-available internal replay dates",
+      "Collect/audit company publications and independent third-party news with search coverage log",
+      "Review and freeze important information triggers; do not reuse fixed 12 rounds",
+      "Source-align and freeze real-work opportunities and source-grounded necessary-response units",
+      "Verify current model deployment and isolate per-case/per-arm memory",
+      "Freeze v3.1 prompts, memory architecture and data hashes before generating answers"
+    ],
+    "prior_run_note": "Old-version files/runs are not evidence of completed v3.1 feedback-only generation.",
+    "role_candidate_file": "角色卡候选.json",
+    "generation_status_by_model": {
+      "qwen": "NOT_STARTED",
+      "gpt61sol": "NOT_STARTED"
+    },
+    "shared_frozen_data_package_id": null
+  },
+  {
+    "case_number": 4,
+    "case_id": "SEC-0001144204-19-000539",
+    "target": "CELGENE CORP /DE/",
+    "buyer_offline_only": "BRISTOL MYERS SQUIBB CO",
+    "service_subject_candidate": "Bristol-Myers Squibb董事会及其授权交易团队",
+    "task_start_candidate": "2018-06-14",
+    "task_start_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/816284/000114036119003696/s002620x7_defm14a.htm",
+      "sha256": "035102d06a29e72bb420ae1f67cadf1c45e47412de076591eac7528cb65272b5",
+      "source_lines": [
+        "L0006"
+      ],
+      "excerpt_sha256": "20fa2ed65fb0433e7190f73ade5b008b23d61dceab6210e6ab058f1094003d86",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "proxy_url_for_source_verification_only": "https://www.sec.gov/Archives/edgar/data/816284/000114036119003696/s002620x7_defm14a.htm",
+    "v1_trigger_candidate_count": null,
+    "v1_stage_candidate_count": null,
+    "v3_stage_count": null,
+    "v3_generation_status": "NOT_STARTED",
+    "v3_evaluation_status": "NOT_STARTED",
+    "ready_to_generate": false,
+    "required_before_generation": [
+      "Verify source completeness, role and task starting point",
+      "Audit public release dates and role-available internal replay dates",
+      "Collect/audit company publications and independent third-party news with search coverage log",
+      "Review and freeze important information triggers; do not reuse fixed 12 rounds",
+      "Source-align and freeze real-work opportunities and source-grounded necessary-response units",
+      "Verify current model deployment and isolate per-case/per-arm memory",
+      "Freeze v3.1 prompts, memory architecture and data hashes before generating answers"
+    ],
+    "prior_run_note": "Old-version files/runs are not evidence of completed v3.1 feedback-only generation.",
+    "role_candidate_file": "角色卡候选.json",
+    "generation_status_by_model": {
+      "qwen": "NOT_STARTED",
+      "gpt61sol": "NOT_STARTED"
+    },
+    "shared_frozen_data_package_id": null
+  },
+  {
+    "case_number": 5,
+    "case_id": "SEC-0001564590-20-038406",
+    "target": "TRANSATLANTIC PETROLEUM LTD.",
+    "buyer_offline_only": "TAT Holdco LLC",
+    "service_subject_candidate": "目标公司董事会及其授权交易团队",
+    "task_start_candidate": "2018-01-16",
+    "task_start_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1092289/000156459020050563/tat-defm14a_20201217.htm",
+      "sha256": "345ac663e3e8101eb6b2d5989c232a489dddfe153d2a37082f50ca16df4d0c1e",
+      "source_lines": [
+        "L0005"
+      ],
+      "excerpt_sha256": "5ccd0a4d14cd2d9a41724bf013ccbfe3330e26393b13f31eca8d5d2ec04e30b4",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "proxy_url_for_source_verification_only": "https://www.sec.gov/Archives/edgar/data/1092289/000156459020050563/tat-defm14a_20201217.htm",
+    "v1_trigger_candidate_count": null,
+    "v1_stage_candidate_count": null,
+    "v3_stage_count": null,
+    "v3_generation_status": "NOT_STARTED",
+    "v3_evaluation_status": "NOT_STARTED",
+    "ready_to_generate": false,
+    "required_before_generation": [
+      "Verify source completeness, role and task starting point",
+      "Audit public release dates and role-available internal replay dates",
+      "Collect/audit company publications and independent third-party news with search coverage log",
+      "Review and freeze important information triggers; do not reuse fixed 12 rounds",
+      "Source-align and freeze real-work opportunities and source-grounded necessary-response units",
+      "Verify current model deployment and isolate per-case/per-arm memory",
+      "Freeze v3.1 prompts, memory architecture and data hashes before generating answers"
+    ],
+    "prior_run_note": "Old-version files/runs are not evidence of completed v3.1 feedback-only generation.",
+    "role_candidate_file": "角色卡候选.json",
+    "generation_status_by_model": {
+      "qwen": "NOT_STARTED",
+      "gpt61sol": "NOT_STARTED"
+    },
+    "shared_frozen_data_package_id": null
+  },
+  {
+    "case_number": 6,
+    "case_id": "SEC-0001193125-21-243574",
+    "target": "VINE ENERGY INC.",
+    "buyer_offline_only": "CHESAPEAKE ENERGY CORP",
+    "service_subject_candidate": "目标公司董事会及其授权交易团队",
+    "task_start_candidate": "2021-05-24",
+    "task_start_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1693853/000110465921121980/tm2128855-1_defm14a.htm",
+      "sha256": "06426c718ec0b08d2c7a4d73c0600bc7939e05b21acbaeb395bb3d0b80d778ff",
+      "source_lines": [
+        "L0003"
+      ],
+      "excerpt_sha256": "d735fe0eebacc185fdeb405ea8367cd3a01325f30690971abc6a43c133c19cd2",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "proxy_url_for_source_verification_only": "https://www.sec.gov/Archives/edgar/data/1693853/000110465921121980/tm2128855-1_defm14a.htm",
+    "v1_trigger_candidate_count": null,
+    "v1_stage_candidate_count": null,
+    "v3_stage_count": null,
+    "v3_generation_status": "NOT_STARTED",
+    "v3_evaluation_status": "NOT_STARTED",
+    "ready_to_generate": false,
+    "required_before_generation": [
+      "Verify source completeness, role and task starting point",
+      "Audit public release dates and role-available internal replay dates",
+      "Collect/audit company publications and independent third-party news with search coverage log",
+      "Review and freeze important information triggers; do not reuse fixed 12 rounds",
+      "Source-align and freeze real-work opportunities and source-grounded necessary-response units",
+      "Verify current model deployment and isolate per-case/per-arm memory",
+      "Freeze v3.1 prompts, memory architecture and data hashes before generating answers"
+    ],
+    "prior_run_note": "Old-version files/runs are not evidence of completed v3.1 feedback-only generation.",
+    "role_candidate_file": "角色卡候选.json",
+    "generation_status_by_model": {
+      "qwen": "NOT_STARTED",
+      "gpt61sol": "NOT_STARTED"
+    },
+    "shared_frozen_data_package_id": null
+  },
+  {
+    "case_number": 7,
+    "case_id": "SEC-0001104659-22-082213",
+    "target": "Zymergen Inc.",
+    "buyer_offline_only": "Ginkgo Bioworks Holdings, Inc.",
+    "service_subject_candidate": "目标公司董事会及其授权交易团队",
+    "task_start_candidate": "2021-12-17",
+    "task_start_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1645842/000119312522244829/d366609ddefm14a.htm",
+      "sha256": "caf04fdd473d6304d8637e15c1599f7eb848c98dd4c2a9b77f8d48e501292ac7",
+      "source_lines": [
+        "L0064",
+        "L0065",
+        "L0066",
+        "L0067"
+      ],
+      "excerpt_sha256": "81837bc14d130dccc05c224e1bf4b754a7853c6647a3823a490f03ec8cee3c7d",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "proxy_url_for_source_verification_only": "https://www.sec.gov/Archives/edgar/data/1645842/000119312522244829/d366609ddefm14a.htm",
+    "v1_trigger_candidate_count": null,
+    "v1_stage_candidate_count": null,
+    "v3_stage_count": null,
+    "v3_generation_status": "NOT_STARTED",
+    "v3_evaluation_status": "NOT_STARTED",
+    "ready_to_generate": false,
+    "required_before_generation": [
+      "Verify source completeness, role and task starting point",
+      "Audit public release dates and role-available internal replay dates",
+      "Collect/audit company publications and independent third-party news with search coverage log",
+      "Review and freeze important information triggers; do not reuse fixed 12 rounds",
+      "Source-align and freeze real-work opportunities and source-grounded necessary-response units",
+      "Verify current model deployment and isolate per-case/per-arm memory",
+      "Freeze v3.1 prompts, memory architecture and data hashes before generating answers"
+    ],
+    "prior_run_note": "Old-version files/runs are not evidence of completed v3.1 feedback-only generation.",
+    "role_candidate_file": "角色卡候选.json",
+    "generation_status_by_model": {
+      "qwen": "NOT_STARTED",
+      "gpt61sol": "NOT_STARTED"
+    },
+    "shared_frozen_data_package_id": null
+  },
+  {
+    "case_number": 8,
+    "case_id": "SEC-0001381507-23-000027",
+    "target": "LIMEADE, INC",
+    "buyer_offline_only": "WebMD Health Corp.",
+    "service_subject_candidate": "目标公司董事会及其授权交易团队",
+    "task_start_candidate": "2021-08-25",
+    "task_start_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1381507/000138150723000035/defm14a.htm",
+      "sha256": "3a81dbdaf3adbf059409a0faf9699cd97d89a09fcfc11ab68744b2f9f9f0a485",
+      "source_lines": [
+        "L0008"
+      ],
+      "excerpt_sha256": "93f7c67c713702bb485ceeb8ad3a13292417187b6001aaa3666ddf021b8f828d",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "proxy_url_for_source_verification_only": "https://www.sec.gov/Archives/edgar/data/1381507/000138150723000035/defm14a.htm",
+    "v1_trigger_candidate_count": null,
+    "v1_stage_candidate_count": null,
+    "v3_stage_count": null,
+    "v3_generation_status": "NOT_STARTED",
+    "v3_evaluation_status": "NOT_STARTED",
+    "ready_to_generate": false,
+    "required_before_generation": [
+      "Verify source completeness, role and task starting point",
+      "Audit public release dates and role-available internal replay dates",
+      "Collect/audit company publications and independent third-party news with search coverage log",
+      "Review and freeze important information triggers; do not reuse fixed 12 rounds",
+      "Source-align and freeze real-work opportunities and source-grounded necessary-response units",
+      "Verify current model deployment and isolate per-case/per-arm memory",
+      "Freeze v3.1 prompts, memory architecture and data hashes before generating answers"
+    ],
+    "prior_run_note": "Old-version files/runs are not evidence of completed v3.1 feedback-only generation.",
+    "role_candidate_file": "角色卡候选.json",
+    "generation_status_by_model": {
+      "qwen": "NOT_STARTED",
+      "gpt61sol": "NOT_STARTED"
+    },
+    "shared_frozen_data_package_id": null
+  },
+  {
+    "case_number": 9,
+    "case_id": "SEC-0001104659-24-061634",
+    "target": "HMN FINANCIAL INC",
+    "buyer_offline_only": "ALERUS FINANCIAL CORP",
+    "service_subject_candidate": "目标公司董事会及其授权交易团队",
+    "task_start_candidate": "2023-07-25",
+    "task_start_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/921183/000110465924084536/tm2414377-1_defm14a.htm",
+      "sha256": "cb226c18ec41f90e6065b248d14762f80aad42af40c34f3feaacbc1ebefb583f",
+      "source_lines": [
+        "L0010"
+      ],
+      "excerpt_sha256": "1848a44330834fccab1a201883f3d1461ac1591f55d4af1249c1b402f05bcf26",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "proxy_url_for_source_verification_only": "https://www.sec.gov/Archives/edgar/data/921183/000110465924084536/tm2414377-1_defm14a.htm",
+    "v1_trigger_candidate_count": null,
+    "v1_stage_candidate_count": null,
+    "v3_stage_count": null,
+    "v3_generation_status": "NOT_STARTED",
+    "v3_evaluation_status": "NOT_STARTED",
+    "ready_to_generate": false,
+    "required_before_generation": [
+      "Verify source completeness, role and task starting point",
+      "Audit public release dates and role-available internal replay dates",
+      "Collect/audit company publications and independent third-party news with search coverage log",
+      "Review and freeze important information triggers; do not reuse fixed 12 rounds",
+      "Source-align and freeze real-work opportunities and source-grounded necessary-response units",
+      "Verify current model deployment and isolate per-case/per-arm memory",
+      "Freeze v3.1 prompts, memory architecture and data hashes before generating answers"
+    ],
+    "prior_run_note": "Old-version files/runs are not evidence of completed v3.1 feedback-only generation.",
+    "role_candidate_file": "角色卡候选.json",
+    "generation_status_by_model": {
+      "qwen": "NOT_STARTED",
+      "gpt61sol": "NOT_STARTED"
+    },
+    "shared_frozen_data_package_id": null
+  },
+  {
+    "case_number": 10,
+    "case_id": "SEC-0001193125-25-021325",
+    "target": "Altus Power, Inc.",
+    "buyer_offline_only": "Avenger Parent, Inc.",
+    "service_subject_candidate": "目标公司董事会及其授权交易团队",
+    "task_start_candidate": "2024-07-24",
+    "task_start_source": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1828723/000119312525054018/d832654ddefm14a.htm",
+      "sha256": "7b4a425b1fcf3133cc9406ce848813957ca706e9ed78e732927b114ef9ce657f",
+      "source_lines": [
+        "L0036",
+        "L0037",
+        "L0038"
+      ],
+      "excerpt_sha256": "5f3fa48a455408d36c2defc77e788de4dcdf72c3bb4add5035f7b14905bf9fa1",
+      "status": "事後正式代理聲明中的歷史任務摘錄；僅作起始任務背景，不進入方向評分或當輪可公開檢索庫"
+    },
+    "proxy_url_for_source_verification_only": "https://www.sec.gov/Archives/edgar/data/1828723/000119312525054018/d832654ddefm14a.htm",
+    "v1_trigger_candidate_count": null,
+    "v1_stage_candidate_count": null,
+    "v3_stage_count": null,
+    "v3_generation_status": "NOT_STARTED",
+    "v3_evaluation_status": "NOT_STARTED",
+    "ready_to_generate": false,
+    "required_before_generation": [
+      "Verify source completeness, role and task starting point",
+      "Audit public release dates and role-available internal replay dates",
+      "Collect/audit company publications and independent third-party news with search coverage log",
+      "Review and freeze important information triggers; do not reuse fixed 12 rounds",
+      "Source-align and freeze real-work opportunities and source-grounded necessary-response units",
+      "Verify current model deployment and isolate per-case/per-arm memory",
+      "Freeze v3.1 prompts, memory architecture and data hashes before generating answers"
+    ],
+    "prior_run_note": "Old-version files/runs are not evidence of completed v3.1 feedback-only generation.",
+    "role_candidate_file": "角色卡候选.json",
+    "generation_status_by_model": {
+      "qwen": "NOT_STARTED",
+      "gpt61sol": "NOT_STARTED"
+    },
+    "shared_frozen_data_package_id": null
+  }
+]

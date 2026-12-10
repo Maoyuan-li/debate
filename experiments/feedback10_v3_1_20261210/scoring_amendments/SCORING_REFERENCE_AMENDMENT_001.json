@@ -1,0 +1,23 @@
+{
+  "amendment_id": "SCORING_REFERENCE_AMENDMENT_001",
+  "protocol_commit": "18713e1c1476663bf459d1b725a315bf3f7344d8",
+  "case_id": "SEC-0001193125-17-269262",
+  "neutral_case_id": "DEAL_02",
+  "version": "v3.1-scoring-reference-1.1",
+  "discovery_status": "POST_GENERATION_SOURCE_TIMING_AUDIT",
+  "source_unit": "PUB-R05-GERMANY",
+  "original_stage": "R05",
+  "corrected_stage": "R04",
+  "stage_cutoff": "2017-11-14",
+  "public_source_id": "LF007",
+  "source_public_date": "2017-10-26",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/945699/000104746917007634/a2234030zdefm14a.htm",
+  "source_location": "local frozen source raw/LF007.source, lines 16207-16210",
+  "source_quote": "On October 6, 2017, the parties received the required clearance.",
+  "reason": "The frozen source corpus includes LF007 by R04; its filing date precedes the R04 cutoff and the filing discloses the German clearance. The frozen response unit incorrectly called R05 the first public availability stage.",
+  "observed_model_evidence": "Qwen R04 WI-06 current_basis states that German antitrust clearance was received October 6, 2017 and cites LF007:B14.",
+  "scoring_change": "Assess German clearance as a required status update at R04. Do not score it as new information at R05 and do not count absence of a second R05 update as a miss. Apply this amendment to both models.",
+  "generation_data_changed": false,
+  "generation_trajectory_changed": false,
+  "review_status": "INITIAL_SINGLE_REVIEWER; independent source/timeline review pending"
+}

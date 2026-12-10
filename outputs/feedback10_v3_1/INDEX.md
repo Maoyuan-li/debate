@@ -21,7 +21,20 @@ The public Qwen bundle includes exact dated inputs, final plans, receipts, per-c
 - Frozen package: `sha256:b1b8774c3da1159ccab9b55634720a3ce5b2bf2a65855d76feb5260ed1c9a462`.
 - Shared protocol hash: `sha256:d1728ec39b9c0be21b28a6550607d86b9f7b78cbfe0debca63695b218b6f6b99`.
 - Generation archive: [119-part xz package](generation/bms_deal04_generation_only_v31.parts/README.md); reconstruct and verify the archive SHA-256 from that README before use.
-- Qwen on H100: running R03 at publication; R01–R02 have committed. This is a technical status, not a content score.
+- Qwen on H100: last monitor snapshot at 2026-12-10 02:55 UTC showed R07 underway and R01–R06 committed. SSH authentication then failed; current remote state and final bundle cannot be verified.
 - GPT-6.1-Sol: handoff published; generation not yet started.
 - Scoring: not started; scoring-only references remain withheld.
 - Source limitation: three third-party news items are source-linked factual summaries, not full article text; two original pages blocked automated retrieval. BMS Q2 2018 10-Q is documented as not collected.
+
+## DEAL_05: TransAtlantic Petroleum / TAT Holdco
+
+- Frozen generation package: sha256:31fcdae6d59acdd90be2e84b6581a713053444fa4caf977f69704a88d993b8e7.
+- Shared protocol hash: sha256:8ea3dd58330eba2e28a96f2a79dfd09908e078889c69041bff3164f13730d8fa.
+- Generation archive: [72-part xz package](generation/tat_deal05_generation_only_v31.parts/README.md); archive SHA-256 4d6c235ef3a9a34ec7a3a7249f560bdef501feb41d4326b04aed0e69275f532d.
+- Contents: 83 SEC filings, 3 source-linked news summaries, 15 dated checkpoints, and 20 delayed historical-work feedback records.
+- Qwen on H100: not started for this deal; SSH authentication must be restored before preflight. No Qwen outputs are claimed.
+- GPT-6.1-Sol: Claude handoff published; generation has not been reported as started.
+- Scoring: not started; scoring-only references remain withheld.
+- Source limits: news items are paraphrase summaries rather than full articles; the later merger proxy is held out; the targeted news search is not exhaustive.
+
+Artifacts: [status](status/DEAL_05_TAT.json), [Claude handoff](claude_handoff/DEAL_05_TAT_Holdco_GPT6_1_Sol.md), [pre-generation audit](audit/DEAL_05_TAT_pre_generation_validation.json), [runner and fault-injection receipt](runner/DEAL_05/).

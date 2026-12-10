@@ -1,0 +1,38 @@
+{
+  "case_id": "SEC-0001564590-20-038406",
+  "neutral_case_id": "DEAL_05",
+  "deal": "TransAtlantic Petroleum / Talara and affiliates (TAT Holdco transaction)",
+  "arm": "FEEDBACK",
+  "protocol_commit": "18713e1c1476663bf459d1b725a315bf3f7344d8",
+  "data_package_id": "sha256:31fcdae6d59acdd90be2e84b6581a713053444fa4caf977f69704a88d993b8e7",
+  "protocol_hash": "sha256:8ea3dd58330eba2e28a96f2a79dfd09908e078889c69041bff3164f13730d8fa",
+  "package_state": "FROZEN_PRE_GENERATION",
+  "source_documents": 86,
+  "sec_documents": 83,
+  "third_party_news_summaries": 3,
+  "stages": 15,
+  "feedback_records": 20,
+  "required_units": 10,
+  "optional_units": 2,
+  "archive_sha256": "4d6c235ef3a9a34ec7a3a7249f560bdef501feb41d4326b04aed0e69275f532d",
+  "archive_bytes": 37237404,
+  "archive_parts": 72,
+  "qwen_status": "PENDING_H100_AUTHENTICATION",
+  "qwen_valid_stages": 0,
+  "gpt61sol_status": "HANDOFF_PUBLISHED_NOT_STARTED",
+  "gpt61sol_valid_stages": 0,
+  "scoring_status": "NOT_STARTED_SCORING_REFERENCE_WITHHELD",
+  "source_audit": {
+    "hash_matches": 62,
+    "official_submission_fallbacks": 21,
+    "mismatches": 0,
+    "fetch_failures": 0
+  },
+  "limitations": [
+    "Three third-party news items are source-linked factual paraphrase summaries, not full article text.",
+    "The later merger proxy is held out from generation; no copy is in this archive.",
+    "The scoring reference was prepared before generation but has not received independent expert review.",
+    "The targeted news search is not exhaustive."
+  ],
+  "note": "Preparation and freeze are verified; neither model has generated a DEAL_05 response yet. Qwen launch awaits restoration of H100 SSH authentication; GPT handoff is published separately."
+}

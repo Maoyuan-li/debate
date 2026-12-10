@@ -1,0 +1,23 @@
+{
+  "case_id": "SEC-0001564590-20-038406",
+  "neutral_case_id": "DEAL_05",
+  "data_package_id": "sha256:31fcdae6d59acdd90be2e84b6581a713053444fa4caf977f69704a88d993b8e7",
+  "protocol_hash": "sha256:8ea3dd58330eba2e28a96f2a79dfd09908e078889c69041bff3164f13730d8fa",
+  "generation_visible_files": 9,
+  "visible_hash_failures": 0,
+  "execution_bundle_id_recomputed": true,
+  "feedback_delivery_strictly_after_event_end": true,
+  "feedback_date_missing": 0,
+  "stage_count": 15,
+  "feedback_record_count": 20,
+  "scoring_or_proxy_files_in_generation_archive": false,
+  "archive_sha256": "4d6c235ef3a9a34ec7a3a7249f560bdef501feb41d4326b04aed0e69275f532d",
+  "archive_bytes": 37237404,
+  "source_hash_matches": 62,
+  "official_submission_fallbacks": 21,
+  "source_hash_mismatches": 0,
+  "source_fetch_failures": 0,
+  "qwen_technical_preflight": "BLOCKED_H100_AUTHENTICATION",
+  "fault_injection_acceptance": "PASS",
+  "fault_injection_is_scientific_sample": false
+}

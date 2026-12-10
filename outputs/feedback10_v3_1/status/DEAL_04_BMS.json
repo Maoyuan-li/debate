@@ -12,13 +12,21 @@
   "required_unit_count": 10,
   "scoring_status": "NOT_STARTED_SCORING_FILES_WITHHELD",
   "package_status": "FROZEN_PRE_GENERATION_AND_PUBLISHED",
-  "qwen_status": "RUNNING_R03_AT_PUBLICATION_SNAPSHOT",
+  "qwen_status": "LAST_VERIFIED_RUNNING_R07_MONITOR_DISCONNECTED",
   "qwen_completed_stages": [
     "R01",
-    "R02"
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06"
   ],
   "gpt_status": "HANDOFF_PUBLISHED_NOT_STARTED",
   "news_source_limitation": "Three third-party articles are represented by source-linked paraphrased briefs; two full pages blocked automated retrieval. This limitation is in the frozen package.",
   "generation_archive_sha256": "fe89baf1ff4db4144e17d77dd09722e4ad94c6aa267ea22ab5dd692f63880c72",
-  "generation_archive_parts": 119
+  "generation_archive_parts": 119,
+  "qwen_active_stage_last_seen": "R07",
+  "last_verified_at_utc": "2026-12-10T02:55:22Z",
+  "current_remote_state_verified": false,
+  "monitor_note": "SSH authentication failed after this snapshot; do not infer that the remote run stopped or completed."
 }

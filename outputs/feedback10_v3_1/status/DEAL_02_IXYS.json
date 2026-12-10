@@ -21,26 +21,37 @@
       "num_predict": -1
     },
     "hardware": "NVIDIA H100 PCIe",
-    "status": "RUNNING",
+    "status": "COMPLETE",
     "completed_stages": [
       "R01",
-      "R02"
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06",
+      "R07",
+      "R08"
     ],
-    "current_stage": "R03",
-    "output_root": "/home/maoyuanli/results/feedback10_v3_1/qwen/SEC-0001193125-17-269262",
-    "runtime_config_id": "sha256:58e55a91dd26d2f16567ea6bd0c39a306811f03abae17f0d88d911f478d95470"
+    "request_response_pairs": 96,
+    "max_context_tokens_reported": 124738,
+    "technical_audit": "PASS",
+    "full_raw_archive_sha256": "sha256:80f369c4f4a9bfb91814f5e2914194cb48c0ee3a20ebff9f282c252fb099be1d",
+    "public_audit_bundle_sha256": "sha256:2b6fbcd3365520d5739d3d4f3e31f44d74119b088033fe5307d4f4c5cdbdb44a",
+    "public_audit_bundle": "outputs/feedback10_v3_1/results/qwen/SEC-0001193125-17-269262/ixys_qwen_public_audit_v31.tar.xz",
+    "audit_file": "outputs/feedback10_v3_1/audit/technical_audit_DEAL_02_QWEN.json"
   },
   "gpt61sol": {
     "status": "PENDING_CLAUDE_HANDOFF",
-    "required_model_id": "gpt-6.1-sol"
+    "required_model_id": "gpt-6.1-sol",
+    "generation_started": false
   },
-  "scoring_status": "NOT_STARTED; scoring-only files were withheld from generation",
+  "scoring_status": "NOT_STARTED; scoring-only references remain withheld from generation",
   "data_notes": [
-    "The current public generation archive does not contain scoring-only files.",
-    "NEWS01 and NEWS03 full article bodies are deferred; use the bundled materializer and verify source_text_sha256 before their dated stages.",
-    "The full local frozen package contains the original full generation corpus and scoring-only artifacts."
+    "Public generation archive contains no scoring-only files.",
+    "NEWS01 and NEWS03 are deferred in the generation archive; materializer verifies frozen source text hashes before GPT can see them.",
+    "Public Qwen audit bundle includes full dated inputs and final plans, with source text redacted in tool logs; full raw archive hash is recorded but raw text is not republished."
   ],
-  "generation_archive": "ixys_deal02_generation_only_v31.tar.xz",
+  "generation_archive": "outputs/feedback10_v3_1/generation/ixys_deal02_generation_only_v31.tar.xz",
   "generation_archive_sha256": "sha256:f432840cc251b1929d08303ce4f93f26f78369e0052f258f716218ad7f45dd4c",
-  "deferred_news_validation": "PASS; the materializer rebuilt corpus to the frozen full-corpus SHA-256"
+  "qwen_completed_utc": "2026-12-10T00:38:44Z"
 }

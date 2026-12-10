@@ -1,0 +1,22 @@
+{
+  "case_id": "SEC-0001193125-17-269262",
+  "neutral_case_id": "DEAL_02",
+  "arm": "FEEDBACK",
+  "protocol_commit": "18713e1c1476663bf459d1b725a315bf3f7344d8",
+  "data_package_id": "sha256:1b5bb86f810675e3f6ce46105182eacf378b2da21dfb919f08503cf5f24998c2",
+  "protocol_hash": "sha256:6c2250c09bd5b23e47974939dca9f6889f410d673dd855f9eaeefacbb2427668",
+  "package_state": "FROZEN_PRE_GENERATION",
+  "qwen": {
+    "status": "COMPLETE",
+    "actual_model": "qwen3.8:27b",
+    "digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+    "valid_stages": 8,
+    "completed_stages": ["R01", "R02", "R03", "R04", "R05", "R06", "R07", "R08"],
+    "results_local_path": "outputs/feedback10_v3_1_run_20261210/results/feedback10_v3_1/qwen/SEC-0001193125-17-269262/"
+  },
+  "gpt61sol": {"status": "READY_FOR_CLAUDE_HANDOFF", "valid_stages": 0},
+  "archive_sha256": "15e4a8ee30b450b65069c78da8685a97f2924881e70a41e12b29be159eeae7f8",
+  "archive_bytes": 2245858,
+  "archive_parts": 5,
+  "scoring_status": "NOT_STARTED_SCORING_REFERENCE_WITHHELD"
+}

@@ -20,26 +20,22 @@
     "proxy_url_for_source_verification_only": "https://www.sec.gov/Archives/edgar/data/1037760/000119312516733208/d263126ddefm14a.htm",
     "v1_trigger_candidate_count": 15,
     "v1_stage_candidate_count": 16,
-    "v3_stage_count": null,
-    "v3_generation_status": "NOT_STARTED",
+    "v3_stage_count": 26,
+    "v3_generation_status": "QWEN_BLOCKED_GPT_PENDING",
     "v3_evaluation_status": "NOT_STARTED",
-    "ready_to_generate": false,
-    "required_before_generation": [
-      "Verify source completeness, role and task starting point",
-      "Audit public release dates and role-available internal replay dates",
-      "Collect/audit company publications and independent third-party news with search coverage log",
-      "Review and freeze important information triggers; do not reuse fixed 12 rounds",
-      "Source-align and freeze real-work opportunities and source-grounded necessary-response units",
-      "Verify current model deployment and isolate per-case/per-arm memory",
-      "Freeze v3.1 prompts, memory architecture and data hashes before generating answers"
-    ],
+    "ready_to_generate": true,
+    "required_before_generation": [],
     "prior_run_note": "Cepheid v1 contains 27 physical accepted answers, only through paired R14; R15 feedback failed at context capacity. Not v3.1 answers.",
     "role_candidate_file": "角色卡候选.json",
     "generation_status_by_model": {
-      "qwen": "NOT_STARTED",
-      "gpt61sol": "NOT_STARTED"
+      "qwen": "BLOCKED_H100; current_valid_stages=0; legacy_26_stage_run_hash_mismatch_excluded",
+      "gpt61sol": "INSTRUCTED_NOT_STARTED"
     },
-    "shared_frozen_data_package_id": null
+    "shared_frozen_data_package_id": "sha256:5b3b5620d6f30eb98148c3716c532bfc4639258bd34f43b4c5b89cc6379de62d",
+    "protocol_hash": "sha256:51ff8a80dc9174942497859d159602795a029cf6f658ade26f4d67fbc0c4c693",
+    "v3_package_commit": "18dc80d840900bbeb492e1c675c22b7a774a989f",
+    "last_status_verified_utc": "2026-12-10 06:53:03 UTC",
+    "v3_run_note": "Frozen v3.1 package. H100 Qwen endpoint unavailable; no valid Qwen stages. GPT-6.1-Sol handoff published; no trajectory verified yet."
   },
   {
     "case_number": 2,
@@ -65,26 +61,22 @@
     "proxy_url_for_source_verification_only": "https://www.sec.gov/Archives/edgar/data/945699/000104746917007634/a2234030zdefm14a.htm",
     "v1_trigger_candidate_count": null,
     "v1_stage_candidate_count": null,
-    "v3_stage_count": null,
-    "v3_generation_status": "NOT_STARTED",
+    "v3_stage_count": 8,
+    "v3_generation_status": "QWEN_COMPLETE_GPT_PENDING",
     "v3_evaluation_status": "NOT_STARTED",
-    "ready_to_generate": false,
-    "required_before_generation": [
-      "Verify source completeness, role and task starting point",
-      "Audit public release dates and role-available internal replay dates",
-      "Collect/audit company publications and independent third-party news with search coverage log",
-      "Review and freeze important information triggers; do not reuse fixed 12 rounds",
-      "Source-align and freeze real-work opportunities and source-grounded necessary-response units",
-      "Verify current model deployment and isolate per-case/per-arm memory",
-      "Freeze v3.1 prompts, memory architecture and data hashes before generating answers"
-    ],
+    "ready_to_generate": true,
+    "required_before_generation": [],
     "prior_run_note": "Old-version files/runs are not evidence of completed v3.1 feedback-only generation.",
     "role_candidate_file": "角色卡候选.json",
     "generation_status_by_model": {
-      "qwen": "NOT_STARTED",
-      "gpt61sol": "NOT_STARTED"
+      "qwen": "COMPLETE_8_OF_8",
+      "gpt61sol": "INSTRUCTED_NOT_STARTED"
     },
-    "shared_frozen_data_package_id": null
+    "shared_frozen_data_package_id": "sha256:1b5bb86f810675e3f6ce46105182eacf378b2da21dfb919f08503cf5f24998c2",
+    "protocol_hash": "sha256:6c2250c09bd5b23e47974939dca9f6889f410d673dd855f9eaeefacbb2427668",
+    "v3_package_commit": "e9c6583be307e70e3b66a49ebbd643ab3f9ff773",
+    "last_status_verified_utc": "2026-12-10 06:53:03 UTC",
+    "v3_run_note": "Frozen v3.1 package. H100 Qwen endpoint unavailable; no valid Qwen stages. GPT-6.1-Sol handoff published; no trajectory verified yet."
   },
   {
     "case_number": 3,
@@ -107,23 +99,15 @@
     "v1_trigger_candidate_count": null,
     "v1_stage_candidate_count": null,
     "v3_stage_count": 11,
-    "v3_generation_status": "FROZEN_READY_FOR_MODEL_RUN",
+    "v3_generation_status": "QWEN_BLOCKED_GPT_PENDING",
     "v3_evaluation_status": "NOT_STARTED",
     "ready_to_generate": true,
-    "required_before_generation": [
-      "Verify source completeness, role and task starting point",
-      "Audit public release dates and role-available internal replay dates",
-      "Collect/audit company publications and independent third-party news with search coverage log",
-      "Review and freeze important information triggers; do not reuse fixed 12 rounds",
-      "Source-align and freeze real-work opportunities and source-grounded necessary-response units",
-      "Verify current model deployment and isolate per-case/per-arm memory",
-      "Freeze v3.1 prompts, memory architecture and data hashes before generating answers"
-    ],
+    "required_before_generation": [],
     "prior_run_note": "Old-version files/runs are not evidence of completed v3.1 feedback-only generation.",
     "role_candidate_file": "角色卡候选.json",
     "generation_status_by_model": {
-      "qwen": "NOT_STARTED",
-      "gpt61sol": "NOT_STARTED"
+      "qwen": "BLOCKED_H100; valid_stages=0",
+      "gpt61sol": "INSTRUCTED_NOT_STARTED"
     },
     "shared_frozen_data_package_id": "sha256:dd805b650c034e1ef9ad2234dff924b22224cd8857c591e5d31273dea1d7a199",
     "generation_package_commit": "395d240023c53d8f94bb78c77c15abd654235b16",
@@ -135,7 +119,11 @@
     "model_run_status": {
       "qwen": "BLOCKED_H100_API_UNAVAILABLE",
       "gpt61sol": "INSTRUCTED_TO_START_PENDING_ACTUAL_RUN"
-    }
+    },
+    "protocol_hash": "sha256:1594cbb2f52c83529eb6d1a0923594e24d3bdbc32c94afd602d6e371c89a4b16",
+    "v3_package_commit": "395d240023c53d8f94bb78c77c15abd654235b16",
+    "last_status_verified_utc": "2026-12-10 06:53:03 UTC",
+    "v3_run_note": "Frozen v3.1 package. H100 Qwen endpoint unavailable; no valid Qwen stages. GPT-6.1-Sol handoff published; no trajectory verified yet."
   },
   {
     "case_number": 4,
@@ -156,26 +144,22 @@
     "proxy_url_for_source_verification_only": "https://www.sec.gov/Archives/edgar/data/816284/000114036119003696/s002620x7_defm14a.htm",
     "v1_trigger_candidate_count": null,
     "v1_stage_candidate_count": null,
-    "v3_stage_count": null,
-    "v3_generation_status": "NOT_STARTED",
+    "v3_stage_count": 11,
+    "v3_generation_status": "QWEN_PARTIAL_GPT_PENDING",
     "v3_evaluation_status": "NOT_STARTED",
-    "ready_to_generate": false,
-    "required_before_generation": [
-      "Verify source completeness, role and task starting point",
-      "Audit public release dates and role-available internal replay dates",
-      "Collect/audit company publications and independent third-party news with search coverage log",
-      "Review and freeze important information triggers; do not reuse fixed 12 rounds",
-      "Source-align and freeze real-work opportunities and source-grounded necessary-response units",
-      "Verify current model deployment and isolate per-case/per-arm memory",
-      "Freeze v3.1 prompts, memory architecture and data hashes before generating answers"
-    ],
+    "ready_to_generate": true,
+    "required_before_generation": [],
     "prior_run_note": "Old-version files/runs are not evidence of completed v3.1 feedback-only generation.",
     "role_candidate_file": "角色卡候选.json",
     "generation_status_by_model": {
-      "qwen": "NOT_STARTED",
-      "gpt61sol": "NOT_STARTED"
+      "qwen": "PAUSED_H100_R08; valid_stages=7_of_11; R08_raw_state_preserved",
+      "gpt61sol": "INSTRUCTED_NOT_STARTED"
     },
-    "shared_frozen_data_package_id": null
+    "shared_frozen_data_package_id": "sha256:b1b8774c3da1159ccab9b55634720a3ce5b2bf2a65855d76feb5260ed1c9a462",
+    "protocol_hash": "sha256:d1728ec39b9c0be21b28a6550607d86b9f7b78cbfe0debca63695b218b6f6b99",
+    "v3_package_commit": "ecd5aac7e6eb8018b507e7e8c2163faeab30b19f",
+    "last_status_verified_utc": "2026-12-10 06:53:03 UTC",
+    "v3_run_note": "Frozen v3.1 package. H100 Qwen endpoint unavailable; no valid Qwen stages. GPT-6.1-Sol handoff published; no trajectory verified yet."
   },
   {
     "case_number": 5,
@@ -196,26 +180,22 @@
     "proxy_url_for_source_verification_only": "https://www.sec.gov/Archives/edgar/data/1092289/000156459020050563/tat-defm14a_20201217.htm",
     "v1_trigger_candidate_count": null,
     "v1_stage_candidate_count": null,
-    "v3_stage_count": null,
-    "v3_generation_status": "NOT_STARTED",
+    "v3_stage_count": 15,
+    "v3_generation_status": "QWEN_BLOCKED_GPT_PENDING",
     "v3_evaluation_status": "NOT_STARTED",
-    "ready_to_generate": false,
-    "required_before_generation": [
-      "Verify source completeness, role and task starting point",
-      "Audit public release dates and role-available internal replay dates",
-      "Collect/audit company publications and independent third-party news with search coverage log",
-      "Review and freeze important information triggers; do not reuse fixed 12 rounds",
-      "Source-align and freeze real-work opportunities and source-grounded necessary-response units",
-      "Verify current model deployment and isolate per-case/per-arm memory",
-      "Freeze v3.1 prompts, memory architecture and data hashes before generating answers"
-    ],
+    "ready_to_generate": true,
+    "required_before_generation": [],
     "prior_run_note": "Old-version files/runs are not evidence of completed v3.1 feedback-only generation.",
     "role_candidate_file": "角色卡候选.json",
     "generation_status_by_model": {
-      "qwen": "NOT_STARTED",
-      "gpt61sol": "NOT_STARTED"
+      "qwen": "BLOCKED_H100; valid_stages=0",
+      "gpt61sol": "INSTRUCTED_NOT_STARTED"
     },
-    "shared_frozen_data_package_id": null
+    "shared_frozen_data_package_id": "sha256:31fcdae6d59acdd90be2e84b6581a713053444fa4caf977f69704a88d993b8e7",
+    "protocol_hash": "sha256:8ea3dd58330eba2e28a96f2a79dfd09908e078889c69041bff3164f13730d8fa",
+    "v3_package_commit": "032f9ef1e5efa20200a65ba0abd7c1fbc98e5917",
+    "last_status_verified_utc": "2026-12-10 06:53:03 UTC",
+    "v3_run_note": "Frozen v3.1 package. H100 Qwen endpoint unavailable; no valid Qwen stages. GPT-6.1-Sol handoff published; no trajectory verified yet."
   },
   {
     "case_number": 6,

@@ -1,0 +1,40 @@
+{
+  "test_type": "simulated_mid_request_disconnect",
+  "scientific_sample": false,
+  "fault_point": "after durable part acceptance and before returning tool acknowledgement",
+  "first_acceptance": {
+    "accepted": true,
+    "idempotent_replay": false,
+    "part_id": "work-1",
+    "revision": 1,
+    "item_count": 1
+  },
+  "recovery_replay": {
+    "accepted": true,
+    "idempotent_replay": true,
+    "part_id": "work-1",
+    "item_count": 1
+  },
+  "changed_payload_collision_rejected": true,
+  "chunk_first_acceptance": {
+    "accepted": true,
+    "idempotent_replay": false,
+    "part_id": "chunk-1",
+    "revision": 1,
+    "item_count": 2
+  },
+  "chunk_recovery_replay": {
+    "accepted": true,
+    "idempotent_replay": true,
+    "part_id": "chunk-1",
+    "item_count": 2
+  },
+  "lossless_chunk_assembly": "This is the exact first half and this is the exact second half.",
+  "assembled_work_ids": [
+    "W001"
+  ],
+  "duplicate_count": 0,
+  "stage_commit": "PASS",
+  "tested_utc": "2026-12-10T04:13:49Z",
+  "note": "No model request was run; this validates only durable split-submission, lossless chunk assembly, and idempotent recovery."
+}

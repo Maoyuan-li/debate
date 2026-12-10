@@ -38,3 +38,16 @@ The public Qwen bundle includes exact dated inputs, final plans, receipts, per-c
 - Source limits: news items are paraphrase summaries rather than full articles; the later merger proxy is held out; the targeted news search is not exhaustive.
 
 Artifacts: [status](status/DEAL_05_TAT.json), [Claude handoff](claude_handoff/DEAL_05_TAT_Holdco_GPT6_1_Sol.md), [pre-generation audit](audit/DEAL_05_TAT_pre_generation_validation.json), [runner and fault-injection receipt](runner/DEAL_05/).
+
+## DEAL_01: Cepheid / Danaher
+
+- Frozen data package: sha256:5b3b5620d6f30eb98148c3716c532bfc4639258bd34f43b4c5b89cc6379de62d.
+- Shared model-neutral protocol hash: sha256:51ff8a80dc9174942497859d159602795a029cf6f658ade26f4d67fbc0c4c693.
+- Generation archive: [2-part xz package](generation/cepheid_deal01_generation_only_v31.parts/README.md); SHA-256 e6f3fc5b1b8bb78b31b0cc0c44c1bbd2ec3191c4d33f1a77ca30ff7ee0471f95.
+- Sources and replay: 71 public documents, 26 source-dated checkpoints, 67 historical-work feedback records; ten candidate records were excluded by the frozen source audit.
+- Qwen under the current hash: not started; H100 SSH authentication is required for preflight. A prior 26-stage Qwen run is preserved but excluded because it used a model-specific protocol hash, not the shared hash above.
+- GPT-6.1-Sol: Claude handoff published; generation not reported as started.
+- Scoring: not started; scoring-only references remain withheld.
+- Limits: the targeted third-party news search is not exhaustive, some news is paraphrased, and independent domain-expert review remains pending.
+
+Artifacts: [status](status/DEAL_01_CEPHEID.json), [Claude handoff](claude_handoff/DEAL_01_CEPHEID_GPT6_1_Sol.md), [pre-generation validation](audit/DEAL_01_CEPHEID_pre_generation_validation.json), [runner and recovery acceptance](runner/DEAL_01/).

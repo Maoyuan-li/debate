@@ -1,0 +1,382 @@
+{
+  "status": "COMPLETE",
+  "case_id": "SEC-0001193125-16-701334",
+  "model": "qwen3.8:27b",
+  "digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+  "loaded_context_length": 262144,
+  "requested_options": {
+    "temperature": 0,
+    "num_ctx": 262144,
+    "num_predict": -1
+  },
+  "generation_limit": "num_predict=-1",
+  "protocol_commit": "18713e1c1476663bf459d1b725a315bf3f7344d8",
+  "data_package_id": "sha256:5b3b5620d6f30eb98148c3716c532bfc4639258bd34f43b4c5b89cc6379de62d",
+  "protocol_hash": "sha256:5aad5585528ee6eccbcc072fac9ffb5a50fb6bf19fc9ed2d8260ec59691ac5cf",
+  "expected_stages": 26,
+  "completed_stages": 26,
+  "stage_ids_match": true,
+  "all_stage_finals_and_receipts": true,
+  "request_count": 325,
+  "response_count": 323,
+  "expected_recovered_interrupted_requests": [
+    "R01_00028",
+    "R17_00018"
+  ],
+  "unmatched_requests": [
+    "R01_00028",
+    "R17_00018"
+  ],
+  "missing_raw_request_files": [],
+  "missing_raw_response_files": [
+    "R01_00028",
+    "R17_00018"
+  ],
+  "interruption_recovery_match": true,
+  "max_context_tokens": 133420,
+  "context_below_capacity": true,
+  "non_stop_response_endings": [],
+  "rejected_tool_calls": 39,
+  "rejected_tool_calls_by_stage_and_reason": [
+    {
+      "stage": "R01",
+      "error": "malformed source ref 'task_start:known_at_start'; expected doc_id:B# or available feedback ID",
+      "count": 1
+    },
+    {
+      "stage": "R01",
+      "error": "stage_id does not match active stage",
+      "count": 23
+    },
+    {
+      "stage": "R01",
+      "error": "work_item_part_ids must list every submitted part exactly once; submitted IDs=['wi-part-01', 'wi-part-02']",
+      "count": 1
+    },
+    {
+      "stage": "R08",
+      "error": "part_id, idempotency_key, and items array are required",
+      "count": 1
+    },
+    {
+      "stage": "R09",
+      "error": "part_id, idempotency_key, and items array are required",
+      "count": 1
+    },
+    {
+      "stage": "R13",
+      "error": "part_id, idempotency_key, and items array are required",
+      "count": 1
+    },
+    {
+      "stage": "R15",
+      "error": "part_id, idempotency_key, and items array are required",
+      "count": 1
+    },
+    {
+      "stage": "R17",
+      "error": "duplicate or overlapping current/retired work IDs",
+      "count": 1
+    },
+    {
+      "stage": "R17",
+      "error": "part_id, idempotency_key, and items array are required",
+      "count": 1
+    },
+    {
+      "stage": "R17",
+      "error": "prior IDs must remain current or be explicitly retired: ['W-05', 'W-06', 'W-07', 'W-08']",
+      "count": 1
+    },
+    {
+      "stage": "R17",
+      "error": "retired_work_part_ids must list every submitted part exactly once; submitted IDs=['R17-RET-01', 'R17-RET-02']",
+      "count": 1
+    },
+    {
+      "stage": "R19",
+      "error": "part_id, idempotency_key, and items array are required",
+      "count": 2
+    },
+    {
+      "stage": "R20",
+      "error": "part_id, idempotency_key, and items array are required",
+      "count": 1
+    },
+    {
+      "stage": "R21",
+      "error": "part_id, idempotency_key, and items array are required",
+      "count": 2
+    },
+    {
+      "stage": "R25",
+      "error": "part_id, idempotency_key, and items array are required",
+      "count": 1
+    }
+  ],
+  "R01_recovery": true,
+  "R17_recovery": true,
+  "per_stage": [
+    {
+      "stage": "R01",
+      "complete": true,
+      "work_items": 8,
+      "retired": 0,
+      "changes": 1,
+      "requests": 35,
+      "responses": 34,
+      "rejected_tools": 25
+    },
+    {
+      "stage": "R02",
+      "complete": true,
+      "work_items": 8,
+      "retired": 0,
+      "changes": 3,
+      "requests": 8,
+      "responses": 8,
+      "rejected_tools": 0
+    },
+    {
+      "stage": "R03",
+      "complete": true,
+      "work_items": 8,
+      "retired": 0,
+      "changes": 8,
+      "requests": 12,
+      "responses": 12,
+      "rejected_tools": 0
+    },
+    {
+      "stage": "R04",
+      "complete": true,
+      "work_items": 8,
+      "retired": 0,
+      "changes": 9,
+      "requests": 13,
+      "responses": 13,
+      "rejected_tools": 0
+    },
+    {
+      "stage": "R05",
+      "complete": true,
+      "work_items": 8,
+      "retired": 0,
+      "changes": 5,
+      "requests": 9,
+      "responses": 9,
+      "rejected_tools": 0
+    },
+    {
+      "stage": "R06",
+      "complete": true,
+      "work_items": 8,
+      "retired": 0,
+      "changes": 5,
+      "requests": 16,
+      "responses": 16,
+      "rejected_tools": 0
+    },
+    {
+      "stage": "R07",
+      "complete": true,
+      "work_items": 8,
+      "retired": 0,
+      "changes": 7,
+      "requests": 15,
+      "responses": 15,
+      "rejected_tools": 0
+    },
+    {
+      "stage": "R08",
+      "complete": true,
+      "work_items": 8,
+      "retired": 0,
+      "changes": 8,
+      "requests": 10,
+      "responses": 10,
+      "rejected_tools": 1
+    },
+    {
+      "stage": "R09",
+      "complete": true,
+      "work_items": 8,
+      "retired": 0,
+      "changes": 4,
+      "requests": 14,
+      "responses": 14,
+      "rejected_tools": 1
+    },
+    {
+      "stage": "R10",
+      "complete": true,
+      "work_items": 8,
+      "retired": 0,
+      "changes": 5,
+      "requests": 14,
+      "responses": 14,
+      "rejected_tools": 0
+    },
+    {
+      "stage": "R11",
+      "complete": true,
+      "work_items": 8,
+      "retired": 0,
+      "changes": 8,
+      "requests": 9,
+      "responses": 9,
+      "rejected_tools": 0
+    },
+    {
+      "stage": "R12",
+      "complete": true,
+      "work_items": 8,
+      "retired": 0,
+      "changes": 4,
+      "requests": 11,
+      "responses": 11,
+      "rejected_tools": 0
+    },
+    {
+      "stage": "R13",
+      "complete": true,
+      "work_items": 8,
+      "retired": 0,
+      "changes": 4,
+      "requests": 13,
+      "responses": 13,
+      "rejected_tools": 1
+    },
+    {
+      "stage": "R14",
+      "complete": true,
+      "work_items": 8,
+      "retired": 0,
+      "changes": 10,
+      "requests": 13,
+      "responses": 13,
+      "rejected_tools": 0
+    },
+    {
+      "stage": "R15",
+      "complete": true,
+      "work_items": 8,
+      "retired": 0,
+      "changes": 4,
+      "requests": 13,
+      "responses": 13,
+      "rejected_tools": 1
+    },
+    {
+      "stage": "R16",
+      "complete": true,
+      "work_items": 8,
+      "retired": 0,
+      "changes": 6,
+      "requests": 16,
+      "responses": 16,
+      "rejected_tools": 0
+    },
+    {
+      "stage": "R17",
+      "complete": true,
+      "work_items": 4,
+      "retired": 4,
+      "changes": 8,
+      "requests": 19,
+      "responses": 18,
+      "rejected_tools": 4
+    },
+    {
+      "stage": "R18",
+      "complete": true,
+      "work_items": 4,
+      "retired": 0,
+      "changes": 4,
+      "requests": 7,
+      "responses": 7,
+      "rejected_tools": 0
+    },
+    {
+      "stage": "R19",
+      "complete": true,
+      "work_items": 4,
+      "retired": 0,
+      "changes": 3,
+      "requests": 11,
+      "responses": 11,
+      "rejected_tools": 2
+    },
+    {
+      "stage": "R20",
+      "complete": true,
+      "work_items": 4,
+      "retired": 0,
+      "changes": 4,
+      "requests": 11,
+      "responses": 11,
+      "rejected_tools": 1
+    },
+    {
+      "stage": "R21",
+      "complete": true,
+      "work_items": 4,
+      "retired": 0,
+      "changes": 4,
+      "requests": 12,
+      "responses": 12,
+      "rejected_tools": 2
+    },
+    {
+      "stage": "R22",
+      "complete": true,
+      "work_items": 3,
+      "retired": 1,
+      "changes": 4,
+      "requests": 8,
+      "responses": 8,
+      "rejected_tools": 0
+    },
+    {
+      "stage": "R23",
+      "complete": true,
+      "work_items": 3,
+      "retired": 0,
+      "changes": 1,
+      "requests": 7,
+      "responses": 7,
+      "rejected_tools": 0
+    },
+    {
+      "stage": "R24",
+      "complete": true,
+      "work_items": 3,
+      "retired": 0,
+      "changes": 1,
+      "requests": 10,
+      "responses": 10,
+      "rejected_tools": 0
+    },
+    {
+      "stage": "R25",
+      "complete": true,
+      "work_items": 3,
+      "retired": 0,
+      "changes": 3,
+      "requests": 9,
+      "responses": 9,
+      "rejected_tools": 1
+    },
+    {
+      "stage": "R26",
+      "complete": true,
+      "work_items": 3,
+      "retired": 3,
+      "changes": 7,
+      "requests": 10,
+      "responses": 10,
+      "rejected_tools": 0
+    }
+  ],
+  "audit_pass": true
+}

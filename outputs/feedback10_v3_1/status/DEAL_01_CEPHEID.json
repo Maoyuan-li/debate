@@ -1,0 +1,39 @@
+{
+  "case_id": "SEC-0001193125-16-701334",
+  "neutral_case_id": "DEAL_01",
+  "deal": "Cepheid / Danaher",
+  "arm": "FEEDBACK",
+  "protocol_commit": "18713e1c1476663bf459d1b725a315bf3f7344d8",
+  "data_package_id": "sha256:5b3b5620d6f30eb98148c3716c532bfc4639258bd34f43b4c5b89cc6379de62d",
+  "protocol_hash": "sha256:51ff8a80dc9174942497859d159602795a029cf6f658ade26f4d67fbc0c4c693",
+  "package_state": "FROZEN_PRE_GENERATION",
+  "source_documents": 71,
+  "stages": 26,
+  "feedback_records": 67,
+  "excluded_historical_records": 10,
+  "generation_archive_sha256": "e6f3fc5b1b8bb78b31b0cc0c44c1bbd2ec3191c4d33f1a77ca30ff7ee0471f95",
+  "generation_archive_bytes": 560608,
+  "generation_archive_parts": 2,
+  "qwen_current_protocol_status": "PENDING_H100_AUTHENTICATION",
+  "qwen_current_protocol_valid_stages": 0,
+  "gpt61sol_status": "HANDOFF_PUBLISHED_NOT_STARTED",
+  "scoring_status": "NOT_STARTED_SCORING_REFERENCE_WITHHELD",
+  "legacy_qwen_run": {
+    "status": "COMPLETE",
+    "completed_stages": 26,
+    "actual_model": "qwen3.8:27b",
+    "model_digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+    "data_package_id": "sha256:5b3b5620d6f30eb98148c3716c532bfc4639258bd34f43b4c5b89cc6379de62d",
+    "legacy_protocol_hash": "sha256:5aad5585528ee6eccbcc072fac9ffb5a50fb6bf19fc9ed2d8260ec59691ac5cf",
+    "required_model_neutral_protocol_hash": "sha256:51ff8a80dc9174942497859d159602795a029cf6f658ade26f4d67fbc0c4c693",
+    "legacy_run_integrity_audit_pass": true,
+    "counts_toward_current_paired_sample": false,
+    "reason": "Its runner hashed protocol commit, data, artifact details, model, digest and options together (sha256:5aad...). Commit 18713e1 requires a model-neutral protocol hash derived only from protocol commit and data_package_id. Preserve the run; rerun Qwen under the current hash before scoring or pairing."
+  },
+  "limitations": [
+    "The 3rd-party news search is targeted rather than exhaustive; three items are summaries rather than full article text.",
+    "The later merger proxy is held out from the model-visible archive.",
+    "Ten candidate history records were excluded by the frozen source audit.",
+    "Independent domain-expert review remains pending."
+  ]
+}

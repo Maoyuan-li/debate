@@ -106,10 +106,10 @@
     "proxy_url_for_source_verification_only": "https://www.sec.gov/Archives/edgar/data/1469510/000104746919000291/a2237603zdefm14a.htm",
     "v1_trigger_candidate_count": null,
     "v1_stage_candidate_count": null,
-    "v3_stage_count": null,
-    "v3_generation_status": "NOT_STARTED",
+    "v3_stage_count": 11,
+    "v3_generation_status": "FROZEN_READY_FOR_MODEL_RUN",
     "v3_evaluation_status": "NOT_STARTED",
-    "ready_to_generate": false,
+    "ready_to_generate": true,
     "required_before_generation": [
       "Verify source completeness, role and task starting point",
       "Audit public release dates and role-available internal replay dates",
@@ -125,7 +125,17 @@
       "qwen": "NOT_STARTED",
       "gpt61sol": "NOT_STARTED"
     },
-    "shared_frozen_data_package_id": null
+    "shared_frozen_data_package_id": "sha256:dd805b650c034e1ef9ad2234dff924b22224cd8857c591e5d31273dea1d7a199",
+    "generation_package_commit": "395d240023c53d8f94bb78c77c15abd654235b16",
+    "generation_archive_sha256": "2a1e2afd859ba319d5698a5baf184155a76487aa019bd2bcb30232d471f8d534",
+    "generation_archive_bytes": 1502488,
+    "source_document_count": 106,
+    "simulated_internal_feedback_record_count": 34,
+    "source_quote_audit": "38/38 exact SEC proxy sentence matches after whitespace normalization; independent review pending.",
+    "model_run_status": {
+      "qwen": "BLOCKED_H100_API_UNAVAILABLE",
+      "gpt61sol": "INSTRUCTED_TO_START_PENDING_ACTUAL_RUN"
+    }
   },
   {
     "case_number": 4,

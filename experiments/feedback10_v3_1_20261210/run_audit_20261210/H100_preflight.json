@@ -1,0 +1,23 @@
+{
+  "checked_date_local": "2026-12-10",
+  "cluster": "H100 10.100.35.253",
+  "api_base": "http://10.100.35.253:8000/v1",
+  "models_returned": [
+    "autotrust/JEV-27B-VL",
+    "jev-decision"
+  ],
+  "qwen_available": false,
+  "qwen_digest": null,
+  "qwen_minimal_call": "not possible: no Qwen model is exposed by /v1/models; no non-Qwen inference request was sent",
+  "gpu": "NVIDIA H100 PCIe",
+  "gpu_memory_used_mib": 73131,
+  "gpu_memory_total_mib": 81559,
+  "gpu_memory_free_approx_gib": 8.23,
+  "gpu_utilization_pct_at_check": 0,
+  "other_shared_service": "JEV vLLM service; left untouched",
+  "status": "BLOCKED_QWEN_NOT_LOADED",
+  "recovery_required": "The server owner must make the required Qwen model available after the shared JEV workload completes, or provide a separate H100 allocation. Then verify the exact model ID/digest and context configuration in /v1/models and complete one minimal Qwen inference before launching the deal runs.",
+  "credential_policy": "No password or SSH secret is included in this artifact.",
+  "gpu_memory_used_pct": 89.7
+}
+

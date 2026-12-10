@@ -1,0 +1,159 @@
+{
+  "created_local": "2026-12-10",
+  "experiment": "feedback10_v3_1_20261210",
+  "github_head_checked": "54c80843256b9e5c6507149b32b485a942e0fb44",
+  "execution_state": "BLOCKED_QWEN_SERVICE_UNAVAILABLE",
+  "qwen_actual_run_started_in_this_completion": false,
+  "model_substitution_used": false,
+  "qwen_server_preflight": {
+    "checked_date_local": "2026-12-10",
+    "cluster": "H100 10.100.35.253",
+    "api_base": "http://10.100.35.253:8000/v1",
+    "models_returned": [
+      "autotrust/JEV-27B-VL",
+      "jev-decision"
+    ],
+    "qwen_available": false,
+    "qwen_digest": null,
+    "qwen_minimal_call": "not possible: no Qwen model is exposed by /v1/models; no non-Qwen inference request was sent",
+    "gpu": "NVIDIA H100 PCIe",
+    "gpu_memory_used_mib": 73131,
+    "gpu_memory_total_mib": 81559,
+    "gpu_memory_free_approx_gib": 8.23,
+    "gpu_utilization_pct_at_check": 0,
+    "other_shared_service": "JEV vLLM service; left untouched",
+    "status": "BLOCKED_QWEN_NOT_LOADED",
+    "recovery_required": "The server owner must make the required Qwen model available after the shared JEV workload completes, or provide a separate H100 allocation. Then verify the exact model ID/digest and context configuration in /v1/models and complete one minimal Qwen inference before launching the deal runs.",
+    "credential_policy": "No password or SSH secret is included in this artifact.",
+    "gpu_memory_used_pct": 89.7
+  },
+  "deals": [
+    {
+      "deal": "Cepheid / Danaher",
+      "model": "qwen3.8:27b; digest aaee06c39dcf…",
+      "data_version": "v3.1 frozen; protocol hash differs only due R01 technical stage-ID instruction in saved prompt",
+      "planned_rounds": 26,
+      "complete_outputs": 26,
+      "failed_outputs": 0,
+      "pending_rounds": 0,
+      "status": "PRESERVED_FOR_SCORING_WITH_DISCLOSED_R01_TECHNICAL_PROMPT_DIFFERENCE; not included in current score tables"
+    },
+    {
+      "deal": "IXYS / Littelfuse",
+      "model": "qwen3.8:27b; saved runtime config 58e55a91…",
+      "data_version": "v3.1 frozen",
+      "planned_rounds": 8,
+      "complete_outputs": 8,
+      "failed_outputs": 0,
+      "pending_rounds": 0,
+      "status": "GENERATION_COMPLETE; scoring_v2 available"
+    },
+    {
+      "deal": "Celgene / BMS",
+      "model": "qwen3.8:27b; saved runtime config 58e55a91…",
+      "data_version": "original v1: 7 complete, R08 partial; corrected v2 patch prepared, package not frozen",
+      "planned_rounds": 11,
+      "complete_outputs": 7,
+      "failed_outputs": 1,
+      "pending_rounds": 6,
+      "status": "ORIGINAL R01-R07 retained; patched replay from R06 onward required. In v2, R01-R05 are carry-forward candidates after audit; R06-R11 need new Qwen outputs."
+    },
+    {
+      "deal": "Resolute Energy / Cimarex",
+      "model": "not run",
+      "data_version": "v3.1 generation package prepared, 11 stages",
+      "planned_rounds": 11,
+      "complete_outputs": 0,
+      "failed_outputs": 0,
+      "pending_rounds": 11,
+      "status": "INPUT_PREPARED_NOT_RUN"
+    },
+    {
+      "deal": "TransAtlantic Petroleum / TAT Holdco",
+      "model": "not run",
+      "data_version": "v3.1 generation package prepared, 15 stages",
+      "planned_rounds": 15,
+      "complete_outputs": 0,
+      "failed_outputs": 0,
+      "pending_rounds": 15,
+      "status": "INPUT_PREPARED_NOT_RUN"
+    },
+    {
+      "deal": "Vine Energy / Chesapeake",
+      "model": "not run",
+      "data_version": "v3.1 generation package prepared, 9 stages",
+      "planned_rounds": 9,
+      "complete_outputs": 0,
+      "failed_outputs": 0,
+      "pending_rounds": 9,
+      "status": "INPUT_PREPARED_NOT_RUN"
+    },
+    {
+      "deal": "Zymergen / Ginkgo",
+      "model": "not run",
+      "data_version": "not frozen",
+      "planned_rounds": null,
+      "complete_outputs": 0,
+      "failed_outputs": 0,
+      "pending_rounds": null,
+      "status": "INPUT_NOT_PREPARED"
+    },
+    {
+      "deal": "Limeade / WebMD",
+      "model": "not run",
+      "data_version": "not frozen",
+      "planned_rounds": null,
+      "complete_outputs": 0,
+      "failed_outputs": 0,
+      "pending_rounds": null,
+      "status": "INPUT_NOT_PREPARED"
+    },
+    {
+      "deal": "HMN Financial / Alerus",
+      "model": "not run",
+      "data_version": "not frozen",
+      "planned_rounds": null,
+      "complete_outputs": 0,
+      "failed_outputs": 0,
+      "pending_rounds": null,
+      "status": "INPUT_NOT_PREPARED"
+    },
+    {
+      "deal": "Altus Power / Avenger Parent",
+      "model": "not run",
+      "data_version": "not frozen",
+      "planned_rounds": null,
+      "complete_outputs": 0,
+      "failed_outputs": 0,
+      "pending_rounds": null,
+      "status": "INPUT_NOT_PREPARED"
+    }
+  ],
+  "existing_completed_output_stages": {
+    "Cepheid": 26,
+    "IXYS": 8,
+    "Celgene_original_data": 7
+  },
+  "existing_full_outputs_total": 41,
+  "scoring_v2_for_existing_outputs": {
+    "deals_scored": "IXYS and Celgene/BMS original data version only",
+    "direction_full_match": "19/25 (76.00%)",
+    "direction_partial_match": "6/25; no unmatched directions",
+    "first_new_direction_miss_excluding_initial": "3/7 (42.86%)",
+    "repeat_direction_miss": "2/17 (11.76%)",
+    "necessary_updates_correct": "13/16 (81.25%)",
+    "necessary_updates_wrong": "2/16 (12.50%)",
+    "necessary_updates_missed": "1/16 (6.25%)",
+    "unnecessary_changes_wrong": "1 separate S_WRONG item",
+    "optional": "3",
+    "technical_failures": "1"
+  },
+  "limitations": [
+    "No new Qwen calls could be made because the H100 API exposes only JEV and GPU memory is nearly full.",
+    "The two-deal scoring is a single-reviewer post-generation re-review; not an independent expert adjudication.",
+    "Cepheid 26 rounds are preserved, but this session has not completed their content scoring.",
+    "Celgene score is only for the original input package; corrected data is not yet frozen or generated.",
+    "Deals 7-10 remain unprepared; sources and role/timing references still need to be collected and fixed before generation."
+  ]
+}
+

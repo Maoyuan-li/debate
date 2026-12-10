@@ -1,0 +1,144 @@
+{
+  "patch_id": "CELGENE_SOURCE_COMPLETION_POST_54c8084",
+  "patch_status": "source_patch_prepared_not_a_model_run",
+  "official_sec_source_url": "https://www.sec.gov/Archives/edgar/data/816284/000114036119003696/s002620x7_defm14a.htm",
+  "source_snapshot_sha256": "0bcde587c12565a1f47a5c3464385dc9355759340099e4e3c7765190ae2faa4d",
+  "source_snapshot_chars": 55482,
+  "corrected_feedback_record_count": 27,
+  "corrected_delivery_count": 27,
+  "exact_source_span_checks": [
+    {
+      "record_id": "IR-C0223",
+      "source_char_range": [
+        13505,
+        14925
+      ],
+      "exact_text_match_after_whitespace_and_quote_normalization": true,
+      "source_chars": 1420,
+      "patch_quote_chars": 1420
+    },
+    {
+      "record_id": "IR-C0201",
+      "source_char_range": [
+        4635,
+        5386
+      ],
+      "exact_text_match_after_whitespace_and_quote_normalization": true,
+      "source_chars": 751,
+      "patch_quote_chars": 751
+    },
+    {
+      "record_id": "IR-C0235",
+      "source_char_range": [
+        24560,
+        27455
+      ],
+      "exact_text_match_after_whitespace_and_quote_normalization": true,
+      "source_chars": 2895,
+      "patch_quote_chars": 2895
+    },
+    {
+      "record_id": "IR-C0243",
+      "source_char_range": [
+        28415,
+        29205
+      ],
+      "exact_text_match_after_whitespace_and_quote_normalization": true,
+      "source_chars": 790,
+      "patch_quote_chars": 790
+    }
+  ],
+  "all_checked_spans_match": true,
+  "corrections": [
+    {
+      "record_id": "IR-C0223",
+      "operation": "add_original_antecedent_context",
+      "source_char_range": [
+        13505,
+        14925
+      ]
+    },
+    {
+      "record_id": "IR-C0201",
+      "operation": "restore_disclosed_public_review_focus_areas",
+      "source_char_range": [
+        4635,
+        5386
+      ]
+    },
+    {
+      "record_id": "IR-C0235",
+      "operation": "restore_actual_Dec10_offer_context_instead_of_future_Dec27_terms",
+      "source_char_range": [
+        24560,
+        27455
+      ]
+    },
+    {
+      "record_id": "IR-C0259",
+      "old": {
+        "event_date": "2018-12-10",
+        "role_available_at": "2018-12-16"
+      },
+      "new": {
+        "event_date": "2018-12-27",
+        "role_available_at": "2018-12-30"
+      },
+      "source_reason": "IR-C0259属于12月27日董事会讨论；IR-C0236属于12月10日会谈；IR-C0249属于12月14日会谈。不得用句中将来的目标日期替代实际发生日期。"
+    },
+    {
+      "record_id": "IR-C0236",
+      "old": {
+        "event_date": "2019-01-02",
+        "role_available_at": "2019-01-03"
+      },
+      "new": {
+        "event_date": "2018-12-10",
+        "role_available_at": "2018-12-16"
+      },
+      "source_reason": "IR-C0259属于12月27日董事会讨论；IR-C0236属于12月10日会谈；IR-C0249属于12月14日会谈。不得用句中将来的目标日期替代实际发生日期。"
+    },
+    {
+      "record_id": "IR-C0243",
+      "operation": "restore_disclosed_mutual_DD_workstreams_and_interval",
+      "source_char_range": [
+        28415,
+        29205
+      ]
+    },
+    {
+      "record_id": "IR-C0249",
+      "old": {
+        "event_date": "2019-01-02",
+        "role_available_at": "2019-01-03"
+      },
+      "new": {
+        "event_date": "2018-12-14",
+        "role_available_at": "2018-12-16"
+      },
+      "source_reason": "IR-C0259属于12月27日董事会讨论；IR-C0236属于12月10日会谈；IR-C0249属于12月14日会谈。不得用句中将来的目标日期替代实际发生日期。"
+    }
+  ],
+  "original_R08_feedback_ids": [
+    "IR-C0235",
+    "IR-C0238",
+    "IR-C0259",
+    "IR-C0241",
+    "IR-BMS-2018-12-13-14-CREDIT",
+    "IR-C0248"
+  ],
+  "corrected_R08_feedback_ids": [
+    "IR-C0235",
+    "IR-C0238",
+    "IR-C0241",
+    "IR-BMS-2018-12-13-14-CREDIT",
+    "IR-C0248",
+    "IR-C0236",
+    "IR-C0249"
+  ],
+  "earliest_affected_stage": "R06",
+  "unchanged_before_R06": "R01-R05 feedback delivery IDs and stage inputs match; carry-forward is possible after package-hash and prompt identity audit.",
+  "replay_required": "Regenerate R06-R11 as a single corrected trajectory. Do not append corrected R06+ to unlabelled original R01-R07 results.",
+  "package_version_state": "The full corrected frozen package ID and generation archive have not yet been built. This audit and patch are not a Qwen run."
+}
+

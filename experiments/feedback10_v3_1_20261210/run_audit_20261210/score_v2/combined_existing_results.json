@@ -1,0 +1,99 @@
+{
+  "source_commit_on_github_before_this_audit": "54c80843256b9e5c6507149b32b485a942e0fb44",
+  "review_basis": "Local full-plan and source-text re-review; single reviewer; scoring version supersedes the earlier provisional labels for these same saved outputs.",
+  "output_scope": "Only existing Qwen v3.1 FEEDBACK outputs. IXYS R01-R08 and Celgene/BMS original-data R01-R07. Celgene R08 was a technical run failure; no content score. Celgene correction patch outputs do not yet exist.",
+  "direction_coverage": [
+    {
+      "交易": "IXYS",
+      "完整对应": 6,
+      "真实工作机会": 9,
+      "覆盖率_pct": 66.66666667,
+      "部分对应": 3,
+      "无对应": 0,
+      "首次方向漏项": 1,
+      "首次方向机会_除首轮": 2,
+      "首次漏项率_pct": 50.0,
+      "再次方向漏项": 1,
+      "再次方向机会": 6,
+      "再次漏项率_pct": 16.66666667,
+      "完整对应且未发现相关错误前提": 6
+    },
+    {
+      "交易": "Celgene",
+      "完整对应": 13,
+      "真实工作机会": 16,
+      "覆盖率_pct": 81.25,
+      "部分对应": 3,
+      "无对应": 0,
+      "首次方向漏项": 2,
+      "首次方向机会_除首轮": 5,
+      "首次漏项率_pct": 40.0,
+      "再次方向漏项": 1,
+      "再次方向机会": 11,
+      "再次漏项率_pct": 9.09090909,
+      "完整对应且未发现相关错误前提": 11
+    },
+    {
+      "交易": "合计",
+      "完整对应": 19,
+      "真实工作机会": 25,
+      "覆盖率_pct": 76.0,
+      "部分对应": 6,
+      "无对应": 0,
+      "首次方向漏项": 3,
+      "首次方向机会_除首轮": 7,
+      "首次漏项率_pct": 42.85714286,
+      "再次方向漏项": 2,
+      "再次方向机会": 17,
+      "再次漏项率_pct": 11.76470588,
+      "完整对应且未发现相关错误前提": 17
+    }
+  ],
+  "necessary_update_totals": {
+    "IXYS": {
+      "correct": 7,
+      "wrong": 1,
+      "missed": 0,
+      "denominator": 8,
+      "accuracy_pct": 87.5,
+      "unnecessary_change_wrong": 0,
+      "optional": 2,
+      "technical_failures": 0
+    },
+    "Celgene_BMS_original_data": {
+      "correct": 6,
+      "wrong": 1,
+      "missed": 1,
+      "denominator": 8,
+      "accuracy_pct": 75.0,
+      "unnecessary_change_wrong": 1,
+      "optional": 1,
+      "technical_failures": 1
+    },
+    "combined": {
+      "correct": 13,
+      "wrong": 2,
+      "missed": 1,
+      "denominator": 16,
+      "accuracy_pct": 81.25,
+      "wrong_pct": 12.5,
+      "missed_pct": 6.25,
+      "unnecessary_change_wrong": 1,
+      "optional": 3,
+      "technical_failures": 1
+    }
+  },
+  "separate_problem_tracking": {
+    "Celgene_110_price_state": "R06 wrongly described $110 as mutually agreed; R07 restored it as BMS current proposal but left an unsupported agreement premise elsewhere in the full plan; one persistent/missed repair item remains.",
+    "IXYS_EPS": "R08 changed expected immediate adjusted EPS accretion into a confirmed fact; one U_WRONG.",
+    "Celgene_public_information_DD": "R07 treated Nov 28 IP work as a public-information DD component without source support; one S_WRONG."
+  },
+  "limitations": [
+    "Cepheid 26 outputs are preserved but not included in these content scores.",
+    "Celgene score refers only to the original data package; the source/date correction first affects R06 and requires a separate patched trajectory.",
+    "Real internal BMS work records are simulated from a later joint proxy chronology, not contemporaneous diligence-room files.",
+    "Third-party news search coverage is targeted, not exhaustive.",
+    "No second reviewer has independently adjudicated these labels."
+  ]
+}
+

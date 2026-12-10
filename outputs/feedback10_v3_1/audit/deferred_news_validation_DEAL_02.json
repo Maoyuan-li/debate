@@ -1,0 +1,31 @@
+{
+  "case_id": "SEC-0001193125-17-269262",
+  "data_package_id": "sha256:1b5bb86f810675e3f6ce46105182eacf378b2da21dfb919f08503cf5f24998c2",
+  "generation_corpus_sha256": "61a76e632ca05fd92df25a4e8a00f1bf34b18eac1a8d45ebd661d37f1186e122",
+  "expected_generation_corpus_sha256": "61a76e632ca05fd92df25a4e8a00f1bf34b18eac1a8d45ebd661d37f1186e122",
+  "sources": [
+    {
+      "document_id": "NEWS01",
+      "url": "https://www.electronicdesign.com/technologies/power/article/21805500/littelfuse-buys-ixys-for-750-million",
+      "public_date": "2017-08-29",
+      "method": "offline_original_capture",
+      "observed_raw_sha256": "2e3902816d09bb49b5aa4102476d08aa0c9b4d273e942586cdbc9e96a72bd6f1",
+      "frozen_raw_sha256": "2e3902816d09bb49b5aa4102476d08aa0c9b4d273e942586cdbc9e96a72bd6f1",
+      "source_text_sha256": "a9402d6a29218727c88a3457637b45bd6db0f135a0ae362bcde8fe8aa9c2b4f4",
+      "characters": 3935,
+      "result": "PASS"
+    },
+    {
+      "document_id": "NEWS03",
+      "url": "https://www.semiconductor-today.com/news_items/2018/jan/littlefuse_170118.shtml",
+      "public_date": "2018-01-17",
+      "method": "offline_original_capture",
+      "observed_raw_sha256": "a6bc1a356d860e336e9e6e10b22779455aee5a73943bb95da385d05930c9c89c",
+      "frozen_raw_sha256": "a6bc1a356d860e336e9e6e10b22779455aee5a73943bb95da385d05930c9c89c",
+      "source_text_sha256": "fd93ff124c29f62d46630fbd9fbbf7a12d2bc533cd64eadddd224f2847a32c0b",
+      "characters": 3270,
+      "result": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

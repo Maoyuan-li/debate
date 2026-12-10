@@ -1,0 +1,46 @@
+{
+  "case_id": "SEC-0001193125-17-269262",
+  "neutral_case_id": "DEAL_02",
+  "arm": "FEEDBACK",
+  "protocol_commit": "18713e1c1476663bf459d1b725a315bf3f7344d8",
+  "data_package_id": "sha256:1b5bb86f810675e3f6ce46105182eacf378b2da21dfb919f08503cf5f24998c2",
+  "protocol_hash": "sha256:6c2250c09bd5b23e47974939dca9f6889f410d673dd855f9eaeefacbb2427668",
+  "generation_bundle_id": "sha256:606a86d7374f4216a60060f60facd4579a1091bc90ab4ae859b682d3e27adb76",
+  "package_state": "FROZEN_PRE_GENERATION",
+  "generation_sources": 45,
+  "stages": 8,
+  "simulated_internal_history_records": 34,
+  "qwen": {
+    "model_id": "qwen3.8:27b",
+    "digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+    "quantization": "Q4_K_M",
+    "context_length": 262144,
+    "options": {
+      "temperature": 0,
+      "num_ctx": 262144,
+      "num_predict": -1
+    },
+    "hardware": "NVIDIA H100 PCIe",
+    "status": "RUNNING",
+    "completed_stages": [
+      "R01",
+      "R02"
+    ],
+    "current_stage": "R03",
+    "output_root": "/home/maoyuanli/results/feedback10_v3_1/qwen/SEC-0001193125-17-269262",
+    "runtime_config_id": "sha256:58e55a91dd26d2f16567ea6bd0c39a306811f03abae17f0d88d911f478d95470"
+  },
+  "gpt61sol": {
+    "status": "PENDING_CLAUDE_HANDOFF",
+    "required_model_id": "gpt-6.1-sol"
+  },
+  "scoring_status": "NOT_STARTED; scoring-only files were withheld from generation",
+  "data_notes": [
+    "The current public generation archive does not contain scoring-only files.",
+    "NEWS01 and NEWS03 full article bodies are deferred; use the bundled materializer and verify source_text_sha256 before their dated stages.",
+    "The full local frozen package contains the original full generation corpus and scoring-only artifacts."
+  ],
+  "generation_archive": "ixys_deal02_generation_only_v31.tar.xz",
+  "generation_archive_sha256": "sha256:f432840cc251b1929d08303ce4f93f26f78369e0052f258f716218ad7f45dd4c",
+  "deferred_news_validation": "PASS; the materializer rebuilt corpus to the frozen full-corpus SHA-256"
+}

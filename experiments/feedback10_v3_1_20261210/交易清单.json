@@ -216,26 +216,29 @@
     "proxy_url_for_source_verification_only": "https://www.sec.gov/Archives/edgar/data/1693853/000110465921121980/tm2128855-1_defm14a.htm",
     "v1_trigger_candidate_count": null,
     "v1_stage_candidate_count": null,
-    "v3_stage_count": null,
-    "v3_generation_status": "NOT_STARTED",
+    "v3_stage_count": 9,
+    "v3_generation_status": "QWEN_BLOCKED_GPT_INSTRUCTED_PENDING",
     "v3_evaluation_status": "NOT_STARTED",
-    "ready_to_generate": false,
-    "required_before_generation": [
-      "Verify source completeness, role and task starting point",
-      "Audit public release dates and role-available internal replay dates",
-      "Collect/audit company publications and independent third-party news with search coverage log",
-      "Review and freeze important information triggers; do not reuse fixed 12 rounds",
-      "Source-align and freeze real-work opportunities and source-grounded necessary-response units",
-      "Verify current model deployment and isolate per-case/per-arm memory",
-      "Freeze v3.1 prompts, memory architecture and data hashes before generating answers"
-    ],
+    "ready_to_generate": true,
+    "required_before_generation": [],
     "prior_run_note": "Old-version files/runs are not evidence of completed v3.1 feedback-only generation.",
     "role_candidate_file": "角色卡候选.json",
     "generation_status_by_model": {
-      "qwen": "NOT_STARTED",
-      "gpt61sol": "NOT_STARTED"
+      "qwen": "BLOCKED_H100_RESOURCE_CONFLICT; Ollama inactive; JEV-27B-VL process active; current Qwen valid stages=0",
+      "gpt61sol": "INSTRUCTED_TO_START; waiting for actual endpoint/model response"
     },
-    "shared_frozen_data_package_id": null
+    "shared_frozen_data_package_id": "sha256:51ee2a94c9388d31be56013d6f069ae02c3477025b80a6500d42127d9ca9c11d",
+    "protocol_hash": "sha256:f25efea6f00a31f971c933184faa23f26bb6f5a87ef481680af6b72258e4694f",
+    "v3_package_commit": "df9d74cd44691b4723a3e72467d6dd882582148b",
+    "generation_archive_sha256": "bc51209df15cf30cce9fc5488cf22771041c37a072d462736e6ec4ffc02c9117",
+    "generation_archive_bytes": 4779336,
+    "source_document_count": 50,
+    "sec_document_count": 43,
+    "third_party_news_summary_count": 7,
+    "delayed_history_record_count": 42,
+    "source_candidate_count": 57,
+    "last_status_verified_utc": "2026-12-10 07:45:57 UTC",
+    "v3_run_note": "Pre-generation package frozen and published. H100 Qwen blocked by inactive Ollama and active JEV process using most GPU memory; no process was stopped. Claude was instructed to start exact GPT-6.1-Sol FEEDBACK, but no returned model identity or run trajectory has yet been verified."
   },
   {
     "case_number": 7,

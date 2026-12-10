@@ -1,0 +1,174 @@
+{
+  "audit_date": "2026-12-10",
+  "protocol": "feedback10_v3_1_20261210",
+  "status": "SOURCE_AUDIT_ONLY_NOT_FROZEN_NOT_RUN",
+  "method": "Read the four legacy multideal_batch10_20261207 cases, their corpus, offline checks, preliminary reference_table, then run targeted web searches on transaction names and key dates. Do not treat legacy 12-stage schedules as v3.1 triggers.",
+  "cases": [
+    {
+      "deal": "Zymergen / Ginkgo",
+      "case_id": "SEC-0001104659-22-082213",
+      "service_subject_candidate": "Zymergen Board and authorized transaction team",
+      "legacy_public_documents": 19,
+      "legacy_document_date_range": [
+        "2021-04-26",
+        "2022-07-25"
+      ],
+      "legacy_primary_document_kinds": {
+        "8K_complete_submission": 13,
+        "filing_primary": 6
+      },
+      "third_party_news_in_legacy_corpus": 0,
+      "preliminary_historical_work_records": 40,
+      "all_marked_actual_work_preliminary": true,
+      "source_triggers_not_frozen": true,
+      "targeted_news_search": [
+        {
+          "publisher": "Fierce Biotech",
+          "date": "2022-07-25",
+          "url": "https://www.fiercebiotech.com/biotech/seven-months-after-announcing-pivot-drug-discovery-zymergen-acquired-ginkgo",
+          "use": "Independent report on the announced acquisition and Ginkgo/ ZY restructuring context. Full article text was not added to the generation corpus."
+        },
+        {
+          "publisher": "Boston Globe",
+          "date": "2022-07-25",
+          "url": "https://www.bostonglobe.com/2022/07/25/business/ginkgo-bioworks-buys-zymergen-300-million/",
+          "use": "Independent report located; full article not added."
+        }
+      ],
+      "not_yet_integrated": true,
+      "gaps": [
+        "Old corpus contains SEC filings only; third-party items are not yet generation-visible.",
+        "40 records are preliminary candidates; deduplication, exact event/availability date, buyer/target role, and work-scope review remain."
+      ]
+    },
+    {
+      "deal": "Limeade / WebMD",
+      "case_id": "SEC-0001381507-23-000027",
+      "service_subject_candidate": "Limeade Board and authorized transaction team",
+      "legacy_public_documents": 33,
+      "legacy_document_date_range": [
+        "2021-01-22",
+        "2023-06-09"
+      ],
+      "legacy_primary_document_kinds": {
+        "ASX_official_listing_PDF_text_mirror": 16,
+        "8K_complete_submission": 13,
+        "filing_primary": 4
+      },
+      "third_party_news_in_legacy_corpus": 0,
+      "preliminary_historical_work_records": 42,
+      "all_marked_actual_work_preliminary": true,
+      "source_triggers_not_frozen": true,
+      "targeted_news_search": [
+        {
+          "publisher": "PR Newswire / WebMD Health Services",
+          "date": "2023-08-10",
+          "url": "https://www.prnewswire.com/news-releases/webmd-health-services-completes-acquisition-of-limeade-301897703.html",
+          "use": "Company-issued completion announcement distributed through PR Newswire; this is not independent reporting."
+        },
+        {
+          "publisher": "SEC filing",
+          "date": "2023-05-01",
+          "url": "https://www.sec.gov/Archives/edgar/data/1381507/000138150723000030/mergerproxy.htm",
+          "use": "Primary source describes the strategic alternatives process and WebMD transaction chronology."
+        }
+      ],
+      "not_yet_integrated": true,
+      "gaps": [
+        "No independent third-party news article was located in the targeted search. This does not establish that none exists.",
+        "The PRNewswire release is a company announcement, not an independent news report.",
+        "42 records are preliminary candidates and require full source/date/role/dedup review."
+      ]
+    },
+    {
+      "deal": "HMN Financial / Alerus",
+      "case_id": "SEC-0001104659-24-061634",
+      "service_subject_candidate": "HMN Financial Board and authorized transaction team",
+      "legacy_public_documents": 129,
+      "legacy_document_date_range": [
+        "2020-03-06",
+        "2024-05-15"
+      ],
+      "legacy_primary_document_kinds": {
+        "8K_complete_submission": 86,
+        "filing_primary": 43
+      },
+      "third_party_news_in_legacy_corpus": 0,
+      "preliminary_historical_work_records": 32,
+      "all_marked_actual_work_preliminary": true,
+      "source_triggers_not_frozen": true,
+      "targeted_news_search": [
+        {
+          "publisher": "Alerus / HMN joint release filed with SEC",
+          "date": "2024-05-15",
+          "url": "https://www.sec.gov/Archives/edgar/data/921183/000110465924061636/tm2414377d3_ex99-1.htm",
+          "use": "Official joint announcement; reports transaction value and parties."
+        },
+        {
+          "publisher": "Nasdaq Trader",
+          "date": "2024-10-07",
+          "url": "https://nasdaqtrader.com/TraderNews.aspx?id=ECA2024-489",
+          "use": "Official market corporate-action notice of approval and closing, not independent transaction journalism."
+        }
+      ],
+      "not_yet_integrated": true,
+      "gaps": [
+        "No independent third-party news article was located in the targeted search. This does not establish that none exists.",
+        "32 records are preliminary candidates and require exact scope/date/role/dedup review."
+      ]
+    },
+    {
+      "deal": "Altus Power / Avenger Parent",
+      "case_id": "SEC-0001193125-25-021325",
+      "service_subject_candidate": "Altus Power Board and authorized transaction team",
+      "legacy_public_documents": 39,
+      "legacy_document_date_range": [
+        "2022-11-14",
+        "2025-02-06"
+      ],
+      "legacy_primary_document_kinds": {
+        "8K_complete_submission": 28,
+        "filing_primary": 11
+      },
+      "third_party_news_in_legacy_corpus": 0,
+      "preliminary_historical_work_records": 32,
+      "all_marked_actual_work_preliminary": true,
+      "source_triggers_not_frozen": true,
+      "targeted_news_search": [
+        {
+          "publisher": "Reuters via Investing.com",
+          "date": "2024-12-23",
+          "url": "https://www.investing.com/news/stock-market-news/exclusivetpg-in-talks-to-acquire-solar-firm-altus-power-sources-say-3787465",
+          "use": "Independent report that TPG was in talks; public information available before the Feb 2025 signed transaction."
+        },
+        {
+          "publisher": "Investing.com",
+          "date": "2024-10-15",
+          "url": "https://www.investing.com/news/company-news/altus-power-explores-strategic-alternatives-to-boost-value-93CH-3664640",
+          "use": "Secondary news report on the public strategic review announcement."
+        },
+        {
+          "publisher": "SEC company release",
+          "date": "2024-10-15",
+          "url": "https://www.sec.gov/Archives/edgar/data/1828723/000182872324000110/finalstrategicreviewreleas.htm",
+          "use": "Official company announcement of the board strategic-review process."
+        }
+      ],
+      "not_yet_integrated": true,
+      "gaps": [
+        "News items have not been reconciled to the model-visible timeline or added to the source package.",
+        "Reuters text is available here through a syndication page; the full underlying article is not included.",
+        "32 records are preliminary candidates and require exact date/role/dedup review."
+      ]
+    }
+  ],
+  "cross_case_finding": "All four legacy corpora have zero third-party news items. The targeted search is not exhaustive. The legacy packages have 12 stages each; none of those fixed schedules is accepted as a v3.1 trigger list. The 40/42/32/32 record counts are candidate rows, not final validated reference counts.",
+  "next_data_actions_before_run": [
+    "Select and freeze only source-supported information triggers; do not retain 12 stages by default.",
+    "For every candidate work record, validate event date separately from public/disclosure date, actor, service subject, concrete object/work, basis/result and original source span.",
+    "Deduplicate the same direction within each response window; meetings without specific disclosed work stay at the meeting level.",
+    "Integrate verified public filings and the located third-party items with exact dates and clear full-text versus summary-only status; document search scope and missing coverage.",
+    "Freeze scoring references separately from generation-visible files and calculate a new package hash."
+  ],
+  "model_status": "Qwen unavailable on H100 at preflight; these source audits do not count as model runs."
+}

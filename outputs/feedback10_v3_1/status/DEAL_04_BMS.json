@@ -1,0 +1,24 @@
+{
+  "case_id": "SEC-0001144204-19-000539",
+  "neutral_case_id": "DEAL_04",
+  "deal": "Bristol-Myers Squibb / Celgene",
+  "arm": "FEEDBACK",
+  "protocol_commit": "18713e1c1476663bf459d1b725a315bf3f7344d8",
+  "data_package_id": "sha256:b1b8774c3da1159ccab9b55634720a3ce5b2bf2a65855d76feb5260ed1c9a462",
+  "protocol_hash": "sha256:d1728ec39b9c0be21b28a6550607d86b9f7b78cbfe0debca63695b218b6f6b99",
+  "stage_count": 11,
+  "document_count": 86,
+  "feedback_record_count": 27,
+  "required_unit_count": 10,
+  "scoring_status": "NOT_STARTED_SCORING_FILES_WITHHELD",
+  "package_status": "FROZEN_PRE_GENERATION_AND_PUBLISHED",
+  "qwen_status": "RUNNING_R03_AT_PUBLICATION_SNAPSHOT",
+  "qwen_completed_stages": [
+    "R01",
+    "R02"
+  ],
+  "gpt_status": "HANDOFF_PUBLISHED_NOT_STARTED",
+  "news_source_limitation": "Three third-party articles are represented by source-linked paraphrased briefs; two full pages blocked automated retrieval. This limitation is in the frozen package.",
+  "generation_archive_sha256": "fe89baf1ff4db4144e17d77dd09722e4ad94c6aa267ea22ab5dd692f63880c72",
+  "generation_archive_parts": 119
+}

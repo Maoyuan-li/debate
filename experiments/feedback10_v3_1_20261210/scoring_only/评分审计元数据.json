@@ -1,0 +1,31 @@
+{
+  "protocol_commit": "18713e1c1476663bf459d1b725a315bf3f7344d8",
+  "scoring_date_local": "2026-12-10",
+  "reviewer_count": 1,
+  "review_status": "provisional_single_reviewer",
+  "scored_content_rows": 16,
+  "total_rows_including_optional_and_failure": 19,
+  "label_counts": {
+    "U_MISSED": 1,
+    "U_CORRECT": 13,
+    "OPTIONAL": 2,
+    "U_WRONG": 2,
+    "RUN_FAILURE": 1
+  },
+  "deals_with_valid_qwen_outputs": 2,
+  "valid_complete_stage_outputs": 15,
+  "feedback_only": true,
+  "ten_deal_experiment_complete": false,
+  "source_timing_amendment": "scoring_reference_amendment_001.json",
+  "notes": [
+    "The Celgene revised-proposal-phase unit was added to scoring after generation, though its source content appears in the actual R07 input/output.",
+    "R06 limited-DD status and unsupported $110 acceptance were split into separate units per the user rubric.",
+    "R07 correction of $110 status is a separate repair row."
+  ],
+  "output_artifact_sha256": {
+    "逐项评分明细.csv": "3becd998b4595c2a6878531fd78cf5682c2fb659b94819b95a90cd5d70c0a4f2",
+    "评分汇总.md": "4f05f6854f98d1967d25eb21a699bbf92b14050a19bc62f04fd4063727016aec"
+  },
+  "separate_version_status": "protocol_v1 的 Cepheid 候选统计未与 v3.1 合并；现有 v1.2 文件含继承旧标签和已复核状态的冲突，不作为本次独立全量复评分数。"
+}
+

@@ -11,7 +11,7 @@
   "stage_cutoff": "2017-11-14",
   "public_source_id": "LF007",
   "source_public_date": "2017-10-26",
-  "source_url": "https://www.sec.gov/Archives/edgar/data/945699/000104746917007634/a2234030zdefm14a.htm",
+  "source_url": "https://www.sec.gov/Archives/edgar/data/889331/000104746917006577/a2233127zs-4.htm",
   "source_location": "local frozen source raw/LF007.source, lines 16207-16210",
   "source_quote": "On October 6, 2017, the parties received the required clearance.",
   "reason": "The frozen source corpus includes LF007 by R04; its filing date precedes the R04 cutoff and the filing discloses the German clearance. The frozen response unit incorrectly called R05 the first public availability stage.",

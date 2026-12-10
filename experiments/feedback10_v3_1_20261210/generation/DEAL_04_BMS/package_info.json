@@ -1,0 +1,16 @@
+{
+  "protocol_commit": "18713e1c1476663bf459d1b725a315bf3f7344d8",
+  "case_id": "SEC-0001144204-19-000539",
+  "neutral_case_id": "DEAL_04",
+  "data_package_id": "sha256:b1b8774c3da1159ccab9b55634720a3ce5b2bf2a65855d76feb5260ed1c9a462",
+  "protocol_hash": "sha256:d1728ec39b9c0be21b28a6550607d86b9f7b78cbfe0debca63695b218b6f6b99",
+  "archive": "bms_deal04_generation_only_v31.tar.gz",
+  "archive_bytes": 4538304,
+  "archive_sha256": "ef222edf545cdf9802300bb5e5b1fec5807256b7a66d3f3c0aded554d11feaf9",
+  "part_count": 9,
+  "part_bytes": 524288,
+  "source_documents": 86,
+  "stages": 11,
+  "feedback_records": 27,
+  "package_state": "FROZEN_PRE_GENERATION"
+}

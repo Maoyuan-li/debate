@@ -1,0 +1,30 @@
+{
+  "case_id": "SEC-0001564590-20-038406",
+  "neutral_case_id": "DEAL_05",
+  "deal": "TransAtlantic Petroleum / TAT Holdco",
+  "arm": "FEEDBACK",
+  "protocol_commit": "18713e1c1476663bf459d1b725a315bf3f7344d8",
+  "data_package_id": "sha256:31fcdae6d59acdd90be2e84b6581a713053444fa4caf977f69704a88d993b8e7",
+  "protocol_hash": "sha256:8ea3dd58330eba2e28a96f2a79dfd09908e078889c69041bff3164f13730d8fa",
+  "package_state": "FROZEN_PRE_GENERATION",
+  "archive_sha256": "4d6c235ef3a9a34ec7a3a7249f560bdef501feb41d4326b04aed0e69275f532d",
+  "archive_bytes": 37237404,
+  "archive_parts": 72,
+  "source_documents": 86,
+  "stages": 15,
+  "feedback_records": 20,
+  "qwen_status": "BLOCKED_MODEL_SERVICE_UNAVAILABLE",
+  "qwen_valid_stages": 0,
+  "qwen_runtime_check": "2026-12-10: H100 SSH succeeded; 127.0.0.1:11434 refused; port 8000 serves autotrust/JEV-27B-VL; no replacement used",
+  "gpt61sol_status": "READY_FOR_CLAUDE_HANDOFF",
+  "gpt61sol_valid_stages": 0,
+  "scoring_status": "NOT_STARTED_SCORING_REFERENCE_WITHHELD",
+  "third_party_news_summaries": 3,
+  "limitations": [
+    "Three third-party news items are factual summaries, not full article text.",
+    "Targeted public-news search is not exhaustive.",
+    "Independent domain-expert review remains pending."
+  ],
+  "github_package_path": "experiments/feedback10_v3_1_20261210/generation/DEAL_05_TAT",
+  "github_package_commit": "PENDING"
+}

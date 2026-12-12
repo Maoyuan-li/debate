@@ -1,0 +1,32 @@
+{
+  "runtime_version": "v31.5",
+  "offline_only": true,
+  "model_calls": 0,
+  "tests_run": 21,
+  "failures": 0,
+  "errors": 0,
+  "successful": true,
+  "test_names": [
+    "test_10_pending_saved_tool_calls_have_runtime_ledgers_initialized",
+    "test_11_code_only_runtime_transition_preserves_pending_call_without_compaction",
+    "test_12_progress_counters_survive_compatible_code_only_transition",
+    "test_13_transition_is_adopted_before_guard_seeding",
+    "test_14_launcher_exceptions_are_saved_and_pause_stage",
+    "test_15_feedback_delivery_fields_work_for_all_six_prepared_packages",
+    "test_16_all_six_generation_packages_pass_offline_runner_validation",
+    "test_17_alternating_visible_results_keep_independent_no_progress_counts",
+    "test_18_duplicate_counts_migrate_from_saved_events_after_last_progress",
+    "test_19_single_operation_queue_builds_and_revises_complete_plan",
+    "test_1_compaction_restores_exact_current_raw_source_once",
+    "test_20_versioned_tool_transition_seeds_repeat_counts_and_preserves_checkpoint",
+    "test_21_preview_fingerprint_tracks_full_result_and_changed_state",
+    "test_2_exact_accepted_range_is_not_reinserted_when_visible",
+    "test_3_pagination_field_reads_and_explicit_old_page_reread",
+    "test_4_plan_conflicts_require_model_choice_but_ids_are_program_managed",
+    "test_5_close_and_split_are_explicit_and_empty_lists_are_valid",
+    "test_6_pagination_order_and_terminal_offsets_are_stable",
+    "test_7_no_progress_thresholds_pause_instead_of_looping",
+    "test_8_final_confirmation_returns_without_processing_more_tools",
+    "test_9_actual_r15_conflicts_and_legacy_stage_instruction_are_auditable"
+  ]
+}

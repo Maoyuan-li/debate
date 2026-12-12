@@ -1,0 +1,134 @@
+{
+  "archive_file": "DEAL_03_R01_v31_4_full_plus_v31_5_overlay.zip",
+  "archive_bytes": 6320980,
+  "archive_sha256": "02de2dbbfadec6ed83485f1d4aa0301f37d4a2a0b7f4999d9092f9d382162539",
+  "part_size_bytes": 262144,
+  "parts": [
+    {
+      "path": "part-000.bin",
+      "bytes": 262144,
+      "sha256": "bfb8a7f8b24af95db9b87013c303a6d1dd9b45ae210da154ecbeaedec1d3cc93"
+    },
+    {
+      "path": "part-001.bin",
+      "bytes": 262144,
+      "sha256": "05d497a2cd895ce9fe7fedf28502bdfbbc0f9e4df198d8a0094ffaf39c0224d7"
+    },
+    {
+      "path": "part-002.bin",
+      "bytes": 262144,
+      "sha256": "cd4b6cbb2d4be1b2dd716d896b648c9c12772ba3fc6adae143fba8b991e41cc4"
+    },
+    {
+      "path": "part-003.bin",
+      "bytes": 262144,
+      "sha256": "d33c720f660e6cd037fb356c6393f09def4aaf97b836c468d74bd39cb00fc52e"
+    },
+    {
+      "path": "part-004.bin",
+      "bytes": 262144,
+      "sha256": "f1570a84c3188a2d00b162430df4439827be86c8637a743752fa5f9e7d7130e9"
+    },
+    {
+      "path": "part-005.bin",
+      "bytes": 262144,
+      "sha256": "2cde33f66f16a07c25c8d5695ad531f107bb023daad83769a8594870734d99cc"
+    },
+    {
+      "path": "part-006.bin",
+      "bytes": 262144,
+      "sha256": "8d0957cd56a9196c02a9fa65b8f274a2191757b0320356e73d4620ed5ae49125"
+    },
+    {
+      "path": "part-007.bin",
+      "bytes": 262144,
+      "sha256": "e25c64118a08c58c586520cdc9c1a5b78bcec6e809f56979ee0d4784c932dd06"
+    },
+    {
+      "path": "part-008.bin",
+      "bytes": 262144,
+      "sha256": "dea870b9cd967d87f83b39ac1607ef0e8a45978f74092af7385f3407152726bf"
+    },
+    {
+      "path": "part-009.bin",
+      "bytes": 262144,
+      "sha256": "752754a806bb3dd3f310b8404bf96f51b3df28b8b5993c1ebe06185964b93394"
+    },
+    {
+      "path": "part-010.bin",
+      "bytes": 262144,
+      "sha256": "ebd28d79aca4e68ae68efc6b7377c3b6dd9905b48c15553f678aa8948e140a07"
+    },
+    {
+      "path": "part-011.bin",
+      "bytes": 262144,
+      "sha256": "3e8d3f6c41d13200a9ef65c27a734374b6264f7b7665e188922bdeb21c719cd7"
+    },
+    {
+      "path": "part-012.bin",
+      "bytes": 262144,
+      "sha256": "07ee988a28401b0a84819cb3dd32bf1b7a454a12c56d662d9e1cc2ecfd96e7ae"
+    },
+    {
+      "path": "part-013.bin",
+      "bytes": 262144,
+      "sha256": "701549bd1d8c00e14f2821cb4ffa829be70f8e6bd99e9fbd4034d4d49d367407"
+    },
+    {
+      "path": "part-014.bin",
+      "bytes": 262144,
+      "sha256": "426b093d75d2c53e7db46ce067414d45406c8fd52054d26789a5eb1dcb4d9cfd"
+    },
+    {
+      "path": "part-015.bin",
+      "bytes": 262144,
+      "sha256": "d38ff2fa5591ee7535ff5d28d35b6c6a6d96cdaf0a86572f8ba0014c7051b730"
+    },
+    {
+      "path": "part-016.bin",
+      "bytes": 262144,
+      "sha256": "2815987cfbd812692f558f16f3c52a98c921f7d5920ba15180375bd18f7102b8"
+    },
+    {
+      "path": "part-017.bin",
+      "bytes": 262144,
+      "sha256": "c141077a1253e6b3cab7541626960b23a01afedeeb7ed527877a7a5228943d32"
+    },
+    {
+      "path": "part-018.bin",
+      "bytes": 262144,
+      "sha256": "866c273a3b0d0f57c8f095a7bf6a68567cd19d4d2fa50d1ce90a0d2b19f57c32"
+    },
+    {
+      "path": "part-019.bin",
+      "bytes": 262144,
+      "sha256": "a2243b3bf9dbc4e3a366fc62150262968e692bbaa237af71027497a63f92d928"
+    },
+    {
+      "path": "part-020.bin",
+      "bytes": 262144,
+      "sha256": "72006924db46c8058c75341ad1c22728b109912a7fd58606d43a7d5e6b636f28"
+    },
+    {
+      "path": "part-021.bin",
+      "bytes": 262144,
+      "sha256": "b93ea22ce744604905491fd9c12afe7892d11f4d1afef011476caa299559cd9a"
+    },
+    {
+      "path": "part-022.bin",
+      "bytes": 262144,
+      "sha256": "138e15b2d587cc04c11c75baf2fe3201c338aca9020e26aec16996d800249093"
+    },
+    {
+      "path": "part-023.bin",
+      "bytes": 262144,
+      "sha256": "236b3a8f9fa72553107218d54508c0f29ddd9504a47417dcbfbf7f9f08813fc1"
+    },
+    {
+      "path": "part-024.bin",
+      "bytes": 29524,
+      "sha256": "3d18feb67a7421bd90cda9691769e43b485fee983921a41f54ebd49197b0f08a"
+    }
+  ],
+  "zip_test": "passed"
+}

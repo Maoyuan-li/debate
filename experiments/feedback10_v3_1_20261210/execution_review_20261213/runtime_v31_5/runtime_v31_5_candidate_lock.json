@@ -1,0 +1,44 @@
+{
+  "runtime_version": "v31.5",
+  "status": "candidate_not_frozen",
+  "deal_id": "DEAL_03",
+  "case_id": "SEC-0001193125-18-330914",
+  "data_package_id": "sha256:dd805b650c034e1ef9ad2234dff924b22224cd8857c591e5d31273dea1d7a199",
+  "protocol_commit": "18713e1c1476663bf459d1b725a315bf3f7344d8",
+  "model": "qwen3.8:27b",
+  "model_digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+  "reason": "One explicit technical recovery of the paused Resolute R01 after offline acceptance.",
+  "change": "preview_current_plan fingerprint now hashes full result content, including readiness, missing IDs, technical errors and plan payload",
+  "changed_conditions": [
+    "preview result deduplication behavior",
+    "one appended technical recovery note in the resumed R01 context"
+  ],
+  "unchanged_conditions": [
+    "model/digest",
+    "deal package and source availability",
+    "role/task/cutoff/feedback",
+    "research protocol and scoring",
+    "progress thresholds",
+    "num_ctx=262144",
+    "num_predict=-1",
+    "tool schemas"
+  ],
+  "offline_acceptance": {
+    "tests_run": 21,
+    "failures": 0,
+    "errors": 0,
+    "model_calls": 0,
+    "receipt": "outputs/feedback10_v3_1_run_20261210/deal_runners/DEAL_03_v31_5/runtime_overlays/runtime_v31_5_acceptance_receipt.json"
+  },
+  "files": {
+    "runner_v31_tat_lib_v17.py": "20f61b333855e5af6d8e728c9d273f7dcd3b090eda652fe6b02719d62b4740b0",
+    "runtime_overlays/no_progress_config_v31.json": "c2510b145d390946cca281c97a836f1da2f41ca35478d9cb7377f799a62a9981",
+    "runtime_overlays/run_feedback_v31_tat_fullgpu_nothink_compact_v31.py": "bc8ba5f1c9ace42dc508a4a72afc06d3d16e84f293dc2a9c605443650f07cb2c",
+    "runtime_overlays/run_one_stage_v31.py": "91ec7ac7678188e98d6c4af71ed482ddd7ecd480b380c327583028e99542330e",
+    "runtime_overlays/runtime_v31_5_acceptance.py": "dd8971e8c5caf395168be78a0b2d96351907b9f7a0f0c961928d04f739cbf499",
+    "runtime_overlays/runtime_v31_5_acceptance_receipt.json": "3496c0029af8516bff098fab95ee7dfea5f832d32611368e06399d08e8cba396",
+    "execution_binding.json": "1002083245725ad73e64925959abd9f25e6c5dc008ab2fbc67ed975d94e5cc0a"
+  },
+  "created_local": "2026-12-13T02:58:06.6355986+08:00",
+  "freeze_condition": "Only after one complete real stage passes technical acceptance."
+}

@@ -1,0 +1,14 @@
+{
+  "recorded_local": "2026-12-13T02:38:32.7536946+08:00",
+  "case_id": "SEC-0001193125-18-330914",
+  "deal_id": "DEAL_03",
+  "issue": "Copied execution_binding.json retained DEAL_06 neutral_case_id and stale code hashes",
+  "correction": "Changed only deal binding metadata and refreshed file hashes",
+  "previous_binding_file": "execution_binding.pre_correction.json",
+  "corrected_binding_sha256": "b3f188039c97f73d8c97a342965f8c6175eaaacd615932981acd62e29bdf92f4",
+  "original_preflight_output": "results/feedback10_v3_1_v31_4/qwen/SEC-0001193125-18-330914",
+  "model_request_files": 0,
+  "model_response_files": 0,
+  "model_calls_made": false,
+  "no_model_output_was_created": true
+}

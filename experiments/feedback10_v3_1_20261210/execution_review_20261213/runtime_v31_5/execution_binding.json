@@ -1,0 +1,29 @@
+{
+  "runtime_version": "v31.5",
+  "neutral_case_id": "DEAL_03",
+  "case_id": "SEC-0001193125-18-330914",
+  "data_package_id": "sha256:dd805b650c034e1ef9ad2234dff924b22224cd8857c591e5d31273dea1d7a199",
+  "protocol_commit": "18713e1c1476663bf459d1b725a315bf3f7344d8",
+  "model": "qwen3.8:27b",
+  "model_digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+  "only_case_binding_fields": [
+    "CASE_ID",
+    "NEUTRAL_ID"
+  ],
+  "task_material_feedback_and_scoring_unchanged": true,
+  "package_compatibility": "Accept delivery_stage where explicitly supplied; verify old-format full_data_package_id when present, or require matching protocol_hash_contract.data_package_id when absent. Original feedback records remain unchanged.",
+  "hashes": {
+    "runner_v31_tat_lib_v17.py": "20f61b333855e5af6d8e728c9d273f7dcd3b090eda652fe6b02719d62b4740b0",
+    "no_progress_config_v31.json": "c2510b145d390946cca281c97a836f1da2f41ca35478d9cb7377f799a62a9981",
+    "run_feedback_v31_tat_fullgpu_nothink_compact_v31.py": "bc8ba5f1c9ace42dc508a4a72afc06d3d16e84f293dc2a9c605443650f07cb2c",
+    "run_one_stage_v31.py": "91ec7ac7678188e98d6c4af71ed482ddd7ecd480b380c327583028e99542330e"
+  },
+  "created_local": "2026-12-13T01:49:56.291468+08:00",
+  "version_reason": "Single technical fix: fingerprint preview_current_plan from full returned result so state changes cannot be hidden by a stale already-visible result. Resume one preserved R01 checkpoint only; no protocol, evidence, role, feedback, scoring, threshold or output-cap changes.",
+  "deal_id": "DEAL_03",
+  "per_deal_code_changes": [
+    "CASE_ID and NEUTRAL_ID binding",
+    "v31.5 preview result fingerprint behavior",
+    "technical recovery note for preserved R01"
+  ]
+}

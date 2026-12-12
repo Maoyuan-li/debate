@@ -1,0 +1,26 @@
+{
+  "preflight": "PASS",
+  "model": "qwen3.8:27b",
+  "digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+  "runtime_config_id": "sha256:38f8b8cc8066947e3b583195d4b72fb8cba086e5285d3b15e2dded74c3614ae5",
+  "data_package_id": "sha256:dd805b650c034e1ef9ad2234dff924b22224cd8857c591e5d31273dea1d7a199",
+  "protocol_hash": "sha256:1594cbb2f52c83529eb6d1a0923594e24d3bdbc32c94afd602d6e371c89a4b16",
+  "options": {
+    "temperature": 0,
+    "num_ctx": 262144,
+    "num_predict": -1,
+    "num_gpu": -1
+  },
+  "max_output_tokens": null,
+  "stage_id": "R01",
+  "documents": 106,
+  "runtime_version": "v31.5",
+  "progress_rules": {
+    "same_visible_result_calls_before_one_recovery": 5,
+    "same_visible_result_calls_after_recovery_before_pause": 10,
+    "compactions_without_new_evidence_or_valid_submission_before_pause": 2,
+    "consecutive_same_submission_structure_errors_before_pause": 3,
+    "no_distinct_evidence_or_valid_submission_seconds_before_pause": 1800,
+    "post_compaction_prompt_fraction_pause": 0.78
+  }
+}

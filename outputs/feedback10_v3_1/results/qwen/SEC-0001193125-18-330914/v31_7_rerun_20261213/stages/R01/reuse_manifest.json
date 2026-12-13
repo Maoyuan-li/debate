@@ -1,0 +1,12 @@
+{
+  "stage_id": "R01",
+  "status": "REUSED_UNCHANGED",
+  "runtime_origin": "v31.6",
+  "source_path": "outputs\\feedback10_v3_1_run_20261210\\results\\feedback10_v3_1_v31_6\\qwen\\SEC-0001193125-18-330914\\R01_recovery_v31_6_20261213\\stages\\R01\\final.json",
+  "sha256": "668b401ba21ac54666f230bb3b03c29b8943c17d64b9d25090ae85b974bfb5cc",
+  "model_rerun": false,
+  "used_as_prior_for": [
+    "R02_v31.7"
+  ]
+}
+

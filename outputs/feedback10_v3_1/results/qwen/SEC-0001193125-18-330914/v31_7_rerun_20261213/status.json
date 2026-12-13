@@ -1,0 +1,19 @@
+{
+  "case_id": "SEC-0001193125-18-330914",
+  "neutral_case_id": "DEAL_03",
+  "model_id": "qwen3.8:27b",
+  "actual_model": "qwen3.8:27b",
+  "arm": "FEEDBACK",
+  "protocol_commit": "18713e1c1476663bf459d1b725a315bf3f7344d8",
+  "data_package_id": "sha256:dd805b650c034e1ef9ad2234dff924b22224cd8857c591e5d31273dea1d7a199",
+  "protocol_hash": "sha256:1594cbb2f52c83529eb6d1a0923594e24d3bdbc32c94afd602d6e371c89a4b16",
+  "runtime_config_id": "sha256:f1d7bb96c48ff5f925ad59ebef74981eebaf32d701699ae444c2cec93d6706f5",
+  "status": "RUNNING",
+  "updated_utc": "2026-12-13T11:36:42Z",
+  "completed_stages": [
+    "R01",
+    "R02",
+    "R03"
+  ]
+}
+

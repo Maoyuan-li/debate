@@ -1,0 +1,41 @@
+{
+  "runtime_version": "v31.7",
+  "neutral_case_id": "DEAL_03",
+  "case_id": "SEC-0001193125-18-330914",
+  "data_package_id": "sha256:dd805b650c034e1ef9ad2234dff924b22224cd8857c591e5d31273dea1d7a199",
+  "protocol_commit": "18713e1c1476663bf459d1b725a315bf3f7344d8",
+  "model": "qwen3.8:27b",
+  "model_digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+  "only_case_binding_fields": [
+    "CASE_ID",
+    "NEUTRAL_ID"
+  ],
+  "task_material_feedback_and_scoring_unchanged": true,
+  "package_compatibility": "Accept delivery_stage where explicitly supplied; verify old-format full_data_package_id when present, or require matching protocol_hash_contract.data_package_id when absent. Original feedback records remain unchanged.",
+  "hashes": {
+    "runner_v31_tat_lib_v17.py": "a956c7eebb7295f6f98863f0a084e843cebced1fe6474fec909b6d8d40b36f11",
+    "runtime_overlays\\run_feedback_v31_tat_fullgpu_nothink_compact_v31.py": "dc618024ca4e15fd487e2d0fc6f6ea678d55ea75f23613319afdab5ee8bd96aa",
+    "runtime_overlays\\run_one_stage_v31.py": "583c545120bc6410720218cd1ff9dffd29fda40f23b9104d9dabdb4ed6cf5924",
+    "runtime_overlays\\no_progress_config_v31.json": "aa958312e1b1c3a6e10bed31fe69a9120e07d4968f99644681db44643d9b8fb5",
+    "runtime_overlays\\runtime_v31_7_acceptance.py": "7c8d3ef8d9e686b8e3775229c519a2301e6b81b6489e7249ca9def3f195f77fc",
+    "runtime_overlays\\runtime_v31_7_acceptance_receipt.json": "5d7731addcb5f7c1361e9a2a0f6cfb27d8c3030ad6f0ef8ab465e81e4fdad910"
+  },
+  "created_local": "2026-12-13T01:49:56.291468+08:00",
+  "version_reason": "Two authorized repairs only: align keep instructions and validation so a unique candidate_id can programmatically fill and verify work_id; clip read_document visible-range gaps to the requested interval and hard-check returned ranges and block IDs. No task, evidence, role, feedback, scoring, model, thresholds, or token settings changed.",
+  "deal_id": "DEAL_03",
+  "per_deal_code_changes": [
+    "unique candidate_id to work_id inference and explicit consistency validation for keep",
+    "read_document interval clipping and hard boundary validation"
+  ],
+  "offline_validation": {
+    "acceptance_receipt": "runtime_overlays/runtime_v31_7_acceptance_receipt.json",
+    "tests": 11,
+    "failures": 0,
+    "errors": 0,
+    "model_calls": 0,
+    "prior_runtime_v31_6_tests": 23,
+    "prior_runtime_v31_6_failures": 0
+  },
+  "supersedes_runtime_version": "v31.6"
+}
+

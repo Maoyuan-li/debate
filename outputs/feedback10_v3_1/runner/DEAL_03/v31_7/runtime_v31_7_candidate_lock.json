@@ -1,0 +1,109 @@
+{
+  "runtime_version": "v31.7",
+  "status": "candidate_offline_validation_passed_pre_live_rerun",
+  "supersedes_runtime_version": "v31.6",
+  "neutral_case_id": "DEAL_03",
+  "case_id": "SEC-0001193125-18-330914",
+  "data_package_id": "sha256:dd805b650c034e1ef9ad2234dff924b22224cd8857c591e5d31273dea1d7a199",
+  "protocol_commit": "18713e1c1476663bf459d1b725a315bf3f7344d8",
+  "model": "qwen3.8:27b",
+  "model_digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+  "model_options": {
+    "temperature": 0,
+    "num_ctx": 262144,
+    "num_predict": -1,
+    "experimental_output_token_cap": null
+  },
+  "changed_scope": [
+    "keep candidate_id is mapped to work_id only when the mapping is unique; any supplied work_id is checked against it; program mapping is logged",
+    "read_document visible-range gaps are clipped to the requested interval; returned block range and block IDs are checked against the request and a violation is recorded then pauses the runner"
+  ],
+  "unchanged": [
+    "research question",
+    "task role",
+    "source corpus",
+    "stage cutoffs",
+    "feedback rules",
+    "scoring rules",
+    "model and digest",
+    "no-progress thresholds",
+    "no experimental token or output cap"
+  ],
+  "progress_rules": {
+    "same_visible_result_calls_before_one_recovery": 5,
+    "same_visible_result_calls_after_recovery_before_pause": 10,
+    "compactions_without_new_evidence_or_valid_submission_before_pause": 2,
+    "consecutive_same_submission_structure_errors_before_pause": 3,
+    "no_distinct_evidence_or_valid_submission_seconds_before_pause": 1800,
+    "post_compaction_prompt_fraction_pause": 0.78
+  },
+  "offline_acceptance": {
+    "receipt": "outputs\\feedback10_v3_1_run_20261210\\deal_runners\\DEAL_03_v31_6\\runtime_overlays\\runtime_v31_6_acceptance_receipt.json",
+    "receipt_sha256": "294d6b80ec9a255d070912e291615079062b227e58dd0da1d3567fb7ecdcbe87",
+    "tests_run": 23,
+    "failures": 0,
+    "errors": 0
+  },
+  "actual_failure_replay": {
+    "report": "outputs\\feedback10_v3_1_run_20261210\\offline_replays\\resolute_R01_actual_failure_replay_v31_6_20261213_run02\\replay_report.json",
+    "report_sha256": "e52a28975b0f2f940c7dd1b247dbd3cc749398b7c8d9ad6283f6e039ce991420",
+    "model_calls": 0,
+    "result_is_not_experiment": true
+  },
+  "files_sha256": {
+    "runner_v31_tat_lib_v17.py": "257ff727ae8ba701d59d1d98e8425afda8a54697c1d3a464378500c228400c0f",
+    "runtime_overlays/run_feedback_v31_tat_fullgpu_nothink_compact_v31.py": "7980662df668f7b9fb0fea0b99aa241ddef5f1a620c86e0997d42c9212a6c8e8",
+    "runtime_overlays/run_one_stage_v31.py": "41d8404a9f9b8b203766e76e41ab054f1943ab64c1751a11b549f288f488e3f9",
+    "runtime_overlays/no_progress_config_v31.json": "e06755b70e3983e1c95a37c1eb80141652a9fbb6f549c8a99dfdd32fc455c5af",
+    "execution_binding.json": "c4d92bf6d8a6ffe04ab93158be230dfaec20f5d432081ee53837a66a9c64e28f",
+    "runtime_overlays/runtime_v31_6_acceptance.py": "8782801aaab0c035e4163d4f570f3fbd5b1a28cc39224dc5ef2ed8c7c0509872",
+    "runtime_overlays/runtime_v31_6_resolute_r01_failure_replay.py": "796d52847e4324e08b2321467549233d3d120edda4258274e26d8c35008fccc2"
+  },
+  "created_utc": "2026-12-13T07:58:14.008591+08:00",
+  "freeze_condition": "Freeze only after real Resolute R01, R02, and R03 all complete without recurring technical loops.",
+  "actual_R01_R03_review": {
+    "path": "outputs\\feedback10_v3_1_run_20261210\\results\\feedback10_v3_1_v31_6\\qwen\\SEC-0001193125-18-330914\\runtime_v31_6_batch_review_R01_R03.json",
+    "sha256": "7a8f5ce016d25e086fed646549dc8f7ef1147de58f19a7f4c72c1c55a1bd9285",
+    "freeze_gate_passed": false,
+    "reason": "Repeated keep-operation argument-format rejection across R02 and R03; R02 source-range over-read retained as a disclosed technical deviation.",
+    "scope_note": "R01 used one-time post-repair monitoring baseline; disclosed in review."
+  },
+  "freeze_gate_result": {
+    "passed": false,
+    "pause_before_stage": "R04",
+    "same_keep_operation_structure_error_seen_in": [
+      "R02",
+      "R03"
+    ],
+    "R02_read_document_overread_recorded": true,
+    "no_model_request_after_R03": true,
+    "review_file": "outputs\\feedback10_v3_1_run_20261210\\results\\feedback10_v3_1_v31_6\\qwen\\SEC-0001193125-18-330914\\runtime_v31_6_batch_review_R01_R03.json",
+    "review_file_sha256": "c3f26ef8c3fd4fcf5dcaeeb1ebb3b1e90a7fb469ee5f3ada5e0abbd0921fee89"
+  },
+  "recovery_monitoring_baseline": {
+    "used_for": "Resolute R01 explicit resume only",
+    "threshold_seconds": 1800,
+    "threshold_changed": false,
+    "prior_progress_epoch_preserved": true,
+    "existing_error_and_repeat_counters_preserved": true,
+    "technical_recovery_window_started_epoch_recorded": true
+  },
+  "hashes": {
+    "runner_v31_tat_lib_v17.py": "a956c7eebb7295f6f98863f0a084e843cebced1fe6474fec909b6d8d40b36f11",
+    "runtime_overlays\\run_feedback_v31_tat_fullgpu_nothink_compact_v31.py": "dc618024ca4e15fd487e2d0fc6f6ea678d55ea75f23613319afdab5ee8bd96aa",
+    "runtime_overlays\\run_one_stage_v31.py": "583c545120bc6410720218cd1ff9dffd29fda40f23b9104d9dabdb4ed6cf5924",
+    "runtime_overlays\\no_progress_config_v31.json": "aa958312e1b1c3a6e10bed31fe69a9120e07d4968f99644681db44643d9b8fb5",
+    "runtime_overlays\\runtime_v31_7_acceptance.py": "7c8d3ef8d9e686b8e3775229c519a2301e6b81b6489e7249ca9def3f195f77fc",
+    "runtime_overlays\\runtime_v31_7_acceptance_receipt.json": "5d7731addcb5f7c1361e9a2a0f6cfb27d8c3030ad6f0ef8ab465e81e4fdad910"
+  },
+  "offline_validation": {
+    "acceptance_receipt": "runtime_overlays/runtime_v31_7_acceptance_receipt.json",
+    "acceptance_tests": 11,
+    "failures": 0,
+    "errors": 0,
+    "model_calls": 0,
+    "R02_historical_overrun_reproduced": "S0073 requested [4,6], 143 blocks returned [4,146]"
+  },
+  "created_local": "2026-12-13"
+}
+

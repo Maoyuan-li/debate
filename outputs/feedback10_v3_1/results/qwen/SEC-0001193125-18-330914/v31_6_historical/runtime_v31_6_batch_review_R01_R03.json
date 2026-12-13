@@ -1,0 +1,156 @@
+{
+  "runtime_version": "v31.6",
+  "freeze_status": "PAUSED_NOT_FROZEN",
+  "offline_acceptance": {
+    "tests_run": 23,
+    "failures": 0,
+    "errors": 0,
+    "actual_failure_replay_passed": true,
+    "model_calls_for_offline_checks": 0
+  },
+  "stages": [
+    {
+      "transaction": "Resolute Energy / Cimarex",
+      "stage": "R01",
+      "status": "GENERATED_COMPLETE",
+      "runtime_version": "v31.6",
+      "model": "qwen3.8:27b",
+      "model_digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+      "stage_start_utc": "2026-12-12T18:39:13Z",
+      "runtime_v31_6_start_utc": "2026-12-12T23:59:45Z",
+      "completed_utc": "2026-12-13T00:04:07Z",
+      "elapsed_seconds_from_first_preserved_request": 19494,
+      "elapsed_seconds_v31_6": 262,
+      "all_preserved_requests": 61,
+      "all_preserved_responses": 61,
+      "v31_6_requests": 15,
+      "v31_6_responses": 15,
+      "v31_6_tool_events": 15,
+      "accepted_operation_calls": 12,
+      "rejected_tool_calls": [],
+      "read_document_range_mismatches": [],
+      "current_work_items": 18,
+      "retired_work_items": 0,
+      "change_rows": 18,
+      "result_path": "outputs\\feedback10_v3_1_run_20261210\\results\\feedback10_v3_1_v31_6\\qwen\\SEC-0001193125-18-330914\\R01_recovery_v31_6_20261213\\stages\\R01\\final.json",
+      "result_sha256": "668b401ba21ac54666f230bb3b03c29b8943c17d64b9d25090ae85b974bfb5cc",
+      "no_progress_pause": false
+    },
+    {
+      "transaction": "Resolute Energy / Cimarex",
+      "stage": "R02",
+      "status": "GENERATED_COMPLETE",
+      "runtime_version": "v31.6",
+      "model": "qwen3.8:27b",
+      "model_digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+      "stage_start_utc": "2026-12-13T00:06:10Z",
+      "runtime_v31_6_start_utc": "2026-12-13T00:06:10Z",
+      "completed_utc": "2026-12-13T00:14:59Z",
+      "elapsed_seconds_from_first_preserved_request": 529,
+      "elapsed_seconds_v31_6": 529,
+      "all_preserved_requests": 114,
+      "all_preserved_responses": 114,
+      "v31_6_requests": 114,
+      "v31_6_responses": 114,
+      "v31_6_tool_events": 119,
+      "accepted_operation_calls": 19,
+      "rejected_tool_calls": [
+        {
+          "record_id": "TOOL:R02:0098",
+          "tool": "apply_plan_operation",
+          "error": "one valid saved work_id is required for keep",
+          "arguments": {
+            "action": "keep",
+            "candidate_id": "CB5E684F9717872E4"
+          }
+        }
+      ],
+      "read_document_range_mismatches": [
+        {
+          "record_id": "TOOL:R02:0012",
+          "document_id": "S0073",
+          "requested": [
+            4,
+            6
+          ],
+          "returned": [
+            4,
+            146
+          ],
+          "blocks_returned": 143
+        }
+      ],
+      "current_work_items": 10,
+      "retired_work_items": 9,
+      "change_rows": 10,
+      "result_path": "outputs\\feedback10_v3_1_run_20261210\\results\\feedback10_v3_1_v31_6\\qwen\\SEC-0001193125-18-330914\\R01_recovery_v31_6_20261213\\stages\\R02\\final.json",
+      "result_sha256": "515e61cc48e9962bf796d886b8881488e1394b97bd845852cae03329e4e4643c",
+      "no_progress_pause": false
+    },
+    {
+      "transaction": "Resolute Energy / Cimarex",
+      "stage": "R03",
+      "status": "GENERATED_COMPLETE",
+      "runtime_version": "v31.6",
+      "model": "qwen3.8:27b",
+      "model_digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+      "stage_start_utc": "2026-12-13T00:15:52Z",
+      "runtime_v31_6_start_utc": "2026-12-13T00:15:52Z",
+      "completed_utc": "2026-12-13T00:16:59Z",
+      "elapsed_seconds_from_first_preserved_request": 67,
+      "elapsed_seconds_v31_6": 67,
+      "all_preserved_requests": 18,
+      "all_preserved_responses": 18,
+      "v31_6_requests": 18,
+      "v31_6_responses": 18,
+      "v31_6_tool_events": 20,
+      "accepted_operation_calls": 10,
+      "rejected_tool_calls": [
+        {
+          "record_id": "TOOL:R03:0008",
+          "tool": "apply_plan_operation",
+          "error": "one valid saved work_id is required for keep",
+          "arguments": {
+            "action": "keep",
+            "candidate_id": "C720ED617552B6566",
+            "reason": "No new information materially changes the business baseline workstream. The exchange offer closure (S0075) is captured in the capital structure item (DEAL03-R01-AUTO-130). The organic plan, reserve position, and financial condition remain the same."
+          }
+        },
+        {
+          "record_id": "TOOL:R03:0009",
+          "tool": "apply_plan_operation",
+          "error": "keep requires one exact candidate_id for this work_id",
+          "arguments": {
+            "action": "keep",
+            "work_id": "DEAL03-R01-AUTO-127",
+            "reason": "No new information materially changes the business baseline workstream. The exchange offer closure (S0075) is captured in the capital structure item (DEAL03-R01-AUTO-130). The organic plan, reserve position, and financial condition remain the same."
+          }
+        },
+        {
+          "record_id": "TOOL:R03:0010",
+          "tool": "apply_plan_operation",
+          "error": "one valid saved work_id is required for keep",
+          "arguments": {
+            "action": "keep",
+            "candidate_id": "C720ED617552B6566",
+            "reason": "No new information materially changes the business baseline workstream. The exchange offer closure (S0075) is captured in the capital structure item (DEAL03-R01-AUTO-130). The organic plan, reserve position, and financial condition remain the same."
+          }
+        }
+      ],
+      "read_document_range_mismatches": [],
+      "current_work_items": 10,
+      "retired_work_items": 0,
+      "change_rows": 2,
+      "result_path": "outputs\\feedback10_v3_1_run_20261210\\results\\feedback10_v3_1_v31_6\\qwen\\SEC-0001193125-18-330914\\R01_recovery_v31_6_20261213\\stages\\R03\\final.json",
+      "result_sha256": "46b5291929c1d6b2f490ce6e7a03bb0c6b734a66db1989ab48f3a92a1554cf79",
+      "no_progress_pause": false
+    }
+  ],
+  "freeze_gate": "R01-R03 all produced complete files, but a keep-operation argument-format error recurred in R02 and R03 after the v31.6 repair; stop before R04 under the user-specified repeat-fault rule. No further runner changes were made because the authorized scope is only pending-add revision/cancellation and read_accepted_submission retrieval.",
+  "known_tool_deviation": "R02 read_document request S0073:B4-B6 returned S0073:B4-B146 (143 blocks). This is a pre-existing range-visibility boundary bug outside the two authorized modifications. The returned material was within the R02 time cutoff. It is retained and disclosed; not fixed in v31.6.",
+  "technical_vs_substantive": "All tool-structure rejections are recorded separately from Qwen plan content. No answer was supplied or edited by the program in the real stages.",
+  "next_action": "Hold before R04; review the recurring keep-operation parameter issue and the disclosed R02 read range deviation before any new run.",
+  "recorded_utc": "2026-12-13T00:18:56.092624+00:00",
+  "runtime_scope_note": "The R01 resume also used a logged one-time technical monitoring baseline because the preserved pre-repair 30-minute idle clock was already expired. The 30-minute threshold and existing counters were preserved. This was required to carry out the explicit R01 resume, but it is outside the two named reader/operation fixes and is disclosed here; v31.6 remains not frozen."
+}
+

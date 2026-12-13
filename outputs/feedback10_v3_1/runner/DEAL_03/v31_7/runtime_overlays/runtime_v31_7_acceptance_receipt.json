@@ -1,0 +1,63 @@
+{
+  "runtime_version": "v31.7",
+  "recorded_utc": "2026-12-13T11:16:08.521195+00:00",
+  "command": "python runtime_v31_7_acceptance.py",
+  "test_count": 11,
+  "failures": 0,
+  "errors": 0,
+  "successful": true,
+  "case_results": [
+    {
+      "name": "test_keep_accepts_matching_explicit_work_id",
+      "status": "passed"
+    },
+    {
+      "name": "test_keep_fills_and_records_unique_work_id",
+      "status": "passed"
+    },
+    {
+      "name": "test_keep_rejects_ambiguous_candidate_id",
+      "status": "passed"
+    },
+    {
+      "name": "test_keep_rejects_unknown_candidate_id",
+      "status": "passed"
+    },
+    {
+      "name": "test_keep_rejects_work_id_candidate_conflict",
+      "status": "passed"
+    },
+    {
+      "name": "test_range_validator_rejects_an_overrun",
+      "status": "passed"
+    },
+    {
+      "name": "test_read_document_returns_only_requested_blocks_after_out_of_range_visibility",
+      "status": "passed"
+    },
+    {
+      "name": "test_source_range_after_requested_interval_regression",
+      "status": "passed"
+    },
+    {
+      "name": "test_source_range_before_requested_interval",
+      "status": "passed"
+    },
+    {
+      "name": "test_source_range_internal_overlap_and_adjacent_ranges",
+      "status": "passed"
+    },
+    {
+      "name": "test_source_range_left_and_right_overlap",
+      "status": "passed"
+    }
+  ],
+  "scope": [
+    "keep: unique candidate_id fills and records work_id; explicit mismatch, ambiguity, and unknown candidate are rejected",
+    "read_document: visible ranges before, after, and overlapping the request are clipped; returned block IDs and ranges are checked against the request",
+    "R02 historical reproduction: S0073 blocks 4-6 with a previously visible 147-149 range"
+  ],
+  "research_task_changed": false,
+  "model_calls": 0
+}
+

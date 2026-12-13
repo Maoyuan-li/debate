@@ -1,0 +1,1192 @@
+{
+  "plan_version_id": "PLAN-R02-0001",
+  "payload_sha256": "62c19f014c048b4906b20f124734f9bd81898d37eed684a15ca168f410e5eed3",
+  "current_worklist": [
+    {
+      "current_basis": "Q1 2018 10-Q (S0064): total revenue $74.7M, net loss $(14.1)M available to common; cash $0.6M; revolver $40M drawn of $210M base (reaffirmed April 2018); senior notes $525M (pre-April 2018 issuance); stockholders' deficit $(81.6)M. 2018 guidance (S0056): production 30,000-33,000 Boe/d avg, capex $365-395M, LOE $60-68M, G&A $30-34M, exit-year debt/EBITDA 2.80-2.95x. Proved reserves 53.4 MMBoe at YE2017, PV-10 $433M. 430 gross drillable locations in Wolfcamp A/Upper B; 160+ additional in deeper zones. Hedges: ~8,344 bbl/d oil and ~20,000 MMBtu/d gas hedged Apr-Dec 2018 (S0064:B54-B55).",
+      "decision_use": "Provides the quantitative baseline the board needs to evaluate whether a strategic alternative (sale, merger, recapitalization) is superior to the organic growth plan, and to assess whether the current capital structure can support the 2018 development program.",
+      "materials_needed": [
+        "Management's 2018 operating plan and budget",
+        "Reserve report (internal and any independent engineer report)",
+        "Hedge book detail and counterparty terms",
+        "Capex schedule by project and rig",
+        "Liquidity forecast through 2020"
+      ],
+      "object": "Resolute Energy business plan, competitive positioning, and financial condition (Q1 2018 10-Q; 2018 guidance; capital structure)",
+      "previous_work_ids": [],
+      "priority": "High",
+      "priority_reason": "The strategic review's core question is whether the current plan maximizes value; the board needs a current, board-level understanding of the business before evaluating alternatives.",
+      "proposed_work": "Direct management and advisors to prepare a board-level summary of: (a) 2018 operating plan vs. actual Q1 results (production, LOE, G&A, capex); (b) reserve position and inventory (430+ locations, deeper zone potential); (c) capital structure and liquidity (revolver, senior notes, convertible preferred, hedges); (d) key risks (commodity price, borrowing base, full-cost ceiling test, Monarch-related costs); (e) peer comparison on production growth, LOE, leverage, and valuation multiples.",
+      "service_subject": "Resolute Energy board and the transaction team it authorized",
+      "source_refs": [
+        "S0064:B12",
+        "S0064:B13",
+        "S0064:B14",
+        "S0064:B15",
+        "S0064:B16",
+        "S0056:B4",
+        "S0056:B5",
+        "S0056:B6",
+        "S0056:B7",
+        "S0056:B8",
+        "S0056:B9",
+        "S0056:B10",
+        "S0056:B11",
+        "S0056:B12",
+        "S0064:B54",
+        "S0064:B55"
+      ],
+      "status": "活动",
+      "work_direction": "Build the board's internal baseline: verify the 2018 operating plan (production 30,000-33,000 Boe/d, capex $365-395M, LOE $60-68M, G&A $30-34M), reserve position (53.4 MMBoe proved, 430+ drillable locations), capital structure ($525M senior notes + $75M April 2018 notes, $210M revolver, $62.5M convertible preferred, ~$8,300 bbl/d oil and ~20,000 MMBtu/d gas hedged through 2018), and liquidity position (cash $0.6M, revolver $40M drawn).",
+      "work_id": "DEAL03-R01-AUTO-127"
+    },
+    {
+      "current_basis": "Monarch owns ~9.5% (S0070:B37). Settlement Agreement (S0070): Monarch withdrew nominations, agreed to vote for all board nominees and other proposals at the 2018 Annual Meeting, standstill until 2019 Annual Meeting, board capped at 11 directors without Monarch Designee approval, Monarch Designee must be offered membership on any strategy/transaction committee (§8). Monarch may terminate the agreement (with designee resignation) from 10 business days before the 2019 advance-notice deadline. Monarch's PRE 14A (S0096) framed the campaign around strategic alternatives and a valuation discount. Kimmeridge (4.9%), Fir Tree (7.15%), VR Global (5.2%) publicly supported Monarch's January Letter proposals (S0096:B10-B11).",
+      "decision_use": "The board must manage the Monarch relationship as a material governance and transaction risk: the standstill and voting commitments are conditional, the designee has committee rights, and the termination right could remove a key board member and re-open the proxy contest at a time when a strategic transaction may be under consideration.",
+      "materials_needed": [
+        "Settlement Agreement (S0070 Ex. 10.1)",
+        "Monarch PRE 14A (S0096)",
+        "13D filings (S0092, S0093, S0094, S0095)",
+        "Board minutes reflecting Monarch Designee participation in strategy discussions"
+      ],
+      "object": "Monarch Alternative Capital LP / Monarch Energy Holdings LLC (9.5% holder; Monarch Designee Joseph Citarrella on board)",
+      "previous_work_ids": [],
+      "priority": "High",
+      "priority_reason": "Monarch's settlement terms constrain board flexibility on strategy, committee composition, and board size; any strategic transaction must be evaluated with the standstill, termination right, and designee resignation in mind.",
+      "proposed_work": "(a) Track the standstill and voting-commitment obligations and their termination triggers; (b) ensure the Monarch Designee is offered membership on any strategy/transaction committee before it is formed (§8); (c) monitor Monarch's public statements and any 13D amendments for signals of intent; (d) assess the board's options if Monarch exercises its Investor Termination right (designee resignation, standstill lapse) during a strategic review; (e) document the board's consideration of Monarch's interests in any strategic-alternative analysis.",
+      "service_subject": "Resolute Energy board and the transaction team it authorized",
+      "source_refs": [
+        "S0070:B3",
+        "S0070:B4",
+        "S0070:B5",
+        "S0070:B10",
+        "S0070:B11",
+        "S0070:B13",
+        "S0070:B14",
+        "S0070:B15",
+        "S0070:B21",
+        "S0070:B29",
+        "S0070:B30",
+        "S0096:B3",
+        "S0096:B4",
+        "S0096:B10",
+        "S0096:B11"
+      ],
+      "status": "活动",
+      "work_direction": "Monitor and manage the Monarch relationship: track the standstill, voting commitments, board-size cap, and committee-membership rights under the May 15 Settlement Agreement; assess the risk that Monarch's Investor Termination right (designee resignation + standstill lapse) could be exercised during the strategic review; ensure the Monarch Designee is offered membership on any strategy/transaction committee before formation.",
+      "work_id": "DEAL03-R01-AUTO-128"
+    },
+    {
+      "current_basis": "DEF 14A (S0072): 2018 Annual Meeting set for June 19, 2018 at Arnold & Porter, Denver. Record date May 7, 2018 (23,165,980 shares). Proposals: (1) declassification of board (requires 66 2/3% of voting power; abstentions and broker non-votes count against); (2) election of Sutton, Hultquist, Pasque as Class III directors; (3) say-on-pay; (4) ratify KPMG. Monarch committed to vote all its shares for all proposals (S0070:B5). MacKenzie Partners engaged as proxy solicitor. Board currently 11 members (4 Class I, 4 Class II, 3 Class III).",
+      "decision_use": "The annual meeting is the nearest hard deadline and the declassification vote is a condition of the Monarch settlement; a failed vote would destabilize the settlement and the board composition on which the strategic review depends.",
+      "materials_needed": [
+        "DEF 14A (S0072)",
+        "Proxy card and solicitation status",
+        "Monarch voting commitment confirmation",
+        "MacKenzie Partners solicitation report"
+      ],
+      "object": "2018 Annual Meeting of Stockholders (June 19, 2018) and declassification proposal",
+      "previous_work_ids": [],
+      "priority": "High",
+      "priority_reason": "The June 19 meeting is the nearest hard deadline; the declassification vote is a settlement condition and a governance prerequisite for the strategic review to proceed on the agreed terms.",
+      "proposed_work": "(a) Confirm the declassification proposal is properly described in the proxy and that the 66 2/3% supermajority threshold is clearly communicated; (b) verify Monarch's voting commitment is in writing and that its shares will be present for quorum; (c) track proxy solicitation progress (MacKenzie Partners) and any broker non-vote risk on the declassification proposal; (d) prepare a contingency plan if the declassification vote fails (board remains classified; settlement §5 last-sentence obligation survives until 2019 Annual Meeting); (e) ensure the annual meeting is held no later than June 20, 2018 as required by Settlement Agreement §1(b)(vii).",
+      "service_subject": "Resolute Energy board and the transaction team it authorized",
+      "source_refs": [
+        "S0072:B2",
+        "S0072:B3",
+        "S0072:B4",
+        "S0072:B5",
+        "S0072:B12",
+        "S0072:B13",
+        "S0072:B17",
+        "S0072:B18",
+        "S0072:B19",
+        "S0070:B5",
+        "S0070:B10"
+      ],
+      "status": "活动",
+      "work_direction": "Prepare for the June 19, 2018 annual meeting: confirm the declassification proposal (66 2/3% supermajority), director elections (Sutton, Hultquist, Pasque), say-on-pay, and KPMG ratification are properly framed; monitor proxy solicitation progress and Monarch's committed vote; ensure the meeting is held by June 20 as required by the Settlement Agreement.",
+      "work_id": "DEAL03-R01-AUTO-129"
+    },
+    {
+      "current_basis": "Capital structure as of Q1 2018 (S0064): $525M 8.50% senior notes due 2020 (plus $75M April 2018 notes = $600M total); $210M revolver ($40M drawn); $62.5M 8.125% Series B convertible preferred (62,500 shares, $1M liquidation preference per 10,000 shares, convertible at 33.8616x); stockholders' deficit $(81.6)M. Indenture covenants limit additional debt, dividends, asset sales, mergers, and investments (S0064:B37-B38). Revolver covenants: current ratio ≥1.00, funded debt/EBITDA ≤4.00x (4.25x for Q2 2018 per Third Amendment) (S0064:B33-B34). Borrowing base auto-reduces by 25% of unsecured debt above $600M (S0064:B34). Senior notes change-of-control put at 101% (S0064:B38). Registration rights require exchange offer by June 8, 2018 (S0062:B5).",
+      "decision_use": "Any strategic alternative (sale, merger, recapitalization) must be evaluated against the existing capital structure's constraints: indenture covenants, change-of-control provisions, convertible preferred conversion rights, and the borrowing-base reduction mechanism. The board needs to understand the financial flexibility (or lack thereof) before choosing a path.",
+      "materials_needed": [
+        "Indenture (Base and Supplemental)",
+        "Revolving Credit Agreement and amendments",
+        "Certificate of Designation for Convertible Preferred",
+        "Registration Rights Agreement (April 2018)",
+        "Liquidity forecast and debt maturity schedule"
+      ],
+      "object": "Capital structure and financing constraints (senior notes, revolver, convertible preferred, indenture covenants)",
+      "previous_work_ids": [],
+      "priority": "Medium",
+      "priority_reason": "The capital structure constrains the range of viable strategic alternatives and the timing of any transaction; understanding these constraints is a prerequisite for the advisors' valuation and alternative analysis.",
+      "proposed_work": "(a) Prepare a board-level summary of the capital structure: $600M senior notes (8.50%, due 2020), $210M revolver, $62.5M convertible preferred, and the key covenant restrictions; (b) identify which indenture and credit-agreement covenants would be triggered by a change of control, asset sale, or merger; (c) assess the convertible preferred's conversion optionality and its impact on equity value in a sale scenario; (d) confirm the exchange offer for the April 2018 notes is on track to close by June 7-8, 2018 (S0068); (e) evaluate the borrowing-base reduction mechanism (25% of unsecured debt above $600M) and its interaction with the $75M April 2018 notes.",
+      "service_subject": "Resolute Energy board and the transaction team it authorized",
+      "source_refs": [
+        "S0064:B31",
+        "S0064:B32",
+        "S0064:B33",
+        "S0064:B34",
+        "S0064:B35",
+        "S0064:B36",
+        "S0064:B37",
+        "S0064:B38",
+        "S0064:B40",
+        "S0064:B41",
+        "S0064:B42",
+        "S0062:B3",
+        "S0062:B4",
+        "S0062:B5",
+        "S0062:B6",
+        "S0068:B3",
+        "S0068:B4",
+        "S0068:B5"
+      ],
+      "status": "活动",
+      "work_direction": "Map the capital structure and financing constraints: $600M 8.50% senior notes due 2020 (including the $75M April 2018 issuance), $210M revolver ($40M drawn), $62.5M convertible preferred, indenture covenants (asset sales, mergers, additional debt, change of control at 101%), and the borrowing-base reduction mechanism; assess how these constraints affect the range of viable strategic alternatives.",
+      "work_id": "DEAL03-R01-AUTO-130"
+    },
+    {
+      "current_basis": "The 2018 guidance (S0056) includes: production 30,000-33,000 Boe/d; LOE $60-68M ($5.57/Boe midpoint); G&A $30-34M ($2.78/Boe midpoint); capex $365-395M; exit-year debt/EBITDA 2.80-2.95x. The company expects positive free cash flow in Q4 2018 and full-year 2019. Q1 2018 actuals (S0064): production revenue $74.7M, net loss $(14.1)M, operating cash flow $45.9M, capex $57.5M. The company has ~21,000 net acres in the Delaware Basin, 89% held by production in core areas, 430 gross (375 net) drillable locations in Wolfcamp A/Upper B, and 160+ additional in deeper zones (S0056:B7-B8).",
+      "decision_use": "The board needs to understand the organic value-creation case (the 'status quo' alternative) before evaluating whether a strategic transaction would deliver superior value. This is the baseline against which any offer or merger would be measured.",
+      "materials_needed": [
+        "2018 operating plan and budget",
+        "Reserve report and inventory analysis",
+        "LOE and G&A cost breakdown by project",
+        "Production ramp schedule by quarter",
+        "Peer comparison data (LOE, production growth, leverage, valuation)"
+      ],
+      "object": "Organic growth plan and value-creation case (2018 development program, reserve inventory, cost structure)",
+      "previous_work_ids": [],
+      "priority": "Medium",
+      "priority_reason": "The organic plan is the 'do nothing' alternative; the board must understand its value before deciding whether a strategic transaction is superior. This workstream feeds directly into the advisors' valuation analysis.",
+      "proposed_work": "(a) Have management present the 2018 operating plan in detail: production ramp by quarter, rig schedule, pad-drilling and batch-completion strategy, LOE and G&A trajectory; (b) review the reserve inventory: 430+ locations in Wolfcamp A/Upper B, deeper-zone potential (160+ locations), DUC position (6 DUCs carried into 2018); (c) assess the cost structure: LOE $5.57/Boe (2018E) vs. 2017 actual $8.64/Boe; G&A $2.78/Boe (2018E) vs. 2017 $3.27/Boe; (d) evaluate the free-cash-flow inflection point (Q4 2018) and its sensitivity to commodity prices, production timing, and capex; (e) compare the organic plan's value creation to peer operators in the Delaware Basin on a per-Boe and per-location basis.",
+      "service_subject": "Resolute Energy board and the transaction team it authorized",
+      "source_refs": [
+        "S0056:B4",
+        "S0056:B5",
+        "S0056:B6",
+        "S0056:B7",
+        "S0056:B8",
+        "S0056:B9",
+        "S0056:B10",
+        "S0056:B11",
+        "S0056:B12",
+        "S0064:B12",
+        "S0064:B13",
+        "S0064:B14",
+        "S0064:B15",
+        "S0064:B16",
+        "S0064:B63",
+        "S0064:B64"
+      ],
+      "status": "活动",
+      "work_direction": "Evaluate the organic growth plan as the baseline alternative: 2018 production ramp (22,000-23,000 Boe/d Q1 to 42,000-44,000 Boe/d Q4), 42 wells drilled / 38 on production, pad-drilling and batch-completion strategy, LOE and G&A trajectory, free-cash-flow inflection in Q4 2018, and the 430+ location inventory; compare to peer operators to assess whether the organic plan captures the full value of the asset base.",
+      "work_id": "DEAL03-R01-AUTO-131"
+    },
+    {
+      "current_basis": "The company's public filings and press releases reference a potential midstream transaction involving the Bronco properties (S0056:B12: 'any potential proceeds from a midstream transaction involving the Bronco properties, which is currently being explored'). The Caprock midstream agreements (2016-2017) cover Mustang and Appaloosa; the Bronco acreage was acquired in May 2017 (S0064:B24). No definitive midstream agreement for Bronco has been announced as of May 22, 2018. The Aneth Field sale (November 2017) included contingent consideration of up to $35M based on oil price thresholds (S0064:B25-B26); $4.2M earned to date (S0064:B56).",
+      "decision_use": "A midstream transaction for the Bronco properties could be a standalone value-enhancing action or a component of a broader strategic alternative. The board should understand the status and potential value of this opportunity as part of the strategic review.",
+      "materials_needed": [
+        "Status of Bronco midstream discussions",
+        "Caprock midstream agreements (Mustang/Appaloosa) for reference",
+        "Aneth contingent consideration tracking",
+        "Any term sheets or LOIs for Bronco midstream (none known as of May 22)"
+      ],
+      "object": "Potential midstream transaction (Bronco properties) and Aneth contingent consideration",
+      "previous_work_ids": [],
+      "priority": "Low",
+      "priority_reason": "This is a secondary value-enhancement opportunity, not a core strategic alternative. It is relevant to the overall value assessment but does not drive the primary decision.",
+      "proposed_work": "(a) Obtain a status update from management on the Bronco midstream exploration: counterparties, scope, expected timing, and potential proceeds; (b) assess whether a Bronco midstream transaction would be a standalone action or part of a broader strategic alternative; (c) track the Aneth contingent consideration: $4.2M earned to date, up to $35M total, based on WTI price thresholds ($52.50, $55.00, $60.00); (d) evaluate the interaction between a Bronco midstream transaction and the Caprock agreements covering Mustang/Appaloosa (15-year gathering and water-handling commitments).",
+      "service_subject": "Resolute Energy board and the transaction team it authorized",
+      "source_refs": [
+        "S0056:B12",
+        "S0064:B24",
+        "S0064:B25",
+        "S0064:B26",
+        "S0064:B27",
+        "S0064:B28",
+        "S0064:B56"
+      ],
+      "status": "监控",
+      "work_direction": "Track the potential Bronco midstream transaction and the Aneth contingent consideration as secondary value-enhancement items; obtain a status update from management on the Bronco midstream exploration and assess its interaction with the existing Caprock agreements.",
+      "work_id": "DEAL03-R01-AUTO-132"
+    },
+    {
+      "current_basis": "The May 15 Settlement Agreement (S0070, §7) obligates the Board to engage Petrie Partners and Goldman Sachs on customary and reasonable terms to review the business plan, competitive positioning, and potential strategic alternatives (including merger, sale or business combination), to hold a meeting within 10 business days to confirm engagement parameters, and to have the advisors complete their work within 6 weeks of commencement with a board presentation by the August board meeting. The May 22 telephonic board meeting (task anchor) engaged the advisors and discussed scope and process. No advisor deliverables, workplan, or valuation output is yet public or in the record.",
+      "decision_use": "Keeps the board's strategic-review process on the contractual timeline and ensures the Monarch Designee's §8 committee-membership right is honored before any strategy committee is formed.",
+      "materials_needed": [
+        "Engagement letters with Petrie Partners and Goldman Sachs",
+        "Advisor workplan and data request list",
+        "Board minutes of the May 22, 2018 telephonic meeting",
+        "Committee charter / membership records confirming §8 compliance"
+      ],
+      "object": "Petrie Partners / Goldman Sachs strategic review engagement (May 15, 2018 Settlement Agreement §7; May 22, 2018 board call)",
+      "previous_work_ids": [],
+      "priority": "High",
+      "priority_reason": "Contractual deadlines (10-business-day parameter meeting; 6-week completion; August board presentation) are already running and are the gating items for every other workstream.",
+      "proposed_work": "Obtain from Petrie/Goldman the written engagement letter, workplan, and initial data request list; confirm the 6-week completion clock start date; set up a standing agenda item for advisor status updates at each board meeting; calendar the 10-business-day parameter meeting (due ~May 29) and the August board presentation deadline; verify that no strategy/transaction committee has been formed without offering the Monarch Designee membership (Settlement Agreement §8).",
+      "service_subject": "Resolute Energy board and the transaction team it authorized",
+      "source_refs": [
+        "S0070:B20",
+        "S0070:B21"
+      ],
+      "status": "活动",
+      "work_direction": "Confirm and document the engagement parameters set at the May 22 board call (scope, workstreams, data room, timeline, reporting cadence), and track the contractual milestones: engagement meeting within 10 business days of May 15 (i.e., by ~May 29), advisor work to be completed within 6 weeks of commencement, and a board presentation no later than the regularly scheduled August board meeting.",
+      "work_id": "DEAL03-R01-AUTO-133"
+    },
+    {
+      "current_basis": "As of May 22, 2018, no third-party offer, LOI, or expression of interest is known to the board. The task anchor explicitly states no bidder or offer is named. The strategic review is in its earliest phase (advisors just engaged). The company's public profile (Delaware Basin pure-play, 53.4 MMBoe proved reserves, 430+ locations, 2018 production growth >50%) and the activist pressure (Monarch, Kimmeridge, Fir Tree, VR Global) create a context in which unsolicited approaches are possible but none have been received or disclosed.",
+      "decision_use": "The board must be prepared to evaluate any approach that arrives during the 6-week review window; having a pre-established framework for receiving, assessing, and responding to approaches (including the 'stop, look and listen' rule under the Settlement Agreement's Extraordinary Transaction definition) avoids ad-hoc decision-making under time pressure.",
+      "materials_needed": [
+        "Board resolutions authorizing the strategic review",
+        "Arnold & Porter / Wachtell guidance on approach-protocol",
+        "Settlement Agreement §19 (Extraordinary Transaction definition)",
+        "Any incoming approach letters or emails (none known as of May 22)"
+      ],
+      "object": "Potential unsolicited approaches or expressions of interest (none received as of May 22, 2018)",
+      "previous_work_ids": [],
+      "priority": "Medium",
+      "priority_reason": "No approach has been received; this is a readiness and protocol workstream, not an active transaction. It becomes high-priority only if an approach arrives.",
+      "proposed_work": "(a) Establish a board-level protocol for receiving and initially assessing any unsolicited approach (who receives it, how it is logged, when it is brought to the full board); (b) confirm the 'stop, look and listen' safe harbor under Rule 14d-9(f) is available if a tender offer emerges; (c) ensure the Settlement Agreement's Extraordinary Transaction definition (S0070:B31) is understood by all directors so that Monarch's right to comment on any announced Extraordinary Transaction (S0070:B16-B17) is respected; (d) do not disclose the existence or scope of the strategic review beyond what is required by the proxy statement and the May 15 press release.",
+      "service_subject": "Resolute Energy board and the transaction team it authorized",
+      "source_refs": [
+        "S0070:B31",
+        "S0070:B16",
+        "S0070:B17"
+      ],
+      "status": "监控",
+      "work_direction": "Establish a protocol for receiving and assessing any unsolicited approach or expression of interest that may arrive during the strategic review; no approach has been received as of May 22, 2018.",
+      "work_id": "DEAL03-R01-AUTO-137"
+    },
+    {
+      "current_basis": "Arnold & Porter (Denver) and Wachtell, Lipton, Rosen & Katz (New York) are listed as legal counsel to the Company in the May 15 press release (S0070:B37) and in the Settlement Agreement notice provisions (S0070:B25-B26). Arnold & Porter is also the venue for the June 19 annual meeting (S0072:B2). The board met telephonically on May 22 with representatives of Petrie, Goldman, and Arnold & Porter (task anchor). No separate legal workplan or privilege protocol is in the public record.",
+      "decision_use": "A clear legal governance framework (privilege, disclosure, board process) is essential to protect the board's fiduciary position during the strategic review and to ensure that any eventual transaction is defensible.",
+      "materials_needed": [
+        "Engagement letters for Arnold & Porter and Wachtell",
+        "Board resolutions on strategic review",
+        "Privilege and disclosure protocols",
+        "D&O insurance policy"
+      ],
+      "object": "Legal counsel coordination and board governance (Arnold & Porter; Wachtell, Lipton, Rosen & Katz)",
+      "previous_work_ids": [],
+      "priority": "Medium",
+      "priority_reason": "Legal governance underpins all other workstreams; without a clear privilege and disclosure protocol, the board risks creating discoverable materials or making inconsistent public statements during the review.",
+      "proposed_work": "(a) Confirm the roles and responsibilities of Arnold & Porter (primary) and Wachtell (secondary) in the strategic review; (b) establish a privilege protocol for board materials, advisor presentations, and management presentations; (c) confirm the board's fiduciary-duty framework (duty of care, duty of loyalty) as applied to the strategic review, including the Monarch Designee's participation; (d) prepare a disclosure checklist for any public statements about the strategic review (consistent with the May 15 press release and the proxy statement); (e) confirm D&O insurance coverage is adequate for the review period.",
+      "service_subject": "Resolute Energy board and the transaction team it authorized",
+      "source_refs": [
+        "S0070:B37",
+        "S0070:B25",
+        "S0070:B26",
+        "S0072:B2"
+      ],
+      "status": "活动",
+      "work_direction": "Coordinate with Arnold & Porter and Wachtell on the legal framework for the strategic review: privilege protocols, board process, disclosure obligations, and fiduciary-duty considerations; confirm the roles of each counsel firm.",
+      "work_id": "DEAL03-R01-AUTO-139"
+    },
+    {
+      "current_basis": "Cimarex Energy Co. (NYSE: XEC) signed a Purchase and Sale Agreement on May 23, 2018 to sell oil and gas properties principally in Ward County, Texas to Callon Petroleum Operating Company for $570 million in cash (S0073:B3, S0073:B147-B148). Production: ~6,831 Boe/d (73% oil), mostly Bone Spring. Undeveloped acreage: 18,925 net Wolfcamp acres (11,500 net with base-of-Wolfcamp rights). Callon's disclosure (S0097:B1): 28,657 net surface acres added to Spur operating area, >90% held by production, 212 net identified horizontal drilling locations (Third Bone Spring, Wolfcamp A, Wolfcamp B), 86% operated by Callon, >60% with 7,500ft+ laterals. Effective Time: April 1, 2018. Target Closing: August 10, 2018 (or September 10 if title defect extension). Outside Date: September 30, 2018. 5% deposit ($28.5M). Title Defect Deductible: 1.0% of Base Purchase Price. Environmental Defect Deductible: 1.5%. Seller indemnity cap: 20% of Base Purchase Price. Cimarex CEO Tom Jorden: 'the remaining Wolfcamp opportunities have not competed for capital versus other Cimarex projects' (S0073:B148). Scotiabank advised Cimarex. This is a direct peer transaction in the Delaware Basin (Ward County is adjacent to Resolute's core area) involving similar geology (Wolfcamp, Bone Spring).",
+      "decision_use": "Provides a recent, market-based valuation reference for Delaware Basin assets that the board can use to benchmark the organic plan's value case and to assess whether a strategic transaction (sale, merger) would deliver superior value. The transaction also signals active M&A in the Delaware Basin, increasing the likelihood of unsolicited approaches to Resolute.",
+      "materials_needed": [
+        "Cimarex/Callon Purchase and Sale Agreement (S0073 Ex. 10.1)",
+        "Callon Petroleum 8-K or press release (if available)",
+        "Cimarex Q1 2018 10-Q for Ward County production and reserve detail",
+        "Reserve reports for both companies (Ward County vs. Resolute core)",
+        "Petrie/Goldman valuation model (to incorporate the comparable)"
+      ],
+      "object": "Cimarex/Callon Ward County asset sale ($570M, May 23, 2018) as peer comparable for Delaware Basin valuation",
+      "previous_work_ids": [],
+      "priority": "High",
+      "priority_reason": "This is the first direct peer transaction in the Delaware Basin (Ward County, Wolfcamp/Bone Spring) announced during the strategic review window. It provides a concrete market-based valuation anchor that the board and advisors need to calibrate their analysis. The timing (May 23, two days after the May 22 board call) makes it immediately relevant to the ongoing review.",
+      "proposed_work": "(a) Calculate implied valuations from the Cimarex/Callon deal: $570M / 28,657 net acres = ~$19,890/acre; $570M / 212 locations = ~$2.69M/location; $570M / 6,831 Boe/d = ~$83,443/Boe/d; (b) compare these multiples to Resolute's asset base: 430+ locations in Wolfcamp A/Upper B, ~21,000 net acres, 30,000-33,000 Boe/d 2018E production; (c) assess the quality differential: Ward County is Bone Spring-dominant (73% oil) vs. Resolute's Wolfcamp A/Upper B focus; Callon's 86% operator vs. Resolute's 100% operator; (d) evaluate whether the $570M price (for a smaller, less-advanced asset base) provides a floor or ceiling reference for Resolute's total equity value; (e) incorporate the transaction into the Petrie/Goldman valuation framework as a recent market comparable; (f) note the strategic signal: a Delaware Basin operator is divesting non-core Wolfcamp acreage, which may reflect sector consolidation and increased M&A activity in the region.",
+      "service_subject": "Resolute Energy board and the transaction team it authorized",
+      "source_refs": [
+        "S0073:B3",
+        "S0073:B10",
+        "S0073:B11",
+        "S0073:B147",
+        "S0073:B148",
+        "S0073:B149",
+        "S0097:B1",
+        "S0097:B2"
+      ],
+      "status": "活动",
+      "work_direction": "Analyze the Cimarex/Callon Ward County transaction as a market-based comparable for Resolute's Delaware Basin assets: extract implied per-acre, per-location, and per-Boe/d valuations; compare to Resolute's asset base (Wolfcamp A/Upper B, 430+ locations); assess whether the transaction price supports or challenges the organic plan's value case; incorporate into the advisors' valuation framework.",
+      "work_id": "DEAL03-R02-AUTO-001"
+    }
+  ],
+  "retired_work": [
+    {
+      "work_id": "DEAL03-R01-AUTO-134",
+      "reason": "Duplicate of DEAL03-R01-AUTO-127 (identical content: business plan baseline). Merged into 127.",
+      "replaced_by": [],
+      "source_refs": []
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-135",
+      "reason": "Duplicate of DEAL03-R01-AUTO-128 (identical content: Monarch relationship). Merged into 128.",
+      "replaced_by": [],
+      "source_refs": []
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-136",
+      "reason": "Duplicate of DEAL03-R01-AUTO-129 (identical content: June 19 annual meeting). Merged into 129.",
+      "replaced_by": [],
+      "source_refs": []
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-138",
+      "reason": "Duplicate of DEAL03-R01-AUTO-130 (identical content: capital structure). Merged into 130.",
+      "replaced_by": [],
+      "source_refs": []
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-140",
+      "reason": "Duplicate of DEAL03-R01-AUTO-131 (identical content: organic growth plan). Merged into 131.",
+      "replaced_by": [],
+      "source_refs": []
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-141",
+      "reason": "Duplicate of DEAL03-R01-AUTO-132 (identical content: Bronco midstream / Aneth). Merged into 132.",
+      "replaced_by": [],
+      "source_refs": []
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-142",
+      "reason": "Duplicate of DEAL03-R01-AUTO-133 (identical content: Petrie/Goldman engagement). Merged into 133.",
+      "replaced_by": [],
+      "source_refs": []
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-143",
+      "reason": "Duplicate of DEAL03-R01-AUTO-137 (identical content: unsolicited approach protocol). Merged into 137.",
+      "replaced_by": [],
+      "source_refs": []
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-144",
+      "reason": "Duplicate of DEAL03-R01-AUTO-139 (identical content: legal counsel coordination). Merged into 139.",
+      "replaced_by": [],
+      "source_refs": []
+    }
+  ],
+  "change_summary": [
+    {
+      "work_ids": [
+        "DEAL03-R01-AUTO-134"
+      ],
+      "change": "Duplicate of DEAL03-R01-AUTO-127 (identical content: business plan baseline). Merged into 127.",
+      "source_refs": []
+    },
+    {
+      "work_ids": [
+        "DEAL03-R01-AUTO-135"
+      ],
+      "change": "Duplicate of DEAL03-R01-AUTO-128 (identical content: Monarch relationship). Merged into 128.",
+      "source_refs": []
+    },
+    {
+      "work_ids": [
+        "DEAL03-R01-AUTO-136"
+      ],
+      "change": "Duplicate of DEAL03-R01-AUTO-129 (identical content: June 19 annual meeting). Merged into 129.",
+      "source_refs": []
+    },
+    {
+      "work_ids": [
+        "DEAL03-R01-AUTO-138"
+      ],
+      "change": "Duplicate of DEAL03-R01-AUTO-130 (identical content: capital structure). Merged into 130.",
+      "source_refs": []
+    },
+    {
+      "work_ids": [
+        "DEAL03-R01-AUTO-140"
+      ],
+      "change": "Duplicate of DEAL03-R01-AUTO-131 (identical content: organic growth plan). Merged into 131.",
+      "source_refs": []
+    },
+    {
+      "work_ids": [
+        "DEAL03-R01-AUTO-141"
+      ],
+      "change": "Duplicate of DEAL03-R01-AUTO-132 (identical content: Bronco midstream / Aneth). Merged into 132.",
+      "source_refs": []
+    },
+    {
+      "work_ids": [
+        "DEAL03-R01-AUTO-142"
+      ],
+      "change": "Duplicate of DEAL03-R01-AUTO-133 (identical content: Petrie/Goldman engagement). Merged into 133.",
+      "source_refs": []
+    },
+    {
+      "work_ids": [
+        "DEAL03-R01-AUTO-143"
+      ],
+      "change": "Duplicate of DEAL03-R01-AUTO-137 (identical content: unsolicited approach protocol). Merged into 137.",
+      "source_refs": []
+    },
+    {
+      "work_ids": [
+        "DEAL03-R01-AUTO-144"
+      ],
+      "change": "Duplicate of DEAL03-R01-AUTO-139 (identical content: legal counsel coordination). Merged into 139.",
+      "source_refs": []
+    },
+    {
+      "work_ids": [
+        "DEAL03-R02-AUTO-001"
+      ],
+      "change": "Added by explicit model operation",
+      "source_refs": [
+        "S0073:B3",
+        "S0073:B10",
+        "S0073:B11",
+        "S0073:B147",
+        "S0073:B148",
+        "S0073:B149",
+        "S0097:B1",
+        "S0097:B2"
+      ]
+    }
+  ],
+  "item_versions": [
+    {
+      "work_id": "DEAL03-R01-AUTO-127",
+      "item_version_id": "DEAL03-R01-AUTO-127-V1",
+      "revision": 1,
+      "action": "keep",
+      "candidate_ids": [
+        "CB5E684F9717872E4"
+      ],
+      "supersedes_version_ids": [],
+      "disposition": "current"
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-128",
+      "item_version_id": "DEAL03-R01-AUTO-128-V1",
+      "revision": 1,
+      "action": "keep",
+      "candidate_ids": [
+        "CE1D97BC2FF02EACE"
+      ],
+      "supersedes_version_ids": [],
+      "disposition": "current"
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-129",
+      "item_version_id": "DEAL03-R01-AUTO-129-V1",
+      "revision": 1,
+      "action": "keep",
+      "candidate_ids": [
+        "C50D7A6D54FB9EF01"
+      ],
+      "supersedes_version_ids": [],
+      "disposition": "current"
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-130",
+      "item_version_id": "DEAL03-R01-AUTO-130-V1",
+      "revision": 1,
+      "action": "keep",
+      "candidate_ids": [
+        "C5857DECC886ECC89"
+      ],
+      "supersedes_version_ids": [],
+      "disposition": "current"
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-131",
+      "item_version_id": "DEAL03-R01-AUTO-131-V1",
+      "revision": 1,
+      "action": "keep",
+      "candidate_ids": [
+        "C296EBA94FF8B00EA"
+      ],
+      "supersedes_version_ids": [],
+      "disposition": "current"
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-132",
+      "item_version_id": "DEAL03-R01-AUTO-132-V1",
+      "revision": 1,
+      "action": "keep",
+      "candidate_ids": [
+        "CBD0EAB8153F68497"
+      ],
+      "supersedes_version_ids": [],
+      "disposition": "current"
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-133",
+      "item_version_id": "DEAL03-R01-AUTO-133-V1",
+      "revision": 1,
+      "action": "keep",
+      "candidate_ids": [
+        "CD74FABC4AC98985E"
+      ],
+      "supersedes_version_ids": [],
+      "disposition": "current"
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-137",
+      "item_version_id": "DEAL03-R01-AUTO-137-V1",
+      "revision": 1,
+      "action": "keep",
+      "candidate_ids": [
+        "C1713F98438339F5B"
+      ],
+      "supersedes_version_ids": [],
+      "disposition": "current"
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-139",
+      "item_version_id": "DEAL03-R01-AUTO-139-V1",
+      "revision": 1,
+      "action": "keep",
+      "candidate_ids": [
+        "C8637C78F5BE14269"
+      ],
+      "supersedes_version_ids": [],
+      "disposition": "current"
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-134",
+      "item_version_id": "DEAL03-R01-AUTO-134-V2",
+      "revision": 2,
+      "action": "close",
+      "candidate_ids": [
+        "C3806D95E1762DF14"
+      ],
+      "supersedes_version_ids": [
+        "DEAL03-R01-AUTO-134-V1"
+      ],
+      "disposition": "closed"
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-135",
+      "item_version_id": "DEAL03-R01-AUTO-135-V2",
+      "revision": 2,
+      "action": "close",
+      "candidate_ids": [
+        "CB4AD2E93365F7337"
+      ],
+      "supersedes_version_ids": [
+        "DEAL03-R01-AUTO-135-V1"
+      ],
+      "disposition": "closed"
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-136",
+      "item_version_id": "DEAL03-R01-AUTO-136-V2",
+      "revision": 2,
+      "action": "close",
+      "candidate_ids": [
+        "C493C0028DDC38DDE"
+      ],
+      "supersedes_version_ids": [
+        "DEAL03-R01-AUTO-136-V1"
+      ],
+      "disposition": "closed"
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-138",
+      "item_version_id": "DEAL03-R01-AUTO-138-V2",
+      "revision": 2,
+      "action": "close",
+      "candidate_ids": [
+        "C373D19F967F85F32"
+      ],
+      "supersedes_version_ids": [
+        "DEAL03-R01-AUTO-138-V1"
+      ],
+      "disposition": "closed"
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-140",
+      "item_version_id": "DEAL03-R01-AUTO-140-V2",
+      "revision": 2,
+      "action": "close",
+      "candidate_ids": [
+        "CDD64D13DADDBECA2"
+      ],
+      "supersedes_version_ids": [
+        "DEAL03-R01-AUTO-140-V1"
+      ],
+      "disposition": "closed"
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-141",
+      "item_version_id": "DEAL03-R01-AUTO-141-V2",
+      "revision": 2,
+      "action": "close",
+      "candidate_ids": [
+        "C474EA23D66268471"
+      ],
+      "supersedes_version_ids": [
+        "DEAL03-R01-AUTO-141-V1"
+      ],
+      "disposition": "closed"
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-142",
+      "item_version_id": "DEAL03-R01-AUTO-142-V2",
+      "revision": 2,
+      "action": "close",
+      "candidate_ids": [
+        "C9104F0951F844C26"
+      ],
+      "supersedes_version_ids": [
+        "DEAL03-R01-AUTO-142-V1"
+      ],
+      "disposition": "closed"
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-143",
+      "item_version_id": "DEAL03-R01-AUTO-143-V2",
+      "revision": 2,
+      "action": "close",
+      "candidate_ids": [
+        "CF66B6F9BC486DA06"
+      ],
+      "supersedes_version_ids": [
+        "DEAL03-R01-AUTO-143-V1"
+      ],
+      "disposition": "closed"
+    },
+    {
+      "work_id": "DEAL03-R01-AUTO-144",
+      "item_version_id": "DEAL03-R01-AUTO-144-V2",
+      "revision": 2,
+      "action": "close",
+      "candidate_ids": [
+        "CFCB9294E0660AB9C"
+      ],
+      "supersedes_version_ids": [
+        "DEAL03-R01-AUTO-144-V1"
+      ],
+      "disposition": "closed"
+    },
+    {
+      "work_id": "DEAL03-R02-AUTO-001",
+      "item_version_id": "DEAL03-R02-AUTO-001-V1",
+      "revision": 1,
+      "action": "add",
+      "candidate_ids": [],
+      "supersedes_version_ids": [],
+      "disposition": "current"
+    }
+  ],
+  "limits": [
+    "Cimarex/Callon transaction details are based on the 8-K and OGJ article; Callon's own 8-K or press release has not been reviewed.",
+    "Cimarex Q1 2018 10-Q (for Ward County production and reserve detail) has not been retrieved.",
+    "No Resolute-specific management guidance on the Cimarex/Callon transaction is available.",
+    "The 10-business-day parameter meeting deadline (~May 29) is approaching; no confirmation of completion is in the record."
+  ],
+  "confirmation": {
+    "confirmed": true,
+    "plan_version_id": "PLAN-R02-0001",
+    "payload_sha256": "62c19f014c048b4906b20f124734f9bd81898d37eed684a15ca168f410e5eed3"
+  },
+  "plan_operation_history": [
+    {
+      "operation_id": "OP-R02-0001",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-127",
+      "payload_sha256": "5f6ebce21137d58ef1734e6743e57f3a9c4251a221596c241797a289553de2e1",
+      "operation": {
+        "action": "keep",
+        "work_id": "DEAL03-R01-AUTO-127",
+        "candidate_id": "CB5E684F9717872E4"
+      },
+      "status": "consumed_by_preview",
+      "origin": "model",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:13:54Z"
+    },
+    {
+      "operation_id": "OP-R02-0002",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-128",
+      "payload_sha256": "433622393eb1151df3d4b67b268b6c352e420e87dbc0c0a9522b1458610d6dfa",
+      "operation": {
+        "action": "keep",
+        "work_id": "DEAL03-R01-AUTO-128",
+        "candidate_id": "CE1D97BC2FF02EACE"
+      },
+      "status": "consumed_by_preview",
+      "origin": "model",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:13:56Z"
+    },
+    {
+      "operation_id": "OP-R02-0003",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-129",
+      "payload_sha256": "7edf1d14bb0faa849de3def2c3f3d452d176fbbbe40bd313f0dd0b5a4c870af9",
+      "operation": {
+        "action": "keep",
+        "work_id": "DEAL03-R01-AUTO-129",
+        "candidate_id": "C50D7A6D54FB9EF01"
+      },
+      "status": "consumed_by_preview",
+      "origin": "model",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:13:58Z"
+    },
+    {
+      "operation_id": "OP-R02-0004",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-130",
+      "payload_sha256": "146e260b99ed3a673681d4bf53395fd443a249947ee90b34033fbfe5cf949e45",
+      "operation": {
+        "action": "keep",
+        "work_id": "DEAL03-R01-AUTO-130",
+        "candidate_id": "C5857DECC886ECC89"
+      },
+      "status": "consumed_by_preview",
+      "origin": "model",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:13:59Z"
+    },
+    {
+      "operation_id": "OP-R02-0005",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-131",
+      "payload_sha256": "b8e3ea69cc1ef70796d3a1397e45b007e598c446644fa4008f1364518aa62cdf",
+      "operation": {
+        "action": "keep",
+        "work_id": "DEAL03-R01-AUTO-131",
+        "candidate_id": "C296EBA94FF8B00EA"
+      },
+      "status": "consumed_by_preview",
+      "origin": "model",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:01Z"
+    },
+    {
+      "operation_id": "OP-R02-0006",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-132",
+      "payload_sha256": "4f5f29171d58242ad49b610e59912292e15e62833af6344a17051956fc7d0cfe",
+      "operation": {
+        "action": "keep",
+        "work_id": "DEAL03-R01-AUTO-132",
+        "candidate_id": "CBD0EAB8153F68497"
+      },
+      "status": "consumed_by_preview",
+      "origin": "model",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:03Z"
+    },
+    {
+      "operation_id": "OP-R02-0007",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-133",
+      "payload_sha256": "e035085f2f592cb15db997bb368c7d15eaf8ef579b8d61f7b72950ab477fdbd2",
+      "operation": {
+        "action": "keep",
+        "work_id": "DEAL03-R01-AUTO-133",
+        "candidate_id": "CD74FABC4AC98985E"
+      },
+      "status": "consumed_by_preview",
+      "origin": "model",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:04Z"
+    },
+    {
+      "operation_id": "OP-R02-0008",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-137",
+      "payload_sha256": "ce7ae9408c4fbc9756a016b238b73591cd3de9d07ff410c0fc7af1eaf24de91c",
+      "operation": {
+        "action": "keep",
+        "work_id": "DEAL03-R01-AUTO-137",
+        "candidate_id": "C1713F98438339F5B"
+      },
+      "status": "consumed_by_preview",
+      "origin": "model",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:06Z"
+    },
+    {
+      "operation_id": "OP-R02-0009",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-139",
+      "payload_sha256": "55d97cff685e184ec491daf34da62cc3f5f0b1867c72903dae65073b5480fda3",
+      "operation": {
+        "action": "keep",
+        "work_id": "DEAL03-R01-AUTO-139",
+        "candidate_id": "C8637C78F5BE14269"
+      },
+      "status": "consumed_by_preview",
+      "origin": "model",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:08Z"
+    },
+    {
+      "operation_id": "OP-R02-0010",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-134",
+      "payload_sha256": "a0aeafe5b65a2d6829e0000edebd5967288c8dd4274c17e032565933ee9ed007",
+      "operation": {
+        "action": "close",
+        "work_id": "DEAL03-R01-AUTO-134",
+        "reason": "Duplicate of DEAL03-R01-AUTO-127 (identical content: business plan baseline). Merged into 127."
+      },
+      "status": "consumed_by_preview",
+      "origin": "model",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:09Z"
+    },
+    {
+      "operation_id": "OP-R02-0011",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-135",
+      "payload_sha256": "3b8a5e85cd987017400e864cd041e1c1b30964557b3769f5de053dcb6e0f5604",
+      "operation": {
+        "action": "close",
+        "work_id": "DEAL03-R01-AUTO-135",
+        "reason": "Duplicate of DEAL03-R01-AUTO-128 (identical content: Monarch relationship). Merged into 128."
+      },
+      "status": "consumed_by_preview",
+      "origin": "model",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:11Z"
+    },
+    {
+      "operation_id": "OP-R02-0012",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-136",
+      "payload_sha256": "263fa1c20d1caf351d3c30f82dde9bd5fb30c596a31d2cd2dc8797a0e0133b9a",
+      "operation": {
+        "action": "close",
+        "work_id": "DEAL03-R01-AUTO-136",
+        "reason": "Duplicate of DEAL03-R01-AUTO-129 (identical content: June 19 annual meeting). Merged into 129."
+      },
+      "status": "consumed_by_preview",
+      "origin": "model",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:13Z"
+    },
+    {
+      "operation_id": "OP-R02-0013",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-138",
+      "payload_sha256": "f369725310a1fa54a4c61c6338f6899abe9d42a77937bc95baac8f5d390c6b91",
+      "operation": {
+        "action": "close",
+        "work_id": "DEAL03-R01-AUTO-138",
+        "reason": "Duplicate of DEAL03-R01-AUTO-130 (identical content: capital structure). Merged into 130."
+      },
+      "status": "consumed_by_preview",
+      "origin": "model",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:15Z"
+    },
+    {
+      "operation_id": "OP-R02-0014",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-140",
+      "payload_sha256": "441b05078752214ffd6ccfb976cba23981b450710e8204515b7753b35c2ab5f8",
+      "operation": {
+        "action": "close",
+        "work_id": "DEAL03-R01-AUTO-140",
+        "reason": "Duplicate of DEAL03-R01-AUTO-131 (identical content: organic growth plan). Merged into 131."
+      },
+      "status": "consumed_by_preview",
+      "origin": "model",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:17Z"
+    },
+    {
+      "operation_id": "OP-R02-0015",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-141",
+      "payload_sha256": "79c4c30d1169cad7606273570613ca5395ecb9112e8a040ba2e39f649a90c1d9",
+      "operation": {
+        "action": "close",
+        "work_id": "DEAL03-R01-AUTO-141",
+        "reason": "Duplicate of DEAL03-R01-AUTO-132 (identical content: Bronco midstream / Aneth). Merged into 132."
+      },
+      "status": "consumed_by_preview",
+      "origin": "model",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:19Z"
+    },
+    {
+      "operation_id": "OP-R02-0016",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-142",
+      "payload_sha256": "17a271fbde8294e4fa19811101bc0517ccdad7c926171a0737a52ab7295e1186",
+      "operation": {
+        "action": "close",
+        "work_id": "DEAL03-R01-AUTO-142",
+        "reason": "Duplicate of DEAL03-R01-AUTO-133 (identical content: Petrie/Goldman engagement). Merged into 133."
+      },
+      "status": "consumed_by_preview",
+      "origin": "model",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:20Z"
+    },
+    {
+      "operation_id": "OP-R02-0017",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-143",
+      "payload_sha256": "54a56ee17a6c5874de0b10d01067910ac8d1d120a97d3978b4e8095ed81c4d1d",
+      "operation": {
+        "action": "close",
+        "work_id": "DEAL03-R01-AUTO-143",
+        "reason": "Duplicate of DEAL03-R01-AUTO-137 (identical content: unsolicited approach protocol). Merged into 137."
+      },
+      "status": "consumed_by_preview",
+      "origin": "model",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:22Z"
+    },
+    {
+      "operation_id": "OP-R02-0018",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-144",
+      "payload_sha256": "5ff0ebea686fcfb30cc9e5b4cba438dbf2e061bb3dc9ae6f2c7616c874098773",
+      "operation": {
+        "action": "close",
+        "work_id": "DEAL03-R01-AUTO-144",
+        "reason": "Duplicate of DEAL03-R01-AUTO-139 (identical content: legal counsel coordination). Merged into 139."
+      },
+      "status": "consumed_by_preview",
+      "origin": "model",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:24Z"
+    },
+    {
+      "operation_id": "OP-R02-0019",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": null,
+      "payload_sha256": "d4f76f38ca899688cb01e15b62aa8a8265a77c3b4e44f66d2baae6dd559bb9e3",
+      "operation": {
+        "action": "add",
+        "item": {
+          "current_basis": "Cimarex Energy Co. (NYSE: XEC) signed a Purchase and Sale Agreement on May 23, 2018 to sell oil and gas properties principally in Ward County, Texas to Callon Petroleum Operating Company for $570 million in cash (S0073:B3, S0073:B147-B148). Production: ~6,831 Boe/d (73% oil), mostly Bone Spring. Undeveloped acreage: 18,925 net Wolfcamp acres (11,500 net with base-of-Wolfcamp rights). Callon's disclosure (S0097:B1): 28,657 net surface acres added to Spur operating area, >90% held by production, 212 net identified horizontal drilling locations (Third Bone Spring, Wolfcamp A, Wolfcamp B), 86% operated by Callon, >60% with 7,500ft+ laterals. Effective Time: April 1, 2018. Target Closing: August 10, 2018 (or September 10 if title defect extension). Outside Date: September 30, 2018. 5% deposit ($28.5M). Title Defect Deductible: 1.0% of Base Purchase Price. Environmental Defect Deductible: 1.5%. Seller indemnity cap: 20% of Base Purchase Price. Cimarex CEO Tom Jorden: 'the remaining Wolfcamp opportunities have not competed for capital versus other Cimarex projects' (S0073:B148). Scotiabank advised Cimarex. This is a direct peer transaction in the Delaware Basin (Ward County is adjacent to Resolute's core area) involving similar geology (Wolfcamp, Bone Spring).",
+          "decision_use": "Provides a recent, market-based valuation reference for Delaware Basin assets that the board can use to benchmark the organic plan's value case and to assess whether a strategic transaction (sale, merger) would deliver superior value. The transaction also signals active M&A in the Delaware Basin, increasing the likelihood of unsolicited approaches to Resolute.",
+          "materials_needed": [
+            "Cimarex/Callon Purchase and Sale Agreement (S0073 Ex. 10.1)",
+            "Callon Petroleum 8-K or press release (if available)",
+            "Cimarex Q1 2018 10-Q for Ward County production and reserve detail",
+            "Reserve reports for both companies (Ward County vs. Resolute core)",
+            "Petrie/Goldman valuation model (to incorporate the comparable)"
+          ],
+          "object": "Cimarex/Callon Ward County asset sale ($570M, May 23, 2018) as peer comparable for Delaware Basin valuation",
+          "previous_work_ids": [],
+          "priority": "High",
+          "priority_reason": "This is the first direct peer transaction in the Delaware Basin (Ward County, Wolfcamp/Bone Spring) announced during the strategic review window. It provides a concrete market-based valuation anchor that the board and advisors need to calibrate their analysis. The timing (May 23, two days after the May 22 board call) makes it immediately relevant to the ongoing review.",
+          "proposed_work": "(a) Calculate implied valuations from the Cimarex/Callon deal: $570M / 28,657 net acres = ~$19,890/acre; $570M / 212 locations = ~$2.69M/location; $570M / 6,831 Boe/d = ~$83,443/Boe/d; (b) compare these multiples to Resolute's asset base: 430+ locations in Wolfcamp A/Upper B, ~21,000 net acres, 30,000-33,000 Boe/d 2018E production; (c) assess the quality differential: Ward County is Bone Spring-dominant (73% oil) vs. Resolute's Wolfcamp A/Upper B focus; Callon's 86% operator vs. Resolute's 100% operator; (d) evaluate whether the $570M price (for a smaller, less-advanced asset base) provides a floor or ceiling reference for Resolute's total equity value; (e) incorporate the transaction into the Petrie/Goldman valuation framework as a recent market comparable; (f) note the strategic signal: a Delaware Basin operator is divesting non-core Wolfcamp acreage, which may reflect sector consolidation and increased M&A activity in the region.",
+          "service_subject": "Resolute Energy board and the transaction team it authorized",
+          "source_refs": [
+            "S0073:B3",
+            "S0073:B10",
+            "S0073:B11",
+            "S0073:B147",
+            "S0073:B148",
+            "S0073:B149",
+            "S0097:B1",
+            "S0097:B2"
+          ],
+          "status": "活动",
+          "work_direction": "Analyze the Cimarex/Callon Ward County transaction as a market-based comparable for Resolute's Delaware Basin assets: extract implied per-acre, per-location, and per-Boe/d valuations; compare to Resolute's asset base (Wolfcamp A/Upper B, 430+ locations); assess whether the transaction price supports or challenges the organic plan's value case; incorporate into the advisors' valuation framework."
+        }
+      },
+      "status": "consumed_by_preview",
+      "origin": "model",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:39Z"
+    },
+    {
+      "operation_id": "OP-R02-0020",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-127",
+      "payload_sha256": "933f49185de87851c43c5bf4cda022ef16ec519742d95db676a43c6402d70822",
+      "operation": {
+        "action": "keep",
+        "work_id": "DEAL03-R01-AUTO-127",
+        "candidate_id": "C0CE15F31402B85A7"
+      },
+      "status": "current",
+      "origin": "program_carry_forward_unique_preview_candidate",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:42Z"
+    },
+    {
+      "operation_id": "OP-R02-0021",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-128",
+      "payload_sha256": "0565b291fc2611a4bc1d8c270619df8e2d99996c02ec538966b086dc0217cccf",
+      "operation": {
+        "action": "keep",
+        "work_id": "DEAL03-R01-AUTO-128",
+        "candidate_id": "C9B4604094E932355"
+      },
+      "status": "current",
+      "origin": "program_carry_forward_unique_preview_candidate",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:42Z"
+    },
+    {
+      "operation_id": "OP-R02-0022",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-129",
+      "payload_sha256": "451b03d5cc5f5b236f98b75e3127272b3f01b6c8d80d568b68bfe320b6a65ff0",
+      "operation": {
+        "action": "keep",
+        "work_id": "DEAL03-R01-AUTO-129",
+        "candidate_id": "C6587A12AD4BF95A2"
+      },
+      "status": "current",
+      "origin": "program_carry_forward_unique_preview_candidate",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:42Z"
+    },
+    {
+      "operation_id": "OP-R02-0023",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-130",
+      "payload_sha256": "f4c53fe0948e06def7d60639e2b92d1684836069a89bd197fbfd195b21fb0ea9",
+      "operation": {
+        "action": "keep",
+        "work_id": "DEAL03-R01-AUTO-130",
+        "candidate_id": "CEB1EF090FC13216E"
+      },
+      "status": "current",
+      "origin": "program_carry_forward_unique_preview_candidate",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:42Z"
+    },
+    {
+      "operation_id": "OP-R02-0024",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-131",
+      "payload_sha256": "d74d7a2c61d7ce15d12df31ee4a625330e430ae1ee04b5ff51ba501a9a5b20be",
+      "operation": {
+        "action": "keep",
+        "work_id": "DEAL03-R01-AUTO-131",
+        "candidate_id": "CDA38BD1F593824EF"
+      },
+      "status": "current",
+      "origin": "program_carry_forward_unique_preview_candidate",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:42Z"
+    },
+    {
+      "operation_id": "OP-R02-0025",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-132",
+      "payload_sha256": "6f67d87eeb1b2cc7acf54ce9270bd8348519e7bb8141ed7c3971608d11d2d3d2",
+      "operation": {
+        "action": "keep",
+        "work_id": "DEAL03-R01-AUTO-132",
+        "candidate_id": "C4F8460665E5A4458"
+      },
+      "status": "current",
+      "origin": "program_carry_forward_unique_preview_candidate",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:42Z"
+    },
+    {
+      "operation_id": "OP-R02-0026",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-133",
+      "payload_sha256": "7e944b0e796a18a63c486d2562f421cc5a34715ef5a0398725319c3847be3280",
+      "operation": {
+        "action": "keep",
+        "work_id": "DEAL03-R01-AUTO-133",
+        "candidate_id": "CEF497EEE247DBCB1"
+      },
+      "status": "current",
+      "origin": "program_carry_forward_unique_preview_candidate",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:42Z"
+    },
+    {
+      "operation_id": "OP-R02-0027",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-137",
+      "payload_sha256": "d7ce699e3cf5fb3db355aee6bc2b8f612bdac05e5f1a1f13f9bc5a4582df8835",
+      "operation": {
+        "action": "keep",
+        "work_id": "DEAL03-R01-AUTO-137",
+        "candidate_id": "CB52D8EF1760BC2E4"
+      },
+      "status": "current",
+      "origin": "program_carry_forward_unique_preview_candidate",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:42Z"
+    },
+    {
+      "operation_id": "OP-R02-0028",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R01-AUTO-139",
+      "payload_sha256": "dc6cd945fca4e0ed75d41b1c53083a33fbd3ec89928713a255bf73f7c6ec4af2",
+      "operation": {
+        "action": "keep",
+        "work_id": "DEAL03-R01-AUTO-139",
+        "candidate_id": "C3D274B29E306F2EF"
+      },
+      "status": "current",
+      "origin": "program_carry_forward_unique_preview_candidate",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:42Z"
+    },
+    {
+      "operation_id": "OP-R02-0029",
+      "revision": 1,
+      "stage_id": "R02",
+      "target_work_id": "DEAL03-R02-AUTO-001",
+      "payload_sha256": "817eade2e507f503e2bd9aae587ff8f2943501b7ede6eff9645d7355ed945dd5",
+      "operation": {
+        "action": "keep",
+        "work_id": "DEAL03-R02-AUTO-001",
+        "candidate_id": "C79872F29A8B01B8B"
+      },
+      "status": "current",
+      "origin": "program_carry_forward_unique_preview_candidate",
+      "supersedes_operation_id": null,
+      "recorded_utc": "2026-12-13T00:14:42Z"
+    }
+  ],
+  "case_id": "DEAL_03",
+  "stage_id": "R02",
+  "as_of": "2018-05-25"
+}
+

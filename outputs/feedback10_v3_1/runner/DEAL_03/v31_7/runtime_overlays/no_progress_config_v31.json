@@ -1,0 +1,46 @@
+{
+  "runtime_version": "v31.7",
+  "thresholds": {
+    "same_visible_result_calls_before_one_recovery": 5,
+    "same_visible_result_calls_after_recovery_before_pause": 10,
+    "compactions_without_new_evidence_or_valid_submission_before_pause": 2,
+    "consecutive_same_submission_structure_errors_before_pause": 3,
+    "no_distinct_evidence_or_valid_submission_seconds_before_pause": 1800,
+    "post_compaction_prompt_fraction_pause": 0.78
+  },
+  "progress_definition": {
+    "counts_as_progress": [
+      "first-seen original source block ID returned by search or read_document",
+      "new accepted submission or explicit accepted revision"
+    ],
+    "does_not_count": [
+      "request sent",
+      "context compaction",
+      "query wording change",
+      "new page containing only previously seen block IDs",
+      "model verbal acknowledgement",
+      "re-reading an exact accepted-submission range or saved candidate page"
+    ],
+    "evidence_identity": "source blocks deduplicated by document_id and block number; exact retrievable records deduplicated by record ID/content hash/character range; model plan revisions count only when newly accepted",
+    "technical_recovery": "recorded separately and never counted as substantive experiment progress"
+  },
+  "threshold_activation": {
+    "baseline": "The original v31.0 threshold baseline is preserved. Compatible code-only transitions with identical model-visible conditions migrate the existing monitor without changing timestamps or counters.",
+    "legacy_events": "preserve and report pre-v30.1 compactions and elapsed idle time; exclude them from v30.1 threshold counters because the v30.1 stop rules were not active then",
+    "after_activation": "All counts since the original v31 activation continue across compatible code-only fixes. Thresholds are never relaxed or reset by changing a code version."
+  },
+  "actions": {
+    "five_same_visible_results": "send one retrieval-only recovery notice",
+    "ten_same_visible_results_after_notice": "pause current stage",
+    "two_compactions_without_progress": "pause current stage",
+    "three_consecutive_same_submission_structure_errors": "pause current stage",
+    "thirty_minutes_without_progress": "save checkpoint and pause before sending another request",
+    "post_compaction_prompt_at_or_above_78_percent": "save complete response/pending calls and pause; do not compact-loop"
+  },
+  "resume_policy": "a paused stage requires an explicit --resume-paused flag after technical review; threshold values are never auto-relaxed",
+  "model_output_cap": null,
+  "num_predict": -1,
+  "research_protocol_changed": false,
+  "runtime_transition_policy": "Require identical model, digest, options, tool schema, prompt-visible retrieval/presentation settings, progress rules, data package, and protocol hash. If identical, continue saved tool results without replay or compaction and preserve no-progress counters. Otherwise pause."
+}
+

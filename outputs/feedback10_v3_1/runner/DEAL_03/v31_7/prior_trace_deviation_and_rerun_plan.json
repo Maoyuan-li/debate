@@ -1,0 +1,67 @@
+{
+  "record_version": "1.0",
+  "created_local_date": "2026-12-13",
+  "deal_id": "DEAL_03",
+  "case_id": "SEC-0001193125-18-330914",
+  "source_runtime": "v31.6",
+  "repair_runtime": "v31.7",
+  "source_results_path": "outputs/feedback10_v3_1_run_20261210/results/feedback10_v3_1_v31_6/qwen/SEC-0001193125-18-330914/R01_recovery_v31_6_20261213",
+  "source_status": "R01-R03 generated completely; later batch pause was based on repeated keep parameter errors, including errors Qwen subsequently corrected. Preserve this historical status and all original files.",
+  "source_final_results": [
+    {
+      "stage_id": "R01",
+      "sha256": "668b401ba21ac54666f230bb3b03c29b8943c17d64b9d25090ae85b974bfb5cc",
+      "current_work_items": 18,
+      "retired_work_items": 0,
+      "change_rows": 18
+    },
+    {
+      "stage_id": "R02",
+      "sha256": "515e61cc48e9962bf796d886b8881488e1394b97bd845852cae03329e4e4643c",
+      "current_work_items": 10,
+      "retired_work_items": 9,
+      "change_rows": 10
+    },
+    {
+      "stage_id": "R03",
+      "sha256": "46b5291929c1d6b2f490ce6e7a03bb0c6b734a66db1989ab48f3a92a1554cf79",
+      "current_work_items": 10,
+      "retired_work_items": 0,
+      "change_rows": 2
+    }
+  ],
+  "historical_deviations": [
+    {
+      "stage_id": "R02",
+      "type": "read_document_range_overrun",
+      "tool_record_id": "TOOL:R02:0012",
+      "document_id": "S0073",
+      "request": {"start_block": 4, "block_count": 3},
+      "requested_block_range": [4, 6],
+      "returned_block_range": [4, 146],
+      "returned_block_count": 143,
+      "extra_blocks_beyond_request": 140,
+      "returned_block_ids": "S0073:B4 through S0073:B146",
+      "treatment": "Retain the R02 output as a historical trajectory with a material-presentation deviation. Do not combine its R02 result with the clean v31.7 rerun. The original request and full returned text remain in the source run's tool_events.jsonl and model_messages.jsonl."
+    },
+    {
+      "stage_ids": ["R02", "R03"],
+      "type": "keep_parameter_errors_later_corrected",
+      "R02_rejected_keep_calls": 1,
+      "R03_rejected_keep_calls": 3,
+      "treatment": "The stages nevertheless reached complete final.json outputs. Keep the original rejected calls and later accepted calls in the logs. These are technical parameter errors, not substantive plan judgments and not a reason by themselves to stop the remaining batch when Qwen corrects and successfully submits."
+    }
+  ],
+  "rerun_plan": {
+    "reuse_r01_without_rerunning": true,
+    "r01_final_sha256": "668b401ba21ac54666f230bb3b03c29b8943c17d64b9d25090ae85b974bfb5cc",
+    "rerun_stages": ["R02", "R03"],
+    "then_continue_stages": ["R04", "R05", "R06", "R07", "R08", "R09", "R10", "R11"],
+    "new_output_path": "outputs/feedback10_v3_1_run_20261210/results/feedback10_v3_1_v31_7/qwen/SEC-0001193125-18-330914/R01_R11_v31_7_rerun_20261213",
+    "model": "qwen3.8:27b",
+    "model_digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
+    "data_package_id": "sha256:dd805b650c034e1ef9ad2234dff924b22224cd8857c591e5d31273dea1d7a199",
+    "protocol_commit": "18713e1c1476663bf459d1b725a315bf3f7344d8"
+  }
+}
+

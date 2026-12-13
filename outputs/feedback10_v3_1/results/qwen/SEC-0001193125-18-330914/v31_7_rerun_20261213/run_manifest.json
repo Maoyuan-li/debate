@@ -1,6 +1,6 @@
 {
   "runtime_version": "v31.7",
-  "status": "RUNNING_R11",
+  "status": "PAUSED_NO_PROGRESS",
   "case_id": "SEC-0001193125-18-330914",
   "model": "qwen3.8:27b",
   "model_digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
@@ -228,9 +228,40 @@
       "retired_work_items": 0,
       "change_rows": 8,
       "result_path": "stages/R10/final.json"
+    },
+    {
+      "stage_id": "R11",
+      "as_of": "2018-11-19",
+      "status": "PAUSED_NO_PROGRESS",
+      "runtime_version": "v31.7",
+      "model_id": "qwen3.8:27b",
+      "start_utc": "2026-12-13T12:15:44Z",
+      "paused_utc": "2026-12-13T12:18:22Z",
+      "request_count": 29,
+      "tool_record_count": 56,
+      "progress_event_count": 21,
+      "distinct_material_block_ids": 127,
+      "accepted_operations": 0,
+      "repeated_result_calls": 25,
+      "boundary_errors": 0,
+      "last_progress_utc": "2026-12-13T12:17:59Z",
+      "same_result_as": "TOOL:R11:0016",
+      "reason": "repeated calls returned the same exact read/search/candidate content after one technical recovery",
+      "final_output_created": false,
+      "checkpoint_files": [
+        "stages/R11/input.json",
+        "stages/R11/model_messages.jsonl",
+        "stages/R11/tool_events.jsonl",
+        "stages/R11/request_index.jsonl",
+        "stages/R11/progress_events.jsonl",
+        "stages/R11/api_stats.jsonl",
+        "status.json",
+        "active_state.json",
+        "context_compactions.jsonl"
+      ]
     }
   ],
   "current_stage": "R11",
   "last_completed_stage": "R08",
-  "updated_utc": "2026-12-13T12:13:02Z"
+  "updated_utc": "2026-12-13T12:18:22Z"
 }

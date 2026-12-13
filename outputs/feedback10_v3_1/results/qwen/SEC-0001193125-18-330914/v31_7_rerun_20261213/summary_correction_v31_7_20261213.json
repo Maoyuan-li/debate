@@ -1,0 +1,58 @@
+{
+  "created_utc": "2026-12-13T12:13:30Z",
+  "reason": "Summary extraction used a wrong final.json field name and wrong keep autofill result key. Raw model outputs and stage results are unchanged.",
+  "corrections": [
+    {
+      "stage_id": "R09",
+      "previous_published_summary": {
+        "program_filled_keep_work_id": 0,
+        "retired_work_items": 0,
+        "change_rows": 0
+      },
+      "corrected_summary": {
+        "program_filled_keep_work_id": 4,
+        "retired_work_items": 0,
+        "change_rows": 4
+      }
+    },
+    {
+      "stage_id": "R09",
+      "previous_published_summary": {
+        "program_filled_keep_work_id": 0,
+        "retired_work_items": 0,
+        "change_rows": 0
+      },
+      "corrected_summary": {
+        "program_filled_keep_work_id": 4,
+        "retired_work_items": 0,
+        "change_rows": 4
+      }
+    },
+    {
+      "stage_id": "R10",
+      "previous_published_summary": {
+        "program_filled_keep_work_id": 0,
+        "retired_work_items": 0,
+        "change_rows": 0
+      },
+      "corrected_summary": {
+        "program_filled_keep_work_id": 0,
+        "retired_work_items": 0,
+        "change_rows": 8
+      }
+    },
+    {
+      "stage_id": "R10",
+      "previous_published_summary": {
+        "program_filled_keep_work_id": 0,
+        "retired_work_items": 0,
+        "change_rows": 0
+      },
+      "corrected_summary": {
+        "program_filled_keep_work_id": 0,
+        "retired_work_items": 0,
+        "change_rows": 8
+      }
+    }
+  ]
+}

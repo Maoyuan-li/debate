@@ -1,6 +1,6 @@
 {
   "runtime_version": "v31.7",
-  "status": "RUNNING_R05",
+  "status": "RUNNING_R06",
   "case_id": "SEC-0001193125-18-330914",
   "model": "qwen3.8:27b",
   "model_digest": "aaee06c39dcf2437cde036998d960e1fc1494b8191be7cc9657d01e509097813",
@@ -102,10 +102,31 @@
       "retired_work_items": 1,
       "change_rows": 9,
       "result_path": "stages/R04/final.json"
+    },
+    {
+      "stage_id": "R05",
+      "as_of": "2018-09-04",
+      "status": "COMPLETE",
+      "runtime_version": "v31.7",
+      "start_utc": "2026-12-13T11:46:03Z",
+      "completed_utc": "2026-12-13T11:48:00Z",
+      "elapsed_seconds": 117.0,
+      "request_count": 11,
+      "tool_record_count": 12,
+      "distinct_source_blocks": 30,
+      "accepted_operations": 8,
+      "program_filled_keep_work_id": 5,
+      "rejected_operations": 0,
+      "boundary_errors": 0,
+      "final_sha256": "cf6b28c0d48d6fd409be65de4389cd069c49e2ac63c37e5e673a53c23eec1e2a",
+      "current_work_items": 8,
+      "retired_work_items": 0,
+      "change_rows": 3,
+      "result_path": "stages/R05/final.json"
     }
   ],
-  "current_stage": "R05",
-  "last_completed_stage": "R04",
-  "updated_utc": "2026-12-13T11:45:20.137097+00:00"
+  "current_stage": "R06",
+  "last_completed_stage": "R05",
+  "updated_utc": "2026-12-13T11:48:32.758897+00:00"
 }
 
